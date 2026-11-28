@@ -1,0 +1,838 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Studio Taiju「天気の置き場」生成スクリプト。
+
+1時間ごとに GitHub Actions から実行され、全国54地点ぶんの天気ファイル
+(data/points/<id>.json) と一覧 (data/points.json)、状態 (data/status.json)
+を生成する。公開サイトではなく、アプリ（そら支度・洗濯の乾き色）が
+読むための裏側の仕組み。
+
+取得の保険の連なり（本人の確定順）:
+  気象庁 → Open-Meteo → OpenWeather → MET Norway → 7Timer!
+- 気象庁は日別の予報（天気・降水確率・最高/最低気温）と現在値
+  （アメダス観測）を担う。足りない項目は次の段が補い、項目ごとに
+  出どころ (field_sources) を明記する。数字の平均や作り替えはしない。
+- OpenWeather の鍵は環境変数 OPENWEATHER_API_KEY（GitHub Secrets）から
+  読むだけ。鍵が無い環境ではこの段を飛ばす。鍵を URL 以外の場所
+  （ログ・ファイル）に出すことは決してしない。
+- 全段が失敗した地点は、既存ファイルを上書きせず前回のまま残す。
+
+Python 標準ライブラリのみで動く（追加インストール不要）。
+"""
+
+import json
+import math
+import os
+import sys
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta, timezone
+
+JST = timezone(timedelta(hours=9))
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE, "data")
+POINTS_DIR = os.path.join(DATA_DIR, "points")
+POINTS_DEF = os.path.join(BASE, "tools", "points.json")
+UA = "studio-taiju-weather/1.0 (+https://github.com/kogechairo999/studio-taiju-weather)"
+TIMEOUT = 30
+
+ATTRIBUTIONS = {
+    "jma": "気象データ：気象庁（jma.go.jp）",
+    "open-meteo": "天気データ：Open-Meteo（open-meteo.com）",
+    "openweather": "Weather data provided by OpenWeather",
+    "met-norway": "気象データ：MET Norway（api.met.no）",
+    "7timer": "Powered by 7Timer!",
+}
+
+# ---------------------------------------------------------------- HTTP
+
+def fetch(url, headers=None):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as res:
+        return res.read()
+
+
+def fetch_json(url, headers=None):
+    return json.loads(fetch(url, headers).decode("utf-8"))
+
+
+def fetch_text(url):
+    return fetch(url).decode("utf-8").strip()
+
+
+# ---------------------------------------------------------------- コード変換
+# そら支度アプリ側の変換表とそろえてある（JmaWeather.kt / OpenWeather.kt /
+# MetNorway.kt / SevenTimer.kt）。天気コードは全て WMO コードに統一する。
+
+JMA_CODE_MAP = {
+    100: 0, 101: 1, 102: 80, 103: 80, 104: 85, 105: 85, 106: 80, 107: 80,
+    108: 95, 110: 1, 111: 2, 112: 80, 113: 80, 114: 61, 115: 85, 116: 85,
+    117: 71, 118: 80, 119: 95, 120: 80, 121: 80, 122: 80, 123: 95, 124: 85,
+    125: 95, 126: 61, 127: 61, 128: 61, 130: 1, 131: 0, 132: 2, 140: 95,
+    141: 85,
+    200: 3, 201: 2, 202: 80, 203: 80, 204: 85, 205: 85, 206: 80, 207: 80,
+    208: 95, 209: 45, 210: 2, 211: 2, 212: 80, 213: 80, 214: 61, 215: 85,
+    216: 85, 217: 71, 218: 80, 219: 95, 220: 80, 221: 80, 222: 80, 223: 61,
+    224: 61, 225: 71, 226: 71, 228: 85, 229: 85, 230: 85, 231: 45, 240: 95,
+    250: 85,
+    300: 63, 301: 61, 302: 61, 303: 61, 304: 61, 306: 65, 308: 65, 309: 61,
+    311: 61, 313: 61, 314: 61, 315: 61, 316: 71, 317: 61, 322: 61, 323: 61,
+    324: 61, 325: 61, 326: 71, 327: 71, 328: 65, 329: 61, 340: 71, 350: 95,
+    400: 73, 401: 71, 402: 71, 403: 61, 405: 75, 406: 75, 407: 75, 409: 71,
+    411: 71, 413: 71, 414: 61, 420: 71, 421: 71, 422: 71, 423: 71, 424: 71,
+    425: 61, 426: 61, 427: 75, 428: 71, 429: 71, 430: 71, 450: 73,
+}
+
+
+def jma_to_wmo(code):
+    try:
+        number = int(str(code).strip())
+    except (TypeError, ValueError):
+        return 3
+    if number in JMA_CODE_MAP:
+        return JMA_CODE_MAP[number]
+    return {1: 1, 2: 3, 3: 63, 4: 73}.get(number // 100, 3)
+
+
+def openweather_to_wmo(wid):
+    if 200 <= wid <= 232:
+        return 95
+    if 300 <= wid <= 321:
+        return 51
+    return {
+        500: 61, 501: 63, 502: 65, 503: 65, 504: 65, 511: 66,
+        520: 80, 521: 81, 522: 82, 531: 82,
+        600: 71, 601: 73, 602: 75, 611: 71, 615: 71, 616: 71,
+        612: 85, 613: 85, 620: 85, 621: 86, 622: 86,
+        701: 45, 711: 45, 721: 45, 731: 45, 741: 48, 751: 45,
+        761: 45, 762: 45, 771: 3, 781: 95,
+        800: 0, 801: 1, 802: 2, 803: 3, 804: 3,
+    }.get(wid, 3)
+
+
+MET_SYMBOL_MAP = {
+    "clearsky": 0, "fair": 1, "partlycloudy": 2, "cloudy": 3, "fog": 45,
+    "lightrain": 61, "rain": 63, "heavyrain": 65,
+    "lightrainshowers": 80, "rainshowers": 81, "heavyrainshowers": 82,
+    "lightsleet": 61, "sleet": 63, "heavysleet": 65,
+    "lightsleetshowers": 80, "sleetshowers": 81, "heavysleetshowers": 82,
+    "lightsnow": 71, "snow": 73, "heavysnow": 75,
+    "lightssnowshowers": 85, "snowshowers": 86,
+}
+
+
+def met_to_wmo(symbol):
+    if not symbol:
+        return 3
+    base = symbol
+    for suffix in ("_day", "_night", "_polartwilight"):
+        if base.endswith(suffix):
+            base = base[: -len(suffix)]
+    if "thunder" in base:
+        return 95
+    return MET_SYMBOL_MAP.get(base, 3)
+
+
+def seventimer_to_wmo(weather, prec_type):
+    base = (weather or "").strip()
+    for suffix in ("day", "night"):
+        if base.endswith(suffix):
+            base = base[: -len(suffix)]
+    code = {
+        "clear": 0, "pcloudy": 1, "mcloudy": 2, "cloudy": 3, "humid": 45,
+        "lightrain": 61, "rain": 63, "ishower": 80, "oshower": 81,
+        "lightsnow": 71, "snow": 73, "rainsnow": 71, "ts": 95, "tsrain": 95,
+    }.get(base, 3)
+    pt = (prec_type or "").strip().lower()
+    rain_codes = {51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99}
+    snow_codes = {71, 73, 75, 77, 85, 86}
+    if pt == "rain":
+        return code if code in rain_codes else 80
+    if pt == "snow":
+        return code if code in snow_codes else 71
+    return code
+
+
+SEVENTIMER_WIND_MS = {1: 0.2, 2: 1.9, 3: 4.5, 4: 6.8, 5: 9.4, 6: 12.4, 7: 15.6}
+SEVENTIMER_PREC_MM = {0: 0.0, 1: 0.6, 2: 2.5, 3: 7.0, 4: 13.0, 5: 23.0, 6: 40.0, 7: 60.0, 8: 87.5}
+SEVENTIMER_DIR = {
+    "N": 0.0, "NNE": 22.5, "NE": 45.0, "ENE": 67.5, "E": 90.0, "ESE": 112.5,
+    "SE": 135.0, "SSE": 157.5, "S": 180.0, "SSW": 202.5, "SW": 225.0,
+    "WSW": 247.5, "W": 270.0, "WNW": 292.5, "NW": 315.0, "NNW": 337.5,
+}
+
+
+def severity(code):
+    """天気の悪さの順位（その日の代表天気を選ぶとき用。アプリ側と同一）。"""
+    table = {
+        0: 0, 1: 1, 2: 2, 3: 3, 45: 4, 48: 4, 51: 5, 53: 5, 55: 5, 56: 5,
+        57: 5, 80: 6, 81: 6, 61: 7, 63: 8, 82: 8, 65: 9, 66: 9, 67: 9,
+        85: 10, 86: 10, 71: 11, 73: 12, 77: 12, 75: 13, 95: 14, 96: 15,
+        99: 15,
+    }
+    return table.get(code, 3)
+
+
+def r1(value):
+    return None if value is None else round(float(value), 1)
+
+
+def haversine_km(lat1, lon1, lat2, lon2):
+    p = math.pi / 180.0
+    a = (math.sin((lat2 - lat1) * p / 2) ** 2
+         + math.cos(lat1 * p) * math.cos(lat2 * p)
+         * math.sin((lon2 - lon1) * p / 2) ** 2)
+    return 12742 * math.asin(math.sqrt(a))
+
+# ---------------------------------------------------------------- 気象庁
+
+class JmaData:
+    """気象庁の予報（地域ごと）とアメダス観測（全地点共通で1回だけ取得）。"""
+
+    def __init__(self):
+        self.forecast_cache = {}
+        self.forecast_failed = set()
+        self.amedas_stations = None
+        self.amedas_map = None
+        self.amedas_time = None
+        self.ok = False
+
+    def load_amedas(self):
+        table = fetch_json("https://www.jma.go.jp/bosai/amedas/const/amedastable.json")
+        stations = []
+        for code, entry in table.items():
+            lat = entry.get("lat") or []
+            lon = entry.get("lon") or []
+            if len(lat) < 2 or len(lon) < 2:
+                continue
+            stations.append({
+                "code": code,
+                "latitude": lat[0] + lat[1] / 60.0,
+                "longitude": lon[0] + lon[1] / 60.0,
+            })
+        latest = fetch_text("https://www.jma.go.jp/bosai/amedas/data/latest_time.txt")
+        moment = datetime.fromisoformat(latest)
+        map_url = ("https://www.jma.go.jp/bosai/amedas/data/map/"
+                   + moment.strftime("%Y%m%d%H%M%S") + ".json")
+        self.amedas_map = fetch_json(map_url)
+        self.amedas_stations = stations
+        self.amedas_time = moment.isoformat()
+        self.ok = True
+
+    def forecast(self, office_code, area_code=None, temps_area_code=None):
+        cache_key = (office_code, area_code, temps_area_code)
+        if cache_key in self.forecast_cache:
+            return self.forecast_cache[cache_key]
+        if cache_key in self.forecast_failed:
+            return None
+        try:
+            raw = fetch_json(
+                "https://www.jma.go.jp/bosai/forecast/data/forecast/"
+                + office_code + ".json")
+            parsed = parse_jma_forecast(raw, area_code, temps_area_code)
+            self.forecast_cache[cache_key] = parsed
+            return parsed
+        except Exception:
+            self.forecast_failed.add(cache_key)
+            return None
+
+    def observation(self, lat, lon):
+        """最寄りのアメダス観測点の現在値。60km以内に無ければ None。"""
+        if not self.amedas_stations or not self.amedas_map:
+            return None
+        best = None
+        best_dist = 60.0
+        for st in self.amedas_stations:
+            entry = self.amedas_map.get(st["code"])
+            if not entry or not entry.get("temp") or entry["temp"][0] is None:
+                continue
+            dist = haversine_km(lat, lon, st["latitude"], st["longitude"])
+            if dist < best_dist:
+                best = (st, entry)
+                best_dist = dist
+        if best is None:
+            return None
+        st, entry = best
+
+        def val(key):
+            item = entry.get(key)
+            return item[0] if item and item[0] is not None else None
+
+        wind_dir_code = val("windDirection")
+        wind_dir = None
+        if wind_dir_code is not None and 1 <= int(wind_dir_code) <= 16:
+            wind_dir = (int(wind_dir_code) * 22.5) % 360.0
+        wind_ms = val("wind")
+        humidity = val("humidity")
+        return {
+            "station_code": st["code"],
+            "observed_at": self.amedas_time,
+            "temp_c": val("temp"),
+            "humidity_pct": int(humidity) if humidity is not None else None,
+            "wind_speed_kmh": r1(wind_ms * 3.6) if wind_ms is not None else None,
+            "wind_direction_deg": wind_dir,
+        }
+
+
+def _series_with(time_series, key):
+    for ts in time_series:
+        areas = ts.get("areas") or []
+        if areas and key in areas[0]:
+            return ts
+    return None
+
+
+def _pick_area(ts, key, area_code):
+    """系列の中から、エリアコードが一致するエリアを選ぶ（無ければ先頭）。"""
+    areas = ts.get("areas") or []
+    if area_code:
+        for area in areas:
+            if (area.get("area") or {}).get("code") == area_code:
+                return area
+    return areas[0] if areas else {}
+
+
+def parse_jma_forecast(raw, area_code=None, temps_area_code=None):
+    """予報JSON → {日付文字列: {weather_code, jma_code, pop_max, temp_max, temp_min}}"""
+    report = raw[0]
+    published = datetime.fromisoformat(report["reportDatetime"])
+    published_date = published.date()
+    time_series = report.get("timeSeries") or []
+    days = {}
+
+    def day_entry(date_str):
+        return days.setdefault(date_str, {
+            "weather_code": None, "jma_weather_code": None,
+            "precip_prob_max_pct": None, "temp_max_c": None, "temp_min_c": None,
+        })
+
+    weather_series = _series_with(time_series, "weatherCodes")
+    if weather_series:
+        codes = _pick_area(weather_series, "weatherCodes", area_code).get("weatherCodes") or []
+        for i, define in enumerate(weather_series.get("timeDefines") or []):
+            if i >= len(codes):
+                break
+            date_str = datetime.fromisoformat(define).date().isoformat()
+            entry = day_entry(date_str)
+            entry["jma_weather_code"] = str(codes[i])
+            entry["weather_code"] = jma_to_wmo(codes[i])
+
+    pops_series = _series_with(time_series, "pops")
+    if pops_series:
+        pops = _pick_area(pops_series, "pops", area_code).get("pops") or []
+        for i, define in enumerate(pops_series.get("timeDefines") or []):
+            if i >= len(pops):
+                break
+            try:
+                value = int(str(pops[i]).strip())
+            except (TypeError, ValueError):
+                continue
+            date_str = datetime.fromisoformat(define).date().isoformat()
+            entry = day_entry(date_str)
+            if entry["precip_prob_max_pct"] is None or value > entry["precip_prob_max_pct"]:
+                entry["precip_prob_max_pct"] = value
+
+    temps_series = _series_with(time_series, "temps")
+    if temps_series:
+        temps = _pick_area(temps_series, "temps", temps_area_code).get("temps") or []
+        for i, define in enumerate(temps_series.get("timeDefines") or []):
+            if i >= len(temps):
+                break
+            odt = datetime.fromisoformat(define)
+            date_str = odt.date().isoformat()
+            try:
+                value = float(str(temps[i]).strip())
+            except (TypeError, ValueError):
+                continue
+            entry = day_entry(date_str)
+            if odt.hour == 9:
+                entry["temp_max_c"] = value
+            elif odt.hour == 0 and published_date < odt.date():
+                # 発表日と同日の0時要素は、その日の最低気温ではない
+                # （アプリ側 forecastTempsFor と同じ扱い）。
+                entry["temp_min_c"] = value
+    return days
+
+# ---------------------------------------------------------------- 時間別系列の取得元
+# どの取得元も同じ形にそろえて返す:
+# {
+#   "source": 出どころID, "hour_step": 1 or 3,
+#   "current": {temp_c, apparent_temp_c, weather_code, wind_speed_kmh,
+#               wind_direction_deg, humidity_pct},
+#   "hours":   [{time(datetime), temp_c, humidity_pct, wind_speed_kmh,
+#                precip_prob_pct, precip_mm, weather_code}],
+#   "daily":   {日付: {...}} または None（None のときは hours から集計する）
+# }
+
+def fetch_open_meteo(point):
+    lat, lon = point["latitude"], point["longitude"]
+    url = (
+        "https://api.open-meteo.com/v1/forecast"
+        f"?latitude={lat}&longitude={lon}"
+        "&current=temperature_2m,apparent_temperature,relative_humidity_2m,"
+        "weather_code,wind_speed_10m,wind_direction_10m"
+        "&hourly=temperature_2m,precipitation_probability,precipitation,"
+        "weather_code,relative_humidity_2m,wind_speed_10m"
+        "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
+        "precipitation_probability_max,precipitation_sum,uv_index_max,"
+        "wind_speed_10m_max"
+        "&timezone=Asia%2FTokyo&forecast_days=3"
+    )
+    raw = fetch_json(url)
+    cur = raw.get("current") or {}
+    current = {
+        "temp_c": cur.get("temperature_2m"),
+        "apparent_temp_c": cur.get("apparent_temperature"),
+        "weather_code": cur.get("weather_code"),
+        "wind_speed_kmh": cur.get("wind_speed_10m"),
+        "wind_direction_deg": cur.get("wind_direction_10m"),
+        "humidity_pct": cur.get("relative_humidity_2m"),
+    }
+    hourly = raw.get("hourly") or {}
+    times = hourly.get("time") or []
+
+    def col(name):
+        return hourly.get(name) or [None] * len(times)
+
+    temps = col("temperature_2m")
+    probs = col("precipitation_probability")
+    precs = col("precipitation")
+    codes = col("weather_code")
+    hums = col("relative_humidity_2m")
+    winds = col("wind_speed_10m")
+    hours = []
+    for i, t in enumerate(times):
+        hours.append({
+            "time": datetime.fromisoformat(t).replace(tzinfo=JST),
+            "temp_c": temps[i], "humidity_pct": hums[i],
+            "wind_speed_kmh": winds[i], "precip_prob_pct": probs[i],
+            "precip_mm": precs[i], "weather_code": codes[i],
+        })
+    if not hours:
+        raise ValueError("open-meteo: hourly is empty")
+    daily = {}
+    d = raw.get("daily") or {}
+    dtimes = d.get("time") or []
+
+    def dcol(name):
+        return d.get(name) or [None] * len(dtimes)
+
+    for i, date_str in enumerate(dtimes):
+        daily[date_str] = {
+            "weather_code": dcol("weather_code")[i],
+            "temp_max_c": dcol("temperature_2m_max")[i],
+            "temp_min_c": dcol("temperature_2m_min")[i],
+            "precip_prob_max_pct": dcol("precipitation_probability_max")[i],
+            "precip_sum_mm": dcol("precipitation_sum")[i],
+            "uv_index_max": dcol("uv_index_max")[i],
+            "wind_speed_max_kmh": dcol("wind_speed_10m_max")[i],
+            "humidity_avg_pct": None,  # 時間別から集計する
+        }
+    return {"source": "open-meteo", "hour_step": 1, "current": current,
+            "hours": hours, "daily": daily}
+
+
+def fetch_openweather(point, api_key):
+    lat, lon = point["latitude"], point["longitude"]
+    base = "https://api.openweathermap.org/data/2.5"
+    cur_raw = fetch_json(f"{base}/weather?lat={lat}&lon={lon}"
+                         f"&appid={api_key}&units=metric")
+    fc_raw = fetch_json(f"{base}/forecast?lat={lat}&lon={lon}"
+                        f"&appid={api_key}&units=metric")
+    main = cur_raw.get("main") or {}
+    wind = cur_raw.get("wind") or {}
+    weather0 = (cur_raw.get("weather") or [{}])[0]
+    current = {
+        "temp_c": main.get("temp"),
+        "apparent_temp_c": main.get("feels_like"),
+        "weather_code": openweather_to_wmo(weather0.get("id", -1)),
+        "wind_speed_kmh": r1(wind.get("speed", 0) * 3.6) if wind.get("speed") is not None else None,
+        "wind_direction_deg": wind.get("deg"),
+        "humidity_pct": main.get("humidity"),
+    }
+    hours = []
+    for item in fc_raw.get("list") or []:
+        moment = datetime.fromtimestamp(item["dt"], tz=timezone.utc).astimezone(JST)
+        m = item.get("main") or {}
+        w = item.get("wind") or {}
+        wid = ((item.get("weather") or [{}])[0]).get("id", -1)
+        rain = (item.get("rain") or {}).get("3h", 0.0) or 0.0
+        snow = (item.get("snow") or {}).get("3h", 0.0) or 0.0
+        pop = item.get("pop")
+        hours.append({
+            "time": moment,
+            "temp_c": m.get("temp"),
+            "humidity_pct": m.get("humidity"),
+            "wind_speed_kmh": r1(w.get("speed", 0) * 3.6) if w.get("speed") is not None else None,
+            "precip_prob_pct": int(round(pop * 100)) if pop is not None else None,
+            "precip_mm": rain + snow,
+            "weather_code": openweather_to_wmo(wid),
+            "temp_max_c": m.get("temp_max"),
+            "temp_min_c": m.get("temp_min"),
+        })
+    if not hours:
+        raise ValueError("openweather: forecast list is empty")
+    return {"source": "openweather", "hour_step": 3, "current": current,
+            "hours": hours, "daily": None}
+
+
+def fetch_met_norway(point):
+    lat, lon = point["latitude"], point["longitude"]
+    url = ("https://api.met.no/weatherapi/locationforecast/2.0/compact"
+           f"?lat={lat}&lon={lon}")
+    raw = fetch_json(url)
+    series = ((raw.get("properties") or {}).get("timeseries")) or []
+    hours = []
+    current = None
+    for entry in series:
+        moment = datetime.fromisoformat(
+            entry["time"].replace("Z", "+00:00")).astimezone(JST)
+        data = entry.get("data") or {}
+        instant = (data.get("instant") or {}).get("details") or {}
+        nxt = data.get("next_1_hours") or data.get("next_6_hours") or {}
+        ndetails = nxt.get("details") or {}
+        symbol = (nxt.get("summary") or {}).get("symbol_code")
+        wind_ms = instant.get("wind_speed")
+        item = {
+            "time": moment,
+            "temp_c": instant.get("air_temperature"),
+            "humidity_pct": instant.get("relative_humidity"),
+            "wind_speed_kmh": r1(wind_ms * 3.6) if wind_ms is not None else None,
+            "precip_prob_pct": None,  # compact には降水確率が無い
+            "precip_mm": ndetails.get("precipitation_amount"),
+            "weather_code": met_to_wmo(symbol),
+            "uv_index": instant.get("ultraviolet_index_clear_sky"),
+        }
+        hours.append(item)
+        if current is None:
+            current = {
+                "temp_c": item["temp_c"],
+                "apparent_temp_c": None,
+                "weather_code": item["weather_code"],
+                "wind_speed_kmh": item["wind_speed_kmh"],
+                "wind_direction_deg": instant.get("wind_from_direction"),
+                "humidity_pct": item["humidity_pct"],
+            }
+    if not hours or current is None:
+        raise ValueError("met-norway: timeseries is empty")
+    return {"source": "met-norway", "hour_step": 1, "current": current,
+            "hours": hours, "daily": None}
+
+
+def fetch_7timer(point):
+    lat, lon = point["latitude"], point["longitude"]
+    url = ("https://www.7timer.info/bin/api.pl"
+           f"?lon={lon}&lat={lat}&product=civil&output=json")
+    raw = fetch_json(url)
+    init = raw.get("init")  # "YYYYMMDDHH" (UTC)
+    if not init:
+        raise ValueError("7timer: init is missing")
+    base = datetime.strptime(init, "%Y%m%d%H").replace(tzinfo=timezone.utc)
+    hours = []
+    current = None
+    for item in raw.get("dataseries") or []:
+        moment = (base + timedelta(hours=item.get("timepoint", 0))).astimezone(JST)
+        wind = item.get("wind10m") or {}
+        speed = SEVENTIMER_WIND_MS.get(wind.get("speed", 1), 20.0)
+        rh_text = str(item.get("rh2m", "")).replace("%", "")
+        humidity = None
+        if rh_text:
+            nums = [int(x) for x in rh_text.split("-") if x.strip().lstrip("-").isdigit()]
+            if nums:
+                humidity = int(round(sum(nums) / len(nums)))
+        entry = {
+            "time": moment,
+            "temp_c": item.get("temp2m"),
+            "humidity_pct": humidity,
+            "wind_speed_kmh": r1(speed * 3.6),
+            "precip_prob_pct": None,  # 7Timer! には降水確率が無い
+            "precip_mm": SEVENTIMER_PREC_MM.get(item.get("prec_amount", 0), 120.0),
+            "weather_code": seventimer_to_wmo(item.get("weather"), item.get("prec_type")),
+            "wind_direction_deg": SEVENTIMER_DIR.get(wind.get("direction")),
+        }
+        hours.append(entry)
+        if current is None:
+            current = {
+                "temp_c": entry["temp_c"],
+                "apparent_temp_c": None,
+                "weather_code": entry["weather_code"],
+                "wind_speed_kmh": entry["wind_speed_kmh"],
+                "wind_direction_deg": entry["wind_direction_deg"],
+                "humidity_pct": entry["humidity_pct"],
+            }
+    if not hours:
+        raise ValueError("7timer: dataseries is empty")
+    return {"source": "7timer", "hour_step": 3, "current": current,
+            "hours": hours, "daily": None}
+
+# ---------------------------------------------------------------- 組み立て
+
+def aggregate_daily(hours):
+    """時間別から日別を集計する（予備段用。アプリ側の集計と同じ考え方）。"""
+    by_date = {}
+    for h in hours:
+        by_date.setdefault(h["time"].date().isoformat(), []).append(h)
+    daily = {}
+    for date_str, items in by_date.items():
+        temps = [h["temp_c"] for h in items if h.get("temp_c") is not None]
+        tmax = [h.get("temp_max_c") for h in items if h.get("temp_max_c") is not None]
+        tmin = [h.get("temp_min_c") for h in items if h.get("temp_min_c") is not None]
+        probs = [h["precip_prob_pct"] for h in items if h.get("precip_prob_pct") is not None]
+        precs = [h["precip_mm"] for h in items if h.get("precip_mm") is not None]
+        winds = [h["wind_speed_kmh"] for h in items if h.get("wind_speed_kmh") is not None]
+        hums = [h["humidity_pct"] for h in items if h.get("humidity_pct") is not None]
+        uvs = [h["uv_index"] for h in items if h.get("uv_index") is not None]
+        codes = [h["weather_code"] for h in items if h.get("weather_code") is not None]
+        daily[date_str] = {
+            "weather_code": max(codes, key=severity) if codes else None,
+            "temp_max_c": max(tmax) if tmax else (max(temps) if temps else None),
+            "temp_min_c": min(tmin) if tmin else (min(temps) if temps else None),
+            "precip_prob_max_pct": max(probs) if probs else None,
+            "precip_sum_mm": r1(sum(precs)) if precs else None,
+            "uv_index_max": max(uvs) if uvs else None,
+            "wind_speed_max_kmh": max(winds) if winds else None,
+            "humidity_avg_pct": int(round(sum(hums) / len(hums))) if hums else None,
+        }
+    return daily
+
+
+def build_day(date_str, series_daily, series_source, jma_days):
+    """日別1日分。気象庁が持っている項目は気象庁を正とし、欠けは系列段で補う。"""
+    base = dict(series_daily.get(date_str) or {})
+    fields = ["weather_code", "temp_max_c", "temp_min_c", "precip_prob_max_pct",
+              "precip_sum_mm", "uv_index_max", "wind_speed_max_kmh",
+              "humidity_avg_pct"]
+    day = {"date": date_str}
+    sources = {}
+    for f in fields:
+        day[f] = base.get(f)
+        if base.get(f) is not None:
+            sources[f] = series_source
+    jma = (jma_days or {}).get(date_str)
+    if jma:
+        day["jma_weather_code"] = jma.get("jma_weather_code")
+        for f in ("weather_code", "precip_prob_max_pct", "temp_max_c", "temp_min_c"):
+            if jma.get(f) is not None:
+                day[f] = jma[f]
+                sources[f] = "jma"
+    else:
+        day["jma_weather_code"] = None
+    for f in ("temp_max_c", "temp_min_c", "precip_sum_mm", "uv_index_max",
+              "wind_speed_max_kmh"):
+        day[f] = r1(day[f])
+    day["field_sources"] = sources
+    return day
+
+
+def build_point(point, jma, series, now):
+    today = now.date()
+    tomorrow = today + timedelta(days=1)
+    day_after = today + timedelta(days=2)
+    series_daily = series["daily"]
+    if series_daily is None:
+        series_daily = aggregate_daily(series["hours"])
+    else:
+        # Open-Meteo の日別には湿度の平均が無いため、時間別から補う
+        # （補うのは「平均」という集計だけで、数字の作り替えはしない）。
+        agg = aggregate_daily(series["hours"])
+        for date_str, d in series_daily.items():
+            if d.get("humidity_avg_pct") is None and date_str in agg:
+                d["humidity_avg_pct"] = agg[date_str]["humidity_avg_pct"]
+    jma_days = jma.forecast(point["jma_office_code"], point.get("jma_area_code"),
+                            point.get("jma_temps_area_code")) if jma else None
+
+    # 現在値: アメダス観測（気象庁）があれば気温・湿度・風を優先し、
+    # 体感温度と天気コードは系列段のものを使う。
+    obs = jma.observation(point["latitude"], point["longitude"]) if jma else None
+    cur = dict(series["current"])
+    cur_sources = {k: series["source"] for k, v in cur.items() if v is not None}
+    current = {
+        "temp_c": r1(cur.get("temp_c")),
+        "apparent_temp_c": r1(cur.get("apparent_temp_c")),
+        "weather_code": cur.get("weather_code"),
+        "wind_speed_kmh": r1(cur.get("wind_speed_kmh")),
+        "wind_direction_deg": cur.get("wind_direction_deg"),
+        "humidity_pct": cur.get("humidity_pct"),
+        "observed_at": None,
+        "amedas_station_code": None,
+    }
+    if obs:
+        current["observed_at"] = obs["observed_at"]
+        current["amedas_station_code"] = obs["station_code"]
+        for field, key in (("temp_c", "temp_c"), ("humidity_pct", "humidity_pct"),
+                           ("wind_speed_kmh", "wind_speed_kmh"),
+                           ("wind_direction_deg", "wind_direction_deg")):
+            if obs.get(key) is not None:
+                current[field] = obs[key]
+                cur_sources[field] = "jma"
+    current["field_sources"] = cur_sources
+
+    start = datetime(today.year, today.month, today.day, tzinfo=JST)
+    end = start + timedelta(days=3)
+    hourly_out = []
+    for h in series["hours"]:
+        if not (start <= h["time"] < end):
+            continue
+        hourly_out.append({
+            "time": h["time"].isoformat(),
+            "temp_c": r1(h.get("temp_c")),
+            "humidity_pct": h.get("humidity_pct"),
+            "wind_speed_kmh": r1(h.get("wind_speed_kmh")),
+            "precip_prob_pct": h.get("precip_prob_pct"),
+            "precip_mm": r1(h.get("precip_mm")),
+            "weather_code": h.get("weather_code"),
+            "source": series["source"],
+        })
+
+    days = {
+        "today": build_day(today.isoformat(), series_daily, series["source"], jma_days),
+        "tomorrow": build_day(tomorrow.isoformat(), series_daily, series["source"], jma_days),
+        "day_after_tomorrow": build_day(day_after.isoformat(), series_daily, series["source"], jma_days),
+    }
+    used = set(cur_sources.values()) | {series["source"]}
+    for d in days.values():
+        used |= set(d["field_sources"].values())
+
+    return {
+        "format_version": 1,
+        "generated_at": now.isoformat(),
+        "generated_at_epoch_ms": int(now.timestamp() * 1000),
+        "point": {
+            "id": point["id"], "name": point["name"],
+            "prefecture": point["prefecture"],
+            "latitude": point["latitude"], "longitude": point["longitude"],
+            "jma_office_code": point["jma_office_code"],
+        },
+        "sources_used": sorted(used),
+        "attributions": [ATTRIBUTIONS[s] for s in
+                         ["jma", "open-meteo", "openweather", "met-norway", "7timer"]
+                         if s in used],
+        "current": current,
+        "today": days["today"],
+        "tomorrow": days["tomorrow"],
+        "day_after_tomorrow": days["day_after_tomorrow"],
+        "hourly": hourly_out,
+        "hourly_step_hours": series["hour_step"],
+    }
+
+
+# ---------------------------------------------------------------- 実行
+
+def main():
+    now = datetime.now(JST).replace(microsecond=0)
+    with open(POINTS_DEF, encoding="utf-8") as f:
+        points = json.load(f)
+    os.makedirs(POINTS_DIR, exist_ok=True)
+    api_key = os.environ.get("OPENWEATHER_API_KEY", "").strip()
+
+    source_stats = {
+        "jma": {"attempted": 0, "ok": 0},
+        "open-meteo": {"attempted": 0, "ok": 0},
+        "openweather": {"attempted": 0, "ok": 0},
+        "met-norway": {"attempted": 0, "ok": 0},
+        "7timer": {"attempted": 0, "ok": 0},
+    }
+
+    jma = JmaData()
+    try:
+        jma.load_amedas()
+    except Exception as e:
+        print(f"[warn] amedas load failed: {e}", file=sys.stderr)
+        jma = JmaData()  # 予報だけでも使う
+
+    results = {}
+    for point in points:
+        pid = point["id"]
+        # 保険の連なり: Open-Meteo → OpenWeather → MET Norway → 7Timer!
+        # （気象庁は日別・現在値の正本として並行に使い、欠けを補う）
+        series = None
+        attempts = [("open-meteo", lambda: fetch_open_meteo(point))]
+        if api_key:
+            attempts.append(("openweather", lambda: fetch_openweather(point, api_key)))
+        attempts.append(("met-norway", lambda: fetch_met_norway(point)))
+        attempts.append(("7timer", lambda: fetch_7timer(point)))
+        for name, fn in attempts:
+            source_stats[name]["attempted"] += 1
+            try:
+                series = fn()
+                source_stats[name]["ok"] += 1
+                break
+            except Exception as e:
+                print(f"[warn] {pid}: {name} failed: {e}", file=sys.stderr)
+        jma_days = jma.forecast(point["jma_office_code"],
+                                point.get("jma_area_code"),
+                                point.get("jma_temps_area_code"))
+        if jma_days is not None:
+            source_stats["jma"]["ok"] += 1
+        source_stats["jma"]["attempted"] += 1
+
+        out_path = os.path.join(POINTS_DIR, pid + ".json")
+        if series is None:
+            # 全部だめな地点は空で上書きせず、前回のファイルを残す。
+            results[pid] = "kept_previous" if os.path.exists(out_path) else "failed"
+            print(f"[warn] {pid}: all sources failed -> {results[pid]}",
+                  file=sys.stderr)
+            continue
+        doc = build_point(point, jma, series, now)
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+            f.write("\n")
+        results[pid] = "ok"
+
+    index_points = []
+    for point in points:
+        if os.path.exists(os.path.join(POINTS_DIR, point["id"] + ".json")):
+            index_points.append({
+                "id": point["id"], "name": point["name"],
+                "prefecture": point["prefecture"],
+                "latitude": point["latitude"], "longitude": point["longitude"],
+                "file": f"points/{point['id']}.json",
+            })
+    index = {
+        "format_version": 1,
+        "generated_at": now.isoformat(),
+        "generated_at_epoch_ms": int(now.timestamp() * 1000),
+        "points": index_points,
+    }
+    with open(os.path.join(DATA_DIR, "points.json"), "w", encoding="utf-8") as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+
+    def source_status(name):
+        s = source_stats[name]
+        if name == "openweather" and not api_key:
+            return "skipped_no_key"
+        if s["attempted"] == 0:
+            return "not_attempted"
+        if s["ok"] == s["attempted"]:
+            return "ok"
+        if s["ok"] > 0:
+            return "partial"
+        return "failed"
+
+    ok_count = sum(1 for v in results.values() if v == "ok")
+    kept_count = sum(1 for v in results.values() if v == "kept_previous")
+    status = {
+        "format_version": 1,
+        "generated_at": now.isoformat(),
+        "generated_at_epoch_ms": int(now.timestamp() * 1000),
+        "run_result": "ok" if ok_count > 0 else "failed",
+        "points_total": len(points),
+        "points_ok": ok_count,
+        "points_kept_previous": kept_count,
+        "points_failed": len(points) - ok_count - kept_count,
+        "points_detail": results,
+        "sources_status": {name: source_status(name) for name in source_stats},
+        "sources_detail": source_stats,
+    }
+    with open(os.path.join(DATA_DIR, "status.json"), "w", encoding="utf-8") as f:
+        json.dump(status, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"done: ok={ok_count} kept={kept_count} "
+          f"failed={status['points_failed']} sources={status['sources_status']}")
+    return 0 if (ok_count + kept_count) > 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
