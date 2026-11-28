@@ -1,0 +1,45 @@
+name: generate-weather
+
+# 1時間ごとに全国53地点の天気ファイルを生成する。
+# 失敗した実行は GitHub の通知で気づけるよう、生成自体の失敗は
+# ワークフローの失敗として残す。
+
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/**"
+      - ".github/workflows/generate.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-weather
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate weather files
+        env:
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+        run: python3 tools/generate.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "weather data update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
