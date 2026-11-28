@@ -1,0 +1,450 @@
+[
+ {
+  "id": "sapporo",
+  "jma_office_code": "016000",
+  "latitude": 43.0621,
+  "longitude": 141.3544,
+  "name": "札幌",
+  "prefecture": "北海道",
+  "jma_area_code": "016010",
+  "jma_temps_area_code": "14163"
+ },
+ {
+  "id": "wakkanai",
+  "jma_office_code": "011000",
+  "latitude": 45.4156,
+  "longitude": 141.6773,
+  "name": "稚内",
+  "prefecture": "北海道",
+  "jma_area_code": "011000",
+  "jma_temps_area_code": "11016"
+ },
+ {
+  "id": "asahikawa",
+  "jma_office_code": "012000",
+  "latitude": 43.7709,
+  "longitude": 142.365,
+  "name": "旭川",
+  "prefecture": "北海道",
+  "jma_area_code": "012010",
+  "jma_temps_area_code": "12442"
+ },
+ {
+  "id": "kitami",
+  "jma_office_code": "013000",
+  "latitude": 43.8048,
+  "longitude": 143.8949,
+  "name": "北見",
+  "prefecture": "北海道",
+  "jma_area_code": "013020",
+  "jma_temps_area_code": "17521"
+ },
+ {
+  "id": "kushiro",
+  "jma_office_code": "014100",
+  "latitude": 42.9849,
+  "longitude": 144.382,
+  "name": "釧路",
+  "prefecture": "北海道",
+  "jma_area_code": "014020",
+  "jma_temps_area_code": "19432"
+ },
+ {
+  "id": "obihiro",
+  "jma_office_code": "014100",
+  "latitude": 42.9239,
+  "longitude": 143.1969,
+  "name": "帯広",
+  "prefecture": "北海道",
+  "jma_area_code": "014030",
+  "jma_temps_area_code": "20432"
+ },
+ {
+  "id": "muroran",
+  "jma_office_code": "015000",
+  "latitude": 42.3153,
+  "longitude": 140.9739,
+  "name": "室蘭",
+  "prefecture": "北海道",
+  "jma_area_code": "015010",
+  "jma_temps_area_code": "21323"
+ },
+ {
+  "id": "hakodate",
+  "jma_office_code": "017000",
+  "latitude": 41.7687,
+  "longitude": 140.729,
+  "name": "函館",
+  "prefecture": "北海道",
+  "jma_area_code": "017010",
+  "jma_temps_area_code": "23232"
+ },
+ {
+  "id": "aomori",
+  "jma_office_code": "020000",
+  "latitude": 40.8246,
+  "longitude": 140.74,
+  "name": "青森",
+  "prefecture": "青森県"
+ },
+ {
+  "id": "morioka",
+  "jma_office_code": "030000",
+  "latitude": 39.7036,
+  "longitude": 141.1527,
+  "name": "盛岡",
+  "prefecture": "岩手県"
+ },
+ {
+  "id": "sendai",
+  "jma_office_code": "040000",
+  "latitude": 38.2682,
+  "longitude": 140.8694,
+  "name": "仙台",
+  "prefecture": "宮城県"
+ },
+ {
+  "id": "akita",
+  "jma_office_code": "050000",
+  "latitude": 39.7186,
+  "longitude": 140.1024,
+  "name": "秋田",
+  "prefecture": "秋田県"
+ },
+ {
+  "id": "yamagata",
+  "jma_office_code": "060000",
+  "latitude": 38.2404,
+  "longitude": 140.3633,
+  "name": "山形",
+  "prefecture": "山形県"
+ },
+ {
+  "id": "fukushima",
+  "jma_office_code": "070000",
+  "latitude": 37.7503,
+  "longitude": 140.4676,
+  "name": "福島",
+  "prefecture": "福島県"
+ },
+ {
+  "id": "mito",
+  "jma_office_code": "080000",
+  "latitude": 36.3418,
+  "longitude": 140.4468,
+  "name": "水戸",
+  "prefecture": "茨城県"
+ },
+ {
+  "id": "utsunomiya",
+  "jma_office_code": "090000",
+  "latitude": 36.5551,
+  "longitude": 139.8829,
+  "name": "宇都宮",
+  "prefecture": "栃木県"
+ },
+ {
+  "id": "maebashi",
+  "jma_office_code": "100000",
+  "latitude": 36.3895,
+  "longitude": 139.0634,
+  "name": "前橋",
+  "prefecture": "群馬県"
+ },
+ {
+  "id": "saitama",
+  "jma_office_code": "110000",
+  "latitude": 35.8617,
+  "longitude": 139.6455,
+  "name": "さいたま",
+  "prefecture": "埼玉県"
+ },
+ {
+  "id": "chiba",
+  "jma_office_code": "120000",
+  "latitude": 35.6047,
+  "longitude": 140.1233,
+  "name": "千葉",
+  "prefecture": "千葉県"
+ },
+ {
+  "id": "tokyo",
+  "jma_office_code": "130000",
+  "latitude": 35.6895,
+  "longitude": 139.6917,
+  "name": "東京",
+  "prefecture": "東京都"
+ },
+ {
+  "id": "yokohama",
+  "jma_office_code": "140000",
+  "latitude": 35.4437,
+  "longitude": 139.638,
+  "name": "横浜",
+  "prefecture": "神奈川県"
+ },
+ {
+  "id": "niigata",
+  "jma_office_code": "150000",
+  "latitude": 37.9024,
+  "longitude": 139.0232,
+  "name": "新潟",
+  "prefecture": "新潟県"
+ },
+ {
+  "id": "toyama",
+  "jma_office_code": "160000",
+  "latitude": 36.6953,
+  "longitude": 137.2113,
+  "name": "富山",
+  "prefecture": "富山県"
+ },
+ {
+  "id": "kanazawa",
+  "jma_office_code": "170000",
+  "latitude": 36.5947,
+  "longitude": 136.6256,
+  "name": "金沢",
+  "prefecture": "石川県"
+ },
+ {
+  "id": "fukui",
+  "jma_office_code": "180000",
+  "latitude": 36.0652,
+  "longitude": 136.2216,
+  "name": "福井",
+  "prefecture": "福井県"
+ },
+ {
+  "id": "kofu",
+  "jma_office_code": "190000",
+  "latitude": 35.6642,
+  "longitude": 138.5684,
+  "name": "甲府",
+  "prefecture": "山梨県"
+ },
+ {
+  "id": "nagano",
+  "jma_office_code": "200000",
+  "latitude": 36.6513,
+  "longitude": 138.181,
+  "name": "長野",
+  "prefecture": "長野県"
+ },
+ {
+  "id": "gifu",
+  "jma_office_code": "210000",
+  "latitude": 35.3912,
+  "longitude": 136.7223,
+  "name": "岐阜",
+  "prefecture": "岐阜県"
+ },
+ {
+  "id": "shizuoka",
+  "jma_office_code": "220000",
+  "latitude": 34.9769,
+  "longitude": 138.3831,
+  "name": "静岡",
+  "prefecture": "静岡県"
+ },
+ {
+  "id": "nagoya",
+  "jma_office_code": "230000",
+  "latitude": 35.1815,
+  "longitude": 136.9066,
+  "name": "名古屋",
+  "prefecture": "愛知県"
+ },
+ {
+  "id": "tsu",
+  "jma_office_code": "240000",
+  "latitude": 34.7303,
+  "longitude": 136.5086,
+  "name": "津",
+  "prefecture": "三重県"
+ },
+ {
+  "id": "otsu",
+  "jma_office_code": "250000",
+  "latitude": 35.0045,
+  "longitude": 135.8686,
+  "name": "大津",
+  "prefecture": "滋賀県"
+ },
+ {
+  "id": "kyoto",
+  "jma_office_code": "260000",
+  "latitude": 35.0116,
+  "longitude": 135.7681,
+  "name": "京都",
+  "prefecture": "京都府"
+ },
+ {
+  "id": "osaka",
+  "jma_office_code": "270000",
+  "latitude": 34.6937,
+  "longitude": 135.5023,
+  "name": "大阪",
+  "prefecture": "大阪府"
+ },
+ {
+  "id": "kobe",
+  "jma_office_code": "280000",
+  "latitude": 34.6901,
+  "longitude": 135.1956,
+  "name": "神戸",
+  "prefecture": "兵庫県"
+ },
+ {
+  "id": "nara",
+  "jma_office_code": "290000",
+  "latitude": 34.6851,
+  "longitude": 135.8048,
+  "name": "奈良",
+  "prefecture": "奈良県"
+ },
+ {
+  "id": "wakayama",
+  "jma_office_code": "300000",
+  "latitude": 34.2261,
+  "longitude": 135.1675,
+  "name": "和歌山",
+  "prefecture": "和歌山県"
+ },
+ {
+  "id": "tottori",
+  "jma_office_code": "310000",
+  "latitude": 35.5011,
+  "longitude": 134.2351,
+  "name": "鳥取",
+  "prefecture": "鳥取県"
+ },
+ {
+  "id": "matsue",
+  "jma_office_code": "320000",
+  "latitude": 35.4723,
+  "longitude": 133.0505,
+  "name": "松江",
+  "prefecture": "島根県"
+ },
+ {
+  "id": "okayama",
+  "jma_office_code": "330000",
+  "latitude": 34.6618,
+  "longitude": 133.935,
+  "name": "岡山",
+  "prefecture": "岡山県"
+ },
+ {
+  "id": "hiroshima",
+  "jma_office_code": "340000",
+  "latitude": 34.3966,
+  "longitude": 132.4596,
+  "name": "広島",
+  "prefecture": "広島県"
+ },
+ {
+  "id": "yamaguchi",
+  "jma_office_code": "350000",
+  "latitude": 34.1861,
+  "longitude": 131.4706,
+  "name": "山口",
+  "prefecture": "山口県"
+ },
+ {
+  "id": "tokushima",
+  "jma_office_code": "360000",
+  "latitude": 34.0658,
+  "longitude": 134.5593,
+  "name": "徳島",
+  "prefecture": "徳島県"
+ },
+ {
+  "id": "takamatsu",
+  "jma_office_code": "370000",
+  "latitude": 34.3401,
+  "longitude": 134.0434,
+  "name": "高松",
+  "prefecture": "香川県"
+ },
+ {
+  "id": "matsuyama",
+  "jma_office_code": "380000",
+  "latitude": 33.8392,
+  "longitude": 132.7657,
+  "name": "松山",
+  "prefecture": "愛媛県"
+ },
+ {
+  "id": "kochi",
+  "jma_office_code": "390000",
+  "latitude": 33.5484,
+  "longitude": 133.5491,
+  "name": "高知",
+  "prefecture": "高知県"
+ },
+ {
+  "id": "fukuoka",
+  "jma_office_code": "400000",
+  "latitude": 33.6064,
+  "longitude": 130.4183,
+  "name": "福岡",
+  "prefecture": "福岡県"
+ },
+ {
+  "id": "saga",
+  "jma_office_code": "410000",
+  "latitude": 33.2635,
+  "longitude": 130.3009,
+  "name": "佐賀",
+  "prefecture": "佐賀県"
+ },
+ {
+  "id": "nagasaki",
+  "jma_office_code": "420000",
+  "latitude": 32.7448,
+  "longitude": 129.8737,
+  "name": "長崎",
+  "prefecture": "長崎県"
+ },
+ {
+  "id": "kumamoto",
+  "jma_office_code": "430000",
+  "latitude": 32.7898,
+  "longitude": 130.7417,
+  "name": "熊本",
+  "prefecture": "熊本県"
+ },
+ {
+  "id": "oita",
+  "jma_office_code": "440000",
+  "latitude": 33.2382,
+  "longitude": 131.6126,
+  "name": "大分",
+  "prefecture": "大分県"
+ },
+ {
+  "id": "miyazaki",
+  "jma_office_code": "450000",
+  "latitude": 31.9111,
+  "longitude": 131.4202,
+  "name": "宮崎",
+  "prefecture": "宮崎県"
+ },
+ {
+  "id": "kagoshima",
+  "jma_office_code": "460100",
+  "latitude": 31.5602,
+  "longitude": 130.5581,
+  "name": "鹿児島",
+  "prefecture": "鹿児島県"
+ },
+ {
+  "id": "naha",
+  "jma_office_code": "471000",
+  "latitude": 26.2124,
+  "longitude": 127.6809,
+  "name": "那覇",
+  "prefecture": "沖縄県"
+ }
+]
