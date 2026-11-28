@@ -8,8 +8,15 @@ Studio Taiju のアプリが天気を読むための、裏側の仕組みです�
 
 - GitHub Actions が1時間ごとに `tools/generate.py` を実行し、
   全国302地点ぶんの天気ファイルを生成してこのリポジトリに保存します。
-- 地点は、都道府県庁所在地47地点と北海道の7地点（稚内・旭川・北見・
-  釧路・帯広・室蘭・函館）です。定義は `tools/points.json`。
+- 現在値だけは、別のワークフローが10分ごとに `tools/update_current.py`
+  を実行し、アメダスの最新観測で差し替えます。予報と生成時刻
+  （`generated_at`）は触らず、現在値の更新時刻は `current_updated_at`
+  に別に記録します。取得はアメダスだけです（全国分をまとめて
+  1回で取るため、他の取得元の枠は使いません）。
+- 全体生成と現在値の更新は、同じ concurrency グループで同時に
+  走らない作りにしてあります。
+- 地点は全国302地点です。気象庁の一次細分区域（全国142区域）の
+  すべてに最低1地点を置いてあります。定義は `tools/points.json`。
 - アプリは地点一覧（`data/points.json`）から一番近い地点を選び、
   その地点ファイル（`data/points/<id>.json`）を読みます。
 
@@ -30,8 +37,12 @@ Studio Taiju のアプリが天気を読むための、裏側の仕組みです�
 - `data/points.json` — 地点の一覧（id・名前・都道府県・緯度経度・
   ファイル名）と生成時刻。
 - `data/points/<id>.json` — 地点ごとの天気。主な中身:
-  - `generated_at` / `generated_at_epoch_ms` — 生成時刻
+  - `generated_at` / `generated_at_epoch_ms` — 生成時刻（予報の鮮度）
+  - `current_updated_at` / `current_updated_at_epoch_ms` — 現在値の
+    更新時刻（10分更新が最後に差し替えた時刻。予報の生成時刻とは別）
   - `current` — 現在の気温・体感・天気コード（WMO）・風速・風向・湿度
+    （気温・風速・風向・湿度はアメダス観測が正本で、10分ごとに
+    差し替わる。観測時刻は `current.observed_at`）
   - `today` / `tomorrow` / `day_after_tomorrow` — 日別の天気・最高/最低
     気温・降水確率・降水量・UV・最大風速・平均湿度
   - `hourly` — 今日0時から3日分の時間別（気温・湿度・風速・降水確率・
@@ -39,12 +50,16 @@ Studio Taiju のアプリが天気を読むための、裏側の仕組みです�
   - `attributions` — 実際に使われた取得元の出典表示
 - `data/status.json` — 最後の生成の状態（成功地点数、取得元ごとの
   状態）。更新が止まったかどうかの確認はこのファイルを見ます。
+- `data/current_status.json` — 最後の現在値更新の状態（更新地点数、
+  アメダスの観測時刻）。現在値の更新が止まったかどうかの確認は
+  このファイルを見ます。
 
 ## 見張り
 
 - `.github/workflows/watchdog.yml` が6時間ごとに `status.json` の
   生成時刻を確認し、3時間を超えて古ければワークフローを失敗させて
-  GitHub の通知に残します。
+  GitHub の通知に残します。あわせて `current_status.json` の更新
+  時刻も確認し、1時間を超えて古ければ同じく失敗として残します。
 - 生成ワークフロー自体の失敗も GitHub の通知に残ります。
 
 ## 注意
