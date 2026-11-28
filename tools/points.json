@@ -85,7 +85,9 @@
   "latitude": 40.8246,
   "longitude": 140.74,
   "name": "青森",
-  "prefecture": "青森県"
+  "prefecture": "青森県",
+  "jma_area_code": "020010",
+  "jma_temps_area_code": "31312"
  },
  {
   "id": "morioka",
@@ -93,7 +95,9 @@
   "latitude": 39.7036,
   "longitude": 141.1527,
   "name": "盛岡",
-  "prefecture": "岩手県"
+  "prefecture": "岩手県",
+  "jma_area_code": "030010",
+  "jma_temps_area_code": "33431"
  },
  {
   "id": "sendai",
@@ -101,7 +105,9 @@
   "latitude": 38.2682,
   "longitude": 140.8694,
   "name": "仙台",
-  "prefecture": "宮城県"
+  "prefecture": "宮城県",
+  "jma_area_code": "040010",
+  "jma_temps_area_code": "34392"
  },
  {
   "id": "akita",
@@ -109,7 +115,9 @@
   "latitude": 39.7186,
   "longitude": 140.1024,
   "name": "秋田",
-  "prefecture": "秋田県"
+  "prefecture": "秋田県",
+  "jma_area_code": "050010",
+  "jma_temps_area_code": "32402"
  },
  {
   "id": "yamagata",
@@ -117,7 +125,9 @@
   "latitude": 38.2404,
   "longitude": 140.3633,
   "name": "山形",
-  "prefecture": "山形県"
+  "prefecture": "山形県",
+  "jma_area_code": "060010",
+  "jma_temps_area_code": "35426"
  },
  {
   "id": "fukushima",
@@ -125,7 +135,9 @@
   "latitude": 37.7503,
   "longitude": 140.4676,
   "name": "福島",
-  "prefecture": "福島県"
+  "prefecture": "福島県",
+  "jma_area_code": "070010",
+  "jma_temps_area_code": "36127"
  },
  {
   "id": "mito",
@@ -133,7 +145,9 @@
   "latitude": 36.3418,
   "longitude": 140.4468,
   "name": "水戸",
-  "prefecture": "茨城県"
+  "prefecture": "茨城県",
+  "jma_area_code": "080010",
+  "jma_temps_area_code": "40201"
  },
  {
   "id": "utsunomiya",
@@ -141,7 +155,9 @@
   "latitude": 36.5551,
   "longitude": 139.8829,
   "name": "宇都宮",
-  "prefecture": "栃木県"
+  "prefecture": "栃木県",
+  "jma_area_code": "090010",
+  "jma_temps_area_code": "41277"
  },
  {
   "id": "maebashi",
@@ -149,7 +165,9 @@
   "latitude": 36.3895,
   "longitude": 139.0634,
   "name": "前橋",
-  "prefecture": "群馬県"
+  "prefecture": "群馬県",
+  "jma_area_code": "100010",
+  "jma_temps_area_code": "42251"
  },
  {
   "id": "saitama",
@@ -157,7 +175,9 @@
   "latitude": 35.8617,
   "longitude": 139.6455,
   "name": "さいたま",
-  "prefecture": "埼玉県"
+  "prefecture": "埼玉県",
+  "jma_area_code": "110010",
+  "jma_temps_area_code": "43241"
  },
  {
   "id": "chiba",
@@ -165,7 +185,9 @@
   "latitude": 35.6047,
   "longitude": 140.1233,
   "name": "千葉",
-  "prefecture": "千葉県"
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
  },
  {
   "id": "tokyo",
@@ -173,7 +195,9 @@
   "latitude": 35.6895,
   "longitude": 139.6917,
   "name": "東京",
-  "prefecture": "東京都"
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
  },
  {
   "id": "yokohama",
@@ -181,7 +205,9 @@
   "latitude": 35.4437,
   "longitude": 139.638,
   "name": "横浜",
-  "prefecture": "神奈川県"
+  "prefecture": "神奈川県",
+  "jma_area_code": "140010",
+  "jma_temps_area_code": "46106"
  },
  {
   "id": "niigata",
@@ -189,7 +215,9 @@
   "latitude": 37.9024,
   "longitude": 139.0232,
   "name": "新潟",
-  "prefecture": "新潟県"
+  "prefecture": "新潟県",
+  "jma_area_code": "150010",
+  "jma_temps_area_code": "54232"
  },
  {
   "id": "toyama",
@@ -197,7 +225,9 @@
   "latitude": 36.6953,
   "longitude": 137.2113,
   "name": "富山",
-  "prefecture": "富山県"
+  "prefecture": "富山県",
+  "jma_area_code": "160010",
+  "jma_temps_area_code": "55102"
  },
  {
   "id": "kanazawa",
@@ -205,7 +235,9 @@
   "latitude": 36.5947,
   "longitude": 136.6256,
   "name": "金沢",
-  "prefecture": "石川県"
+  "prefecture": "石川県",
+  "jma_area_code": "170010",
+  "jma_temps_area_code": "56227"
  },
  {
   "id": "fukui",
@@ -213,7 +245,9 @@
   "latitude": 36.0652,
   "longitude": 136.2216,
   "name": "福井",
-  "prefecture": "福井県"
+  "prefecture": "福井県",
+  "jma_area_code": "180010",
+  "jma_temps_area_code": "57066"
  },
  {
   "id": "kofu",
@@ -221,7 +255,9 @@
   "latitude": 35.6642,
   "longitude": 138.5684,
   "name": "甲府",
-  "prefecture": "山梨県"
+  "prefecture": "山梨県",
+  "jma_area_code": "190010",
+  "jma_temps_area_code": "49142"
  },
  {
   "id": "nagano",
@@ -229,7 +265,9 @@
   "latitude": 36.6513,
   "longitude": 138.181,
   "name": "長野",
-  "prefecture": "長野県"
+  "prefecture": "長野県",
+  "jma_area_code": "200010",
+  "jma_temps_area_code": "48156"
  },
  {
   "id": "gifu",
@@ -237,7 +275,9 @@
   "latitude": 35.3912,
   "longitude": 136.7223,
   "name": "岐阜",
-  "prefecture": "岐阜県"
+  "prefecture": "岐阜県",
+  "jma_area_code": "210010",
+  "jma_temps_area_code": "52586"
  },
  {
   "id": "shizuoka",
@@ -245,7 +285,9 @@
   "latitude": 34.9769,
   "longitude": 138.3831,
   "name": "静岡",
-  "prefecture": "静岡県"
+  "prefecture": "静岡県",
+  "jma_area_code": "220010",
+  "jma_temps_area_code": "50331"
  },
  {
   "id": "nagoya",
@@ -253,7 +295,9 @@
   "latitude": 35.1815,
   "longitude": 136.9066,
   "name": "名古屋",
-  "prefecture": "愛知県"
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
  },
  {
   "id": "tsu",
@@ -261,7 +305,9 @@
   "latitude": 34.7303,
   "longitude": 136.5086,
   "name": "津",
-  "prefecture": "三重県"
+  "prefecture": "三重県",
+  "jma_area_code": "240010",
+  "jma_temps_area_code": "53133"
  },
  {
   "id": "otsu",
@@ -269,7 +315,9 @@
   "latitude": 35.0045,
   "longitude": 135.8686,
   "name": "大津",
-  "prefecture": "滋賀県"
+  "prefecture": "滋賀県",
+  "jma_area_code": "250010",
+  "jma_temps_area_code": "60216"
  },
  {
   "id": "kyoto",
@@ -277,7 +325,9 @@
   "latitude": 35.0116,
   "longitude": 135.7681,
   "name": "京都",
-  "prefecture": "京都府"
+  "prefecture": "京都府",
+  "jma_area_code": "260010",
+  "jma_temps_area_code": "61286"
  },
  {
   "id": "osaka",
@@ -285,7 +335,9 @@
   "latitude": 34.6937,
   "longitude": 135.5023,
   "name": "大阪",
-  "prefecture": "大阪府"
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
  },
  {
   "id": "kobe",
@@ -293,7 +345,9 @@
   "latitude": 34.6901,
   "longitude": 135.1956,
   "name": "神戸",
-  "prefecture": "兵庫県"
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
  },
  {
   "id": "nara",
@@ -301,7 +355,9 @@
   "latitude": 34.6851,
   "longitude": 135.8048,
   "name": "奈良",
-  "prefecture": "奈良県"
+  "prefecture": "奈良県",
+  "jma_area_code": "290010",
+  "jma_temps_area_code": "64036"
  },
  {
   "id": "wakayama",
@@ -309,7 +365,9 @@
   "latitude": 34.2261,
   "longitude": 135.1675,
   "name": "和歌山",
-  "prefecture": "和歌山県"
+  "prefecture": "和歌山県",
+  "jma_area_code": "300010",
+  "jma_temps_area_code": "65042"
  },
  {
   "id": "tottori",
@@ -317,7 +375,9 @@
   "latitude": 35.5011,
   "longitude": 134.2351,
   "name": "鳥取",
-  "prefecture": "鳥取県"
+  "prefecture": "鳥取県",
+  "jma_area_code": "310010",
+  "jma_temps_area_code": "69122"
  },
  {
   "id": "matsue",
@@ -325,7 +385,9 @@
   "latitude": 35.4723,
   "longitude": 133.0505,
   "name": "松江",
-  "prefecture": "島根県"
+  "prefecture": "島根県",
+  "jma_area_code": "320010",
+  "jma_temps_area_code": "68132"
  },
  {
   "id": "okayama",
@@ -333,7 +395,9 @@
   "latitude": 34.6618,
   "longitude": 133.935,
   "name": "岡山",
-  "prefecture": "岡山県"
+  "prefecture": "岡山県",
+  "jma_area_code": "330010",
+  "jma_temps_area_code": "66408"
  },
  {
   "id": "hiroshima",
@@ -341,7 +405,9 @@
   "latitude": 34.3966,
   "longitude": 132.4596,
   "name": "広島",
-  "prefecture": "広島県"
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67437"
  },
  {
   "id": "yamaguchi",
@@ -349,7 +415,9 @@
   "latitude": 34.1861,
   "longitude": 131.4706,
   "name": "山口",
-  "prefecture": "山口県"
+  "prefecture": "山口県",
+  "jma_area_code": "350020",
+  "jma_temps_area_code": "81286"
  },
  {
   "id": "tokushima",
@@ -357,7 +425,9 @@
   "latitude": 34.0658,
   "longitude": 134.5593,
   "name": "徳島",
-  "prefecture": "徳島県"
+  "prefecture": "徳島県",
+  "jma_area_code": "360010",
+  "jma_temps_area_code": "71106"
  },
  {
   "id": "takamatsu",
@@ -365,7 +435,9 @@
   "latitude": 34.3401,
   "longitude": 134.0434,
   "name": "高松",
-  "prefecture": "香川県"
+  "prefecture": "香川県",
+  "jma_area_code": "370000",
+  "jma_temps_area_code": "72086"
  },
  {
   "id": "matsuyama",
@@ -373,7 +445,9 @@
   "latitude": 33.8392,
   "longitude": 132.7657,
   "name": "松山",
-  "prefecture": "愛媛県"
+  "prefecture": "愛媛県",
+  "jma_area_code": "380010",
+  "jma_temps_area_code": "73166"
  },
  {
   "id": "kochi",
@@ -381,7 +455,9 @@
   "latitude": 33.5484,
   "longitude": 133.5491,
   "name": "高知",
-  "prefecture": "高知県"
+  "prefecture": "高知県",
+  "jma_area_code": "390010",
+  "jma_temps_area_code": "74182"
  },
  {
   "id": "fukuoka",
@@ -389,7 +465,9 @@
   "latitude": 33.6064,
   "longitude": 130.4183,
   "name": "福岡",
-  "prefecture": "福岡県"
+  "prefecture": "福岡県",
+  "jma_area_code": "400010",
+  "jma_temps_area_code": "82182"
  },
  {
   "id": "saga",
@@ -397,7 +475,9 @@
   "latitude": 33.2635,
   "longitude": 130.3009,
   "name": "佐賀",
-  "prefecture": "佐賀県"
+  "prefecture": "佐賀県",
+  "jma_area_code": "410010",
+  "jma_temps_area_code": "85142"
  },
  {
   "id": "nagasaki",
@@ -405,7 +485,9 @@
   "latitude": 32.7448,
   "longitude": 129.8737,
   "name": "長崎",
-  "prefecture": "長崎県"
+  "prefecture": "長崎県",
+  "jma_area_code": "420010",
+  "jma_temps_area_code": "84496"
  },
  {
   "id": "kumamoto",
@@ -413,7 +495,9 @@
   "latitude": 32.7898,
   "longitude": 130.7417,
   "name": "熊本",
-  "prefecture": "熊本県"
+  "prefecture": "熊本県",
+  "jma_area_code": "430010",
+  "jma_temps_area_code": "86141"
  },
  {
   "id": "oita",
@@ -421,7 +505,9 @@
   "latitude": 33.2382,
   "longitude": 131.6126,
   "name": "大分",
-  "prefecture": "大分県"
+  "prefecture": "大分県",
+  "jma_area_code": "440010",
+  "jma_temps_area_code": "83216"
  },
  {
   "id": "miyazaki",
@@ -429,7 +515,9 @@
   "latitude": 31.9111,
   "longitude": 131.4202,
   "name": "宮崎",
-  "prefecture": "宮崎県"
+  "prefecture": "宮崎県",
+  "jma_area_code": "450010",
+  "jma_temps_area_code": "87376"
  },
  {
   "id": "kagoshima",
@@ -437,7 +525,9 @@
   "latitude": 31.5602,
   "longitude": 130.5581,
   "name": "鹿児島",
-  "prefecture": "鹿児島県"
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460010",
+  "jma_temps_area_code": "88317"
  },
  {
   "id": "naha",
@@ -445,6 +535,2488 @@
   "latitude": 26.2124,
   "longitude": 127.6809,
   "name": "那覇",
-  "prefecture": "沖縄県"
+  "prefecture": "沖縄県",
+  "jma_area_code": "471010",
+  "jma_temps_area_code": "91197"
+ },
+ {
+  "id": "tomakomai",
+  "jma_office_code": "015000",
+  "latitude": 42.6369,
+  "longitude": 141.6033,
+  "name": "苫小牧",
+  "prefecture": "北海道",
+  "jma_area_code": "015010",
+  "jma_temps_area_code": "21323"
+ },
+ {
+  "id": "otaru",
+  "jma_office_code": "016000",
+  "latitude": 43.1894,
+  "longitude": 141.0022,
+  "name": "小樽",
+  "prefecture": "北海道",
+  "jma_area_code": "016030",
+  "jma_temps_area_code": "14163"
+ },
+ {
+  "id": "iwamizawa",
+  "jma_office_code": "016000",
+  "latitude": 43.2003,
+  "longitude": 141.7597,
+  "name": "岩見沢",
+  "prefecture": "北海道",
+  "jma_area_code": "016020",
+  "jma_temps_area_code": "15356"
+ },
+ {
+  "id": "chitose",
+  "jma_office_code": "016000",
+  "latitude": 42.8194,
+  "longitude": 141.6522,
+  "name": "千歳",
+  "prefecture": "北海道",
+  "jma_area_code": "016010",
+  "jma_temps_area_code": "14163"
+ },
+ {
+  "id": "abashiri",
+  "jma_office_code": "013000",
+  "latitude": 44.0213,
+  "longitude": 144.2697,
+  "name": "網走",
+  "prefecture": "北海道",
+  "jma_area_code": "013010",
+  "jma_temps_area_code": "17341"
+ },
+ {
+  "id": "rumoi",
+  "jma_office_code": "012000",
+  "latitude": 43.9344,
+  "longitude": 141.6428,
+  "name": "留萌",
+  "prefecture": "北海道",
+  "jma_area_code": "012020",
+  "jma_temps_area_code": "13277"
+ },
+ {
+  "id": "monbetsu",
+  "jma_office_code": "013000",
+  "latitude": 44.3525,
+  "longitude": 143.3525,
+  "name": "紋別",
+  "prefecture": "北海道",
+  "jma_area_code": "013030",
+  "jma_temps_area_code": "17112"
+ },
+ {
+  "id": "nayoro",
+  "jma_office_code": "012000",
+  "latitude": 44.3506,
+  "longitude": 142.4578,
+  "name": "名寄",
+  "prefecture": "北海道",
+  "jma_area_code": "012010",
+  "jma_temps_area_code": "12442"
+ },
+ {
+  "id": "nemuro",
+  "jma_office_code": "014100",
+  "latitude": 43.3236,
+  "longitude": 145.575,
+  "name": "根室",
+  "prefecture": "北海道",
+  "jma_area_code": "014010",
+  "jma_temps_area_code": "18273"
+ },
+ {
+  "id": "furano",
+  "jma_office_code": "012000",
+  "latitude": 43.35,
+  "longitude": 142.3833,
+  "name": "富良野",
+  "prefecture": "北海道",
+  "jma_area_code": "012010",
+  "jma_temps_area_code": "12442"
+ },
+ {
+  "id": "noboribetsu",
+  "jma_office_code": "015000",
+  "latitude": 42.4522,
+  "longitude": 141.1791,
+  "name": "登別",
+  "prefecture": "北海道",
+  "jma_area_code": "015010",
+  "jma_temps_area_code": "21323"
+ },
+ {
+  "id": "kutchan",
+  "jma_office_code": "016000",
+  "latitude": 42.9011,
+  "longitude": 140.7406,
+  "name": "倶知安",
+  "prefecture": "北海道",
+  "jma_area_code": "016030",
+  "jma_temps_area_code": "16217"
+ },
+ {
+  "id": "hirosaki",
+  "jma_office_code": "020000",
+  "latitude": 40.5931,
+  "longitude": 140.4725,
+  "name": "弘前",
+  "prefecture": "青森県",
+  "jma_area_code": "020010",
+  "jma_temps_area_code": "31461"
+ },
+ {
+  "id": "hachinohe",
+  "jma_office_code": "020000",
+  "latitude": 40.5,
+  "longitude": 141.5,
+  "name": "八戸",
+  "prefecture": "青森県",
+  "jma_area_code": "020030",
+  "jma_temps_area_code": "31602"
+ },
+ {
+  "id": "mutsu",
+  "jma_office_code": "020000",
+  "latitude": 41.2894,
+  "longitude": 141.2169,
+  "name": "むつ",
+  "prefecture": "青森県",
+  "jma_area_code": "020020",
+  "jma_temps_area_code": "31111"
+ },
+ {
+  "id": "goshogawara",
+  "jma_office_code": "020000",
+  "latitude": 40.8044,
+  "longitude": 140.4414,
+  "name": "五所川原",
+  "prefecture": "青森県",
+  "jma_area_code": "020010",
+  "jma_temps_area_code": "31461"
+ },
+ {
+  "id": "hanamaki",
+  "jma_office_code": "030000",
+  "latitude": 39.3833,
+  "longitude": 141.1167,
+  "name": "花巻",
+  "prefecture": "岩手県",
+  "jma_area_code": "030010",
+  "jma_temps_area_code": "33431"
+ },
+ {
+  "id": "ichinoseki",
+  "jma_office_code": "030000",
+  "latitude": 38.9167,
+  "longitude": 141.1333,
+  "name": "一関",
+  "prefecture": "岩手県",
+  "jma_area_code": "030010",
+  "jma_temps_area_code": "33911"
+ },
+ {
+  "id": "oshu",
+  "jma_office_code": "030000",
+  "latitude": 39.1393,
+  "longitude": 141.1685,
+  "name": "奥州",
+  "prefecture": "岩手県",
+  "jma_area_code": "030010",
+  "jma_temps_area_code": "33911"
+ },
+ {
+  "id": "miyako-iwate",
+  "jma_office_code": "030000",
+  "latitude": 39.6469,
+  "longitude": 141.9406,
+  "name": "宮古",
+  "prefecture": "岩手県",
+  "jma_area_code": "030020",
+  "jma_temps_area_code": "33472"
+ },
+ {
+  "id": "ofunato",
+  "jma_office_code": "030000",
+  "latitude": 39.0717,
+  "longitude": 141.7167,
+  "name": "大船渡",
+  "prefecture": "岩手県",
+  "jma_area_code": "030030",
+  "jma_temps_area_code": "33877"
+ },
+ {
+  "id": "ishinomaki",
+  "jma_office_code": "040000",
+  "latitude": 38.4167,
+  "longitude": 141.3,
+  "name": "石巻",
+  "prefecture": "宮城県",
+  "jma_area_code": "040010",
+  "jma_temps_area_code": "34292"
+ },
+ {
+  "id": "kesennuma",
+  "jma_office_code": "040000",
+  "latitude": 38.9011,
+  "longitude": 141.5774,
+  "name": "気仙沼",
+  "prefecture": "宮城県",
+  "jma_area_code": "040010",
+  "jma_temps_area_code": "34292"
+ },
+ {
+  "id": "osaki",
+  "jma_office_code": "040000",
+  "latitude": 38.5887,
+  "longitude": 140.973,
+  "name": "大崎",
+  "prefecture": "宮城県",
+  "jma_area_code": "040010",
+  "jma_temps_area_code": "34216"
+ },
+ {
+  "id": "yokote",
+  "jma_office_code": "050000",
+  "latitude": 39.3169,
+  "longitude": 140.5503,
+  "name": "横手",
+  "prefecture": "秋田県",
+  "jma_area_code": "050020",
+  "jma_temps_area_code": "32596"
+ },
+ {
+  "id": "daisen",
+  "jma_office_code": "050000",
+  "latitude": 39.4412,
+  "longitude": 140.4896,
+  "name": "大仙",
+  "prefecture": "秋田県",
+  "jma_area_code": "050020",
+  "jma_temps_area_code": "32596"
+ },
+ {
+  "id": "yurihonjo",
+  "jma_office_code": "050000",
+  "latitude": 39.3895,
+  "longitude": 140.0581,
+  "name": "由利本荘",
+  "prefecture": "秋田県",
+  "jma_area_code": "050010",
+  "jma_temps_area_code": "32402"
+ },
+ {
+  "id": "noshiro",
+  "jma_office_code": "050000",
+  "latitude": 40.2084,
+  "longitude": 140.0274,
+  "name": "能代",
+  "prefecture": "秋田県",
+  "jma_area_code": "050010",
+  "jma_temps_area_code": "32126"
+ },
+ {
+  "id": "sakata",
+  "jma_office_code": "060000",
+  "latitude": 38.9167,
+  "longitude": 139.855,
+  "name": "酒田",
+  "prefecture": "山形県",
+  "jma_area_code": "060030",
+  "jma_temps_area_code": "35052"
+ },
+ {
+  "id": "tsuruoka",
+  "jma_office_code": "060000",
+  "latitude": 38.7217,
+  "longitude": 139.8217,
+  "name": "鶴岡",
+  "prefecture": "山形県",
+  "jma_area_code": "060030",
+  "jma_temps_area_code": "35052"
+ },
+ {
+  "id": "yonezawa",
+  "jma_office_code": "060000",
+  "latitude": 37.91,
+  "longitude": 140.1167,
+  "name": "米沢",
+  "prefecture": "山形県",
+  "jma_area_code": "060020",
+  "jma_temps_area_code": "35552"
+ },
+ {
+  "id": "koriyama",
+  "jma_office_code": "070000",
+  "latitude": 37.4,
+  "longitude": 140.3833,
+  "name": "郡山",
+  "prefecture": "福島県",
+  "jma_area_code": "070010",
+  "jma_temps_area_code": "36476"
+ },
+ {
+  "id": "iwaki",
+  "jma_office_code": "070000",
+  "latitude": 37.05,
+  "longitude": 140.8833,
+  "name": "いわき",
+  "prefecture": "福島県",
+  "jma_area_code": "070020",
+  "jma_temps_area_code": "36846"
+ },
+ {
+  "id": "aizuwakamatsu",
+  "jma_office_code": "070000",
+  "latitude": 37.4914,
+  "longitude": 139.9455,
+  "name": "会津若松",
+  "prefecture": "福島県",
+  "jma_area_code": "070030",
+  "jma_temps_area_code": "36361"
+ },
+ {
+  "id": "minamisoma",
+  "jma_office_code": "070000",
+  "latitude": 37.6291,
+  "longitude": 140.9787,
+  "name": "南相馬",
+  "prefecture": "福島県",
+  "jma_area_code": "070020",
+  "jma_temps_area_code": "36151"
+ },
+ {
+  "id": "tsukuba",
+  "jma_office_code": "080000",
+  "latitude": 36.0833,
+  "longitude": 140.1167,
+  "name": "つくば",
+  "prefecture": "茨城県",
+  "jma_area_code": "080020",
+  "jma_temps_area_code": "40341"
+ },
+ {
+  "id": "hitachi",
+  "jma_office_code": "080000",
+  "latitude": 36.6,
+  "longitude": 140.65,
+  "name": "日立",
+  "prefecture": "茨城県",
+  "jma_area_code": "080010",
+  "jma_temps_area_code": "40201"
+ },
+ {
+  "id": "tsuchiura",
+  "jma_office_code": "080000",
+  "latitude": 36.0905,
+  "longitude": 140.2105,
+  "name": "土浦",
+  "prefecture": "茨城県",
+  "jma_area_code": "080020",
+  "jma_temps_area_code": "40341"
+ },
+ {
+  "id": "hitachinaka",
+  "jma_office_code": "080000",
+  "latitude": 36.3966,
+  "longitude": 140.5348,
+  "name": "ひたちなか",
+  "prefecture": "茨城県",
+  "jma_area_code": "080010",
+  "jma_temps_area_code": "40201"
+ },
+ {
+  "id": "ashikaga",
+  "jma_office_code": "090000",
+  "latitude": 36.3333,
+  "longitude": 139.45,
+  "name": "足利",
+  "prefecture": "栃木県",
+  "jma_area_code": "090010",
+  "jma_temps_area_code": "41277"
+ },
+ {
+  "id": "sano",
+  "jma_office_code": "090000",
+  "latitude": 36.3167,
+  "longitude": 139.5833,
+  "name": "佐野",
+  "prefecture": "栃木県",
+  "jma_area_code": "090010",
+  "jma_temps_area_code": "41277"
+ },
+ {
+  "id": "oyama",
+  "jma_office_code": "090000",
+  "latitude": 36.3,
+  "longitude": 139.8,
+  "name": "小山",
+  "prefecture": "栃木県",
+  "jma_area_code": "090010",
+  "jma_temps_area_code": "41277"
+ },
+ {
+  "id": "nasushiobara",
+  "jma_office_code": "090000",
+  "latitude": 36.9795,
+  "longitude": 139.9947,
+  "name": "那須塩原",
+  "prefecture": "栃木県",
+  "jma_area_code": "090020",
+  "jma_temps_area_code": "41141"
+ },
+ {
+  "id": "takasaki",
+  "jma_office_code": "100000",
+  "latitude": 36.3333,
+  "longitude": 139.0167,
+  "name": "高崎",
+  "prefecture": "群馬県",
+  "jma_area_code": "100010",
+  "jma_temps_area_code": "42251"
+ },
+ {
+  "id": "isesaki",
+  "jma_office_code": "100000",
+  "latitude": 36.3167,
+  "longitude": 139.2,
+  "name": "伊勢崎",
+  "prefecture": "群馬県",
+  "jma_area_code": "100010",
+  "jma_temps_area_code": "42251"
+ },
+ {
+  "id": "ota",
+  "jma_office_code": "100000",
+  "latitude": 36.3,
+  "longitude": 139.3667,
+  "name": "太田",
+  "prefecture": "群馬県",
+  "jma_area_code": "100010",
+  "jma_temps_area_code": "42251"
+ },
+ {
+  "id": "kiryu",
+  "jma_office_code": "100000",
+  "latitude": 36.4,
+  "longitude": 139.3333,
+  "name": "桐生",
+  "prefecture": "群馬県",
+  "jma_area_code": "100010",
+  "jma_temps_area_code": "42251"
+ },
+ {
+  "id": "kawagoe",
+  "jma_office_code": "110000",
+  "latitude": 35.9086,
+  "longitude": 139.4853,
+  "name": "川越",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110010",
+  "jma_temps_area_code": "43241"
+ },
+ {
+  "id": "kawaguchi",
+  "jma_office_code": "110000",
+  "latitude": 35.8052,
+  "longitude": 139.7107,
+  "name": "川口",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110010",
+  "jma_temps_area_code": "43241"
+ },
+ {
+  "id": "tokorozawa",
+  "jma_office_code": "110000",
+  "latitude": 35.7992,
+  "longitude": 139.469,
+  "name": "所沢",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110010",
+  "jma_temps_area_code": "43241"
+ },
+ {
+  "id": "koshigaya",
+  "jma_office_code": "110000",
+  "latitude": 35.8903,
+  "longitude": 139.7892,
+  "name": "越谷",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110010",
+  "jma_temps_area_code": "43241"
+ },
+ {
+  "id": "kumagaya",
+  "jma_office_code": "110000",
+  "latitude": 36.135,
+  "longitude": 139.3901,
+  "name": "熊谷",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110020",
+  "jma_temps_area_code": "43056"
+ },
+ {
+  "id": "funabashi",
+  "jma_office_code": "120000",
+  "latitude": 35.7013,
+  "longitude": 139.9865,
+  "name": "船橋",
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "ichikawa",
+  "jma_office_code": "120000",
+  "latitude": 35.7341,
+  "longitude": 139.9065,
+  "name": "市川",
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "matsudo",
+  "jma_office_code": "120000",
+  "latitude": 35.7799,
+  "longitude": 139.9014,
+  "name": "松戸",
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "kashiwa",
+  "jma_office_code": "120000",
+  "latitude": 35.8622,
+  "longitude": 139.9773,
+  "name": "柏",
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "narita",
+  "jma_office_code": "120000",
+  "latitude": 35.7833,
+  "longitude": 140.3167,
+  "name": "成田",
+  "prefecture": "千葉県",
+  "jma_area_code": "120010",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "kisarazu",
+  "jma_office_code": "120000",
+  "latitude": 35.3833,
+  "longitude": 139.9325,
+  "name": "木更津",
+  "prefecture": "千葉県",
+  "jma_area_code": "120030",
+  "jma_temps_area_code": "45212"
+ },
+ {
+  "id": "hachioji",
+  "jma_office_code": "130000",
+  "latitude": 35.6558,
+  "longitude": 139.3239,
+  "name": "八王子",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "tachikawa",
+  "jma_office_code": "130000",
+  "latitude": 35.7091,
+  "longitude": 139.4189,
+  "name": "立川",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "ome",
+  "jma_office_code": "130000",
+  "latitude": 35.7839,
+  "longitude": 139.2431,
+  "name": "青梅",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "fuchu-tokyo",
+  "jma_office_code": "130000",
+  "latitude": 35.6745,
+  "longitude": 139.4822,
+  "name": "府中",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "chofu",
+  "jma_office_code": "130000",
+  "latitude": 35.6592,
+  "longitude": 139.5484,
+  "name": "調布",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "machida",
+  "jma_office_code": "130000",
+  "latitude": 35.5403,
+  "longitude": 139.4508,
+  "name": "町田",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132"
+ },
+ {
+  "id": "oshima-izu",
+  "jma_office_code": "130000",
+  "latitude": 34.7482,
+  "longitude": 139.3624,
+  "name": "大島",
+  "prefecture": "東京都",
+  "jma_area_code": "130020",
+  "jma_temps_area_code": "44172"
+ },
+ {
+  "id": "hachijojima",
+  "jma_office_code": "130000",
+  "latitude": 33.1028,
+  "longitude": 139.7788,
+  "name": "八丈島",
+  "prefecture": "東京都",
+  "jma_area_code": "130030",
+  "jma_temps_area_code": "44263"
+ },
+ {
+  "id": "chichijima",
+  "jma_office_code": "130000",
+  "latitude": 27.0969,
+  "longitude": 142.2038,
+  "name": "父島",
+  "prefecture": "東京都",
+  "jma_area_code": "130040",
+  "jma_temps_area_code": "44301"
+ },
+ {
+  "id": "miyakejima",
+  "jma_office_code": "130000",
+  "latitude": 34.0854,
+  "longitude": 139.5212,
+  "name": "三宅島",
+  "prefecture": "東京都",
+  "jma_area_code": "130030",
+  "jma_temps_area_code": "44172"
+ },
+ {
+  "id": "kawasaki",
+  "jma_office_code": "140000",
+  "latitude": 35.5206,
+  "longitude": 139.7172,
+  "name": "川崎",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140010",
+  "jma_temps_area_code": "46106"
+ },
+ {
+  "id": "sagamihara",
+  "jma_office_code": "140000",
+  "latitude": 35.5671,
+  "longitude": 139.2417,
+  "name": "相模原",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140020",
+  "jma_temps_area_code": "46166"
+ },
+ {
+  "id": "fujisawa",
+  "jma_office_code": "140000",
+  "latitude": 35.3493,
+  "longitude": 139.4767,
+  "name": "藤沢",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140010",
+  "jma_temps_area_code": "46106"
+ },
+ {
+  "id": "yokosuka",
+  "jma_office_code": "140000",
+  "latitude": 35.2836,
+  "longitude": 139.6672,
+  "name": "横須賀",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140010",
+  "jma_temps_area_code": "46106"
+ },
+ {
+  "id": "atsugi",
+  "jma_office_code": "140000",
+  "latitude": 35.4427,
+  "longitude": 139.3693,
+  "name": "厚木",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140020",
+  "jma_temps_area_code": "46106"
+ },
+ {
+  "id": "odawara",
+  "jma_office_code": "140000",
+  "latitude": 35.2556,
+  "longitude": 139.1597,
+  "name": "小田原",
+  "prefecture": "神奈川県",
+  "jma_area_code": "140020",
+  "jma_temps_area_code": "46166"
+ },
+ {
+  "id": "nagaoka",
+  "jma_office_code": "150000",
+  "latitude": 37.45,
+  "longitude": 138.85,
+  "name": "長岡",
+  "prefecture": "新潟県",
+  "jma_area_code": "150020",
+  "jma_temps_area_code": "54501"
+ },
+ {
+  "id": "joetsu",
+  "jma_office_code": "150000",
+  "latitude": 37.1483,
+  "longitude": 138.2364,
+  "name": "上越",
+  "prefecture": "新潟県",
+  "jma_area_code": "150030",
+  "jma_temps_area_code": "54651"
+ },
+ {
+  "id": "shibata",
+  "jma_office_code": "150000",
+  "latitude": 37.95,
+  "longitude": 139.3333,
+  "name": "新発田",
+  "prefecture": "新潟県",
+  "jma_area_code": "150010",
+  "jma_temps_area_code": "54232"
+ },
+ {
+  "id": "sado",
+  "jma_office_code": "150000",
+  "latitude": 38.025,
+  "longitude": 138.3593,
+  "name": "佐渡",
+  "prefecture": "新潟県",
+  "jma_area_code": "150040",
+  "jma_temps_area_code": "54157"
+ },
+ {
+  "id": "itoigawa",
+  "jma_office_code": "150000",
+  "latitude": 37.0333,
+  "longitude": 137.85,
+  "name": "糸魚川",
+  "prefecture": "新潟県",
+  "jma_area_code": "150030",
+  "jma_temps_area_code": "54651"
+ },
+ {
+  "id": "takaoka",
+  "jma_office_code": "160000",
+  "latitude": 36.75,
+  "longitude": 137.0167,
+  "name": "高岡",
+  "prefecture": "富山県",
+  "jma_area_code": "160020",
+  "jma_temps_area_code": "55091"
+ },
+ {
+  "id": "uozu",
+  "jma_office_code": "160000",
+  "latitude": 36.8,
+  "longitude": 137.4,
+  "name": "魚津",
+  "prefecture": "富山県",
+  "jma_area_code": "160010",
+  "jma_temps_area_code": "55102"
+ },
+ {
+  "id": "himi",
+  "jma_office_code": "160000",
+  "latitude": 36.8467,
+  "longitude": 136.9836,
+  "name": "氷見",
+  "prefecture": "富山県",
+  "jma_area_code": "160020",
+  "jma_temps_area_code": "55091"
+ },
+ {
+  "id": "komatsu",
+  "jma_office_code": "170000",
+  "latitude": 36.4026,
+  "longitude": 136.4509,
+  "name": "小松",
+  "prefecture": "石川県",
+  "jma_area_code": "170010",
+  "jma_temps_area_code": "56227"
+ },
+ {
+  "id": "kaga",
+  "jma_office_code": "170000",
+  "latitude": 36.3,
+  "longitude": 136.3333,
+  "name": "加賀",
+  "prefecture": "石川県",
+  "jma_area_code": "170010",
+  "jma_temps_area_code": "56227"
+ },
+ {
+  "id": "wajima",
+  "jma_office_code": "170000",
+  "latitude": 37.4046,
+  "longitude": 136.8991,
+  "name": "輪島",
+  "prefecture": "石川県",
+  "jma_area_code": "170020",
+  "jma_temps_area_code": "56052"
+ },
+ {
+  "id": "nanao",
+  "jma_office_code": "170000",
+  "latitude": 37.0482,
+  "longitude": 136.968,
+  "name": "七尾",
+  "prefecture": "石川県",
+  "jma_area_code": "170020",
+  "jma_temps_area_code": "56052"
+ },
+ {
+  "id": "tsuruga",
+  "jma_office_code": "180000",
+  "latitude": 35.653,
+  "longitude": 136.0633,
+  "name": "敦賀",
+  "prefecture": "福井県",
+  "jma_area_code": "180020",
+  "jma_temps_area_code": "57248"
+ },
+ {
+  "id": "obama",
+  "jma_office_code": "180000",
+  "latitude": 35.4958,
+  "longitude": 135.746,
+  "name": "小浜",
+  "prefecture": "福井県",
+  "jma_area_code": "180020",
+  "jma_temps_area_code": "57248"
+ },
+ {
+  "id": "ono-fukui",
+  "jma_office_code": "180000",
+  "latitude": 35.9811,
+  "longitude": 136.4873,
+  "name": "大野",
+  "prefecture": "福井県",
+  "jma_area_code": "180010",
+  "jma_temps_area_code": "57121"
+ },
+ {
+  "id": "fujiyoshida",
+  "jma_office_code": "190000",
+  "latitude": 35.4403,
+  "longitude": 138.7959,
+  "name": "富士吉田",
+  "prefecture": "山梨県",
+  "jma_area_code": "190020",
+  "jma_temps_area_code": "49251"
+ },
+ {
+  "id": "hokuto",
+  "jma_office_code": "190000",
+  "latitude": 35.8346,
+  "longitude": 138.3961,
+  "name": "北杜",
+  "prefecture": "山梨県",
+  "jma_area_code": "190010",
+  "jma_temps_area_code": "49142"
+ },
+ {
+  "id": "fuefuki",
+  "jma_office_code": "190000",
+  "latitude": 35.6353,
+  "longitude": 138.6385,
+  "name": "笛吹",
+  "prefecture": "山梨県",
+  "jma_area_code": "190010",
+  "jma_temps_area_code": "49142"
+ },
+ {
+  "id": "matsumoto",
+  "jma_office_code": "200000",
+  "latitude": 36.2333,
+  "longitude": 137.9667,
+  "name": "松本",
+  "prefecture": "長野県",
+  "jma_area_code": "200020",
+  "jma_temps_area_code": "48361"
+ },
+ {
+  "id": "ueda",
+  "jma_office_code": "200000",
+  "latitude": 36.4027,
+  "longitude": 138.2816,
+  "name": "上田",
+  "prefecture": "長野県",
+  "jma_area_code": "200020",
+  "jma_temps_area_code": "48331"
+ },
+ {
+  "id": "iida",
+  "jma_office_code": "200000",
+  "latitude": 35.5196,
+  "longitude": 137.8207,
+  "name": "飯田",
+  "prefecture": "長野県",
+  "jma_area_code": "200030",
+  "jma_temps_area_code": "48767"
+ },
+ {
+  "id": "suwa",
+  "jma_office_code": "200000",
+  "latitude": 36.038,
+  "longitude": 138.1131,
+  "name": "諏訪",
+  "prefecture": "長野県",
+  "jma_area_code": "200020",
+  "jma_temps_area_code": "48491"
+ },
+ {
+  "id": "saku",
+  "jma_office_code": "200000",
+  "latitude": 36.2167,
+  "longitude": 138.4833,
+  "name": "佐久",
+  "prefecture": "長野県",
+  "jma_area_code": "200020",
+  "jma_temps_area_code": "48331"
+ },
+ {
+  "id": "karuizawa",
+  "jma_office_code": "200000",
+  "latitude": 36.35,
+  "longitude": 138.6333,
+  "name": "軽井沢",
+  "prefecture": "長野県",
+  "jma_area_code": "200020",
+  "jma_temps_area_code": "48331"
+ },
+ {
+  "id": "ogaki",
+  "jma_office_code": "210000",
+  "latitude": 35.35,
+  "longitude": 136.6167,
+  "name": "大垣",
+  "prefecture": "岐阜県",
+  "jma_area_code": "210010",
+  "jma_temps_area_code": "52586"
+ },
+ {
+  "id": "takayama",
+  "jma_office_code": "210000",
+  "latitude": 36.1333,
+  "longitude": 137.25,
+  "name": "高山",
+  "prefecture": "岐阜県",
+  "jma_area_code": "210020",
+  "jma_temps_area_code": "52146"
+ },
+ {
+  "id": "tajimi",
+  "jma_office_code": "210000",
+  "latitude": 35.3167,
+  "longitude": 137.1333,
+  "name": "多治見",
+  "prefecture": "岐阜県",
+  "jma_area_code": "210010",
+  "jma_temps_area_code": "52586"
+ },
+ {
+  "id": "nakatsugawa",
+  "jma_office_code": "210000",
+  "latitude": 35.4833,
+  "longitude": 137.5,
+  "name": "中津川",
+  "prefecture": "岐阜県",
+  "jma_area_code": "210010",
+  "jma_temps_area_code": "52586"
+ },
+ {
+  "id": "gero",
+  "jma_office_code": "210000",
+  "latitude": 35.8,
+  "longitude": 137.2333,
+  "name": "下呂",
+  "prefecture": "岐阜県",
+  "jma_area_code": "210020",
+  "jma_temps_area_code": "52146"
+ },
+ {
+  "id": "hamamatsu",
+  "jma_office_code": "220000",
+  "latitude": 34.7,
+  "longitude": 137.7333,
+  "name": "浜松",
+  "prefecture": "静岡県",
+  "jma_area_code": "220040",
+  "jma_temps_area_code": "50456"
+ },
+ {
+  "id": "numazu",
+  "jma_office_code": "220000",
+  "latitude": 35.1,
+  "longitude": 138.8667,
+  "name": "沼津",
+  "prefecture": "静岡県",
+  "jma_area_code": "220030",
+  "jma_temps_area_code": "50206"
+ },
+ {
+  "id": "fuji",
+  "jma_office_code": "220000",
+  "latitude": 35.1667,
+  "longitude": 138.6833,
+  "name": "富士",
+  "prefecture": "静岡県",
+  "jma_area_code": "220030",
+  "jma_temps_area_code": "50206"
+ },
+ {
+  "id": "mishima",
+  "jma_office_code": "220000",
+  "latitude": 35.1167,
+  "longitude": 138.9167,
+  "name": "三島",
+  "prefecture": "静岡県",
+  "jma_area_code": "220030",
+  "jma_temps_area_code": "50206"
+ },
+ {
+  "id": "kakegawa",
+  "jma_office_code": "220000",
+  "latitude": 34.7667,
+  "longitude": 138.0167,
+  "name": "掛川",
+  "prefecture": "静岡県",
+  "jma_area_code": "220040",
+  "jma_temps_area_code": "50551"
+ },
+ {
+  "id": "gotemba",
+  "jma_office_code": "220000",
+  "latitude": 35.3186,
+  "longitude": 138.9434,
+  "name": "御殿場",
+  "prefecture": "静岡県",
+  "jma_area_code": "220030",
+  "jma_temps_area_code": "50206"
+ },
+ {
+  "id": "shimoda",
+  "jma_office_code": "220000",
+  "latitude": 34.6765,
+  "longitude": 138.9446,
+  "name": "下田",
+  "prefecture": "静岡県",
+  "jma_area_code": "220020",
+  "jma_temps_area_code": "50561"
+ },
+ {
+  "id": "atami",
+  "jma_office_code": "220000",
+  "latitude": 35.0883,
+  "longitude": 139.0532,
+  "name": "熱海",
+  "prefecture": "静岡県",
+  "jma_area_code": "220020",
+  "jma_temps_area_code": "50281"
+ },
+ {
+  "id": "toyohashi",
+  "jma_office_code": "230000",
+  "latitude": 34.7667,
+  "longitude": 137.3833,
+  "name": "豊橋",
+  "prefecture": "愛知県",
+  "jma_area_code": "230020",
+  "jma_temps_area_code": "51331"
+ },
+ {
+  "id": "okazaki",
+  "jma_office_code": "230000",
+  "latitude": 34.95,
+  "longitude": 137.1667,
+  "name": "岡崎",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51331"
+ },
+ {
+  "id": "ichinomiya",
+  "jma_office_code": "230000",
+  "latitude": 35.3,
+  "longitude": 136.8,
+  "name": "一宮",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
+ },
+ {
+  "id": "kasugai",
+  "jma_office_code": "230000",
+  "latitude": 35.2476,
+  "longitude": 136.9723,
+  "name": "春日井",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
+ },
+ {
+  "id": "toyota",
+  "jma_office_code": "230000",
+  "latitude": 35.0833,
+  "longitude": 137.15,
+  "name": "豊田",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
+ },
+ {
+  "id": "anjo",
+  "jma_office_code": "230000",
+  "latitude": 34.9583,
+  "longitude": 137.0805,
+  "name": "安城",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
+ },
+ {
+  "id": "nishio",
+  "jma_office_code": "230000",
+  "latitude": 34.8667,
+  "longitude": 137.05,
+  "name": "西尾",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51331"
+ },
+ {
+  "id": "kariya",
+  "jma_office_code": "230000",
+  "latitude": 34.9833,
+  "longitude": 136.9833,
+  "name": "刈谷",
+  "prefecture": "愛知県",
+  "jma_area_code": "230010",
+  "jma_temps_area_code": "51106"
+ },
+ {
+  "id": "yokkaichi",
+  "jma_office_code": "240000",
+  "latitude": 34.9667,
+  "longitude": 136.6167,
+  "name": "四日市",
+  "prefecture": "三重県",
+  "jma_area_code": "240010",
+  "jma_temps_area_code": "53061"
+ },
+ {
+  "id": "ise",
+  "jma_office_code": "240000",
+  "latitude": 34.4833,
+  "longitude": 136.7,
+  "name": "伊勢",
+  "prefecture": "三重県",
+  "jma_area_code": "240020",
+  "jma_temps_area_code": "53133"
+ },
+ {
+  "id": "matsusaka",
+  "jma_office_code": "240000",
+  "latitude": 34.5789,
+  "longitude": 136.5371,
+  "name": "松阪",
+  "prefecture": "三重県",
+  "jma_area_code": "240010",
+  "jma_temps_area_code": "53133"
+ },
+ {
+  "id": "kuwana",
+  "jma_office_code": "240000",
+  "latitude": 35.0519,
+  "longitude": 136.6696,
+  "name": "桑名",
+  "prefecture": "三重県",
+  "jma_area_code": "240010",
+  "jma_temps_area_code": "53061"
+ },
+ {
+  "id": "suzuka",
+  "jma_office_code": "240000",
+  "latitude": 34.8833,
+  "longitude": 136.5833,
+  "name": "鈴鹿",
+  "prefecture": "三重県",
+  "jma_area_code": "240010",
+  "jma_temps_area_code": "53061"
+ },
+ {
+  "id": "owase",
+  "jma_office_code": "240000",
+  "latitude": 34.0667,
+  "longitude": 136.2,
+  "name": "尾鷲",
+  "prefecture": "三重県",
+  "jma_area_code": "240020",
+  "jma_temps_area_code": "53378"
+ },
+ {
+  "id": "kumano",
+  "jma_office_code": "240000",
+  "latitude": 33.9039,
+  "longitude": 136.1222,
+  "name": "熊野",
+  "prefecture": "三重県",
+  "jma_area_code": "240020",
+  "jma_temps_area_code": "53378"
+ },
+ {
+  "id": "hikone",
+  "jma_office_code": "250000",
+  "latitude": 35.25,
+  "longitude": 136.25,
+  "name": "彦根",
+  "prefecture": "滋賀県",
+  "jma_area_code": "250020",
+  "jma_temps_area_code": "60131"
+ },
+ {
+  "id": "nagahama",
+  "jma_office_code": "250000",
+  "latitude": 35.3833,
+  "longitude": 136.2667,
+  "name": "長浜",
+  "prefecture": "滋賀県",
+  "jma_area_code": "250020",
+  "jma_temps_area_code": "60131"
+ },
+ {
+  "id": "omihachiman",
+  "jma_office_code": "250000",
+  "latitude": 35.1286,
+  "longitude": 136.0976,
+  "name": "近江八幡",
+  "prefecture": "滋賀県",
+  "jma_area_code": "250010",
+  "jma_temps_area_code": "60131"
+ },
+ {
+  "id": "kusatsu",
+  "jma_office_code": "250000",
+  "latitude": 35.0167,
+  "longitude": 135.9667,
+  "name": "草津",
+  "prefecture": "滋賀県",
+  "jma_area_code": "250010",
+  "jma_temps_area_code": "60216"
+ },
+ {
+  "id": "uji",
+  "jma_office_code": "260000",
+  "latitude": 34.8904,
+  "longitude": 135.8032,
+  "name": "宇治",
+  "prefecture": "京都府",
+  "jma_area_code": "260010",
+  "jma_temps_area_code": "61286"
+ },
+ {
+  "id": "fukuchiyama",
+  "jma_office_code": "260000",
+  "latitude": 35.3,
+  "longitude": 135.1167,
+  "name": "福知山",
+  "prefecture": "京都府",
+  "jma_area_code": "260020",
+  "jma_temps_area_code": "61111"
+ },
+ {
+  "id": "maizuru",
+  "jma_office_code": "260000",
+  "latitude": 35.45,
+  "longitude": 135.3333,
+  "name": "舞鶴",
+  "prefecture": "京都府",
+  "jma_area_code": "260020",
+  "jma_temps_area_code": "61111"
+ },
+ {
+  "id": "kizugawa",
+  "jma_office_code": "260000",
+  "latitude": 34.7367,
+  "longitude": 135.8399,
+  "name": "木津川",
+  "prefecture": "京都府",
+  "jma_area_code": "260010",
+  "jma_temps_area_code": "61286"
+ },
+ {
+  "id": "sakai",
+  "jma_office_code": "270000",
+  "latitude": 34.5822,
+  "longitude": 135.4665,
+  "name": "堺",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "suita",
+  "jma_office_code": "270000",
+  "latitude": 34.7614,
+  "longitude": 135.5157,
+  "name": "吹田",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "takatsuki",
+  "jma_office_code": "270000",
+  "latitude": 34.8483,
+  "longitude": 135.6168,
+  "name": "高槻",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "hirakata",
+  "jma_office_code": "270000",
+  "latitude": 34.8135,
+  "longitude": 135.6491,
+  "name": "枚方",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "yao",
+  "jma_office_code": "270000",
+  "latitude": 34.6167,
+  "longitude": 135.6,
+  "name": "八尾",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "higashiosaka",
+  "jma_office_code": "270000",
+  "latitude": 34.6667,
+  "longitude": 135.5833,
+  "name": "東大阪",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "kishiwada",
+  "jma_office_code": "270000",
+  "latitude": 34.4667,
+  "longitude": 135.3667,
+  "name": "岸和田",
+  "prefecture": "大阪府",
+  "jma_area_code": "270000",
+  "jma_temps_area_code": "62078"
+ },
+ {
+  "id": "himeji",
+  "jma_office_code": "280000",
+  "latitude": 34.8167,
+  "longitude": 134.7,
+  "name": "姫路",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63383"
+ },
+ {
+  "id": "amagasaki",
+  "jma_office_code": "280000",
+  "latitude": 34.7167,
+  "longitude": 135.4167,
+  "name": "尼崎",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
+ },
+ {
+  "id": "nishinomiya",
+  "jma_office_code": "280000",
+  "latitude": 34.7156,
+  "longitude": 135.332,
+  "name": "西宮",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
+ },
+ {
+  "id": "akashi",
+  "jma_office_code": "280000",
+  "latitude": 34.6552,
+  "longitude": 135.0069,
+  "name": "明石",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
+ },
+ {
+  "id": "takarazuka",
+  "jma_office_code": "280000",
+  "latitude": 34.7994,
+  "longitude": 135.357,
+  "name": "宝塚",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
+ },
+ {
+  "id": "kakogawa",
+  "jma_office_code": "280000",
+  "latitude": 34.7694,
+  "longitude": 134.8291,
+  "name": "加古川",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63383"
+ },
+ {
+  "id": "toyooka",
+  "jma_office_code": "280000",
+  "latitude": 35.5401,
+  "longitude": 134.8204,
+  "name": "豊岡",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280020",
+  "jma_temps_area_code": "63051"
+ },
+ {
+  "id": "sumoto",
+  "jma_office_code": "280000",
+  "latitude": 34.3432,
+  "longitude": 134.8891,
+  "name": "洲本",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63571"
+ },
+ {
+  "id": "tambasasayama",
+  "jma_office_code": "280000",
+  "latitude": 35.0732,
+  "longitude": 135.2178,
+  "name": "丹波篠山",
+  "prefecture": "兵庫県",
+  "jma_area_code": "280010",
+  "jma_temps_area_code": "63518"
+ },
+ {
+  "id": "kashihara",
+  "jma_office_code": "290000",
+  "latitude": 34.509,
+  "longitude": 135.7929,
+  "name": "橿原",
+  "prefecture": "奈良県",
+  "jma_area_code": "290010",
+  "jma_temps_area_code": "64036"
+ },
+ {
+  "id": "ikoma",
+  "jma_office_code": "290000",
+  "latitude": 34.6833,
+  "longitude": 135.7,
+  "name": "生駒",
+  "prefecture": "奈良県",
+  "jma_area_code": "290010",
+  "jma_temps_area_code": "64036"
+ },
+ {
+  "id": "yamatokoriyama",
+  "jma_office_code": "290000",
+  "latitude": 34.6066,
+  "longitude": 135.7703,
+  "name": "大和郡山",
+  "prefecture": "奈良県",
+  "jma_area_code": "290010",
+  "jma_temps_area_code": "64036"
+ },
+ {
+  "id": "gojo",
+  "jma_office_code": "290000",
+  "latitude": 34.35,
+  "longitude": 135.7,
+  "name": "五條",
+  "prefecture": "奈良県",
+  "jma_area_code": "290010",
+  "jma_temps_area_code": "64227"
+ },
+ {
+  "id": "tanabe",
+  "jma_office_code": "300000",
+  "latitude": 33.7333,
+  "longitude": 135.3667,
+  "name": "田辺",
+  "prefecture": "和歌山県",
+  "jma_area_code": "300020",
+  "jma_temps_area_code": "65356"
+ },
+ {
+  "id": "shingu",
+  "jma_office_code": "300000",
+  "latitude": 33.7333,
+  "longitude": 135.9833,
+  "name": "新宮",
+  "prefecture": "和歌山県",
+  "jma_area_code": "300020",
+  "jma_temps_area_code": "65356"
+ },
+ {
+  "id": "gobo",
+  "jma_office_code": "300000",
+  "latitude": 33.8815,
+  "longitude": 135.1696,
+  "name": "御坊",
+  "prefecture": "和歌山県",
+  "jma_area_code": "300010",
+  "jma_temps_area_code": "65042"
+ },
+ {
+  "id": "yonago",
+  "jma_office_code": "310000",
+  "latitude": 35.4333,
+  "longitude": 133.3333,
+  "name": "米子",
+  "prefecture": "鳥取県",
+  "jma_area_code": "310020",
+  "jma_temps_area_code": "69076"
+ },
+ {
+  "id": "kurayoshi",
+  "jma_office_code": "310000",
+  "latitude": 35.4333,
+  "longitude": 133.8167,
+  "name": "倉吉",
+  "prefecture": "鳥取県",
+  "jma_area_code": "310020",
+  "jma_temps_area_code": "69122"
+ },
+ {
+  "id": "sakaiminato",
+  "jma_office_code": "310000",
+  "latitude": 35.5377,
+  "longitude": 133.2309,
+  "name": "境港",
+  "prefecture": "鳥取県",
+  "jma_area_code": "310020",
+  "jma_temps_area_code": "69076"
+ },
+ {
+  "id": "izumo",
+  "jma_office_code": "320000",
+  "latitude": 35.3667,
+  "longitude": 132.7667,
+  "name": "出雲",
+  "prefecture": "島根県",
+  "jma_area_code": "320010",
+  "jma_temps_area_code": "68132"
+ },
+ {
+  "id": "hamada",
+  "jma_office_code": "320000",
+  "latitude": 34.8833,
+  "longitude": 132.0833,
+  "name": "浜田",
+  "prefecture": "島根県",
+  "jma_area_code": "320020",
+  "jma_temps_area_code": "68376"
+ },
+ {
+  "id": "okinoshima",
+  "jma_office_code": "320000",
+  "latitude": 36.2553,
+  "longitude": 133.3217,
+  "name": "隠岐の島",
+  "prefecture": "島根県",
+  "jma_area_code": "320030",
+  "jma_temps_area_code": "68022"
+ },
+ {
+  "id": "kurashiki",
+  "jma_office_code": "330000",
+  "latitude": 34.5833,
+  "longitude": 133.7667,
+  "name": "倉敷",
+  "prefecture": "岡山県",
+  "jma_area_code": "330010",
+  "jma_temps_area_code": "66408"
+ },
+ {
+  "id": "tsuyama",
+  "jma_office_code": "330000",
+  "latitude": 35.0521,
+  "longitude": 133.9989,
+  "name": "津山",
+  "prefecture": "岡山県",
+  "jma_area_code": "330020",
+  "jma_temps_area_code": "66186"
+ },
+ {
+  "id": "soja",
+  "jma_office_code": "330000",
+  "latitude": 34.6753,
+  "longitude": 133.7509,
+  "name": "総社",
+  "prefecture": "岡山県",
+  "jma_area_code": "330010",
+  "jma_temps_area_code": "66408"
+ },
+ {
+  "id": "fukuyama",
+  "jma_office_code": "340000",
+  "latitude": 34.4833,
+  "longitude": 133.3667,
+  "name": "福山",
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67401"
+ },
+ {
+  "id": "kure",
+  "jma_office_code": "340000",
+  "latitude": 34.2322,
+  "longitude": 132.5666,
+  "name": "呉",
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67511"
+ },
+ {
+  "id": "onomichi",
+  "jma_office_code": "340000",
+  "latitude": 34.4167,
+  "longitude": 133.2,
+  "name": "尾道",
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67401"
+ },
+ {
+  "id": "higashihiroshima",
+  "jma_office_code": "340000",
+  "latitude": 34.4086,
+  "longitude": 132.7368,
+  "name": "東広島",
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67437"
+ },
+ {
+  "id": "hatsukaichi",
+  "jma_office_code": "340000",
+  "latitude": 34.35,
+  "longitude": 132.3333,
+  "name": "廿日市",
+  "prefecture": "広島県",
+  "jma_area_code": "340010",
+  "jma_temps_area_code": "67437"
+ },
+ {
+  "id": "shimonoseki",
+  "jma_office_code": "350000",
+  "latitude": 33.9555,
+  "longitude": 130.9371,
+  "name": "下関",
+  "prefecture": "山口県",
+  "jma_area_code": "350010",
+  "jma_temps_area_code": "81428"
+ },
+ {
+  "id": "ube",
+  "jma_office_code": "350000",
+  "latitude": 33.9431,
+  "longitude": 131.2511,
+  "name": "宇部",
+  "prefecture": "山口県",
+  "jma_area_code": "350010",
+  "jma_temps_area_code": "81428"
+ },
+ {
+  "id": "iwakuni",
+  "jma_office_code": "350000",
+  "latitude": 34.163,
+  "longitude": 132.22,
+  "name": "岩国",
+  "prefecture": "山口県",
+  "jma_area_code": "350030",
+  "jma_temps_area_code": "81481"
+ },
+ {
+  "id": "shunan",
+  "jma_office_code": "350000",
+  "latitude": 34.0805,
+  "longitude": 131.8256,
+  "name": "周南",
+  "prefecture": "山口県",
+  "jma_area_code": "350020",
+  "jma_temps_area_code": "81481"
+ },
+ {
+  "id": "hagi",
+  "jma_office_code": "350000",
+  "latitude": 34.4,
+  "longitude": 131.4167,
+  "name": "萩",
+  "prefecture": "山口県",
+  "jma_area_code": "350040",
+  "jma_temps_area_code": "81071"
+ },
+ {
+  "id": "anan",
+  "jma_office_code": "360000",
+  "latitude": 33.9167,
+  "longitude": 134.65,
+  "name": "阿南",
+  "prefecture": "徳島県",
+  "jma_area_code": "360020",
+  "jma_temps_area_code": "71106"
+ },
+ {
+  "id": "naruto",
+  "jma_office_code": "360000",
+  "latitude": 34.1993,
+  "longitude": 134.6093,
+  "name": "鳴門",
+  "prefecture": "徳島県",
+  "jma_area_code": "360010",
+  "jma_temps_area_code": "71106"
+ },
+ {
+  "id": "miyoshi-tokushima",
+  "jma_office_code": "360000",
+  "latitude": 33.9254,
+  "longitude": 133.8567,
+  "name": "三好",
+  "prefecture": "徳島県",
+  "jma_area_code": "360010",
+  "jma_temps_area_code": "71066"
+ },
+ {
+  "id": "marugame",
+  "jma_office_code": "370000",
+  "latitude": 34.2833,
+  "longitude": 133.7833,
+  "name": "丸亀",
+  "prefecture": "香川県",
+  "jma_area_code": "370000",
+  "jma_temps_area_code": "72086"
+ },
+ {
+  "id": "kanonji",
+  "jma_office_code": "370000",
+  "latitude": 34.0697,
+  "longitude": 133.649,
+  "name": "観音寺",
+  "prefecture": "香川県",
+  "jma_area_code": "370000",
+  "jma_temps_area_code": "72086"
+ },
+ {
+  "id": "shodoshima",
+  "jma_office_code": "370000",
+  "latitude": 34.5078,
+  "longitude": 134.2663,
+  "name": "小豆島",
+  "prefecture": "香川県",
+  "jma_area_code": "370000",
+  "jma_temps_area_code": "72086"
+ },
+ {
+  "id": "imabari",
+  "jma_office_code": "380000",
+  "latitude": 34.07,
+  "longitude": 133.0002,
+  "name": "今治",
+  "prefecture": "愛媛県",
+  "jma_area_code": "380020",
+  "jma_temps_area_code": "73166"
+ },
+ {
+  "id": "niihama",
+  "jma_office_code": "380000",
+  "latitude": 33.9605,
+  "longitude": 133.3052,
+  "name": "新居浜",
+  "prefecture": "愛媛県",
+  "jma_area_code": "380020",
+  "jma_temps_area_code": "73141"
+ },
+ {
+  "id": "saijo",
+  "jma_office_code": "380000",
+  "latitude": 33.9167,
+  "longitude": 133.1833,
+  "name": "西条",
+  "prefecture": "愛媛県",
+  "jma_area_code": "380020",
+  "jma_temps_area_code": "73141"
+ },
+ {
+  "id": "uwajima",
+  "jma_office_code": "380000",
+  "latitude": 33.2238,
+  "longitude": 132.56,
+  "name": "宇和島",
+  "prefecture": "愛媛県",
+  "jma_area_code": "380030",
+  "jma_temps_area_code": "73442"
+ },
+ {
+  "id": "shikokuchuo",
+  "jma_office_code": "380000",
+  "latitude": 33.9754,
+  "longitude": 133.5489,
+  "name": "四国中央",
+  "prefecture": "愛媛県",
+  "jma_area_code": "380020",
+  "jma_temps_area_code": "73141"
+ },
+ {
+  "id": "shimanto",
+  "jma_office_code": "390000",
+  "latitude": 33.0783,
+  "longitude": 132.8523,
+  "name": "四万十",
+  "prefecture": "高知県",
+  "jma_area_code": "390030",
+  "jma_temps_area_code": "74516"
+ },
+ {
+  "id": "muroto",
+  "jma_office_code": "390000",
+  "latitude": 33.3328,
+  "longitude": 134.1417,
+  "name": "室戸",
+  "prefecture": "高知県",
+  "jma_area_code": "390020",
+  "jma_temps_area_code": "74372"
+ },
+ {
+  "id": "sukumo",
+  "jma_office_code": "390000",
+  "latitude": 32.9333,
+  "longitude": 132.7333,
+  "name": "宿毛",
+  "prefecture": "高知県",
+  "jma_area_code": "390030",
+  "jma_temps_area_code": "74516"
+ },
+ {
+  "id": "kitakyushu",
+  "jma_office_code": "400000",
+  "latitude": 33.8518,
+  "longitude": 130.8503,
+  "name": "北九州",
+  "prefecture": "福岡県",
+  "jma_area_code": "400020",
+  "jma_temps_area_code": "82056"
+ },
+ {
+  "id": "kurume",
+  "jma_office_code": "400000",
+  "latitude": 33.3167,
+  "longitude": 130.5167,
+  "name": "久留米",
+  "prefecture": "福岡県",
+  "jma_area_code": "400040",
+  "jma_temps_area_code": "82306"
+ },
+ {
+  "id": "omuta",
+  "jma_office_code": "400000",
+  "latitude": 33.0333,
+  "longitude": 130.45,
+  "name": "大牟田",
+  "prefecture": "福岡県",
+  "jma_area_code": "400040",
+  "jma_temps_area_code": "82306"
+ },
+ {
+  "id": "iizuka",
+  "jma_office_code": "400000",
+  "latitude": 33.6365,
+  "longitude": 130.6868,
+  "name": "飯塚",
+  "prefecture": "福岡県",
+  "jma_area_code": "400030",
+  "jma_temps_area_code": "82136"
+ },
+ {
+  "id": "yanagawa",
+  "jma_office_code": "400000",
+  "latitude": 33.1667,
+  "longitude": 130.4,
+  "name": "柳川",
+  "prefecture": "福岡県",
+  "jma_area_code": "400040",
+  "jma_temps_area_code": "82306"
+ },
+ {
+  "id": "chikushino",
+  "jma_office_code": "400000",
+  "latitude": 33.4963,
+  "longitude": 130.5156,
+  "name": "筑紫野",
+  "prefecture": "福岡県",
+  "jma_area_code": "400010",
+  "jma_temps_area_code": "82182"
+ },
+ {
+  "id": "munakata",
+  "jma_office_code": "400000",
+  "latitude": 33.7906,
+  "longitude": 130.5478,
+  "name": "宗像",
+  "prefecture": "福岡県",
+  "jma_area_code": "400010",
+  "jma_temps_area_code": "82056"
+ },
+ {
+  "id": "itoshima",
+  "jma_office_code": "400000",
+  "latitude": 33.5423,
+  "longitude": 130.1842,
+  "name": "糸島",
+  "prefecture": "福岡県",
+  "jma_area_code": "400010",
+  "jma_temps_area_code": "82182"
+ },
+ {
+  "id": "karatsu",
+  "jma_office_code": "410000",
+  "latitude": 33.4425,
+  "longitude": 129.9697,
+  "name": "唐津",
+  "prefecture": "佐賀県",
+  "jma_area_code": "410020",
+  "jma_temps_area_code": "85116"
+ },
+ {
+  "id": "tosu",
+  "jma_office_code": "410000",
+  "latitude": 33.3667,
+  "longitude": 130.5167,
+  "name": "鳥栖",
+  "prefecture": "佐賀県",
+  "jma_area_code": "410010",
+  "jma_temps_area_code": "85142"
+ },
+ {
+  "id": "imari",
+  "jma_office_code": "410000",
+  "latitude": 33.2904,
+  "longitude": 129.89,
+  "name": "伊万里",
+  "prefecture": "佐賀県",
+  "jma_area_code": "410020",
+  "jma_temps_area_code": "85116"
+ },
+ {
+  "id": "sasebo",
+  "jma_office_code": "420000",
+  "latitude": 33.1683,
+  "longitude": 129.725,
+  "name": "佐世保",
+  "prefecture": "長崎県",
+  "jma_area_code": "420020",
+  "jma_temps_area_code": "84266"
+ },
+ {
+  "id": "isahaya",
+  "jma_office_code": "420000",
+  "latitude": 32.8411,
+  "longitude": 130.0431,
+  "name": "諫早",
+  "prefecture": "長崎県",
+  "jma_area_code": "420010",
+  "jma_temps_area_code": "84496"
+ },
+ {
+  "id": "omura",
+  "jma_office_code": "420000",
+  "latitude": 32.9214,
+  "longitude": 129.9539,
+  "name": "大村",
+  "prefecture": "長崎県",
+  "jma_area_code": "420010",
+  "jma_temps_area_code": "84496"
+ },
+ {
+  "id": "shimabara",
+  "jma_office_code": "420000",
+  "latitude": 32.7833,
+  "longitude": 130.3667,
+  "name": "島原",
+  "prefecture": "長崎県",
+  "jma_area_code": "420010",
+  "jma_temps_area_code": "84496"
+ },
+ {
+  "id": "tsushima",
+  "jma_office_code": "420000",
+  "latitude": 34.2063,
+  "longitude": 129.2908,
+  "name": "対馬",
+  "prefecture": "長崎県",
+  "jma_area_code": "420030",
+  "jma_temps_area_code": "84072"
+ },
+ {
+  "id": "iki",
+  "jma_office_code": "420000",
+  "latitude": 33.7829,
+  "longitude": 129.7209,
+  "name": "壱岐",
+  "prefecture": "長崎県",
+  "jma_area_code": "420030",
+  "jma_temps_area_code": "84072"
+ },
+ {
+  "id": "goto",
+  "jma_office_code": "420000",
+  "latitude": 32.6842,
+  "longitude": 128.8068,
+  "name": "五島",
+  "prefecture": "長崎県",
+  "jma_area_code": "420040",
+  "jma_temps_area_code": "84536"
+ },
+ {
+  "id": "yatsushiro",
+  "jma_office_code": "430000",
+  "latitude": 32.5044,
+  "longitude": 130.5995,
+  "name": "八代",
+  "prefecture": "熊本県",
+  "jma_area_code": "430010",
+  "jma_temps_area_code": "86467"
+ },
+ {
+  "id": "hitoyoshi",
+  "jma_office_code": "430000",
+  "latitude": 32.2167,
+  "longitude": 130.75,
+  "name": "人吉",
+  "prefecture": "熊本県",
+  "jma_area_code": "430040",
+  "jma_temps_area_code": "86467"
+ },
+ {
+  "id": "minamata",
+  "jma_office_code": "430000",
+  "latitude": 32.2167,
+  "longitude": 130.4,
+  "name": "水俣",
+  "prefecture": "熊本県",
+  "jma_area_code": "430030",
+  "jma_temps_area_code": "86467"
+ },
+ {
+  "id": "aso",
+  "jma_office_code": "430000",
+  "latitude": 32.9373,
+  "longitude": 131.0801,
+  "name": "阿蘇",
+  "prefecture": "熊本県",
+  "jma_area_code": "430020",
+  "jma_temps_area_code": "86111"
+ },
+ {
+  "id": "amakusa",
+  "jma_office_code": "430000",
+  "latitude": 32.4586,
+  "longitude": 130.193,
+  "name": "天草",
+  "prefecture": "熊本県",
+  "jma_area_code": "430030",
+  "jma_temps_area_code": "86491"
+ },
+ {
+  "id": "beppu",
+  "jma_office_code": "440000",
+  "latitude": 33.2794,
+  "longitude": 131.4975,
+  "name": "別府",
+  "prefecture": "大分県",
+  "jma_area_code": "440010",
+  "jma_temps_area_code": "83216"
+ },
+ {
+  "id": "nakatsu",
+  "jma_office_code": "440000",
+  "latitude": 33.5981,
+  "longitude": 131.1883,
+  "name": "中津",
+  "prefecture": "大分県",
+  "jma_area_code": "440020",
+  "jma_temps_area_code": "83051"
+ },
+ {
+  "id": "hita",
+  "jma_office_code": "440000",
+  "latitude": 33.3213,
+  "longitude": 130.941,
+  "name": "日田",
+  "prefecture": "大分県",
+  "jma_area_code": "440030",
+  "jma_temps_area_code": "83137"
+ },
+ {
+  "id": "saiki",
+  "jma_office_code": "440000",
+  "latitude": 32.95,
+  "longitude": 131.9,
+  "name": "佐伯",
+  "prefecture": "大分県",
+  "jma_area_code": "440040",
+  "jma_temps_area_code": "83401"
+ },
+ {
+  "id": "usa",
+  "jma_office_code": "440000",
+  "latitude": 33.4395,
+  "longitude": 131.3367,
+  "name": "宇佐",
+  "prefecture": "大分県",
+  "jma_area_code": "440020",
+  "jma_temps_area_code": "83051"
+ },
+ {
+  "id": "miyakonojo",
+  "jma_office_code": "450000",
+  "latitude": 31.7333,
+  "longitude": 131.0667,
+  "name": "都城",
+  "prefecture": "宮崎県",
+  "jma_area_code": "450030",
+  "jma_temps_area_code": "87426"
+ },
+ {
+  "id": "nobeoka",
+  "jma_office_code": "450000",
+  "latitude": 32.5833,
+  "longitude": 131.6667,
+  "name": "延岡",
+  "prefecture": "宮崎県",
+  "jma_area_code": "450020",
+  "jma_temps_area_code": "87141"
+ },
+ {
+  "id": "nichinan",
+  "jma_office_code": "450000",
+  "latitude": 31.6,
+  "longitude": 131.3667,
+  "name": "日南",
+  "prefecture": "宮崎県",
+  "jma_area_code": "450010",
+  "jma_temps_area_code": "87492"
+ },
+ {
+  "id": "hyuga",
+  "jma_office_code": "450000",
+  "latitude": 32.4227,
+  "longitude": 131.6409,
+  "name": "日向",
+  "prefecture": "宮崎県",
+  "jma_area_code": "450020",
+  "jma_temps_area_code": "87141"
+ },
+ {
+  "id": "satsumasendai",
+  "jma_office_code": "460100",
+  "latitude": 31.9494,
+  "longitude": 130.3039,
+  "name": "薩摩川内",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460010",
+  "jma_temps_area_code": "88061"
+ },
+ {
+  "id": "izumi-kagoshima",
+  "jma_office_code": "460100",
+  "latitude": 32.0833,
+  "longitude": 130.3667,
+  "name": "出水",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460010",
+  "jma_temps_area_code": "88061"
+ },
+ {
+  "id": "kanoya",
+  "jma_office_code": "460100",
+  "latitude": 31.3833,
+  "longitude": 130.85,
+  "name": "鹿屋",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460020",
+  "jma_temps_area_code": "88442"
+ },
+ {
+  "id": "ibusuki",
+  "jma_office_code": "460100",
+  "latitude": 31.2333,
+  "longitude": 130.65,
+  "name": "指宿",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460010",
+  "jma_temps_area_code": "88442"
+ },
+ {
+  "id": "kirishima",
+  "jma_office_code": "460100",
+  "latitude": 31.7409,
+  "longitude": 130.7629,
+  "name": "霧島",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460010",
+  "jma_temps_area_code": "88317"
+ },
+ {
+  "id": "amami",
+  "jma_office_code": "460100",
+  "latitude": 28.3769,
+  "longitude": 129.4938,
+  "name": "奄美",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460040",
+  "jma_temps_area_code": "88837"
+ },
+ {
+  "id": "yakushima",
+  "jma_office_code": "460100",
+  "latitude": 30.3333,
+  "longitude": 130.5,
+  "name": "屋久島",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460030",
+  "jma_temps_area_code": "88612"
+ },
+ {
+  "id": "nishinoomote",
+  "jma_office_code": "460100",
+  "latitude": 30.7333,
+  "longitude": 131.0,
+  "name": "西之表",
+  "prefecture": "鹿児島県",
+  "jma_area_code": "460030",
+  "jma_temps_area_code": "88612"
+ },
+ {
+  "id": "okinawashi",
+  "jma_office_code": "471000",
+  "latitude": 26.3358,
+  "longitude": 127.8014,
+  "name": "沖縄",
+  "prefecture": "沖縄県",
+  "jma_area_code": "471010",
+  "jma_temps_area_code": "91197"
+ },
+ {
+  "id": "nago",
+  "jma_office_code": "471000",
+  "latitude": 26.615,
+  "longitude": 127.9854,
+  "name": "名護",
+  "prefecture": "沖縄県",
+  "jma_area_code": "471020",
+  "jma_temps_area_code": "91107"
+ },
+ {
+  "id": "itoman",
+  "jma_office_code": "471000",
+  "latitude": 26.1265,
+  "longitude": 127.6692,
+  "name": "糸満",
+  "prefecture": "沖縄県",
+  "jma_area_code": "471010",
+  "jma_temps_area_code": "91197"
+ },
+ {
+  "id": "ishigaki",
+  "jma_office_code": "474000",
+  "latitude": 24.3448,
+  "longitude": 124.1572,
+  "name": "石垣",
+  "prefecture": "沖縄県",
+  "jma_area_code": "474010",
+  "jma_temps_area_code": "94081"
+ },
+ {
+  "id": "miyakojima",
+  "jma_office_code": "473000",
+  "latitude": 24.7902,
+  "longitude": 125.3111,
+  "name": "宮古島",
+  "prefecture": "沖縄県",
+  "jma_area_code": "473000",
+  "jma_temps_area_code": "93041"
+ },
+ {
+  "id": "kumejima",
+  "jma_office_code": "471000",
+  "latitude": 26.3517,
+  "longitude": 126.7722,
+  "name": "久米島",
+  "prefecture": "沖縄県",
+  "jma_area_code": "471030",
+  "jma_temps_area_code": "91146"
+ },
+ {
+  "id": "urakawa",
+  "jma_office_code": "015000",
+  "latitude": 42.1556,
+  "longitude": 142.7836,
+  "name": "浦河",
+  "prefecture": "北海道",
+  "jma_area_code": "015020",
+  "jma_temps_area_code": "22327"
+ },
+ {
+  "id": "setana",
+  "jma_office_code": "017000",
+  "latitude": 42.4514,
+  "longitude": 139.8514,
+  "name": "せたな",
+  "prefecture": "北海道",
+  "jma_area_code": "017020",
+  "jma_temps_area_code": "24217"
+ },
+ {
+  "id": "shiroishi",
+  "jma_office_code": "040000",
+  "latitude": 38.0033,
+  "longitude": 140.6183,
+  "name": "白石",
+  "prefecture": "宮城県",
+  "jma_area_code": "040020",
+  "jma_temps_area_code": "34461"
+ },
+ {
+  "id": "shinjo",
+  "jma_office_code": "060000",
+  "latitude": 38.7586,
+  "longitude": 140.3008,
+  "name": "新庄",
+  "prefecture": "山形県",
+  "jma_area_code": "060040",
+  "jma_temps_area_code": "35162"
+ },
+ {
+  "id": "numata",
+  "jma_office_code": "100000",
+  "latitude": 36.6333,
+  "longitude": 139.05,
+  "name": "沼田",
+  "prefecture": "群馬県",
+  "jma_area_code": "100020",
+  "jma_temps_area_code": "42091"
+ },
+ {
+  "id": "chichibu",
+  "jma_office_code": "110000",
+  "latitude": 35.9903,
+  "longitude": 139.0764,
+  "name": "秩父",
+  "prefecture": "埼玉県",
+  "jma_area_code": "110030",
+  "jma_temps_area_code": "43156"
+ },
+ {
+  "id": "asahi",
+  "jma_office_code": "120000",
+  "latitude": 35.7167,
+  "longitude": 140.65,
+  "name": "旭",
+  "prefecture": "千葉県",
+  "jma_area_code": "120020",
+  "jma_temps_area_code": "45148"
+ },
+ {
+  "id": "kamikitayama",
+  "jma_office_code": "290000",
+  "latitude": 34.1367,
+  "longitude": 136.005,
+  "name": "上北山",
+  "prefecture": "奈良県",
+  "jma_area_code": "290020",
+  "jma_temps_area_code": "64227"
+ },
+ {
+  "id": "miyoshi",
+  "jma_office_code": "340000",
+  "latitude": 34.8,
+  "longitude": 132.85,
+  "name": "三次",
+  "prefecture": "広島県",
+  "jma_area_code": "340020",
+  "jma_temps_area_code": "67116"
+ },
+ {
+  "id": "hinokage",
+  "jma_office_code": "450000",
+  "latitude": 32.65,
+  "longitude": 131.4,
+  "name": "日之影",
+  "prefecture": "宮崎県",
+  "jma_area_code": "450040",
+  "jma_temps_area_code": "87041"
+ },
+ {
+  "id": "kitadaito",
+  "jma_office_code": "472000",
+  "latitude": 25.9467,
+  "longitude": 131.3051,
+  "name": "北大東",
+  "prefecture": "沖縄県",
+  "jma_area_code": "472000",
+  "jma_temps_area_code": "92011"
+ },
+ {
+  "id": "yonaguni",
+  "jma_office_code": "474000",
+  "latitude": 24.4667,
+  "longitude": 123.0,
+  "name": "与那国",
+  "prefecture": "沖縄県",
+  "jma_area_code": "474020",
+  "jma_temps_area_code": "94017"
  }
 ]

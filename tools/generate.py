@@ -3,7 +3,7 @@
 """
 Studio Taiju「天気の置き場」生成スクリプト。
 
-1時間ごとに GitHub Actions から実行され、全国54地点ぶんの天気ファイル
+1時間ごとに GitHub Actions から実行され、全国302地点ぶんの天気ファイル
 (data/points/<id>.json) と一覧 (data/points.json)、状態 (data/status.json)
 を生成する。公開サイトではなく、アプリ（そら支度・洗濯の乾き色）が
 読むための裏側の仕組み。
