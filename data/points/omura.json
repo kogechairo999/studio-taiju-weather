@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T16:29:59+09:00",
- "generated_at_epoch_ms": 1795850999000,
+ "generated_at": "2026-11-28T17:15:57+09:00",
+ "generated_at_epoch_ms": 1795853757000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -19,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.0,
-  "apparent_temp_c": 7.1,
-  "weather_code": 53,
-  "wind_speed_kmh": 51.5,
+  "temp_c": 11.3,
+  "apparent_temp_c": 6.4,
+  "weather_code": 51,
+  "wind_speed_kmh": 55.1,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 71,
-  "observed_at": "2026-11-28T16:20:00+09:00",
+  "humidity_pct": 74,
+  "observed_at": "2026-11-28T17:00:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
@@ -39,7 +39,7 @@
  "today": {
   "date": "2026-11-28",
   "weather_code": 80,
-  "temp_max_c": 17.0,
+  "temp_max_c": 18.2,
   "temp_min_c": 10.3,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 3.0,
@@ -49,7 +49,7 @@
   "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",

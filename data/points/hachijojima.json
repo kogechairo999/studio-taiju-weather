@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T16:29:59+09:00",
- "generated_at_epoch_ms": 1795850999000,
+ "generated_at": "2026-11-28T17:15:57+09:00",
+ "generated_at_epoch_ms": 1795853757000,
  "point": {
   "id": "hachijojima",
   "name": "八丈島",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 20.0,
-  "apparent_temp_c": 19.4,
-  "weather_code": 61,
-  "wind_speed_kmh": 43.2,
-  "wind_direction_deg": 247.5,
-  "humidity_pct": 82,
-  "observed_at": "2026-11-28T16:20:00+09:00",
+  "apparent_temp_c": 18.7,
+  "weather_code": 51,
+  "wind_speed_kmh": 43.9,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 81,
+  "observed_at": "2026-11-28T17:00:00+09:00",
   "amedas_station_code": "44262",
   "field_sources": {
    "temp_c": "jma",
@@ -38,7 +38,7 @@
  },
  "today": {
   "date": "2026-11-28",
-  "weather_code": 80,
+  "weather_code": 61,
   "temp_max_c": 24.0,
   "temp_min_c": 19.5,
   "precip_prob_max_pct": 50,
@@ -46,10 +46,10 @@
   "uv_index_max": 3.0,
   "wind_speed_max_kmh": 76.8,
   "humidity_avg_pct": 82,
-  "jma_weather_code": "202",
+  "jma_weather_code": "313",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
