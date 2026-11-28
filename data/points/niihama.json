@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T23:02:13+09:00",
- "generated_at_epoch_ms": 1795874533000,
- "current_updated_at": "2026-11-28T23:26:48+09:00",
- "current_updated_at_epoch_ms": 1795876008000,
+ "generated_at": "2026-11-28T23:48:40+09:00",
+ "generated_at_epoch_ms": 1795877320000,
  "point": {
   "id": "niihama",
   "name": "新居浜",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.5,
-  "apparent_temp_c": 4.2,
-  "weather_code": 51,
-  "wind_speed_kmh": 14.0,
+  "temp_c": 9.4,
+  "apparent_temp_c": 4.8,
+  "weather_code": 3,
+  "wind_speed_kmh": 20.5,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 61,
-  "observed_at": "2026-11-28T23:10:00+09:00",
+  "humidity_pct": 69,
+  "observed_at": "2026-11-28T23:40:00+09:00",
   "amedas_station_code": "73141",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-11-28",
-  "weather_code": 61,
+  "weather_code": 63,
   "temp_max_c": 17.9,
   "temp_min_c": 11.4,
   "precip_prob_max_pct": 50,
@@ -48,7 +46,7 @@
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 47.6,
   "humidity_avg_pct": 73,
-  "jma_weather_code": "214",
+  "jma_weather_code": "300",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "open-meteo",

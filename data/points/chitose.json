@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T23:02:13+09:00",
- "generated_at_epoch_ms": 1795874533000,
- "current_updated_at": "2026-11-28T23:26:48+09:00",
- "current_updated_at_epoch_ms": 1795876008000,
+ "generated_at": "2026-11-28T23:48:40+09:00",
+ "generated_at_epoch_ms": 1795877320000,
  "point": {
   "id": "chitose",
   "name": "千歳",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.7,
-  "apparent_temp_c": -0.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 28.4,
+  "temp_c": 4.4,
+  "apparent_temp_c": -1.0,
+  "weather_code": 1,
+  "wind_speed_kmh": 22.7,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 82,
-  "observed_at": "2026-11-28T23:10:00+09:00",
+  "humidity_pct": 79,
+  "observed_at": "2026-11-28T23:40:00+09:00",
   "amedas_station_code": "14296",
   "field_sources": {
    "temp_c": "jma",

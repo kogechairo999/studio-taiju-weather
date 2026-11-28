@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T23:02:13+09:00",
- "generated_at_epoch_ms": 1795874533000,
- "current_updated_at": "2026-11-28T23:26:48+09:00",
- "current_updated_at_epoch_ms": 1795876008000,
+ "generated_at": "2026-11-28T23:48:40+09:00",
+ "generated_at_epoch_ms": 1795877320000,
  "point": {
   "id": "shikokuchuo",
   "name": "四国中央",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.2,
-  "apparent_temp_c": 4.0,
-  "weather_code": 53,
-  "wind_speed_kmh": 15.8,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 65,
-  "observed_at": "2026-11-28T23:10:00+09:00",
+  "temp_c": 11.3,
+  "apparent_temp_c": 4.6,
+  "weather_code": 51,
+  "wind_speed_kmh": 29.2,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 59,
+  "observed_at": "2026-11-28T23:40:00+09:00",
   "amedas_station_code": "73151",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-11-28",
-  "weather_code": 61,
+  "weather_code": 63,
   "temp_max_c": 17.5,
   "temp_min_c": 10.8,
   "precip_prob_max_pct": 50,
@@ -48,7 +46,7 @@
   "uv_index_max": 3.8,
   "wind_speed_max_kmh": 43.7,
   "humidity_avg_pct": 76,
-  "jma_weather_code": "214",
+  "jma_weather_code": "300",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T23:02:13+09:00",
- "generated_at_epoch_ms": 1795874533000,
- "current_updated_at": "2026-11-28T23:26:48+09:00",
- "current_updated_at_epoch_ms": 1795876008000,
+ "generated_at": "2026-11-28T23:48:40+09:00",
+ "generated_at_epoch_ms": 1795877320000,
  "point": {
   "id": "chikushino",
   "name": "筑紫野",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.8,
-  "apparent_temp_c": 4.5,
-  "weather_code": 51,
-  "wind_speed_kmh": 20.9,
+  "temp_c": 9.6,
+  "apparent_temp_c": 4.2,
+  "weather_code": 1,
+  "wind_speed_kmh": 23.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 50,
-  "observed_at": "2026-11-28T23:10:00+09:00",
+  "humidity_pct": 56,
+  "observed_at": "2026-11-28T23:40:00+09:00",
   "amedas_station_code": "82191",
   "field_sources": {
    "temp_c": "jma",

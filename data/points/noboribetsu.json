@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T23:02:13+09:00",
- "generated_at_epoch_ms": 1795874533000,
- "current_updated_at": "2026-11-28T23:26:48+09:00",
- "current_updated_at_epoch_ms": 1795876008000,
+ "generated_at": "2026-11-28T23:48:40+09:00",
+ "generated_at_epoch_ms": 1795877320000,
  "point": {
   "id": "noboribetsu",
   "name": "登別",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.1,
-  "apparent_temp_c": 0.1,
-  "weather_code": 2,
-  "wind_speed_kmh": 8.6,
+  "temp_c": 2.8,
+  "apparent_temp_c": -0.6,
+  "weather_code": 1,
+  "wind_speed_kmh": 12.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 70,
-  "observed_at": "2026-11-28T23:10:00+09:00",
+  "humidity_pct": 68,
+  "observed_at": "2026-11-28T23:40:00+09:00",
   "amedas_station_code": "21312",
   "field_sources": {
    "temp_c": "jma",
