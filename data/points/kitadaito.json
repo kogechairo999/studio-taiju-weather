@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T21:56:35+09:00",
- "generated_at_epoch_ms": 1795870595000,
- "current_updated_at": "2026-11-28T22:35:24+09:00",
- "current_updated_at_epoch_ms": 1795872924000,
+ "generated_at": "2026-11-28T23:02:13+09:00",
+ "generated_at_epoch_ms": 1795874533000,
  "point": {
   "id": "kitadaito",
   "name": "北大東",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 21.5,
-  "apparent_temp_c": 18.2,
-  "weather_code": 1,
-  "wind_speed_kmh": 29.2,
-  "wind_direction_deg": 315.0,
+  "apparent_temp_c": 17.6,
+  "weather_code": 3,
+  "wind_speed_kmh": 28.8,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 61,
-  "observed_at": "2026-11-28T22:20:00+09:00",
+  "observed_at": "2026-11-28T22:50:00+09:00",
   "amedas_station_code": "92006",
   "field_sources": {
    "temp_c": "jma",

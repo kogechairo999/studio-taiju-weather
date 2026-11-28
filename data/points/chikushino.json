@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T21:56:35+09:00",
- "generated_at_epoch_ms": 1795870595000,
- "current_updated_at": "2026-11-28T22:35:24+09:00",
- "current_updated_at_epoch_ms": 1795872924000,
+ "generated_at": "2026-11-28T23:02:13+09:00",
+ "generated_at_epoch_ms": 1795874533000,
  "point": {
   "id": "chikushino",
   "name": "筑紫野",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.6,
-  "apparent_temp_c": 5.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 17.6,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 56,
-  "observed_at": "2026-11-28T22:20:00+09:00",
+  "apparent_temp_c": 4.5,
+  "weather_code": 51,
+  "wind_speed_kmh": 19.4,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 52,
+  "observed_at": "2026-11-28T22:50:00+09:00",
   "amedas_station_code": "82191",
   "field_sources": {
    "temp_c": "jma",

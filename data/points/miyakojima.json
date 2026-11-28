@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T21:56:35+09:00",
- "generated_at_epoch_ms": 1795870595000,
- "current_updated_at": "2026-11-28T22:35:24+09:00",
- "current_updated_at_epoch_ms": 1795872924000,
+ "generated_at": "2026-11-28T23:02:13+09:00",
+ "generated_at_epoch_ms": 1795874533000,
  "point": {
   "id": "miyakojima",
   "name": "宮古島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 19.9,
-  "apparent_temp_c": 15.7,
+  "apparent_temp_c": 15.2,
   "weather_code": 2,
-  "wind_speed_kmh": 28.8,
+  "wind_speed_kmh": 30.6,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 53,
-  "observed_at": "2026-11-28T22:20:00+09:00",
+  "humidity_pct": 52,
+  "observed_at": "2026-11-28T22:50:00+09:00",
   "amedas_station_code": "93042",
   "field_sources": {
    "temp_c": "jma",
