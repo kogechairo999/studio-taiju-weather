@@ -41,5 +41,13 @@ jobs:
             echo "no changes"
           else
             git commit -m "weather data update $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              if [ "$attempt" = "3" ]; then
+                exit 1
+              fi
+              sleep 15
+            done
           fi
