@@ -1,0 +1,40 @@
+name: watchdog
+
+# 見張り: 生成が止まっていないかを6時間ごとに確かめる。
+# data/status.json の生成時刻が3時間を超えて古ければ、このワークフローを
+# 失敗させて GitHub の通知に残す。モコ側の定期確認では
+# data/status.json（Pages / raw の URL）を読むだけで状態が分かる。
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check freshness of status.json
+        run: |
+          python3 - <<'PY'
+          import json, sys, time
+          try:
+              with open("data/status.json", encoding="utf-8") as f:
+                  status = json.load(f)
+          except Exception as e:
+              print(f"status.json is missing or unreadable: {e}")
+              sys.exit(1)
+          age_hours = (time.time() * 1000 - status["generated_at_epoch_ms"]) / 3600000
+          print(f"last generated: {status['generated_at']} ({age_hours:.1f}h ago), "
+                f"run_result={status.get('run_result')}, "
+                f"points_ok={status.get('points_ok')}/{status.get('points_total')}")
+          if age_hours > 3:
+              print("STALE: weather generation seems stopped")
+              sys.exit(1)
+          if status.get("run_result") != "ok":
+              print("LAST RUN FAILED")
+              sys.exit(1)
+          PY
