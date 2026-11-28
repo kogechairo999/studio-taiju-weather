@@ -1,6 +1,6 @@
 name: generate-weather
 
-# 1時間ごとに全国53地点の天気ファイルを生成する。
+# 1時間ごとに全国302地点の天気ファイルを生成する。
 # 失敗した実行は GitHub の通知で気づけるよう、生成自体の失敗は
 # ワークフローの失敗として残す。
 
@@ -19,6 +19,7 @@ permissions:
 concurrency:
   group: generate-weather
   cancel-in-progress: false
+  queue: max
 
 jobs:
   generate:
