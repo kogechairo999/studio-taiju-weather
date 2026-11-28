@@ -7,7 +7,11 @@
   "name": "札幌",
   "prefecture": "北海道",
   "jma_area_code": "016010",
-  "jma_temps_area_code": "14163"
+  "jma_temps_area_code": "14163",
+  "amedas_station_code": "14163",
+  "amedas_station_name": "札幌",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "wakkanai",
@@ -17,7 +21,11 @@
   "name": "稚内",
   "prefecture": "北海道",
   "jma_area_code": "011000",
-  "jma_temps_area_code": "11016"
+  "jma_temps_area_code": "11016",
+  "amedas_station_code": "11016",
+  "amedas_station_name": "稚内",
+  "amedas_station_distance_km": 0.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "asahikawa",
@@ -27,7 +35,11 @@
   "name": "旭川",
   "prefecture": "北海道",
   "jma_area_code": "012010",
-  "jma_temps_area_code": "12442"
+  "jma_temps_area_code": "12442",
+  "amedas_station_code": "12442",
+  "amedas_station_name": "旭川",
+  "amedas_station_distance_km": 1.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "kitami",
@@ -37,7 +49,11 @@
   "name": "北見",
   "prefecture": "北海道",
   "jma_area_code": "013020",
-  "jma_temps_area_code": "17521"
+  "jma_temps_area_code": "17521",
+  "amedas_station_code": "17521",
+  "amedas_station_name": "北見",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "kushiro",
@@ -47,7 +63,11 @@
   "name": "釧路",
   "prefecture": "北海道",
   "jma_area_code": "014020",
-  "jma_temps_area_code": "19432"
+  "jma_temps_area_code": "19432",
+  "amedas_station_code": "19432",
+  "amedas_station_name": "釧路",
+  "amedas_station_distance_km": 0.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "obihiro",
@@ -57,7 +77,11 @@
   "name": "帯広",
   "prefecture": "北海道",
   "jma_area_code": "014030",
-  "jma_temps_area_code": "20432"
+  "jma_temps_area_code": "20432",
+  "amedas_station_code": "20432",
+  "amedas_station_name": "帯広",
+  "amedas_station_distance_km": 1.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "muroran",
@@ -67,7 +91,11 @@
   "name": "室蘭",
   "prefecture": "北海道",
   "jma_area_code": "015010",
-  "jma_temps_area_code": "21323"
+  "jma_temps_area_code": "21323",
+  "amedas_station_code": "21323",
+  "amedas_station_name": "室蘭",
+  "amedas_station_distance_km": 0.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "hakodate",
@@ -77,7 +105,11 @@
   "name": "函館",
   "prefecture": "北海道",
   "jma_area_code": "017010",
-  "jma_temps_area_code": "23232"
+  "jma_temps_area_code": "23232",
+  "amedas_station_code": "23232",
+  "amedas_station_name": "函館",
+  "amedas_station_distance_km": 5.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "aomori",
@@ -87,7 +119,11 @@
   "name": "青森",
   "prefecture": "青森県",
   "jma_area_code": "020010",
-  "jma_temps_area_code": "31312"
+  "jma_temps_area_code": "31312",
+  "amedas_station_code": "31312",
+  "amedas_station_name": "青森",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "morioka",
@@ -97,7 +133,11 @@
   "name": "盛岡",
   "prefecture": "岩手県",
   "jma_area_code": "030010",
-  "jma_temps_area_code": "33431"
+  "jma_temps_area_code": "33431",
+  "amedas_station_code": "33431",
+  "amedas_station_name": "盛岡",
+  "amedas_station_distance_km": 1.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "sendai",
@@ -107,7 +147,11 @@
   "name": "仙台",
   "prefecture": "宮城県",
   "jma_area_code": "040010",
-  "jma_temps_area_code": "34392"
+  "jma_temps_area_code": "34392",
+  "amedas_station_code": "34392",
+  "amedas_station_name": "仙台",
+  "amedas_station_distance_km": 2.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "akita",
@@ -117,7 +161,11 @@
   "name": "秋田",
   "prefecture": "秋田県",
   "jma_area_code": "050010",
-  "jma_temps_area_code": "32402"
+  "jma_temps_area_code": "32402",
+  "amedas_station_code": "32402",
+  "amedas_station_name": "秋田",
+  "amedas_station_distance_km": 0.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "yamagata",
@@ -127,7 +175,11 @@
   "name": "山形",
   "prefecture": "山形県",
   "jma_area_code": "060010",
-  "jma_temps_area_code": "35426"
+  "jma_temps_area_code": "35426",
+  "amedas_station_code": "35426",
+  "amedas_station_name": "山形",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "fukushima",
@@ -137,7 +189,11 @@
   "name": "福島",
   "prefecture": "福島県",
   "jma_area_code": "070010",
-  "jma_temps_area_code": "36127"
+  "jma_temps_area_code": "36127",
+  "amedas_station_code": "36127",
+  "amedas_station_name": "福島",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "mito",
@@ -147,7 +203,11 @@
   "name": "水戸",
   "prefecture": "茨城県",
   "jma_area_code": "080010",
-  "jma_temps_area_code": "40201"
+  "jma_temps_area_code": "40201",
+  "amedas_station_code": "40201",
+  "amedas_station_name": "水戸",
+  "amedas_station_distance_km": 4.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "utsunomiya",
@@ -157,7 +217,11 @@
   "name": "宇都宮",
   "prefecture": "栃木県",
   "jma_area_code": "090010",
-  "jma_temps_area_code": "41277"
+  "jma_temps_area_code": "41277",
+  "amedas_station_code": "41277",
+  "amedas_station_name": "宇都宮",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "maebashi",
@@ -167,7 +231,11 @@
   "name": "前橋",
   "prefecture": "群馬県",
   "jma_area_code": "100010",
-  "jma_temps_area_code": "42251"
+  "jma_temps_area_code": "42251",
+  "amedas_station_code": "42251",
+  "amedas_station_name": "前橋",
+  "amedas_station_distance_km": 1.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "saitama",
@@ -177,7 +245,11 @@
   "name": "さいたま",
   "prefecture": "埼玉県",
   "jma_area_code": "110010",
-  "jma_temps_area_code": "43241"
+  "jma_temps_area_code": "43241",
+  "amedas_station_code": "43241",
+  "amedas_station_name": "さいたま",
+  "amedas_station_distance_km": 5.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "chiba",
@@ -187,7 +259,11 @@
   "name": "千葉",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45212",
+  "amedas_station_name": "千葉",
+  "amedas_station_distance_km": 1.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "tokyo",
@@ -197,7 +273,11 @@
   "name": "東京",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44132",
+  "amedas_station_name": "東京",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "yokohama",
@@ -207,7 +287,11 @@
   "name": "横浜",
   "prefecture": "神奈川県",
   "jma_area_code": "140010",
-  "jma_temps_area_code": "46106"
+  "jma_temps_area_code": "46106",
+  "amedas_station_code": "46106",
+  "amedas_station_name": "横浜",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "niigata",
@@ -217,7 +301,11 @@
   "name": "新潟",
   "prefecture": "新潟県",
   "jma_area_code": "150010",
-  "jma_temps_area_code": "54232"
+  "jma_temps_area_code": "54232",
+  "amedas_station_code": "54232",
+  "amedas_station_name": "新潟",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "toyama",
@@ -227,7 +315,11 @@
   "name": "富山",
   "prefecture": "富山県",
   "jma_area_code": "160010",
-  "jma_temps_area_code": "55102"
+  "jma_temps_area_code": "55102",
+  "amedas_station_code": "55102",
+  "amedas_station_name": "富山",
+  "amedas_station_distance_km": 1.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "kanazawa",
@@ -237,7 +329,11 @@
   "name": "金沢",
   "prefecture": "石川県",
   "jma_area_code": "170010",
-  "jma_temps_area_code": "56227"
+  "jma_temps_area_code": "56227",
+  "amedas_station_code": "56227",
+  "amedas_station_name": "金沢",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "fukui",
@@ -247,7 +343,11 @@
   "name": "福井",
   "prefecture": "福井県",
   "jma_area_code": "180010",
-  "jma_temps_area_code": "57066"
+  "jma_temps_area_code": "57066",
+  "amedas_station_code": "57066",
+  "amedas_station_name": "福井",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "kofu",
@@ -257,7 +357,11 @@
   "name": "甲府",
   "prefecture": "山梨県",
   "jma_area_code": "190010",
-  "jma_temps_area_code": "49142"
+  "jma_temps_area_code": "49142",
+  "amedas_station_code": "49142",
+  "amedas_station_name": "甲府",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "nagano",
@@ -267,7 +371,11 @@
   "name": "長野",
   "prefecture": "長野県",
   "jma_area_code": "200010",
-  "jma_temps_area_code": "48156"
+  "jma_temps_area_code": "48156",
+  "amedas_station_code": "48156",
+  "amedas_station_name": "長野",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "gifu",
@@ -277,7 +385,11 @@
   "name": "岐阜",
   "prefecture": "岐阜県",
   "jma_area_code": "210010",
-  "jma_temps_area_code": "52586"
+  "jma_temps_area_code": "52586",
+  "amedas_station_code": "52586",
+  "amedas_station_name": "岐阜",
+  "amedas_station_distance_km": 3.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "shizuoka",
@@ -287,7 +399,11 @@
   "name": "静岡",
   "prefecture": "静岡県",
   "jma_area_code": "220010",
-  "jma_temps_area_code": "50331"
+  "jma_temps_area_code": "50331",
+  "amedas_station_code": "50331",
+  "amedas_station_name": "静岡",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "nagoya",
@@ -297,7 +413,11 @@
   "name": "名古屋",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "51106",
+  "amedas_station_name": "名古屋",
+  "amedas_station_distance_km": 5.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsu",
@@ -307,7 +427,11 @@
   "name": "津",
   "prefecture": "三重県",
   "jma_area_code": "240010",
-  "jma_temps_area_code": "53133"
+  "jma_temps_area_code": "53133",
+  "amedas_station_code": "53133",
+  "amedas_station_name": "津",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "otsu",
@@ -317,7 +441,11 @@
   "name": "大津",
   "prefecture": "滋賀県",
   "jma_area_code": "250010",
-  "jma_temps_area_code": "60216"
+  "jma_temps_area_code": "60216",
+  "amedas_station_code": "60216",
+  "amedas_station_name": "大津",
+  "amedas_station_distance_km": 4.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "kyoto",
@@ -327,7 +455,11 @@
   "name": "京都",
   "prefecture": "京都府",
   "jma_area_code": "260010",
-  "jma_temps_area_code": "61286"
+  "jma_temps_area_code": "61286",
+  "amedas_station_code": "61286",
+  "amedas_station_name": "京都",
+  "amedas_station_distance_km": 3.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "osaka",
@@ -337,7 +469,11 @@
   "name": "大阪",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62078",
+  "amedas_station_name": "大阪",
+  "amedas_station_distance_km": 2.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kobe",
@@ -347,7 +483,11 @@
   "name": "神戸",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "63518",
+  "amedas_station_name": "神戸",
+  "amedas_station_distance_km": 1.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "nara",
@@ -357,7 +497,11 @@
   "name": "奈良",
   "prefecture": "奈良県",
   "jma_area_code": "290010",
-  "jma_temps_area_code": "64036"
+  "jma_temps_area_code": "64036",
+  "amedas_station_code": "64036",
+  "amedas_station_name": "奈良",
+  "amedas_station_distance_km": 3.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "wakayama",
@@ -367,7 +511,11 @@
   "name": "和歌山",
   "prefecture": "和歌山県",
   "jma_area_code": "300010",
-  "jma_temps_area_code": "65042"
+  "jma_temps_area_code": "65042",
+  "amedas_station_code": "65042",
+  "amedas_station_name": "和歌山",
+  "amedas_station_distance_km": 0.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "tottori",
@@ -377,7 +525,11 @@
   "name": "鳥取",
   "prefecture": "鳥取県",
   "jma_area_code": "310010",
-  "jma_temps_area_code": "69122"
+  "jma_temps_area_code": "69122",
+  "amedas_station_code": "69122",
+  "amedas_station_name": "鳥取",
+  "amedas_station_distance_km": 1.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "matsue",
@@ -387,7 +539,11 @@
   "name": "松江",
   "prefecture": "島根県",
   "jma_area_code": "320010",
-  "jma_temps_area_code": "68132"
+  "jma_temps_area_code": "68132",
+  "amedas_station_code": "68132",
+  "amedas_station_name": "松江",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "okayama",
@@ -397,7 +553,11 @@
   "name": "岡山",
   "prefecture": "岡山県",
   "jma_area_code": "330010",
-  "jma_temps_area_code": "66408"
+  "jma_temps_area_code": "66408",
+  "amedas_station_code": "66408",
+  "amedas_station_name": "岡山",
+  "amedas_station_distance_km": 2.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "hiroshima",
@@ -407,7 +567,11 @@
   "name": "広島",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67437"
+  "jma_temps_area_code": "67437",
+  "amedas_station_code": "67437",
+  "amedas_station_name": "広島",
+  "amedas_station_distance_km": 0.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "yamaguchi",
@@ -417,7 +581,11 @@
   "name": "山口",
   "prefecture": "山口県",
   "jma_area_code": "350020",
-  "jma_temps_area_code": "81286"
+  "jma_temps_area_code": "81286",
+  "amedas_station_code": "81286",
+  "amedas_station_name": "山口",
+  "amedas_station_distance_km": 2.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "tokushima",
@@ -427,7 +595,11 @@
   "name": "徳島",
   "prefecture": "徳島県",
   "jma_area_code": "360010",
-  "jma_temps_area_code": "71106"
+  "jma_temps_area_code": "71106",
+  "amedas_station_code": "71106",
+  "amedas_station_name": "徳島",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "takamatsu",
@@ -437,7 +609,11 @@
   "name": "高松",
   "prefecture": "香川県",
   "jma_area_code": "370000",
-  "jma_temps_area_code": "72086"
+  "jma_temps_area_code": "72086",
+  "amedas_station_code": "72086",
+  "amedas_station_name": "高松",
+  "amedas_station_distance_km": 2.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "matsuyama",
@@ -447,7 +623,11 @@
   "name": "松山",
   "prefecture": "愛媛県",
   "jma_area_code": "380010",
-  "jma_temps_area_code": "73166"
+  "jma_temps_area_code": "73166",
+  "amedas_station_code": "73166",
+  "amedas_station_name": "松山",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "kochi",
@@ -457,7 +637,11 @@
   "name": "高知",
   "prefecture": "高知県",
   "jma_area_code": "390010",
-  "jma_temps_area_code": "74182"
+  "jma_temps_area_code": "74182",
+  "amedas_station_code": "74182",
+  "amedas_station_name": "高知",
+  "amedas_station_distance_km": 2.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "fukuoka",
@@ -467,7 +651,11 @@
   "name": "福岡",
   "prefecture": "福岡県",
   "jma_area_code": "400010",
-  "jma_temps_area_code": "82182"
+  "jma_temps_area_code": "82182",
+  "amedas_station_code": "82186",
+  "amedas_station_name": "博多",
+  "amedas_station_distance_km": 4.0,
+  "amedas_station_humidity": false
  },
  {
   "id": "saga",
@@ -477,7 +665,11 @@
   "name": "佐賀",
   "prefecture": "佐賀県",
   "jma_area_code": "410010",
-  "jma_temps_area_code": "85142"
+  "jma_temps_area_code": "85142",
+  "amedas_station_code": "85142",
+  "amedas_station_name": "佐賀",
+  "amedas_station_distance_km": 0.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "nagasaki",
@@ -487,7 +679,11 @@
   "name": "長崎",
   "prefecture": "長崎県",
   "jma_area_code": "420010",
-  "jma_temps_area_code": "84496"
+  "jma_temps_area_code": "84496",
+  "amedas_station_code": "84496",
+  "amedas_station_name": "長崎",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "kumamoto",
@@ -497,7 +693,11 @@
   "name": "熊本",
   "prefecture": "熊本県",
   "jma_area_code": "430010",
-  "jma_temps_area_code": "86141"
+  "jma_temps_area_code": "86141",
+  "amedas_station_code": "86141",
+  "amedas_station_name": "熊本",
+  "amedas_station_distance_km": 4.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "oita",
@@ -507,7 +707,11 @@
   "name": "大分",
   "prefecture": "大分県",
   "jma_area_code": "440010",
-  "jma_temps_area_code": "83216"
+  "jma_temps_area_code": "83216",
+  "amedas_station_code": "83216",
+  "amedas_station_name": "大分",
+  "amedas_station_distance_km": 0.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyazaki",
@@ -517,7 +721,11 @@
   "name": "宮崎",
   "prefecture": "宮崎県",
   "jma_area_code": "450010",
-  "jma_temps_area_code": "87376"
+  "jma_temps_area_code": "87376",
+  "amedas_station_code": "87376",
+  "amedas_station_name": "宮崎",
+  "amedas_station_distance_km": 3.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "kagoshima",
@@ -527,7 +735,11 @@
   "name": "鹿児島",
   "prefecture": "鹿児島県",
   "jma_area_code": "460010",
-  "jma_temps_area_code": "88317"
+  "jma_temps_area_code": "88317",
+  "amedas_station_code": "88317",
+  "amedas_station_name": "鹿児島",
+  "amedas_station_distance_km": 1.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "naha",
@@ -537,7 +749,11 @@
   "name": "那覇",
   "prefecture": "沖縄県",
   "jma_area_code": "471010",
-  "jma_temps_area_code": "91197"
+  "jma_temps_area_code": "91197",
+  "amedas_station_code": "91197",
+  "amedas_station_name": "那覇",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "tomakomai",
@@ -547,7 +763,11 @@
   "name": "苫小牧",
   "prefecture": "北海道",
   "jma_area_code": "015010",
-  "jma_temps_area_code": "21323"
+  "jma_temps_area_code": "21323",
+  "amedas_station_code": "21187",
+  "amedas_station_name": "苫小牧",
+  "amedas_station_distance_km": 4.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "otaru",
@@ -557,7 +777,11 @@
   "name": "小樽",
   "prefecture": "北海道",
   "jma_area_code": "016030",
-  "jma_temps_area_code": "14163"
+  "jma_temps_area_code": "14163",
+  "amedas_station_code": "16091",
+  "amedas_station_name": "小樽",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "iwamizawa",
@@ -567,7 +791,11 @@
   "name": "岩見沢",
   "prefecture": "北海道",
   "jma_area_code": "016020",
-  "jma_temps_area_code": "15356"
+  "jma_temps_area_code": "15356",
+  "amedas_station_code": "15356",
+  "amedas_station_name": "岩見沢",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "chitose",
@@ -577,7 +805,11 @@
   "name": "千歳",
   "prefecture": "北海道",
   "jma_area_code": "016010",
-  "jma_temps_area_code": "14163"
+  "jma_temps_area_code": "14163",
+  "amedas_station_code": "14296",
+  "amedas_station_name": "千歳",
+  "amedas_station_distance_km": 5.9,
+  "amedas_station_humidity": false
  },
  {
   "id": "abashiri",
@@ -587,7 +819,11 @@
   "name": "網走",
   "prefecture": "北海道",
   "jma_area_code": "013010",
-  "jma_temps_area_code": "17341"
+  "jma_temps_area_code": "17341",
+  "amedas_station_code": "17341",
+  "amedas_station_name": "網走",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "rumoi",
@@ -597,7 +833,11 @@
   "name": "留萌",
   "prefecture": "北海道",
   "jma_area_code": "012020",
-  "jma_temps_area_code": "13277"
+  "jma_temps_area_code": "13277",
+  "amedas_station_code": "13277",
+  "amedas_station_name": "留萌",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "monbetsu",
@@ -607,7 +847,11 @@
   "name": "紋別",
   "prefecture": "北海道",
   "jma_area_code": "013030",
-  "jma_temps_area_code": "17112"
+  "jma_temps_area_code": "17112",
+  "amedas_station_code": "17112",
+  "amedas_station_name": "紋別",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "nayoro",
@@ -617,7 +861,11 @@
   "name": "名寄",
   "prefecture": "北海道",
   "jma_area_code": "012010",
-  "jma_temps_area_code": "12442"
+  "jma_temps_area_code": "12442",
+  "amedas_station_code": "12181",
+  "amedas_station_name": "名寄",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "nemuro",
@@ -627,7 +875,11 @@
   "name": "根室",
   "prefecture": "北海道",
   "jma_area_code": "014010",
-  "jma_temps_area_code": "18273"
+  "jma_temps_area_code": "18273",
+  "amedas_station_code": "18273",
+  "amedas_station_name": "根室",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "furano",
@@ -637,7 +889,11 @@
   "name": "富良野",
   "prefecture": "北海道",
   "jma_area_code": "012010",
-  "jma_temps_area_code": "12442"
+  "jma_temps_area_code": "12442",
+  "amedas_station_code": "12626",
+  "amedas_station_name": "富良野",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "noboribetsu",
@@ -647,7 +903,11 @@
   "name": "登別",
   "prefecture": "北海道",
   "jma_area_code": "015010",
-  "jma_temps_area_code": "21323"
+  "jma_temps_area_code": "21323",
+  "amedas_station_code": "21312",
+  "amedas_station_name": "登別",
+  "amedas_station_distance_km": 5.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kutchan",
@@ -657,7 +917,11 @@
   "name": "倶知安",
   "prefecture": "北海道",
   "jma_area_code": "016030",
-  "jma_temps_area_code": "16217"
+  "jma_temps_area_code": "16217",
+  "amedas_station_code": "16217",
+  "amedas_station_name": "倶知安",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "hirosaki",
@@ -667,7 +931,11 @@
   "name": "弘前",
   "prefecture": "青森県",
   "jma_area_code": "020010",
-  "jma_temps_area_code": "31461"
+  "jma_temps_area_code": "31461",
+  "amedas_station_code": "31461",
+  "amedas_station_name": "弘前",
+  "amedas_station_distance_km": 2.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hachinohe",
@@ -677,7 +945,11 @@
   "name": "八戸",
   "prefecture": "青森県",
   "jma_area_code": "020030",
-  "jma_temps_area_code": "31602"
+  "jma_temps_area_code": "31602",
+  "amedas_station_code": "31602",
+  "amedas_station_name": "八戸",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "mutsu",
@@ -687,7 +959,11 @@
   "name": "むつ",
   "prefecture": "青森県",
   "jma_area_code": "020020",
-  "jma_temps_area_code": "31111"
+  "jma_temps_area_code": "31111",
+  "amedas_station_code": "31111",
+  "amedas_station_name": "むつ",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "goshogawara",
@@ -697,7 +973,11 @@
   "name": "五所川原",
   "prefecture": "青森県",
   "jma_area_code": "020010",
-  "jma_temps_area_code": "31461"
+  "jma_temps_area_code": "31461",
+  "amedas_station_code": "31296",
+  "amedas_station_name": "五所川原",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hanamaki",
@@ -707,7 +987,11 @@
   "name": "花巻",
   "prefecture": "岩手県",
   "jma_area_code": "030010",
-  "jma_temps_area_code": "33431"
+  "jma_temps_area_code": "33431",
+  "amedas_station_code": "33576",
+  "amedas_station_name": "花巻",
+  "amedas_station_distance_km": 5.2,
+  "amedas_station_humidity": false
  },
  {
   "id": "ichinoseki",
@@ -717,7 +1001,11 @@
   "name": "一関",
   "prefecture": "岩手県",
   "jma_area_code": "030010",
-  "jma_temps_area_code": "33911"
+  "jma_temps_area_code": "33911",
+  "amedas_station_code": "33911",
+  "amedas_station_name": "一関",
+  "amedas_station_distance_km": 2.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "oshu",
@@ -727,7 +1015,11 @@
   "name": "奥州",
   "prefecture": "岩手県",
   "jma_area_code": "030010",
-  "jma_temps_area_code": "33911"
+  "jma_temps_area_code": "33911",
+  "amedas_station_code": "33781",
+  "amedas_station_name": "江刺",
+  "amedas_station_distance_km": 4.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyako-iwate",
@@ -737,7 +1029,11 @@
   "name": "宮古",
   "prefecture": "岩手県",
   "jma_area_code": "030020",
-  "jma_temps_area_code": "33472"
+  "jma_temps_area_code": "33472",
+  "amedas_station_code": "33472",
+  "amedas_station_name": "宮古",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "ofunato",
@@ -747,7 +1043,11 @@
   "name": "大船渡",
   "prefecture": "岩手県",
   "jma_area_code": "030030",
-  "jma_temps_area_code": "33877"
+  "jma_temps_area_code": "33877",
+  "amedas_station_code": "33877",
+  "amedas_station_name": "大船渡",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "ishinomaki",
@@ -757,7 +1057,11 @@
   "name": "石巻",
   "prefecture": "宮城県",
   "jma_area_code": "040010",
-  "jma_temps_area_code": "34292"
+  "jma_temps_area_code": "34292",
+  "amedas_station_code": "34292",
+  "amedas_station_name": "石巻",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "kesennuma",
@@ -767,7 +1071,11 @@
   "name": "気仙沼",
   "prefecture": "宮城県",
   "jma_area_code": "040010",
-  "jma_temps_area_code": "34292"
+  "jma_temps_area_code": "34292",
+  "amedas_station_code": "34026",
+  "amedas_station_name": "気仙沼",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "osaki",
@@ -777,7 +1085,11 @@
   "name": "大崎",
   "prefecture": "宮城県",
   "jma_area_code": "040010",
-  "jma_temps_area_code": "34216"
+  "jma_temps_area_code": "34216",
+  "amedas_station_code": "34216",
+  "amedas_station_name": "古川",
+  "amedas_station_distance_km": 5.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "yokote",
@@ -787,7 +1099,11 @@
   "name": "横手",
   "prefecture": "秋田県",
   "jma_area_code": "050020",
-  "jma_temps_area_code": "32596"
+  "jma_temps_area_code": "32596",
+  "amedas_station_code": "32596",
+  "amedas_station_name": "横手",
+  "amedas_station_distance_km": 0.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "daisen",
@@ -797,7 +1113,11 @@
   "name": "大仙",
   "prefecture": "秋田県",
   "jma_area_code": "050020",
-  "jma_temps_area_code": "32596"
+  "jma_temps_area_code": "32596",
+  "amedas_station_code": "32551",
+  "amedas_station_name": "大曲",
+  "amedas_station_distance_km": 5.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "yurihonjo",
@@ -807,7 +1127,11 @@
   "name": "由利本荘",
   "prefecture": "秋田県",
   "jma_area_code": "050010",
-  "jma_temps_area_code": "32402"
+  "jma_temps_area_code": "32402",
+  "amedas_station_code": "32571",
+  "amedas_station_name": "本荘",
+  "amedas_station_distance_km": 3.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "noshiro",
@@ -817,7 +1141,11 @@
   "name": "能代",
   "prefecture": "秋田県",
   "jma_area_code": "050010",
-  "jma_temps_area_code": "32126"
+  "jma_temps_area_code": "32126",
+  "amedas_station_code": "32111",
+  "amedas_station_name": "能代",
+  "amedas_station_distance_km": 1.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "sakata",
@@ -827,7 +1155,11 @@
   "name": "酒田",
   "prefecture": "山形県",
   "jma_area_code": "060030",
-  "jma_temps_area_code": "35052"
+  "jma_temps_area_code": "35052",
+  "amedas_station_code": "35052",
+  "amedas_station_name": "酒田",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsuruoka",
@@ -837,7 +1169,11 @@
   "name": "鶴岡",
   "prefecture": "山形県",
   "jma_area_code": "060030",
-  "jma_temps_area_code": "35052"
+  "jma_temps_area_code": "35052",
+  "amedas_station_code": "35141",
+  "amedas_station_name": "鶴岡",
+  "amedas_station_distance_km": 1.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "yonezawa",
@@ -847,7 +1183,11 @@
   "name": "米沢",
   "prefecture": "山形県",
   "jma_area_code": "060020",
-  "jma_temps_area_code": "35552"
+  "jma_temps_area_code": "35552",
+  "amedas_station_code": "35552",
+  "amedas_station_name": "米沢",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "koriyama",
@@ -857,7 +1197,11 @@
   "name": "郡山",
   "prefecture": "福島県",
   "jma_area_code": "070010",
-  "jma_temps_area_code": "36476"
+  "jma_temps_area_code": "36476",
+  "amedas_station_code": "36476",
+  "amedas_station_name": "郡山",
+  "amedas_station_distance_km": 5.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "iwaki",
@@ -867,7 +1211,11 @@
   "name": "いわき",
   "prefecture": "福島県",
   "jma_area_code": "070020",
-  "jma_temps_area_code": "36846"
+  "jma_temps_area_code": "36846",
+  "amedas_station_code": "36846",
+  "amedas_station_name": "小名浜",
+  "amedas_station_distance_km": 11.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "aizuwakamatsu",
@@ -877,7 +1225,11 @@
   "name": "会津若松",
   "prefecture": "福島県",
   "jma_area_code": "070030",
-  "jma_temps_area_code": "36361"
+  "jma_temps_area_code": "36361",
+  "amedas_station_code": "36361",
+  "amedas_station_name": "若松",
+  "amedas_station_distance_km": 3.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "minamisoma",
@@ -887,7 +1239,11 @@
   "name": "南相馬",
   "prefecture": "福島県",
   "jma_area_code": "070020",
-  "jma_temps_area_code": "36151"
+  "jma_temps_area_code": "36151",
+  "amedas_station_code": "36411",
+  "amedas_station_name": "浪江",
+  "amedas_station_distance_km": 15.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsukuba",
@@ -897,7 +1253,11 @@
   "name": "つくば",
   "prefecture": "茨城県",
   "jma_area_code": "080020",
-  "jma_temps_area_code": "40341"
+  "jma_temps_area_code": "40341",
+  "amedas_station_code": "40336",
+  "amedas_station_name": "つくば",
+  "amedas_station_distance_km": 3.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "hitachi",
@@ -907,7 +1267,11 @@
   "name": "日立",
   "prefecture": "茨城県",
   "jma_area_code": "080010",
-  "jma_temps_area_code": "40201"
+  "jma_temps_area_code": "40201",
+  "amedas_station_code": "40136",
+  "amedas_station_name": "日立",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsuchiura",
@@ -917,7 +1281,11 @@
   "name": "土浦",
   "prefecture": "茨城県",
   "jma_area_code": "080020",
-  "jma_temps_area_code": "40341"
+  "jma_temps_area_code": "40341",
+  "amedas_station_code": "40341",
+  "amedas_station_name": "土浦",
+  "amedas_station_distance_km": 1.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "hitachinaka",
@@ -927,7 +1295,11 @@
   "name": "ひたちなか",
   "prefecture": "茨城県",
   "jma_area_code": "080010",
-  "jma_temps_area_code": "40201"
+  "jma_temps_area_code": "40201",
+  "amedas_station_code": "40201",
+  "amedas_station_name": "水戸",
+  "amedas_station_distance_km": 6.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "ashikaga",
@@ -937,7 +1309,11 @@
   "name": "足利",
   "prefecture": "栃木県",
   "jma_area_code": "090010",
-  "jma_temps_area_code": "41277"
+  "jma_temps_area_code": "41277",
+  "amedas_station_code": "41361",
+  "amedas_station_name": "佐野",
+  "amedas_station_distance_km": 11.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "sano",
@@ -947,7 +1323,11 @@
   "name": "佐野",
   "prefecture": "栃木県",
   "jma_area_code": "090010",
-  "jma_temps_area_code": "41277"
+  "jma_temps_area_code": "41277",
+  "amedas_station_code": "41361",
+  "amedas_station_name": "佐野",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "oyama",
@@ -957,7 +1337,11 @@
   "name": "小山",
   "prefecture": "栃木県",
   "jma_area_code": "090010",
-  "jma_temps_area_code": "41277"
+  "jma_temps_area_code": "41277",
+  "amedas_station_code": "41376",
+  "amedas_station_name": "小山",
+  "amedas_station_distance_km": 5.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "nasushiobara",
@@ -967,7 +1351,11 @@
   "name": "那須塩原",
   "prefecture": "栃木県",
   "jma_area_code": "090020",
-  "jma_temps_area_code": "41141"
+  "jma_temps_area_code": "41141",
+  "amedas_station_code": "41091",
+  "amedas_station_name": "黒磯",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "takasaki",
@@ -977,7 +1365,11 @@
   "name": "高崎",
   "prefecture": "群馬県",
   "jma_area_code": "100010",
-  "jma_temps_area_code": "42251"
+  "jma_temps_area_code": "42251",
+  "amedas_station_code": "42251",
+  "amedas_station_name": "前橋",
+  "amedas_station_distance_km": 8.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "isesaki",
@@ -987,7 +1379,11 @@
   "name": "伊勢崎",
   "prefecture": "群馬県",
   "jma_area_code": "100010",
-  "jma_temps_area_code": "42251"
+  "jma_temps_area_code": "42251",
+  "amedas_station_code": "42302",
+  "amedas_station_name": "伊勢崎",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "ota",
@@ -997,7 +1393,11 @@
   "name": "太田",
   "prefecture": "群馬県",
   "jma_area_code": "100010",
-  "jma_temps_area_code": "42251"
+  "jma_temps_area_code": "42251",
+  "amedas_station_code": "42266",
+  "amedas_station_name": "桐生",
+  "amedas_station_distance_km": 12.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "kiryu",
@@ -1007,7 +1407,11 @@
   "name": "桐生",
   "prefecture": "群馬県",
   "jma_area_code": "100010",
-  "jma_temps_area_code": "42251"
+  "jma_temps_area_code": "42251",
+  "amedas_station_code": "42266",
+  "amedas_station_name": "桐生",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "kawagoe",
@@ -1017,7 +1421,11 @@
   "name": "川越",
   "prefecture": "埼玉県",
   "jma_area_code": "110010",
-  "jma_temps_area_code": "43241"
+  "jma_temps_area_code": "43241",
+  "amedas_station_code": "43241",
+  "amedas_station_name": "さいたま",
+  "amedas_station_distance_km": 9.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "kawaguchi",
@@ -1027,7 +1435,11 @@
   "name": "川口",
   "prefecture": "埼玉県",
   "jma_area_code": "110010",
-  "jma_temps_area_code": "43241"
+  "jma_temps_area_code": "43241",
+  "amedas_station_code": "43256",
+  "amedas_station_name": "越谷",
+  "amedas_station_distance_km": 9.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "tokorozawa",
@@ -1037,7 +1449,11 @@
   "name": "所沢",
   "prefecture": "埼玉県",
   "jma_area_code": "110010",
-  "jma_temps_area_code": "43241"
+  "jma_temps_area_code": "43241",
+  "amedas_station_code": "43266",
+  "amedas_station_name": "所沢",
+  "amedas_station_distance_km": 5.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "koshigaya",
@@ -1047,7 +1463,11 @@
   "name": "越谷",
   "prefecture": "埼玉県",
   "jma_area_code": "110010",
-  "jma_temps_area_code": "43241"
+  "jma_temps_area_code": "43241",
+  "amedas_station_code": "43256",
+  "amedas_station_name": "越谷",
+  "amedas_station_distance_km": 3.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kumagaya",
@@ -1057,7 +1477,11 @@
   "name": "熊谷",
   "prefecture": "埼玉県",
   "jma_area_code": "110020",
-  "jma_temps_area_code": "43056"
+  "jma_temps_area_code": "43056",
+  "amedas_station_code": "43056",
+  "amedas_station_name": "熊谷",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "funabashi",
@@ -1067,7 +1491,11 @@
   "name": "船橋",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45106",
+  "amedas_station_name": "船橋",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "ichikawa",
@@ -1077,7 +1505,11 @@
   "name": "市川",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "44136",
+  "amedas_station_name": "江戸川臨海",
+  "amedas_station_distance_km": 11.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "matsudo",
@@ -1087,7 +1519,11 @@
   "name": "松戸",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45106",
+  "amedas_station_name": "船橋",
+  "amedas_station_distance_km": 14.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "kashiwa",
@@ -1097,7 +1533,11 @@
   "name": "柏",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45061",
+  "amedas_station_name": "我孫子",
+  "amedas_station_distance_km": 12.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "narita",
@@ -1107,7 +1547,11 @@
   "name": "成田",
   "prefecture": "千葉県",
   "jma_area_code": "120010",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45121",
+  "amedas_station_name": "成田",
+  "amedas_station_distance_km": 6.5,
+  "amedas_station_humidity": false
  },
  {
   "id": "kisarazu",
@@ -1117,7 +1561,11 @@
   "name": "木更津",
   "prefecture": "千葉県",
   "jma_area_code": "120030",
-  "jma_temps_area_code": "45212"
+  "jma_temps_area_code": "45212",
+  "amedas_station_code": "45282",
+  "amedas_station_name": "木更津",
+  "amedas_station_distance_km": 2.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hachioji",
@@ -1127,7 +1575,11 @@
   "name": "八王子",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44112",
+  "amedas_station_name": "八王子",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "tachikawa",
@@ -1137,7 +1589,11 @@
   "name": "立川",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44116",
+  "amedas_station_name": "府中",
+  "amedas_station_distance_km": 6.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "ome",
@@ -1147,7 +1603,11 @@
   "name": "青梅",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44056",
+  "amedas_station_name": "青梅",
+  "amedas_station_distance_km": 6.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "fuchu-tokyo",
@@ -1157,7 +1617,11 @@
   "name": "府中",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44116",
+  "amedas_station_name": "府中",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "chofu",
@@ -1167,7 +1631,11 @@
   "name": "調布",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44116",
+  "amedas_station_name": "府中",
+  "amedas_station_distance_km": 6.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "machida",
@@ -1177,7 +1645,11 @@
   "name": "町田",
   "prefecture": "東京都",
   "jma_area_code": "130010",
-  "jma_temps_area_code": "44132"
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "46091",
+  "amedas_station_name": "海老名",
+  "amedas_station_distance_km": 13.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "oshima-izu",
@@ -1187,7 +1659,11 @@
   "name": "大島",
   "prefecture": "東京都",
   "jma_area_code": "130020",
-  "jma_temps_area_code": "44172"
+  "jma_temps_area_code": "44172",
+  "amedas_station_code": "44172",
+  "amedas_station_name": "大島",
+  "amedas_station_distance_km": 0.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "hachijojima",
@@ -1197,7 +1673,11 @@
   "name": "八丈島",
   "prefecture": "東京都",
   "jma_area_code": "130030",
-  "jma_temps_area_code": "44263"
+  "jma_temps_area_code": "44263",
+  "amedas_station_code": "44262",
+  "amedas_station_name": "八重見ヶ原",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": false
  },
  {
   "id": "chichijima",
@@ -1207,7 +1687,11 @@
   "name": "父島",
   "prefecture": "東京都",
   "jma_area_code": "130040",
-  "jma_temps_area_code": "44301"
+  "jma_temps_area_code": "44301",
+  "amedas_station_code": "44301",
+  "amedas_station_name": "父島",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyakejima",
@@ -1217,7 +1701,11 @@
   "name": "三宅島",
   "prefecture": "東京都",
   "jma_area_code": "130030",
-  "jma_temps_area_code": "44172"
+  "jma_temps_area_code": "44172",
+  "amedas_station_code": "44228",
+  "amedas_station_name": "三宅坪田",
+  "amedas_station_distance_km": 3.8,
+  "amedas_station_humidity": false
  },
  {
   "id": "kawasaki",
@@ -1227,7 +1715,11 @@
   "name": "川崎",
   "prefecture": "神奈川県",
   "jma_area_code": "140010",
-  "jma_temps_area_code": "46106"
+  "jma_temps_area_code": "46106",
+  "amedas_station_code": "44166",
+  "amedas_station_name": "羽田",
+  "amedas_station_distance_km": 6.7,
+  "amedas_station_humidity": false
  },
  {
   "id": "sagamihara",
@@ -1237,7 +1729,11 @@
   "name": "相模原",
   "prefecture": "神奈川県",
   "jma_area_code": "140020",
-  "jma_temps_area_code": "46166"
+  "jma_temps_area_code": "46166",
+  "amedas_station_code": "44112",
+  "amedas_station_name": "八王子",
+  "amedas_station_distance_km": 13.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "fujisawa",
@@ -1247,7 +1743,11 @@
   "name": "藤沢",
   "prefecture": "神奈川県",
   "jma_area_code": "140010",
-  "jma_temps_area_code": "46106"
+  "jma_temps_area_code": "46106",
+  "amedas_station_code": "46141",
+  "amedas_station_name": "辻堂",
+  "amedas_station_distance_km": 4.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "yokosuka",
@@ -1257,7 +1757,11 @@
   "name": "横須賀",
   "prefecture": "神奈川県",
   "jma_area_code": "140010",
-  "jma_temps_area_code": "46106"
+  "jma_temps_area_code": "46106",
+  "amedas_station_code": "46211",
+  "amedas_station_name": "三浦",
+  "amedas_station_distance_km": 12.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "atsugi",
@@ -1267,7 +1771,11 @@
   "name": "厚木",
   "prefecture": "神奈川県",
   "jma_area_code": "140020",
-  "jma_temps_area_code": "46106"
+  "jma_temps_area_code": "46106",
+  "amedas_station_code": "46091",
+  "amedas_station_name": "海老名",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "odawara",
@@ -1277,7 +1785,11 @@
   "name": "小田原",
   "prefecture": "神奈川県",
   "jma_area_code": "140020",
-  "jma_temps_area_code": "46166"
+  "jma_temps_area_code": "46166",
+  "amedas_station_code": "46166",
+  "amedas_station_name": "小田原",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "nagaoka",
@@ -1287,7 +1799,11 @@
   "name": "長岡",
   "prefecture": "新潟県",
   "jma_area_code": "150020",
-  "jma_temps_area_code": "54501"
+  "jma_temps_area_code": "54501",
+  "amedas_station_code": "54501",
+  "amedas_station_name": "長岡",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "joetsu",
@@ -1297,7 +1813,11 @@
   "name": "上越",
   "prefecture": "新潟県",
   "jma_area_code": "150030",
-  "jma_temps_area_code": "54651"
+  "jma_temps_area_code": "54651",
+  "amedas_station_code": "54651",
+  "amedas_station_name": "高田",
+  "amedas_station_distance_km": 4.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "shibata",
@@ -1307,7 +1827,11 @@
   "name": "新発田",
   "prefecture": "新潟県",
   "jma_area_code": "150010",
-  "jma_temps_area_code": "54232"
+  "jma_temps_area_code": "54232",
+  "amedas_station_code": "54181",
+  "amedas_station_name": "中条",
+  "amedas_station_distance_km": 14.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "sado",
@@ -1317,7 +1841,11 @@
   "name": "佐渡",
   "prefecture": "新潟県",
   "jma_area_code": "150040",
-  "jma_temps_area_code": "54157"
+  "jma_temps_area_code": "54157",
+  "amedas_station_code": "54166",
+  "amedas_station_name": "両津",
+  "amedas_station_distance_km": 8.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "itoigawa",
@@ -1327,7 +1855,11 @@
   "name": "糸魚川",
   "prefecture": "新潟県",
   "jma_area_code": "150030",
-  "jma_temps_area_code": "54651"
+  "jma_temps_area_code": "54651",
+  "amedas_station_code": "54711",
+  "amedas_station_name": "糸魚川",
+  "amedas_station_distance_km": 2.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "takaoka",
@@ -1337,7 +1869,11 @@
   "name": "高岡",
   "prefecture": "富山県",
   "jma_area_code": "160020",
-  "jma_temps_area_code": "55091"
+  "jma_temps_area_code": "55091",
+  "amedas_station_code": "55091",
+  "amedas_station_name": "伏木",
+  "amedas_station_distance_km": 5.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "uozu",
@@ -1347,7 +1883,11 @@
   "name": "魚津",
   "prefecture": "富山県",
   "jma_area_code": "160010",
-  "jma_temps_area_code": "55102"
+  "jma_temps_area_code": "55102",
+  "amedas_station_code": "55056",
+  "amedas_station_name": "魚津",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "himi",
@@ -1357,7 +1897,11 @@
   "name": "氷見",
   "prefecture": "富山県",
   "jma_area_code": "160020",
-  "jma_temps_area_code": "55091"
+  "jma_temps_area_code": "55091",
+  "amedas_station_code": "55041",
+  "amedas_station_name": "氷見",
+  "amedas_station_distance_km": 2.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "komatsu",
@@ -1367,7 +1911,11 @@
   "name": "小松",
   "prefecture": "石川県",
   "jma_area_code": "170010",
-  "jma_temps_area_code": "56227"
+  "jma_temps_area_code": "56227",
+  "amedas_station_code": "56276",
+  "amedas_station_name": "小松",
+  "amedas_station_distance_km": 2.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "kaga",
@@ -1377,7 +1925,11 @@
   "name": "加賀",
   "prefecture": "石川県",
   "jma_area_code": "170010",
-  "jma_temps_area_code": "56227"
+  "jma_temps_area_code": "56227",
+  "amedas_station_code": "56301",
+  "amedas_station_name": "加賀中津原",
+  "amedas_station_distance_km": 7.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "wajima",
@@ -1387,7 +1939,11 @@
   "name": "輪島",
   "prefecture": "石川県",
   "jma_area_code": "170020",
-  "jma_temps_area_code": "56052"
+  "jma_temps_area_code": "56052",
+  "amedas_station_code": "56052",
+  "amedas_station_name": "輪島",
+  "amedas_station_distance_km": 1.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "nanao",
@@ -1397,7 +1953,11 @@
   "name": "七尾",
   "prefecture": "石川県",
   "jma_area_code": "170020",
-  "jma_temps_area_code": "56052"
+  "jma_temps_area_code": "56052",
+  "amedas_station_code": "56146",
+  "amedas_station_name": "七尾",
+  "amedas_station_distance_km": 2.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsuruga",
@@ -1407,7 +1967,11 @@
   "name": "敦賀",
   "prefecture": "福井県",
   "jma_area_code": "180020",
-  "jma_temps_area_code": "57248"
+  "jma_temps_area_code": "57248",
+  "amedas_station_code": "57248",
+  "amedas_station_name": "敦賀",
+  "amedas_station_distance_km": 0.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "obama",
@@ -1417,7 +1981,11 @@
   "name": "小浜",
   "prefecture": "福井県",
   "jma_area_code": "180020",
-  "jma_temps_area_code": "57248"
+  "jma_temps_area_code": "57248",
+  "amedas_station_code": "57317",
+  "amedas_station_name": "小浜",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "ono-fukui",
@@ -1427,7 +1995,11 @@
   "name": "大野",
   "prefecture": "福井県",
   "jma_area_code": "180010",
-  "jma_temps_area_code": "57121"
+  "jma_temps_area_code": "57121",
+  "amedas_station_code": "57121",
+  "amedas_station_name": "大野",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "fujiyoshida",
@@ -1437,7 +2009,11 @@
   "name": "富士吉田",
   "prefecture": "山梨県",
   "jma_area_code": "190020",
-  "jma_temps_area_code": "49251"
+  "jma_temps_area_code": "49251",
+  "amedas_station_code": "49256",
+  "amedas_station_name": "山中",
+  "amedas_station_distance_km": 3.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "hokuto",
@@ -1447,7 +2023,11 @@
   "name": "北杜",
   "prefecture": "山梨県",
   "jma_area_code": "190010",
-  "jma_temps_area_code": "49142"
+  "jma_temps_area_code": "49142",
+  "amedas_station_code": "49036",
+  "amedas_station_name": "大泉",
+  "amedas_station_distance_km": 3.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "fuefuki",
@@ -1457,7 +2037,11 @@
   "name": "笛吹",
   "prefecture": "山梨県",
   "jma_area_code": "190010",
-  "jma_temps_area_code": "49142"
+  "jma_temps_area_code": "49142",
+  "amedas_station_code": "49151",
+  "amedas_station_name": "勝沼",
+  "amedas_station_distance_km": 8.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "matsumoto",
@@ -1467,7 +2051,11 @@
   "name": "松本",
   "prefecture": "長野県",
   "jma_area_code": "200020",
-  "jma_temps_area_code": "48361"
+  "jma_temps_area_code": "48361",
+  "amedas_station_code": "48361",
+  "amedas_station_name": "松本",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "ueda",
@@ -1477,7 +2065,11 @@
   "name": "上田",
   "prefecture": "長野県",
   "jma_area_code": "200020",
-  "jma_temps_area_code": "48331"
+  "jma_temps_area_code": "48331",
+  "amedas_station_code": "48256",
+  "amedas_station_name": "上田",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "iida",
@@ -1487,7 +2079,11 @@
   "name": "飯田",
   "prefecture": "長野県",
   "jma_area_code": "200030",
-  "jma_temps_area_code": "48767"
+  "jma_temps_area_code": "48767",
+  "amedas_station_code": "48767",
+  "amedas_station_name": "飯田",
+  "amedas_station_distance_km": 0.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "suwa",
@@ -1497,7 +2093,11 @@
   "name": "諏訪",
   "prefecture": "長野県",
   "jma_area_code": "200020",
-  "jma_temps_area_code": "48491"
+  "jma_temps_area_code": "48491",
+  "amedas_station_code": "48491",
+  "amedas_station_name": "諏訪",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "saku",
@@ -1507,7 +2107,11 @@
   "name": "佐久",
   "prefecture": "長野県",
   "jma_area_code": "200020",
-  "jma_temps_area_code": "48331"
+  "jma_temps_area_code": "48331",
+  "amedas_station_code": "48386",
+  "amedas_station_name": "佐久",
+  "amedas_station_distance_km": 3.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "karuizawa",
@@ -1517,7 +2121,11 @@
   "name": "軽井沢",
   "prefecture": "長野県",
   "jma_area_code": "200020",
-  "jma_temps_area_code": "48331"
+  "jma_temps_area_code": "48331",
+  "amedas_station_code": "48331",
+  "amedas_station_name": "軽井沢",
+  "amedas_station_distance_km": 7.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "ogaki",
@@ -1527,7 +2135,11 @@
   "name": "大垣",
   "prefecture": "岐阜県",
   "jma_area_code": "210010",
-  "jma_temps_area_code": "52586"
+  "jma_temps_area_code": "52586",
+  "amedas_station_code": "52581",
+  "amedas_station_name": "大垣",
+  "amedas_station_distance_km": 0.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "takayama",
@@ -1537,7 +2149,11 @@
   "name": "高山",
   "prefecture": "岐阜県",
   "jma_area_code": "210020",
-  "jma_temps_area_code": "52146"
+  "jma_temps_area_code": "52146",
+  "amedas_station_code": "52146",
+  "amedas_station_name": "高山",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "tajimi",
@@ -1547,7 +2163,11 @@
   "name": "多治見",
   "prefecture": "岐阜県",
   "jma_area_code": "210010",
-  "jma_temps_area_code": "52586"
+  "jma_temps_area_code": "52586",
+  "amedas_station_code": "52606",
+  "amedas_station_name": "多治見",
+  "amedas_station_distance_km": 4.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "nakatsugawa",
@@ -1557,7 +2177,11 @@
   "name": "中津川",
   "prefecture": "岐阜県",
   "jma_area_code": "210010",
-  "jma_temps_area_code": "52586"
+  "jma_temps_area_code": "52586",
+  "amedas_station_code": "52557",
+  "amedas_station_name": "中津川",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "gero",
@@ -1567,7 +2191,11 @@
   "name": "下呂",
   "prefecture": "岐阜県",
   "jma_area_code": "210020",
-  "jma_temps_area_code": "52146"
+  "jma_temps_area_code": "52146",
+  "amedas_station_code": "52346",
+  "amedas_station_name": "宮地",
+  "amedas_station_distance_km": 6.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "hamamatsu",
@@ -1577,7 +2205,11 @@
   "name": "浜松",
   "prefecture": "静岡県",
   "jma_area_code": "220040",
-  "jma_temps_area_code": "50456"
+  "jma_temps_area_code": "50456",
+  "amedas_station_code": "50456",
+  "amedas_station_name": "浜松",
+  "amedas_station_distance_km": 6.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "numazu",
@@ -1587,7 +2219,11 @@
   "name": "沼津",
   "prefecture": "静岡県",
   "jma_area_code": "220030",
-  "jma_temps_area_code": "50206"
+  "jma_temps_area_code": "50206",
+  "amedas_station_code": "50206",
+  "amedas_station_name": "三島",
+  "amedas_station_distance_km": 5.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "fuji",
@@ -1597,7 +2233,11 @@
   "name": "富士",
   "prefecture": "静岡県",
   "jma_area_code": "220030",
-  "jma_temps_area_code": "50206"
+  "jma_temps_area_code": "50206",
+  "amedas_station_code": "50196",
+  "amedas_station_name": "富士",
+  "amedas_station_distance_km": 2.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "mishima",
@@ -1607,7 +2247,11 @@
   "name": "三島",
   "prefecture": "静岡県",
   "jma_area_code": "220030",
-  "jma_temps_area_code": "50206"
+  "jma_temps_area_code": "50206",
+  "amedas_station_code": "50206",
+  "amedas_station_name": "三島",
+  "amedas_station_distance_km": 0.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "kakegawa",
@@ -1617,7 +2261,11 @@
   "name": "掛川",
   "prefecture": "静岡県",
   "jma_area_code": "220040",
-  "jma_temps_area_code": "50551"
+  "jma_temps_area_code": "50551",
+  "amedas_station_code": "50476",
+  "amedas_station_name": "菊川牧之原",
+  "amedas_station_distance_km": 11.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "gotemba",
@@ -1627,7 +2275,11 @@
   "name": "御殿場",
   "prefecture": "静岡県",
   "jma_area_code": "220030",
-  "jma_temps_area_code": "50206"
+  "jma_temps_area_code": "50206",
+  "amedas_station_code": "50136",
+  "amedas_station_name": "御殿場",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "shimoda",
@@ -1637,7 +2289,11 @@
   "name": "下田",
   "prefecture": "静岡県",
   "jma_area_code": "220020",
-  "jma_temps_area_code": "50561"
+  "jma_temps_area_code": "50561",
+  "amedas_station_code": "50561",
+  "amedas_station_name": "石廊崎",
+  "amedas_station_distance_km": 12.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "atami",
@@ -1647,7 +2303,11 @@
   "name": "熱海",
   "prefecture": "静岡県",
   "jma_area_code": "220020",
-  "jma_temps_area_code": "50281"
+  "jma_temps_area_code": "50281",
+  "amedas_station_code": "50281",
+  "amedas_station_name": "網代",
+  "amedas_station_distance_km": 6.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "toyohashi",
@@ -1657,7 +2317,11 @@
   "name": "豊橋",
   "prefecture": "愛知県",
   "jma_area_code": "230020",
-  "jma_temps_area_code": "51331"
+  "jma_temps_area_code": "51331",
+  "amedas_station_code": "51331",
+  "amedas_station_name": "豊橋",
+  "amedas_station_distance_km": 4.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "okazaki",
@@ -1667,7 +2331,11 @@
   "name": "岡崎",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51331"
+  "jma_temps_area_code": "51331",
+  "amedas_station_code": "51226",
+  "amedas_station_name": "岡崎",
+  "amedas_station_distance_km": 4.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "ichinomiya",
@@ -1677,7 +2345,11 @@
   "name": "一宮",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "52586",
+  "amedas_station_name": "岐阜",
+  "amedas_station_distance_km": 11.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "kasugai",
@@ -1687,7 +2359,11 @@
   "name": "春日井",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "51106",
+  "amedas_station_name": "名古屋",
+  "amedas_station_distance_km": 9.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "toyota",
@@ -1697,7 +2373,11 @@
   "name": "豊田",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "51116",
+  "amedas_station_name": "豊田",
+  "amedas_station_distance_km": 5.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "anjo",
@@ -1707,7 +2387,11 @@
   "name": "安城",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "51226",
+  "amedas_station_name": "岡崎",
+  "amedas_station_distance_km": 11.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "nishio",
@@ -1717,7 +2401,11 @@
   "name": "西尾",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51331"
+  "jma_temps_area_code": "51331",
+  "amedas_station_code": "51226",
+  "amedas_station_name": "岡崎",
+  "amedas_station_distance_km": 14.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "kariya",
@@ -1727,7 +2415,11 @@
   "name": "刈谷",
   "prefecture": "愛知県",
   "jma_area_code": "230010",
-  "jma_temps_area_code": "51106"
+  "jma_temps_area_code": "51106",
+  "amedas_station_code": "51216",
+  "amedas_station_name": "大府",
+  "amedas_station_distance_km": 3.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "yokkaichi",
@@ -1737,7 +2429,11 @@
   "name": "四日市",
   "prefecture": "三重県",
   "jma_area_code": "240010",
-  "jma_temps_area_code": "53061"
+  "jma_temps_area_code": "53061",
+  "amedas_station_code": "53061",
+  "amedas_station_name": "四日市",
+  "amedas_station_distance_km": 4.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "ise",
@@ -1747,7 +2443,11 @@
   "name": "伊勢",
   "prefecture": "三重県",
   "jma_area_code": "240020",
-  "jma_temps_area_code": "53133"
+  "jma_temps_area_code": "53133",
+  "amedas_station_code": "53196",
+  "amedas_station_name": "小俣",
+  "amedas_station_distance_km": 5.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "matsusaka",
@@ -1757,7 +2457,11 @@
   "name": "松阪",
   "prefecture": "三重県",
   "jma_area_code": "240010",
-  "jma_temps_area_code": "53133"
+  "jma_temps_area_code": "53133",
+  "amedas_station_code": "53196",
+  "amedas_station_name": "小俣",
+  "amedas_station_distance_km": 13.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kuwana",
@@ -1767,7 +2471,11 @@
   "name": "桑名",
   "prefecture": "三重県",
   "jma_area_code": "240010",
-  "jma_temps_area_code": "53061"
+  "jma_temps_area_code": "53061",
+  "amedas_station_code": "53041",
+  "amedas_station_name": "桑名",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "suzuka",
@@ -1777,7 +2485,11 @@
   "name": "鈴鹿",
   "prefecture": "三重県",
   "jma_area_code": "240010",
-  "jma_temps_area_code": "53061"
+  "jma_temps_area_code": "53061",
+  "amedas_station_code": "53061",
+  "amedas_station_name": "四日市",
+  "amedas_station_distance_km": 6.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "owase",
@@ -1787,7 +2499,11 @@
   "name": "尾鷲",
   "prefecture": "三重県",
   "jma_area_code": "240020",
-  "jma_temps_area_code": "53378"
+  "jma_temps_area_code": "53378",
+  "amedas_station_code": "53378",
+  "amedas_station_name": "尾鷲",
+  "amedas_station_distance_km": 0.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "kumano",
@@ -1797,7 +2513,11 @@
   "name": "熊野",
   "prefecture": "三重県",
   "jma_area_code": "240020",
-  "jma_temps_area_code": "53378"
+  "jma_temps_area_code": "53378",
+  "amedas_station_code": "53401",
+  "amedas_station_name": "熊野新鹿",
+  "amedas_station_distance_km": 3.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "hikone",
@@ -1807,7 +2527,11 @@
   "name": "彦根",
   "prefecture": "滋賀県",
   "jma_area_code": "250020",
-  "jma_temps_area_code": "60131"
+  "jma_temps_area_code": "60131",
+  "amedas_station_code": "60131",
+  "amedas_station_name": "彦根",
+  "amedas_station_distance_km": 2.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "nagahama",
@@ -1817,7 +2541,11 @@
   "name": "長浜",
   "prefecture": "滋賀県",
   "jma_area_code": "250020",
-  "jma_temps_area_code": "60131"
+  "jma_temps_area_code": "60131",
+  "amedas_station_code": "60061",
+  "amedas_station_name": "長浜",
+  "amedas_station_distance_km": 5.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "omihachiman",
@@ -1827,7 +2555,11 @@
   "name": "近江八幡",
   "prefecture": "滋賀県",
   "jma_area_code": "250010",
-  "jma_temps_area_code": "60131"
+  "jma_temps_area_code": "60131",
+  "amedas_station_code": "60196",
+  "amedas_station_name": "東近江",
+  "amedas_station_distance_km": 11.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "kusatsu",
@@ -1837,7 +2569,11 @@
   "name": "草津",
   "prefecture": "滋賀県",
   "jma_area_code": "250010",
-  "jma_temps_area_code": "60216"
+  "jma_temps_area_code": "60216",
+  "amedas_station_code": "60216",
+  "amedas_station_name": "大津",
+  "amedas_station_distance_km": 5.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "uji",
@@ -1847,7 +2583,11 @@
   "name": "宇治",
   "prefecture": "京都府",
   "jma_area_code": "260010",
-  "jma_temps_area_code": "61286"
+  "jma_temps_area_code": "61286",
+  "amedas_station_code": "61326",
+  "amedas_station_name": "京田辺",
+  "amedas_station_distance_km": 7.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "fukuchiyama",
@@ -1857,7 +2597,11 @@
   "name": "福知山",
   "prefecture": "京都府",
   "jma_area_code": "260020",
-  "jma_temps_area_code": "61111"
+  "jma_temps_area_code": "61111",
+  "amedas_station_code": "61187",
+  "amedas_station_name": "福知山",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "maizuru",
@@ -1867,7 +2611,11 @@
   "name": "舞鶴",
   "prefecture": "京都府",
   "jma_area_code": "260020",
-  "jma_temps_area_code": "61111"
+  "jma_temps_area_code": "61111",
+  "amedas_station_code": "61111",
+  "amedas_station_name": "舞鶴",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "kizugawa",
@@ -1877,7 +2625,11 @@
   "name": "木津川",
   "prefecture": "京都府",
   "jma_area_code": "260010",
-  "jma_temps_area_code": "61286"
+  "jma_temps_area_code": "61286",
+  "amedas_station_code": "64036",
+  "amedas_station_name": "奈良",
+  "amedas_station_distance_km": 7.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "sakai",
@@ -1887,7 +2639,11 @@
   "name": "堺",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62091",
+  "amedas_station_name": "堺",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "suita",
@@ -1897,7 +2653,11 @@
   "name": "吹田",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62051",
+  "amedas_station_name": "豊中",
+  "amedas_station_distance_km": 7.5,
+  "amedas_station_humidity": false
  },
  {
   "id": "takatsuki",
@@ -1907,7 +2667,11 @@
   "name": "高槻",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62046",
+  "amedas_station_name": "枚方",
+  "amedas_station_distance_km": 6.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "hirakata",
@@ -1917,7 +2681,11 @@
   "name": "枚方",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62046",
+  "amedas_station_name": "枚方",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "yao",
@@ -1927,7 +2695,11 @@
   "name": "八尾",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62096",
+  "amedas_station_name": "八尾",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": false
  },
  {
   "id": "higashiosaka",
@@ -1937,7 +2709,11 @@
   "name": "東大阪",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62078",
+  "amedas_station_name": "大阪",
+  "amedas_station_distance_km": 6.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "kishiwada",
@@ -1947,7 +2723,11 @@
   "name": "岸和田",
   "prefecture": "大阪府",
   "jma_area_code": "270000",
-  "jma_temps_area_code": "62078"
+  "jma_temps_area_code": "62078",
+  "amedas_station_code": "62131",
+  "amedas_station_name": "熊取",
+  "amedas_station_distance_km": 9.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "himeji",
@@ -1957,7 +2737,11 @@
   "name": "姫路",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63383"
+  "jma_temps_area_code": "63383",
+  "amedas_station_code": "63383",
+  "amedas_station_name": "姫路",
+  "amedas_station_distance_km": 3.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "amagasaki",
@@ -1967,7 +2751,11 @@
   "name": "尼崎",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "62051",
+  "amedas_station_name": "豊中",
+  "amedas_station_distance_km": 7.7,
+  "amedas_station_humidity": false
  },
  {
   "id": "nishinomiya",
@@ -1977,7 +2765,11 @@
   "name": "西宮",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "63518",
+  "amedas_station_name": "神戸",
+  "amedas_station_distance_km": 11.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "akashi",
@@ -1987,7 +2779,11 @@
   "name": "明石",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "63496",
+  "amedas_station_name": "明石",
+  "amedas_station_distance_km": 12.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "takarazuka",
@@ -1997,7 +2793,11 @@
   "name": "宝塚",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "62051",
+  "amedas_station_name": "豊中",
+  "amedas_station_distance_km": 7.6,
+  "amedas_station_humidity": false
  },
  {
   "id": "kakogawa",
@@ -2007,7 +2807,11 @@
   "name": "加古川",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63383"
+  "jma_temps_area_code": "63383",
+  "amedas_station_code": "63496",
+  "amedas_station_name": "明石",
+  "amedas_station_distance_km": 10.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "toyooka",
@@ -2017,7 +2821,11 @@
   "name": "豊岡",
   "prefecture": "兵庫県",
   "jma_area_code": "280020",
-  "jma_temps_area_code": "63051"
+  "jma_temps_area_code": "63051",
+  "amedas_station_code": "63051",
+  "amedas_station_name": "豊岡",
+  "amedas_station_distance_km": 0.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "sumoto",
@@ -2027,7 +2835,11 @@
   "name": "洲本",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63571"
+  "jma_temps_area_code": "63571",
+  "amedas_station_code": "63571",
+  "amedas_station_name": "洲本",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "tambasasayama",
@@ -2037,7 +2849,11 @@
   "name": "丹波篠山",
   "prefecture": "兵庫県",
   "jma_area_code": "280010",
-  "jma_temps_area_code": "63518"
+  "jma_temps_area_code": "63518",
+  "amedas_station_code": "63216",
+  "amedas_station_name": "柏原",
+  "amedas_station_distance_km": 15.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "kashihara",
@@ -2047,7 +2863,11 @@
   "name": "橿原",
   "prefecture": "奈良県",
   "jma_area_code": "290010",
-  "jma_temps_area_code": "64036"
+  "jma_temps_area_code": "64036",
+  "amedas_station_code": "64101",
+  "amedas_station_name": "大宇陀",
+  "amedas_station_distance_km": 12.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "ikoma",
@@ -2057,7 +2877,11 @@
   "name": "生駒",
   "prefecture": "奈良県",
   "jma_area_code": "290010",
-  "jma_temps_area_code": "64036"
+  "jma_temps_area_code": "64036",
+  "amedas_station_code": "62081",
+  "amedas_station_name": "生駒山",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "yamatokoriyama",
@@ -2067,7 +2891,11 @@
   "name": "大和郡山",
   "prefecture": "奈良県",
   "jma_area_code": "290010",
-  "jma_temps_area_code": "64036"
+  "jma_temps_area_code": "64036",
+  "amedas_station_code": "64036",
+  "amedas_station_name": "奈良",
+  "amedas_station_distance_km": 9.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "gojo",
@@ -2077,7 +2905,11 @@
   "name": "五條",
   "prefecture": "奈良県",
   "jma_area_code": "290010",
-  "jma_temps_area_code": "64227"
+  "jma_temps_area_code": "64227",
+  "amedas_station_code": "64127",
+  "amedas_station_name": "五條",
+  "amedas_station_distance_km": 4.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "tanabe",
@@ -2087,7 +2919,11 @@
   "name": "田辺",
   "prefecture": "和歌山県",
   "jma_area_code": "300020",
-  "jma_temps_area_code": "65356"
+  "jma_temps_area_code": "65356",
+  "amedas_station_code": "65288",
+  "amedas_station_name": "南紀白浜",
+  "amedas_station_distance_km": 8.0,
+  "amedas_station_humidity": false
  },
  {
   "id": "shingu",
@@ -2097,7 +2933,11 @@
   "name": "新宮",
   "prefecture": "和歌山県",
   "jma_area_code": "300020",
-  "jma_temps_area_code": "65356"
+  "jma_temps_area_code": "65356",
+  "amedas_station_code": "65276",
+  "amedas_station_name": "新宮",
+  "amedas_station_distance_km": 5.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "gobo",
@@ -2107,7 +2947,11 @@
   "name": "御坊",
   "prefecture": "和歌山県",
   "jma_area_code": "300010",
-  "jma_temps_area_code": "65042"
+  "jma_temps_area_code": "65042",
+  "amedas_station_code": "65201",
+  "amedas_station_name": "川辺",
+  "amedas_station_distance_km": 4.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "yonago",
@@ -2117,7 +2961,11 @@
   "name": "米子",
   "prefecture": "鳥取県",
   "jma_area_code": "310020",
-  "jma_temps_area_code": "69076"
+  "jma_temps_area_code": "69076",
+  "amedas_station_code": "69076",
+  "amedas_station_name": "米子",
+  "amedas_station_distance_km": 0.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "kurayoshi",
@@ -2127,7 +2975,11 @@
   "name": "倉吉",
   "prefecture": "鳥取県",
   "jma_area_code": "310020",
-  "jma_temps_area_code": "69122"
+  "jma_temps_area_code": "69122",
+  "amedas_station_code": "69101",
+  "amedas_station_name": "倉吉",
+  "amedas_station_distance_km": 4.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "sakaiminato",
@@ -2137,7 +2989,11 @@
   "name": "境港",
   "prefecture": "鳥取県",
   "jma_area_code": "310020",
-  "jma_temps_area_code": "69076"
+  "jma_temps_area_code": "69076",
+  "amedas_station_code": "69006",
+  "amedas_station_name": "境",
+  "amedas_station_distance_km": 0.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "izumo",
@@ -2147,7 +3003,11 @@
   "name": "出雲",
   "prefecture": "島根県",
   "jma_area_code": "320010",
-  "jma_temps_area_code": "68132"
+  "jma_temps_area_code": "68132",
+  "amedas_station_code": "68156",
+  "amedas_station_name": "出雲",
+  "amedas_station_distance_km": 5.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "hamada",
@@ -2157,7 +3017,11 @@
   "name": "浜田",
   "prefecture": "島根県",
   "jma_area_code": "320020",
-  "jma_temps_area_code": "68376"
+  "jma_temps_area_code": "68376",
+  "amedas_station_code": "68376",
+  "amedas_station_name": "浜田",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "okinoshima",
@@ -2167,7 +3031,11 @@
   "name": "隠岐の島",
   "prefecture": "島根県",
   "jma_area_code": "320030",
-  "jma_temps_area_code": "68022"
+  "jma_temps_area_code": "68022",
+  "amedas_station_code": "68022",
+  "amedas_station_name": "西郷",
+  "amedas_station_distance_km": 5.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "kurashiki",
@@ -2177,7 +3045,11 @@
   "name": "倉敷",
   "prefecture": "岡山県",
   "jma_area_code": "330010",
-  "jma_temps_area_code": "66408"
+  "jma_temps_area_code": "66408",
+  "amedas_station_code": "66446",
+  "amedas_station_name": "倉敷",
+  "amedas_station_distance_km": 0.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsuyama",
@@ -2187,7 +3059,11 @@
   "name": "津山",
   "prefecture": "岡山県",
   "jma_area_code": "330020",
-  "jma_temps_area_code": "66186"
+  "jma_temps_area_code": "66186",
+  "amedas_station_code": "66186",
+  "amedas_station_name": "津山",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "soja",
@@ -2197,7 +3073,11 @@
   "name": "総社",
   "prefecture": "岡山県",
   "jma_area_code": "330010",
-  "jma_temps_area_code": "66408"
+  "jma_temps_area_code": "66408",
+  "amedas_station_code": "66446",
+  "amedas_station_name": "倉敷",
+  "amedas_station_distance_km": 9.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "fukuyama",
@@ -2207,7 +3087,11 @@
   "name": "福山",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67401"
+  "jma_temps_area_code": "67401",
+  "amedas_station_code": "67401",
+  "amedas_station_name": "福山",
+  "amedas_station_distance_km": 11.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "kure",
@@ -2217,7 +3101,11 @@
   "name": "呉",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67511"
+  "jma_temps_area_code": "67511",
+  "amedas_station_code": "67511",
+  "amedas_station_name": "呉",
+  "amedas_station_distance_km": 1.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "onomichi",
@@ -2227,7 +3115,11 @@
   "name": "尾道",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67401"
+  "jma_temps_area_code": "67401",
+  "amedas_station_code": "67401",
+  "amedas_station_name": "福山",
+  "amedas_station_distance_km": 5.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "higashihiroshima",
@@ -2237,7 +3129,11 @@
   "name": "東広島",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67437"
+  "jma_temps_area_code": "67437",
+  "amedas_station_code": "67376",
+  "amedas_station_name": "東広島",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hatsukaichi",
@@ -2247,7 +3143,11 @@
   "name": "廿日市",
   "prefecture": "広島県",
   "jma_area_code": "340010",
-  "jma_temps_area_code": "67437"
+  "jma_temps_area_code": "67437",
+  "amedas_station_code": "67437",
+  "amedas_station_name": "広島",
+  "amedas_station_distance_km": 12.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "shimonoseki",
@@ -2257,7 +3157,11 @@
   "name": "下関",
   "prefecture": "山口県",
   "jma_area_code": "350010",
-  "jma_temps_area_code": "81428"
+  "jma_temps_area_code": "81428",
+  "amedas_station_code": "81428",
+  "amedas_station_name": "下関",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "ube",
@@ -2267,7 +3171,11 @@
   "name": "宇部",
   "prefecture": "山口県",
   "jma_area_code": "350010",
-  "jma_temps_area_code": "81428"
+  "jma_temps_area_code": "81428",
+  "amedas_station_code": "81436",
+  "amedas_station_name": "宇部",
+  "amedas_station_distance_km": 2.9,
+  "amedas_station_humidity": false
  },
  {
   "id": "iwakuni",
@@ -2277,7 +3185,11 @@
   "name": "岩国",
   "prefecture": "山口県",
   "jma_area_code": "350030",
-  "jma_temps_area_code": "81481"
+  "jma_temps_area_code": "81481",
+  "amedas_station_code": "81321",
+  "amedas_station_name": "岩国",
+  "amedas_station_distance_km": 3.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "shunan",
@@ -2287,7 +3199,11 @@
   "name": "周南",
   "prefecture": "山口県",
   "jma_area_code": "350020",
-  "jma_temps_area_code": "81481"
+  "jma_temps_area_code": "81481",
+  "amedas_station_code": "81386",
+  "amedas_station_name": "下松",
+  "amedas_station_distance_km": 8.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "hagi",
@@ -2297,7 +3213,11 @@
   "name": "萩",
   "prefecture": "山口県",
   "jma_area_code": "350040",
-  "jma_temps_area_code": "81071"
+  "jma_temps_area_code": "81071",
+  "amedas_station_code": "81071",
+  "amedas_station_name": "萩",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "anan",
@@ -2307,7 +3227,11 @@
   "name": "阿南",
   "prefecture": "徳島県",
   "jma_area_code": "360020",
-  "jma_temps_area_code": "71106"
+  "jma_temps_area_code": "71106",
+  "amedas_station_code": "71231",
+  "amedas_station_name": "蒲生田",
+  "amedas_station_distance_km": 12.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "naruto",
@@ -2317,7 +3241,11 @@
   "name": "鳴門",
   "prefecture": "徳島県",
   "jma_area_code": "360010",
-  "jma_temps_area_code": "71106"
+  "jma_temps_area_code": "71106",
+  "amedas_station_code": "63588",
+  "amedas_station_name": "南淡",
+  "amedas_station_distance_km": 10.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyoshi-tokushima",
@@ -2327,7 +3255,11 @@
   "name": "三好",
   "prefecture": "徳島県",
   "jma_area_code": "360010",
-  "jma_temps_area_code": "71066"
+  "jma_temps_area_code": "71066",
+  "amedas_station_code": "71066",
+  "amedas_station_name": "池田",
+  "amedas_station_distance_km": 12.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "marugame",
@@ -2337,7 +3269,11 @@
   "name": "丸亀",
   "prefecture": "香川県",
   "jma_area_code": "370000",
-  "jma_temps_area_code": "72086"
+  "jma_temps_area_code": "72086",
+  "amedas_station_code": "72111",
+  "amedas_station_name": "多度津",
+  "amedas_station_distance_km": 3.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kanonji",
@@ -2347,7 +3283,11 @@
   "name": "観音寺",
   "prefecture": "香川県",
   "jma_area_code": "370000",
-  "jma_temps_area_code": "72086"
+  "jma_temps_area_code": "72086",
+  "amedas_station_code": "73151",
+  "amedas_station_name": "四国中央",
+  "amedas_station_distance_km": 11.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "shodoshima",
@@ -2357,7 +3297,11 @@
   "name": "小豆島",
   "prefecture": "香川県",
   "jma_area_code": "370000",
-  "jma_temps_area_code": "72086"
+  "jma_temps_area_code": "72086",
+  "amedas_station_code": "72061",
+  "amedas_station_name": "内海",
+  "amedas_station_distance_km": 4.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "imabari",
@@ -2367,7 +3311,11 @@
   "name": "今治",
   "prefecture": "愛媛県",
   "jma_area_code": "380020",
-  "jma_temps_area_code": "73166"
+  "jma_temps_area_code": "73166",
+  "amedas_station_code": "73076",
+  "amedas_station_name": "今治",
+  "amedas_station_distance_km": 3.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "niihama",
@@ -2377,7 +3325,11 @@
   "name": "新居浜",
   "prefecture": "愛媛県",
   "jma_area_code": "380020",
-  "jma_temps_area_code": "73141"
+  "jma_temps_area_code": "73141",
+  "amedas_station_code": "73141",
+  "amedas_station_name": "新居浜",
+  "amedas_station_distance_km": 4.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "saijo",
@@ -2387,7 +3339,11 @@
   "name": "西条",
   "prefecture": "愛媛県",
   "jma_area_code": "380020",
-  "jma_temps_area_code": "73141"
+  "jma_temps_area_code": "73141",
+  "amedas_station_code": "73126",
+  "amedas_station_name": "西条",
+  "amedas_station_distance_km": 9.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "uwajima",
@@ -2397,7 +3353,11 @@
   "name": "宇和島",
   "prefecture": "愛媛県",
   "jma_area_code": "380030",
-  "jma_temps_area_code": "73442"
+  "jma_temps_area_code": "73442",
+  "amedas_station_code": "73442",
+  "amedas_station_name": "宇和島",
+  "amedas_station_distance_km": 0.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "shikokuchuo",
@@ -2407,7 +3367,11 @@
   "name": "四国中央",
   "prefecture": "愛媛県",
   "jma_area_code": "380020",
-  "jma_temps_area_code": "73141"
+  "jma_temps_area_code": "73141",
+  "amedas_station_code": "73151",
+  "amedas_station_name": "四国中央",
+  "amedas_station_distance_km": 3.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "shimanto",
@@ -2417,7 +3381,11 @@
   "name": "四万十",
   "prefecture": "高知県",
   "jma_area_code": "390030",
-  "jma_temps_area_code": "74516"
+  "jma_temps_area_code": "74516",
+  "amedas_station_code": "74381",
+  "amedas_station_name": "江川崎",
+  "amedas_station_distance_km": 11.7,
+  "amedas_station_humidity": true
  },
  {
   "id": "muroto",
@@ -2427,7 +3395,11 @@
   "name": "室戸",
   "prefecture": "高知県",
   "jma_area_code": "390020",
-  "jma_temps_area_code": "74372"
+  "jma_temps_area_code": "74372",
+  "amedas_station_code": "74372",
+  "amedas_station_name": "室戸岬",
+  "amedas_station_distance_km": 9.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "sukumo",
@@ -2437,7 +3409,11 @@
   "name": "宿毛",
   "prefecture": "高知県",
   "jma_area_code": "390030",
-  "jma_temps_area_code": "74516"
+  "jma_temps_area_code": "74516",
+  "amedas_station_code": "74447",
+  "amedas_station_name": "宿毛",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "kitakyushu",
@@ -2447,7 +3423,11 @@
   "name": "北九州",
   "prefecture": "福岡県",
   "jma_area_code": "400020",
-  "jma_temps_area_code": "82056"
+  "jma_temps_area_code": "82056",
+  "amedas_station_code": "82056",
+  "amedas_station_name": "八幡",
+  "amedas_station_distance_km": 9.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "kurume",
@@ -2457,7 +3437,11 @@
   "name": "久留米",
   "prefecture": "福岡県",
   "jma_area_code": "400040",
-  "jma_temps_area_code": "82306"
+  "jma_temps_area_code": "82306",
+  "amedas_station_code": "82306",
+  "amedas_station_name": "久留米",
+  "amedas_station_distance_km": 2.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "omuta",
@@ -2467,7 +3451,11 @@
   "name": "大牟田",
   "prefecture": "福岡県",
   "jma_area_code": "400040",
-  "jma_temps_area_code": "82306"
+  "jma_temps_area_code": "82306",
+  "amedas_station_code": "82361",
+  "amedas_station_name": "大牟田",
+  "amedas_station_distance_km": 3.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "iizuka",
@@ -2477,7 +3465,11 @@
   "name": "飯塚",
   "prefecture": "福岡県",
   "jma_area_code": "400030",
-  "jma_temps_area_code": "82136"
+  "jma_temps_area_code": "82136",
+  "amedas_station_code": "82136",
+  "amedas_station_name": "飯塚",
+  "amedas_station_distance_km": 1.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "yanagawa",
@@ -2487,7 +3479,11 @@
   "name": "柳川",
   "prefecture": "福岡県",
   "jma_area_code": "400040",
-  "jma_temps_area_code": "82306"
+  "jma_temps_area_code": "82306",
+  "amedas_station_code": "85176",
+  "amedas_station_name": "川副",
+  "amedas_station_distance_km": 9.4,
+  "amedas_station_humidity": false
  },
  {
   "id": "chikushino",
@@ -2497,7 +3493,11 @@
   "name": "筑紫野",
   "prefecture": "福岡県",
   "jma_area_code": "400010",
-  "jma_temps_area_code": "82182"
+  "jma_temps_area_code": "82182",
+  "amedas_station_code": "82191",
+  "amedas_station_name": "太宰府",
+  "amedas_station_distance_km": 2.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "munakata",
@@ -2507,7 +3507,11 @@
   "name": "宗像",
   "prefecture": "福岡県",
   "jma_area_code": "400010",
-  "jma_temps_area_code": "82056"
+  "jma_temps_area_code": "82056",
+  "amedas_station_code": "82046",
+  "amedas_station_name": "宗像",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "itoshima",
@@ -2517,7 +3521,11 @@
   "name": "糸島",
   "prefecture": "福岡県",
   "jma_area_code": "400010",
-  "jma_temps_area_code": "82182"
+  "jma_temps_area_code": "82182",
+  "amedas_station_code": "82171",
+  "amedas_station_name": "前原",
+  "amedas_station_distance_km": 2.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "karatsu",
@@ -2527,7 +3535,11 @@
   "name": "唐津",
   "prefecture": "佐賀県",
   "jma_area_code": "410020",
-  "jma_temps_area_code": "85116"
+  "jma_temps_area_code": "85116",
+  "amedas_station_code": "85033",
+  "amedas_station_name": "唐津",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "tosu",
@@ -2537,7 +3549,11 @@
   "name": "鳥栖",
   "prefecture": "佐賀県",
   "jma_area_code": "410010",
-  "jma_temps_area_code": "85142"
+  "jma_temps_area_code": "85142",
+  "amedas_station_code": "82306",
+  "amedas_station_name": "久留米",
+  "amedas_station_distance_km": 7.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "imari",
@@ -2547,7 +3563,11 @@
   "name": "伊万里",
   "prefecture": "佐賀県",
   "jma_area_code": "410020",
-  "jma_temps_area_code": "85116"
+  "jma_temps_area_code": "85116",
+  "amedas_station_code": "85116",
+  "amedas_station_name": "伊万里",
+  "amedas_station_distance_km": 2.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "sasebo",
@@ -2557,7 +3577,11 @@
   "name": "佐世保",
   "prefecture": "長崎県",
   "jma_area_code": "420020",
-  "jma_temps_area_code": "84266"
+  "jma_temps_area_code": "84266",
+  "amedas_station_code": "84266",
+  "amedas_station_name": "佐世保",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "isahaya",
@@ -2567,7 +3591,11 @@
   "name": "諫早",
   "prefecture": "長崎県",
   "jma_area_code": "420010",
-  "jma_temps_area_code": "84496"
+  "jma_temps_area_code": "84496",
+  "amedas_station_code": "84371",
+  "amedas_station_name": "大村",
+  "amedas_station_distance_km": 14.7,
+  "amedas_station_humidity": false
  },
  {
   "id": "omura",
@@ -2577,7 +3605,11 @@
   "name": "大村",
   "prefecture": "長崎県",
   "jma_area_code": "420010",
-  "jma_temps_area_code": "84496"
+  "jma_temps_area_code": "84496",
+  "amedas_station_code": "84371",
+  "amedas_station_name": "大村",
+  "amedas_station_distance_km": 3.8,
+  "amedas_station_humidity": false
  },
  {
   "id": "shimabara",
@@ -2587,7 +3619,11 @@
   "name": "島原",
   "prefecture": "長崎県",
   "jma_area_code": "420010",
-  "jma_temps_area_code": "84496"
+  "jma_temps_area_code": "84496",
+  "amedas_station_code": "84523",
+  "amedas_station_name": "島原",
+  "amedas_station_distance_km": 2.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "tsushima",
@@ -2597,7 +3633,11 @@
   "name": "対馬",
   "prefecture": "長崎県",
   "jma_area_code": "420030",
-  "jma_temps_area_code": "84072"
+  "jma_temps_area_code": "84072",
+  "amedas_station_code": "84072",
+  "amedas_station_name": "厳原",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "iki",
@@ -2607,7 +3647,11 @@
   "name": "壱岐",
   "prefecture": "長崎県",
   "jma_area_code": "420030",
-  "jma_temps_area_code": "84072"
+  "jma_temps_area_code": "84072",
+  "amedas_station_code": "84121",
+  "amedas_station_name": "芦辺",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "goto",
@@ -2617,7 +3661,11 @@
   "name": "五島",
   "prefecture": "長崎県",
   "jma_area_code": "420040",
-  "jma_temps_area_code": "84536"
+  "jma_temps_area_code": "84536",
+  "amedas_station_code": "84536",
+  "amedas_station_name": "福江",
+  "amedas_station_distance_km": 2.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "yatsushiro",
@@ -2627,7 +3675,11 @@
   "name": "八代",
   "prefecture": "熊本県",
   "jma_area_code": "430010",
-  "jma_temps_area_code": "86467"
+  "jma_temps_area_code": "86467",
+  "amedas_station_code": "86336",
+  "amedas_station_name": "八代",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hitoyoshi",
@@ -2637,7 +3689,11 @@
   "name": "人吉",
   "prefecture": "熊本県",
   "jma_area_code": "430040",
-  "jma_temps_area_code": "86467"
+  "jma_temps_area_code": "86467",
+  "amedas_station_code": "86467",
+  "amedas_station_name": "人吉",
+  "amedas_station_distance_km": 0.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "minamata",
@@ -2647,7 +3703,11 @@
   "name": "水俣",
   "prefecture": "熊本県",
   "jma_area_code": "430030",
-  "jma_temps_area_code": "86467"
+  "jma_temps_area_code": "86467",
+  "amedas_station_code": "86451",
+  "amedas_station_name": "水俣",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "aso",
@@ -2657,7 +3717,11 @@
   "name": "阿蘇",
   "prefecture": "熊本県",
   "jma_area_code": "430020",
-  "jma_temps_area_code": "86111"
+  "jma_temps_area_code": "86111",
+  "amedas_station_code": "86111",
+  "amedas_station_name": "阿蘇乙姫",
+  "amedas_station_distance_km": 3.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "amakusa",
@@ -2667,7 +3731,11 @@
   "name": "天草",
   "prefecture": "熊本県",
   "jma_area_code": "430030",
-  "jma_temps_area_code": "86491"
+  "jma_temps_area_code": "86491",
+  "amedas_station_code": "86316",
+  "amedas_station_name": "本渡",
+  "amedas_station_distance_km": 1.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "beppu",
@@ -2677,7 +3745,11 @@
   "name": "別府",
   "prefecture": "大分県",
   "jma_area_code": "440010",
-  "jma_temps_area_code": "83216"
+  "jma_temps_area_code": "83216",
+  "amedas_station_code": "83216",
+  "amedas_station_name": "大分",
+  "amedas_station_distance_km": 12.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "nakatsu",
@@ -2687,7 +3759,11 @@
   "name": "中津",
   "prefecture": "大分県",
   "jma_area_code": "440020",
-  "jma_temps_area_code": "83051"
+  "jma_temps_area_code": "83051",
+  "amedas_station_code": "83051",
+  "amedas_station_name": "中津",
+  "amedas_station_distance_km": 5.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "hita",
@@ -2697,7 +3773,11 @@
   "name": "日田",
   "prefecture": "大分県",
   "jma_area_code": "440030",
-  "jma_temps_area_code": "83137"
+  "jma_temps_area_code": "83137",
+  "amedas_station_code": "83137",
+  "amedas_station_name": "日田",
+  "amedas_station_distance_km": 1.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "saiki",
@@ -2707,7 +3787,11 @@
   "name": "佐伯",
   "prefecture": "大分県",
   "jma_area_code": "440040",
-  "jma_temps_area_code": "83401"
+  "jma_temps_area_code": "83401",
+  "amedas_station_code": "83401",
+  "amedas_station_name": "佐伯",
+  "amedas_station_distance_km": 0.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "usa",
@@ -2717,7 +3801,11 @@
   "name": "宇佐",
   "prefecture": "大分県",
   "jma_area_code": "440020",
-  "jma_temps_area_code": "83051"
+  "jma_temps_area_code": "83051",
+  "amedas_station_code": "83106",
+  "amedas_station_name": "院内",
+  "amedas_station_distance_km": 2.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyakonojo",
@@ -2727,7 +3815,11 @@
   "name": "都城",
   "prefecture": "宮崎県",
   "jma_area_code": "450030",
-  "jma_temps_area_code": "87426"
+  "jma_temps_area_code": "87426",
+  "amedas_station_code": "87426",
+  "amedas_station_name": "都城",
+  "amedas_station_distance_km": 1.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "nobeoka",
@@ -2737,7 +3829,11 @@
   "name": "延岡",
   "prefecture": "宮崎県",
   "jma_area_code": "450020",
-  "jma_temps_area_code": "87141"
+  "jma_temps_area_code": "87141",
+  "amedas_station_code": "87141",
+  "amedas_station_name": "延岡",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "nichinan",
@@ -2747,7 +3843,11 @@
   "name": "日南",
   "prefecture": "宮崎県",
   "jma_area_code": "450010",
-  "jma_temps_area_code": "87492"
+  "jma_temps_area_code": "87492",
+  "amedas_station_code": "87492",
+  "amedas_station_name": "油津",
+  "amedas_station_distance_km": 4.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "hyuga",
@@ -2757,7 +3857,11 @@
   "name": "日向",
   "prefecture": "宮崎県",
   "jma_area_code": "450020",
-  "jma_temps_area_code": "87141"
+  "jma_temps_area_code": "87141",
+  "amedas_station_code": "87181",
+  "amedas_station_name": "日向",
+  "amedas_station_distance_km": 4.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "satsumasendai",
@@ -2767,7 +3871,11 @@
   "name": "薩摩川内",
   "prefecture": "鹿児島県",
   "jma_area_code": "460010",
-  "jma_temps_area_code": "88061"
+  "jma_temps_area_code": "88061",
+  "amedas_station_code": "88151",
+  "amedas_station_name": "川内",
+  "amedas_station_distance_km": 12.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "izumi-kagoshima",
@@ -2777,7 +3885,11 @@
   "name": "出水",
   "prefecture": "鹿児島県",
   "jma_area_code": "460010",
-  "jma_temps_area_code": "88061"
+  "jma_temps_area_code": "88061",
+  "amedas_station_code": "86451",
+  "amedas_station_name": "水俣",
+  "amedas_station_distance_km": 14.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "kanoya",
@@ -2787,7 +3899,11 @@
   "name": "鹿屋",
   "prefecture": "鹿児島県",
   "jma_area_code": "460020",
-  "jma_temps_area_code": "88442"
+  "jma_temps_area_code": "88442",
+  "amedas_station_code": "88442",
+  "amedas_station_name": "鹿屋",
+  "amedas_station_distance_km": 1.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "ibusuki",
@@ -2797,7 +3913,11 @@
   "name": "指宿",
   "prefecture": "鹿児島県",
   "jma_area_code": "460010",
-  "jma_temps_area_code": "88442"
+  "jma_temps_area_code": "88442",
+  "amedas_station_code": "88486",
+  "amedas_station_name": "指宿",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "kirishima",
@@ -2807,7 +3927,11 @@
   "name": "霧島",
   "prefecture": "鹿児島県",
   "jma_area_code": "460010",
-  "jma_temps_area_code": "88317"
+  "jma_temps_area_code": "88317",
+  "amedas_station_code": "88166",
+  "amedas_station_name": "溝辺",
+  "amedas_station_distance_km": 8.1,
+  "amedas_station_humidity": false
  },
  {
   "id": "amami",
@@ -2817,7 +3941,11 @@
   "name": "奄美",
   "prefecture": "鹿児島県",
   "jma_area_code": "460040",
-  "jma_temps_area_code": "88837"
+  "jma_temps_area_code": "88837",
+  "amedas_station_code": "88837",
+  "amedas_station_name": "名瀬",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "yakushima",
@@ -2827,7 +3955,11 @@
   "name": "屋久島",
   "prefecture": "鹿児島県",
   "jma_area_code": "460030",
-  "jma_temps_area_code": "88612"
+  "jma_temps_area_code": "88612",
+  "amedas_station_code": "88706",
+  "amedas_station_name": "尾之間",
+  "amedas_station_distance_km": 12.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "nishinoomote",
@@ -2837,7 +3969,11 @@
   "name": "西之表",
   "prefecture": "鹿児島県",
   "jma_area_code": "460030",
-  "jma_temps_area_code": "88612"
+  "jma_temps_area_code": "88612",
+  "amedas_station_code": "88612",
+  "amedas_station_name": "種子島",
+  "amedas_station_distance_km": 2.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "okinawashi",
@@ -2847,7 +3983,11 @@
   "name": "沖縄",
   "prefecture": "沖縄県",
   "jma_area_code": "471010",
-  "jma_temps_area_code": "91197"
+  "jma_temps_area_code": "91197",
+  "amedas_station_code": "91166",
+  "amedas_station_name": "宮城島",
+  "amedas_station_distance_km": 17.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "nago",
@@ -2857,7 +3997,11 @@
   "name": "名護",
   "prefecture": "沖縄県",
   "jma_area_code": "471020",
-  "jma_temps_area_code": "91107"
+  "jma_temps_area_code": "91107",
+  "amedas_station_code": "91107",
+  "amedas_station_name": "名護",
+  "amedas_station_distance_km": 3.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "itoman",
@@ -2867,7 +4011,11 @@
   "name": "糸満",
   "prefecture": "沖縄県",
   "jma_area_code": "471010",
-  "jma_temps_area_code": "91197"
+  "jma_temps_area_code": "91197",
+  "amedas_station_code": "91236",
+  "amedas_station_name": "安次嶺",
+  "amedas_station_distance_km": 8.0,
+  "amedas_station_humidity": false
  },
  {
   "id": "ishigaki",
@@ -2877,7 +4025,11 @@
   "name": "石垣",
   "prefecture": "沖縄県",
   "jma_area_code": "474010",
-  "jma_temps_area_code": "94081"
+  "jma_temps_area_code": "94081",
+  "amedas_station_code": "94081",
+  "amedas_station_name": "石垣島",
+  "amedas_station_distance_km": 1.1,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyakojima",
@@ -2887,7 +4039,11 @@
   "name": "宮古島",
   "prefecture": "沖縄県",
   "jma_area_code": "473000",
-  "jma_temps_area_code": "93041"
+  "jma_temps_area_code": "93041",
+  "amedas_station_code": "93042",
+  "amedas_station_name": "鏡原",
+  "amedas_station_distance_km": 1.9,
+  "amedas_station_humidity": false
  },
  {
   "id": "kumejima",
@@ -2897,7 +4053,11 @@
   "name": "久米島",
   "prefecture": "沖縄県",
   "jma_area_code": "471030",
-  "jma_temps_area_code": "91146"
+  "jma_temps_area_code": "91146",
+  "amedas_station_code": "91146",
+  "amedas_station_name": "久米島",
+  "amedas_station_distance_km": 3.5,
+  "amedas_station_humidity": true
  },
  {
   "id": "urakawa",
@@ -2907,7 +4067,11 @@
   "name": "浦河",
   "prefecture": "北海道",
   "jma_area_code": "015020",
-  "jma_temps_area_code": "22327"
+  "jma_temps_area_code": "22327",
+  "amedas_station_code": "22327",
+  "amedas_station_name": "浦河",
+  "amedas_station_distance_km": 0.9,
+  "amedas_station_humidity": true
  },
  {
   "id": "setana",
@@ -2917,7 +4081,11 @@
   "name": "せたな",
   "prefecture": "北海道",
   "jma_area_code": "017020",
-  "jma_temps_area_code": "24217"
+  "jma_temps_area_code": "24217",
+  "amedas_station_code": "24041",
+  "amedas_station_name": "せたな",
+  "amedas_station_distance_km": 0.2,
+  "amedas_station_humidity": true
  },
  {
   "id": "shiroishi",
@@ -2927,7 +4095,11 @@
   "name": "白石",
   "prefecture": "宮城県",
   "jma_area_code": "040020",
-  "jma_temps_area_code": "34461"
+  "jma_temps_area_code": "34461",
+  "amedas_station_code": "34461",
+  "amedas_station_name": "白石",
+  "amedas_station_distance_km": 1.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "shinjo",
@@ -2937,7 +4109,11 @@
   "name": "新庄",
   "prefecture": "山形県",
   "jma_area_code": "060040",
-  "jma_temps_area_code": "35162"
+  "jma_temps_area_code": "35162",
+  "amedas_station_code": "35162",
+  "amedas_station_name": "新庄",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "numata",
@@ -2947,7 +4123,11 @@
   "name": "沼田",
   "prefecture": "群馬県",
   "jma_area_code": "100020",
-  "jma_temps_area_code": "42091"
+  "jma_temps_area_code": "42091",
+  "amedas_station_code": "42146",
+  "amedas_station_name": "沼田",
+  "amedas_station_distance_km": 4.6,
+  "amedas_station_humidity": true
  },
  {
   "id": "chichibu",
@@ -2957,7 +4137,11 @@
   "name": "秩父",
   "prefecture": "埼玉県",
   "jma_area_code": "110030",
-  "jma_temps_area_code": "43156"
+  "jma_temps_area_code": "43156",
+  "amedas_station_code": "43156",
+  "amedas_station_name": "秩父",
+  "amedas_station_distance_km": 0.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "asahi",
@@ -2967,7 +4151,11 @@
   "name": "旭",
   "prefecture": "千葉県",
   "jma_area_code": "120020",
-  "jma_temps_area_code": "45148"
+  "jma_temps_area_code": "45148",
+  "amedas_station_code": "45181",
+  "amedas_station_name": "横芝光",
+  "amedas_station_distance_km": 14.8,
+  "amedas_station_humidity": true
  },
  {
   "id": "kamikitayama",
@@ -2977,7 +4165,11 @@
   "name": "上北山",
   "prefecture": "奈良県",
   "jma_area_code": "290020",
-  "jma_temps_area_code": "64227"
+  "jma_temps_area_code": "64227",
+  "amedas_station_code": "64206",
+  "amedas_station_name": "上北山",
+  "amedas_station_distance_km": 0.0,
+  "amedas_station_humidity": true
  },
  {
   "id": "miyoshi",
@@ -2987,7 +4179,11 @@
   "name": "三次",
   "prefecture": "広島県",
   "jma_area_code": "340020",
-  "jma_temps_area_code": "67116"
+  "jma_temps_area_code": "67116",
+  "amedas_station_code": "67106",
+  "amedas_station_name": "三次",
+  "amedas_station_distance_km": 1.3,
+  "amedas_station_humidity": true
  },
  {
   "id": "hinokage",
@@ -2997,7 +4193,11 @@
   "name": "日之影",
   "prefecture": "宮崎県",
   "jma_area_code": "450040",
-  "jma_temps_area_code": "87041"
+  "jma_temps_area_code": "87041",
+  "amedas_station_code": "87041",
+  "amedas_station_name": "高千穂",
+  "amedas_station_distance_km": 12.4,
+  "amedas_station_humidity": true
  },
  {
   "id": "kitadaito",
@@ -3007,7 +4207,11 @@
   "name": "北大東",
   "prefecture": "沖縄県",
   "jma_area_code": "472000",
-  "jma_temps_area_code": "92011"
+  "jma_temps_area_code": "92011",
+  "amedas_station_code": "92006",
+  "amedas_station_name": "北大東",
+  "amedas_station_distance_km": 2.2,
+  "amedas_station_humidity": false
  },
  {
   "id": "yonaguni",
@@ -3017,6 +4221,10 @@
   "name": "与那国",
   "prefecture": "沖縄県",
   "jma_area_code": "474020",
-  "jma_temps_area_code": "94017"
+  "jma_temps_area_code": "94017",
+  "amedas_station_code": "94017",
+  "amedas_station_name": "与那国島",
+  "amedas_station_distance_km": 1.0,
+  "amedas_station_humidity": true
  }
 ]
