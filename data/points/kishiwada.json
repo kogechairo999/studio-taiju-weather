@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-28T23:02:13+09:00",
  "generated_at_epoch_ms": 1795874533000,
+ "current_updated_at": "2026-11-28T23:26:48+09:00",
+ "current_updated_at_epoch_ms": 1795876008000,
  "point": {
   "id": "kishiwada",
   "name": "岸和田",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.7,
+  "temp_c": 10.6,
   "apparent_temp_c": 7.4,
   "weather_code": 2,
-  "wind_speed_kmh": 12.2,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 64,
-  "observed_at": "2026-11-28T22:50:00+09:00",
+  "wind_speed_kmh": 24.1,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 67,
+  "observed_at": "2026-11-28T23:10:00+09:00",
   "amedas_station_code": "62131",
   "field_sources": {
    "temp_c": "jma",
