@@ -1,0 +1,95 @@
+{
+ "format_version": 1,
+ "generated_at": "2026-11-28T15:03:34+09:00",
+ "generated_at_epoch_ms": 1795845814000,
+ "run_result": "ok",
+ "points_total": 54,
+ "points_ok": 54,
+ "points_kept_previous": 0,
+ "points_failed": 0,
+ "points_detail": {
+  "sapporo": "ok",
+  "wakkanai": "ok",
+  "asahikawa": "ok",
+  "kitami": "ok",
+  "kushiro": "ok",
+  "obihiro": "ok",
+  "muroran": "ok",
+  "hakodate": "ok",
+  "aomori": "ok",
+  "morioka": "ok",
+  "sendai": "ok",
+  "akita": "ok",
+  "yamagata": "ok",
+  "fukushima": "ok",
+  "mito": "ok",
+  "utsunomiya": "ok",
+  "maebashi": "ok",
+  "saitama": "ok",
+  "chiba": "ok",
+  "tokyo": "ok",
+  "yokohama": "ok",
+  "niigata": "ok",
+  "toyama": "ok",
+  "kanazawa": "ok",
+  "fukui": "ok",
+  "kofu": "ok",
+  "nagano": "ok",
+  "gifu": "ok",
+  "shizuoka": "ok",
+  "nagoya": "ok",
+  "tsu": "ok",
+  "otsu": "ok",
+  "kyoto": "ok",
+  "osaka": "ok",
+  "kobe": "ok",
+  "nara": "ok",
+  "wakayama": "ok",
+  "tottori": "ok",
+  "matsue": "ok",
+  "okayama": "ok",
+  "hiroshima": "ok",
+  "yamaguchi": "ok",
+  "tokushima": "ok",
+  "takamatsu": "ok",
+  "matsuyama": "ok",
+  "kochi": "ok",
+  "fukuoka": "ok",
+  "saga": "ok",
+  "nagasaki": "ok",
+  "kumamoto": "ok",
+  "oita": "ok",
+  "miyazaki": "ok",
+  "kagoshima": "ok",
+  "naha": "ok"
+ },
+ "sources_status": {
+  "jma": "ok",
+  "open-meteo": "ok",
+  "openweather": "skipped_no_key",
+  "met-norway": "not_attempted",
+  "7timer": "not_attempted"
+ },
+ "sources_detail": {
+  "jma": {
+   "attempted": 54,
+   "ok": 54
+  },
+  "open-meteo": {
+   "attempted": 54,
+   "ok": 54
+  },
+  "openweather": {
+   "attempted": 0,
+   "ok": 0
+  },
+  "met-norway": {
+   "attempted": 0,
+   "ok": 0
+  },
+  "7timer": {
+   "attempted": 0,
+   "ok": 0
+  }
+ }
+}
