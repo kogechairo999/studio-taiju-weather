@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T06:45:04+09:00",
  "generated_at_epoch_ms": 1795902304000,
+ "current_updated_at": "2026-11-29T07:15:27+09:00",
+ "current_updated_at_epoch_ms": 1795904127000,
  "point": {
   "id": "nago",
   "name": "名護",
@@ -22,10 +24,10 @@
   "temp_c": 17.6,
   "apparent_temp_c": 13.0,
   "weather_code": 3,
-  "wind_speed_kmh": 19.1,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 17.6,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 51,
-  "observed_at": "2026-11-29T06:30:00+09:00",
+  "observed_at": "2026-11-29T07:00:00+09:00",
   "amedas_station_code": "91107",
   "field_sources": {
    "temp_c": "jma",

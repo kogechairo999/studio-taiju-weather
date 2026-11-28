@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T06:45:04+09:00",
  "generated_at_epoch_ms": 1795902304000,
+ "current_updated_at": "2026-11-29T07:15:27+09:00",
+ "current_updated_at_epoch_ms": 1795904127000,
  "point": {
   "id": "oshu",
   "name": "奥州",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.7,
+  "temp_c": 4.8,
   "apparent_temp_c": 0.2,
   "weather_code": 1,
-  "wind_speed_kmh": 15.1,
+  "wind_speed_kmh": 21.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
-  "observed_at": "2026-11-29T06:30:00+09:00",
+  "humidity_pct": 67,
+  "observed_at": "2026-11-29T07:00:00+09:00",
   "amedas_station_code": "33781",
   "field_sources": {
    "temp_c": "jma",
