@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T17:15:57+09:00",
- "generated_at_epoch_ms": 1795853757000,
+ "generated_at": "2026-11-28T18:43:13+09:00",
+ "generated_at_epoch_ms": 1795858993000,
  "point": {
   "id": "tokorozawa",
   "name": "所沢",
@@ -19,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.9,
-  "apparent_temp_c": 14.4,
+  "temp_c": 17.1,
+  "apparent_temp_c": 15.0,
   "weather_code": 3,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 93,
-  "observed_at": "2026-11-28T17:00:00+09:00",
+  "wind_speed_kmh": 18.4,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 69,
+  "observed_at": "2026-11-28T18:30:00+09:00",
   "amedas_station_code": "43266",
   "field_sources": {
    "temp_c": "jma",
