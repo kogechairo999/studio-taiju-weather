@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T02:43:44+09:00",
  "generated_at_epoch_ms": 1795887824000,
- "current_updated_at": "2026-11-29T02:54:42+09:00",
- "current_updated_at_epoch_ms": 1795888482000,
+ "current_updated_at": "2026-11-29T03:41:55+09:00",
+ "current_updated_at_epoch_ms": 1795891315000,
  "point": {
   "id": "tosu",
   "name": "鳥栖",
@@ -21,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 5.9,
+  "temp_c": 6.2,
   "apparent_temp_c": 5.6,
   "weather_code": 3,
-  "wind_speed_kmh": 3.6,
+  "wind_speed_kmh": 6.5,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 89,
-  "observed_at": "2026-11-29T02:40:00+09:00",
+  "humidity_pct": 86,
+  "observed_at": "2026-11-29T03:30:00+09:00",
   "amedas_station_code": "82306",
   "field_sources": {
    "temp_c": "jma",
