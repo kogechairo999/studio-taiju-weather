@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T18:55:25+09:00",
- "generated_at_epoch_ms": 1795859725000,
+ "generated_at": "2026-11-28T19:00:41+09:00",
+ "generated_at_epoch_ms": 1795860041000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.3,
-  "apparent_temp_c": 11.6,
+  "apparent_temp_c": 11.2,
   "weather_code": 51,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 112.5,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 135.0,
   "humidity_pct": 94,
-  "observed_at": "2026-11-28T18:40:00+09:00",
+  "observed_at": "2026-11-28T18:50:00+09:00",
   "amedas_station_code": "52606",
   "field_sources": {
    "temp_c": "jma",

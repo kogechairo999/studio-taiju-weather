@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T18:55:25+09:00",
- "generated_at_epoch_ms": 1795859725000,
+ "generated_at": "2026-11-28T19:00:41+09:00",
+ "generated_at_epoch_ms": 1795860041000,
  "point": {
   "id": "aizuwakamatsu",
   "name": "会津若松",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 8.8,
-  "apparent_temp_c": 10.4,
+  "apparent_temp_c": 9.9,
   "weather_code": 3,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 247.5,
   "humidity_pct": 99,
-  "observed_at": "2026-11-28T18:40:00+09:00",
+  "observed_at": "2026-11-28T18:50:00+09:00",
   "amedas_station_code": "36361",
   "field_sources": {
    "temp_c": "jma",

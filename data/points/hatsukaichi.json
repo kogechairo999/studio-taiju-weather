@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T18:55:25+09:00",
- "generated_at_epoch_ms": 1795859725000,
+ "generated_at": "2026-11-28T19:00:41+09:00",
+ "generated_at_epoch_ms": 1795860041000,
  "point": {
   "id": "hatsukaichi",
   "name": "廿日市",
@@ -19,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.4,
-  "apparent_temp_c": 8.2,
+  "temp_c": 13.2,
+  "apparent_temp_c": 7.9,
   "weather_code": 0,
-  "wind_speed_kmh": 22.3,
-  "wind_direction_deg": 225.0,
-  "humidity_pct": 35,
-  "observed_at": "2026-11-28T18:40:00+09:00",
+  "wind_speed_kmh": 25.2,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 36,
+  "observed_at": "2026-11-28T18:50:00+09:00",
   "amedas_station_code": "67437",
   "field_sources": {
    "temp_c": "jma",
