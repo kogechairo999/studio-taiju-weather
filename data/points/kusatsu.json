@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T18:43:13+09:00",
- "generated_at_epoch_ms": 1795858993000,
+ "generated_at": "2026-11-28T18:50:15+09:00",
+ "generated_at_epoch_ms": 1795859415000,
  "point": {
   "id": "kusatsu",
   "name": "草津",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 13.1,
-  "apparent_temp_c": 10.1,
+  "apparent_temp_c": 9.2,
   "weather_code": 53,
-  "wind_speed_kmh": 16.6,
+  "wind_speed_kmh": 19.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 71,
-  "observed_at": "2026-11-28T18:30:00+09:00",
+  "humidity_pct": 68,
+  "observed_at": "2026-11-28T18:40:00+09:00",
   "amedas_station_code": "60216",
   "field_sources": {
    "temp_c": "jma",

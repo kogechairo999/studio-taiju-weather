@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-28T18:43:13+09:00",
- "generated_at_epoch_ms": 1795858993000,
+ "generated_at": "2026-11-28T18:50:15+09:00",
+ "generated_at_epoch_ms": 1795859415000,
  "point": {
   "id": "sano",
   "name": "佐野",
@@ -22,10 +22,10 @@
   "temp_c": 12.0,
   "apparent_temp_c": 10.6,
   "weather_code": 0,
-  "wind_speed_kmh": 5.0,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 337.5,
   "humidity_pct": 93,
-  "observed_at": "2026-11-28T18:30:00+09:00",
+  "observed_at": "2026-11-28T18:40:00+09:00",
   "amedas_station_code": "41361",
   "field_sources": {
    "temp_c": "jma",
