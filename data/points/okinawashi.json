@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T06:45:04+09:00",
- "generated_at_epoch_ms": 1795902304000,
- "current_updated_at": "2026-11-29T07:15:27+09:00",
- "current_updated_at_epoch_ms": 1795904127000,
+ "generated_at": "2026-11-29T07:43:33+09:00",
+ "generated_at_epoch_ms": 1795905813000,
  "point": {
   "id": "okinawashi",
   "name": "沖縄",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 17.0,
-  "apparent_temp_c": 13.5,
+  "apparent_temp_c": 13.6,
   "weather_code": 3,
-  "wind_speed_kmh": 22.7,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 55,
-  "observed_at": "2026-11-29T07:00:00+09:00",
+  "wind_speed_kmh": 19.4,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 53,
+  "observed_at": "2026-11-29T07:30:00+09:00",
   "amedas_station_code": "91166",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-11-29",
-  "weather_code": 1,
+  "weather_code": 2,
   "temp_max_c": 20.0,
   "temp_min_c": 17.2,
   "precip_prob_max_pct": 10,
@@ -48,7 +46,7 @@
   "uv_index_max": 5.0,
   "wind_speed_max_kmh": 33.8,
   "humidity_avg_pct": 59,
-  "jma_weather_code": "101",
+  "jma_weather_code": "201",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
