@@ -1,0 +1,57 @@
+name: update-current
+
+# 現在値だけを10分ごとにアメダスで更新する（予報は全体生成の担当）。
+# 全体生成（generate-weather）とは別のワークフローだが、concurrency の
+# グループ名をそろえてある。GitHub の公式ドキュメントでは、同じ
+# concurrency グループを使う実行はリポジトリ内で同時に走らず、
+# 実行中があれば後から来た実行は待ち状態（pending）になる。
+# queue: max は、待ち状態の実行が新しい実行に取り消されて消える
+# （既定の single の動き）事故を防ぐため。全体生成も同じ設定に
+# そろえてある（generate.yml 側にも queue: max を明記）。
+# さらに保険として、保存は全体生成と同じ「最新を取り込んでから
+# 保存し、最大3回やり直す」形にしてある。
+# 失敗した実行は GitHub の通知で気づけるよう、更新自体の失敗は
+# ワークフローの失敗として残す。
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-weather
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update current values from AMeDAS
+        run: python3 tools/update_current.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "current values update $(date -u +%Y-%m-%dT%H:%MZ)"
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              if [ "$attempt" = "3" ]; then
+                exit 1
+              fi
+              sleep 15
+            done
+          fi
