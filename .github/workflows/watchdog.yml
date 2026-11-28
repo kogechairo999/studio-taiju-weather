@@ -4,6 +4,8 @@ name: watchdog
 # data/status.json の生成時刻が3時間を超えて古ければ、このワークフローを
 # 失敗させて GitHub の通知に残す。モコ側の定期確認では
 # data/status.json（Pages / raw の URL）を読むだけで状態が分かる。
+# あわせて、現在値の10分更新（data/current_status.json）の更新時刻が
+# 1時間を超えて古ければ、同じく失敗として通知に残す。
 
 on:
   schedule:
@@ -36,5 +38,35 @@ jobs:
               sys.exit(1)
           if status.get("run_result") != "ok":
               print("LAST RUN FAILED")
+              sys.exit(1)
+          PY
+
+      - name: Check freshness of current_status.json
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, time
+          path = "data/current_status.json"
+          if not os.path.exists(path):
+              # 現在値の10分更新がまだ導入されていない状態では失敗にしない。
+              print("current_status.json does not exist yet (skipped)")
+              sys.exit(0)
+          try:
+              with open(path, encoding="utf-8") as f:
+                  status = json.load(f)
+          except Exception as e:
+              print(f"current_status.json is unreadable: {e}")
+              sys.exit(1)
+          age_min = (time.time() * 1000 - status["updated_at_epoch_ms"]) / 60000
+          print(f"last current update: {status['updated_at']} ({age_min:.0f} min ago), "
+                f"run_result={status.get('run_result')}, "
+                f"points_updated={status.get('points_updated')}/{status.get('points_total')}, "
+                f"amedas_observed_at={status.get('amedas_observed_at')}")
+          # 10分間隔の更新なので、GitHub 側の開始遅れ（実測で10〜25分程度）を
+          # 見込んでも、1時間を超えたら止まっていると判断する。
+          if age_min > 60:
+              print("STALE: current values update seems stopped")
+              sys.exit(1)
+          if status.get("run_result") != "ok":
+              print("LAST CURRENT UPDATE FAILED")
               sys.exit(1)
           PY
