@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T12:56:51+09:00",
  "generated_at_epoch_ms": 1795924611000,
- "current_updated_at": "2026-11-29T12:58:05+09:00",
- "current_updated_at_epoch_ms": 1795924685000,
+ "current_updated_at": "2026-11-29T13:59:23+09:00",
+ "current_updated_at_epoch_ms": 1795928363000,
  "point": {
   "id": "iida",
   "name": "飯田",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.1,
+  "temp_c": 8.5,
   "apparent_temp_c": 4.4,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 38,
-  "observed_at": "2026-11-29T12:50:00+09:00",
+  "humidity_pct": 37,
+  "observed_at": "2026-11-29T13:50:00+09:00",
   "amedas_station_code": "48767",
   "field_sources": {
    "temp_c": "jma",
