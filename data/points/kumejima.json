@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T12:56:51+09:00",
- "generated_at_epoch_ms": 1795924611000,
- "current_updated_at": "2026-11-29T13:59:23+09:00",
- "current_updated_at_epoch_ms": 1795928363000,
+ "generated_at": "2026-11-29T14:04:32+09:00",
+ "generated_at_epoch_ms": 1795928672000,
  "point": {
   "id": "kumejima",
   "name": "久米島",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 19.6,
-  "apparent_temp_c": 15.1,
+  "apparent_temp_c": 15.9,
   "weather_code": 3,
   "wind_speed_kmh": 13.0,
   "wind_direction_deg": 22.5,
