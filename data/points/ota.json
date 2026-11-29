@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T11:39:07+09:00",
- "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T12:53:14+09:00",
- "current_updated_at_epoch_ms": 1795924394000,
+ "generated_at": "2026-11-29T12:56:51+09:00",
+ "generated_at_epoch_ms": 1795924611000,
  "point": {
   "id": "ota",
   "name": "太田",
@@ -150,7 +148,7 @@
    "temp_c": 9.2,
    "humidity_pct": 59,
    "wind_speed_kmh": 17.3,
-   "precip_prob_pct": 47,
+   "precip_prob_pct": 48,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -160,7 +158,7 @@
    "temp_c": 8.8,
    "humidity_pct": 56,
    "wind_speed_kmh": 15.4,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 21,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -170,7 +168,7 @@
    "temp_c": 8.6,
    "humidity_pct": 60,
    "wind_speed_kmh": 16.2,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -200,7 +198,7 @@
    "temp_c": 9.6,
    "humidity_pct": 51,
    "wind_speed_kmh": 19.3,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -210,7 +208,7 @@
    "temp_c": 10.4,
    "humidity_pct": 48,
    "wind_speed_kmh": 20.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -220,7 +218,7 @@
    "temp_c": 10.9,
    "humidity_pct": 45,
    "wind_speed_kmh": 18.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

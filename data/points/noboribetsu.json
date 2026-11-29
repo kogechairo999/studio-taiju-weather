@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T11:39:07+09:00",
- "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T12:53:14+09:00",
- "current_updated_at_epoch_ms": 1795924394000,
+ "generated_at": "2026-11-29T12:56:51+09:00",
+ "generated_at_epoch_ms": 1795924611000,
  "point": {
   "id": "noboribetsu",
   "name": "登別",
@@ -23,7 +21,7 @@
  "current": {
   "temp_c": -2.7,
   "apparent_temp_c": -7.0,
-  "weather_code": 2,
+  "weather_code": 1,
   "wind_speed_kmh": 11.2,
   "wind_direction_deg": 292.5,
   "humidity_pct": 73,
@@ -87,7 +85,7 @@
   "weather_code": 80,
   "temp_max_c": 10.4,
   "temp_min_c": 3.6,
-  "precip_prob_max_pct": 90,
+  "precip_prob_max_pct": 100,
   "precip_sum_mm": 16.0,
   "uv_index_max": 2.3,
   "wind_speed_max_kmh": 29.6,
@@ -210,7 +208,7 @@
    "temp_c": -0.1,
    "humidity_pct": 64,
    "wind_speed_kmh": 28.1,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -220,7 +218,7 @@
    "temp_c": -0.4,
    "humidity_pct": 66,
    "wind_speed_kmh": 26.0,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 14,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -230,7 +228,7 @@
    "temp_c": -0.5,
    "humidity_pct": 66,
    "wind_speed_kmh": 24.4,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 20,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -240,7 +238,7 @@
    "temp_c": -0.6,
    "humidity_pct": 64,
    "wind_speed_kmh": 24.3,
-   "precip_prob_pct": 18,
+   "precip_prob_pct": 21,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -250,7 +248,7 @@
    "temp_c": -0.5,
    "humidity_pct": 62,
    "wind_speed_kmh": 24.3,
-   "precip_prob_pct": 22,
+   "precip_prob_pct": 19,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -260,7 +258,7 @@
    "temp_c": -0.7,
    "humidity_pct": 62,
    "wind_speed_kmh": 24.1,
-   "precip_prob_pct": 22,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -270,7 +268,7 @@
    "temp_c": -0.9,
    "humidity_pct": 64,
    "wind_speed_kmh": 24.1,
-   "precip_prob_pct": 16,
+   "precip_prob_pct": 11,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -280,7 +278,7 @@
    "temp_c": -1.0,
    "humidity_pct": 66,
    "wind_speed_kmh": 24.3,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -450,7 +448,7 @@
    "temp_c": 5.9,
    "humidity_pct": 60,
    "wind_speed_kmh": 17.1,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -460,7 +458,7 @@
    "temp_c": 6.4,
    "humidity_pct": 62,
    "wind_speed_kmh": 14.7,
-   "precip_prob_pct": 17,
+   "precip_prob_pct": 20,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -470,7 +468,7 @@
    "temp_c": 7.5,
    "humidity_pct": 65,
    "wind_speed_kmh": 16.8,
-   "precip_prob_pct": 29,
+   "precip_prob_pct": 33,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -480,7 +478,7 @@
    "temp_c": 8.1,
    "humidity_pct": 71,
    "wind_speed_kmh": 16.6,
-   "precip_prob_pct": 47,
+   "precip_prob_pct": 51,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -490,7 +488,7 @@
    "temp_c": 9.1,
    "humidity_pct": 74,
    "wind_speed_kmh": 17.6,
-   "precip_prob_pct": 67,
+   "precip_prob_pct": 71,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -500,7 +498,7 @@
    "temp_c": 10.3,
    "humidity_pct": 63,
    "wind_speed_kmh": 21.3,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 82,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -510,7 +508,7 @@
    "temp_c": 9.4,
    "humidity_pct": 78,
    "wind_speed_kmh": 21.1,
-   "precip_prob_pct": 70,
+   "precip_prob_pct": 78,
    "precip_mm": 0.2,
    "weather_code": 51,
    "source": "open-meteo"
@@ -520,7 +518,7 @@
    "temp_c": 9.4,
    "humidity_pct": 79,
    "wind_speed_kmh": 22.8,
-   "precip_prob_pct": 53,
+   "precip_prob_pct": 65,
    "precip_mm": 0.3,
    "weather_code": 51,
    "source": "open-meteo"
@@ -530,7 +528,7 @@
    "temp_c": 9.7,
    "humidity_pct": 75,
    "wind_speed_kmh": 22.4,
-   "precip_prob_pct": 41,
+   "precip_prob_pct": 55,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -540,7 +538,7 @@
    "temp_c": 9.8,
    "humidity_pct": 76,
    "wind_speed_kmh": 22.2,
-   "precip_prob_pct": 40,
+   "precip_prob_pct": 53,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -550,7 +548,7 @@
    "temp_c": 9.7,
    "humidity_pct": 82,
    "wind_speed_kmh": 23.5,
-   "precip_prob_pct": 44,
+   "precip_prob_pct": 54,
    "precip_mm": 0.3,
    "weather_code": 51,
    "source": "open-meteo"
@@ -560,7 +558,7 @@
    "temp_c": 10.0,
    "humidity_pct": 80,
    "wind_speed_kmh": 23.8,
-   "precip_prob_pct": 49,
+   "precip_prob_pct": 57,
    "precip_mm": 0.2,
    "weather_code": 51,
    "source": "open-meteo"
@@ -570,7 +568,7 @@
    "temp_c": 10.7,
    "humidity_pct": 77,
    "wind_speed_kmh": 27.7,
-   "precip_prob_pct": 56,
+   "precip_prob_pct": 63,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -580,7 +578,7 @@
    "temp_c": 10.6,
    "humidity_pct": 80,
    "wind_speed_kmh": 28.0,
-   "precip_prob_pct": 64,
+   "precip_prob_pct": 72,
    "precip_mm": 0.3,
    "weather_code": 51,
    "source": "open-meteo"
@@ -590,7 +588,7 @@
    "temp_c": 10.4,
    "humidity_pct": 83,
    "wind_speed_kmh": 27.1,
-   "precip_prob_pct": 71,
+   "precip_prob_pct": 76,
    "precip_mm": 1.2,
    "weather_code": 55,
    "source": "open-meteo"
@@ -600,7 +598,7 @@
    "temp_c": 10.1,
    "humidity_pct": 87,
    "wind_speed_kmh": 21.9,
-   "precip_prob_pct": 74,
+   "precip_prob_pct": 71,
    "precip_mm": 4.3,
    "weather_code": 63,
    "source": "open-meteo"
@@ -610,7 +608,7 @@
    "temp_c": 10.0,
    "humidity_pct": 84,
    "wind_speed_kmh": 25.7,
-   "precip_prob_pct": 76,
+   "precip_prob_pct": 62,
    "precip_mm": 4.7,
    "weather_code": 63,
    "source": "open-meteo"
@@ -620,7 +618,7 @@
    "temp_c": 9.9,
    "humidity_pct": 85,
    "wind_speed_kmh": 23.0,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 59,
    "precip_mm": 2.7,
    "weather_code": 63,
    "source": "open-meteo"
@@ -630,7 +628,7 @@
    "temp_c": 9.7,
    "humidity_pct": 84,
    "wind_speed_kmh": 20.8,
-   "precip_prob_pct": 82,
+   "precip_prob_pct": 69,
    "precip_mm": 1.5,
    "weather_code": 61,
    "source": "open-meteo"
@@ -640,7 +638,7 @@
    "temp_c": 9.4,
    "humidity_pct": 84,
    "wind_speed_kmh": 19.2,
-   "precip_prob_pct": 87,
+   "precip_prob_pct": 86,
    "precip_mm": 1.0,
    "weather_code": 55,
    "source": "open-meteo"
@@ -650,7 +648,7 @@
    "temp_c": 8.9,
    "humidity_pct": 83,
    "wind_speed_kmh": 15.8,
-   "precip_prob_pct": 90,
+   "precip_prob_pct": 98,
    "precip_mm": 0.6,
    "weather_code": 53,
    "source": "open-meteo"
@@ -660,7 +658,7 @@
    "temp_c": 8.9,
    "humidity_pct": 73,
    "wind_speed_kmh": 18.4,
-   "precip_prob_pct": 90,
+   "precip_prob_pct": 100,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -670,7 +668,7 @@
    "temp_c": 9.3,
    "humidity_pct": 61,
    "wind_speed_kmh": 26.0,
-   "precip_prob_pct": 87,
+   "precip_prob_pct": 98,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -680,7 +678,7 @@
    "temp_c": 9.6,
    "humidity_pct": 54,
    "wind_speed_kmh": 27.8,
-   "precip_prob_pct": 84,
+   "precip_prob_pct": 94,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -690,7 +688,7 @@
    "temp_c": 9.5,
    "humidity_pct": 54,
    "wind_speed_kmh": 29.6,
-   "precip_prob_pct": 81,
+   "precip_prob_pct": 88,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -700,7 +698,7 @@
    "temp_c": 8.7,
    "humidity_pct": 55,
    "wind_speed_kmh": 27.3,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 80,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -720,7 +718,7 @@
    "temp_c": 7.1,
    "humidity_pct": 57,
    "wind_speed_kmh": 25.2,
-   "precip_prob_pct": 65,
+   "precip_prob_pct": 68,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -730,7 +728,7 @@
    "temp_c": 6.8,
    "humidity_pct": 57,
    "wind_speed_kmh": 25.6,
-   "precip_prob_pct": 54,
+   "precip_prob_pct": 63,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -740,7 +738,7 @@
    "temp_c": 6.4,
    "humidity_pct": 54,
    "wind_speed_kmh": 25.6,
-   "precip_prob_pct": 43,
+   "precip_prob_pct": 55,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -750,7 +748,7 @@
    "temp_c": 5.8,
    "humidity_pct": 56,
    "wind_speed_kmh": 23.8,
-   "precip_prob_pct": 30,
+   "precip_prob_pct": 41,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -760,7 +758,7 @@
    "temp_c": 5.4,
    "humidity_pct": 57,
    "wind_speed_kmh": 22.8,
-   "precip_prob_pct": 16,
+   "precip_prob_pct": 23,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -770,7 +768,7 @@
    "temp_c": 5.1,
    "humidity_pct": 58,
    "wind_speed_kmh": 22.9,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -780,7 +778,7 @@
    "temp_c": 4.9,
    "humidity_pct": 59,
    "wind_speed_kmh": 23.2,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -790,7 +788,7 @@
    "temp_c": 4.7,
    "humidity_pct": 60,
    "wind_speed_kmh": 23.2,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T11:39:07+09:00",
- "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T12:53:14+09:00",
- "current_updated_at_epoch_ms": 1795924394000,
+ "generated_at": "2026-11-29T12:56:51+09:00",
+ "generated_at_epoch_ms": 1795924611000,
  "point": {
   "id": "tokushima",
   "name": "徳島",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 12.6,
-  "apparent_temp_c": 6.6,
+  "apparent_temp_c": 7.0,
   "weather_code": 0,
   "wind_speed_kmh": 24.5,
   "wind_direction_deg": 292.5,
@@ -130,7 +128,7 @@
    "temp_c": 8.8,
    "humidity_pct": 79,
    "wind_speed_kmh": 23.5,
-   "precip_prob_pct": 93,
+   "precip_prob_pct": 92,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -150,7 +148,7 @@
    "temp_c": 9.1,
    "humidity_pct": 66,
    "wind_speed_kmh": 25.4,
-   "precip_prob_pct": 65,
+   "precip_prob_pct": 67,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -160,7 +158,7 @@
    "temp_c": 8.9,
    "humidity_pct": 64,
    "wind_speed_kmh": 23.6,
-   "precip_prob_pct": 31,
+   "precip_prob_pct": 36,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -170,7 +168,7 @@
    "temp_c": 8.4,
    "humidity_pct": 63,
    "wind_speed_kmh": 22.4,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 12,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -180,7 +178,7 @@
    "temp_c": 8.4,
    "humidity_pct": 62,
    "wind_speed_kmh": 23.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -190,7 +188,7 @@
    "temp_c": 8.9,
    "humidity_pct": 60,
    "wind_speed_kmh": 25.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T11:39:07+09:00",
- "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T12:53:14+09:00",
- "current_updated_at_epoch_ms": 1795924394000,
+ "generated_at": "2026-11-29T12:56:51+09:00",
+ "generated_at_epoch_ms": 1795924611000,
  "point": {
   "id": "kawagoe",
   "name": "川越",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 13.3,
-  "apparent_temp_c": 7.9,
+  "apparent_temp_c": 8.0,
   "weather_code": 0,
   "wind_speed_kmh": 20.2,
   "wind_direction_deg": 315.0,
@@ -150,7 +148,7 @@
    "temp_c": 10.3,
    "humidity_pct": 59,
    "wind_speed_kmh": 13.5,
-   "precip_prob_pct": 27,
+   "precip_prob_pct": 26,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -190,7 +188,7 @@
    "temp_c": 9.5,
    "humidity_pct": 58,
    "wind_speed_kmh": 13.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -200,7 +198,7 @@
    "temp_c": 10.4,
    "humidity_pct": 52,
    "wind_speed_kmh": 15.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -230,7 +228,7 @@
    "temp_c": 12.8,
    "humidity_pct": 40,
    "wind_speed_kmh": 17.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -240,7 +238,7 @@
    "temp_c": 12.8,
    "humidity_pct": 39,
    "wind_speed_kmh": 17.7,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -250,7 +248,7 @@
    "temp_c": 12.6,
    "humidity_pct": 40,
    "wind_speed_kmh": 17.1,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

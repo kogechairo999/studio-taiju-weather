@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T11:39:07+09:00",
- "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T12:53:14+09:00",
- "current_updated_at_epoch_ms": 1795924394000,
+ "generated_at": "2026-11-29T12:56:51+09:00",
+ "generated_at_epoch_ms": 1795924611000,
  "point": {
   "id": "matsusaka",
   "name": "松阪",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 9.5,
-  "apparent_temp_c": 5.7,
+  "apparent_temp_c": 5.5,
   "weather_code": 1,
   "wind_speed_kmh": 15.5,
   "wind_direction_deg": 315.0,
@@ -190,7 +188,7 @@
    "temp_c": 9.2,
    "humidity_pct": 61,
    "wind_speed_kmh": 34.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -200,7 +198,7 @@
    "temp_c": 9.9,
    "humidity_pct": 60,
    "wind_speed_kmh": 32.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -210,7 +208,7 @@
    "temp_c": 10.2,
    "humidity_pct": 61,
    "wind_speed_kmh": 28.6,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -220,7 +218,7 @@
    "temp_c": 10.9,
    "humidity_pct": 60,
    "wind_speed_kmh": 26.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 13,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -230,7 +228,7 @@
    "temp_c": 11.0,
    "humidity_pct": 61,
    "wind_speed_kmh": 26.2,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -240,7 +238,7 @@
    "temp_c": 10.6,
    "humidity_pct": 68,
    "wind_speed_kmh": 27.6,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 17,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -250,7 +248,7 @@
    "temp_c": 10.6,
    "humidity_pct": 67,
    "wind_speed_kmh": 25.1,
-   "precip_prob_pct": 8,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -260,7 +258,7 @@
    "temp_c": 10.5,
    "humidity_pct": 66,
    "wind_speed_kmh": 23.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 14,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -270,7 +268,7 @@
    "temp_c": 10.3,
    "humidity_pct": 66,
    "wind_speed_kmh": 21.8,
-   "precip_prob_pct": 8,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -280,7 +278,7 @@
    "temp_c": 10.1,
    "humidity_pct": 66,
    "wind_speed_kmh": 21.4,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
