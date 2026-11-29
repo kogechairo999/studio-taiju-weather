@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T11:39:07+09:00",
  "generated_at_epoch_ms": 1795919947000,
+ "current_updated_at": "2026-11-29T11:39:59+09:00",
+ "current_updated_at_epoch_ms": 1795919999000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
