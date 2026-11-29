@@ -5,7 +5,9 @@ name: watchdog
 # 失敗させて GitHub の通知に残す。モコ側の定期確認では
 # data/status.json（Pages / raw の URL）を読むだけで状態が分かる。
 # あわせて、現在値の10分更新（data/current_status.json）の更新時刻が
-# 1時間を超えて古ければ、同じく失敗として通知に残す。
+# 2時間を超えて古ければ、同じく失敗として通知に残す（GitHub の定期
+# 実行の遅れ・間引きで、実行自体は全て成功していても更新間隔が
+# 83分まで空いた実測があるため。2026-11-29）。
 
 on:
   schedule:
@@ -61,9 +63,11 @@ jobs:
                 f"run_result={status.get('run_result')}, "
                 f"points_updated={status.get('points_updated')}/{status.get('points_total')}, "
                 f"amedas_observed_at={status.get('amedas_observed_at')}")
-          # 10分間隔の更新なので、GitHub 側の開始遅れ（実測で10〜25分程度）を
-          # 見込んでも、1時間を超えたら止まっていると判断する。
-          if age_min > 60:
+          # 10分間隔の更新だが、GitHub の定期実行は遅れ・間引きが起き、
+          # 実行が全て成功していても更新間隔が83分まで空いた実測がある
+          # （2026-11-29）。誤報を避けるため、2時間を超えたら止まって
+          # いると判断する。
+          if age_min > 120:
               print("STALE: current values update seems stopped")
               sys.exit(1)
           if status.get("run_result") != "ok":
