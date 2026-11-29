@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T14:04:32+09:00",
- "generated_at_epoch_ms": 1795928672000,
- "current_updated_at": "2026-11-29T14:58:41+09:00",
- "current_updated_at_epoch_ms": 1795931921000,
+ "generated_at": "2026-11-29T14:59:33+09:00",
+ "generated_at_epoch_ms": 1795931973000,
  "point": {
   "id": "sano",
   "name": "佐野",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 10.3,
-  "apparent_temp_c": 5.5,
+  "apparent_temp_c": 4.9,
   "weather_code": 0,
   "wind_speed_kmh": 20.5,
   "wind_direction_deg": 315.0,

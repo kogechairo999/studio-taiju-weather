@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T14:04:32+09:00",
- "generated_at_epoch_ms": 1795928672000,
- "current_updated_at": "2026-11-29T14:58:41+09:00",
- "current_updated_at_epoch_ms": 1795931921000,
+ "generated_at": "2026-11-29T14:59:33+09:00",
+ "generated_at_epoch_ms": 1795931973000,
  "point": {
   "id": "daisen",
   "name": "大仙",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 1.9,
-  "apparent_temp_c": -2.0,
-  "weather_code": 51,
+  "apparent_temp_c": -2.3,
+  "weather_code": 3,
   "wind_speed_kmh": 20.5,
   "wind_direction_deg": 292.5,
   "humidity_pct": 87,
@@ -67,7 +65,7 @@
   "temp_min_c": 1.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 2.1,
-  "uv_index_max": 2.8,
+  "uv_index_max": 2.9,
   "wind_speed_max_kmh": 15.1,
   "humidity_avg_pct": 83,
   "jma_weather_code": "214",

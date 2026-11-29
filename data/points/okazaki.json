@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T14:04:32+09:00",
- "generated_at_epoch_ms": 1795928672000,
- "current_updated_at": "2026-11-29T14:58:41+09:00",
- "current_updated_at_epoch_ms": 1795931921000,
+ "generated_at": "2026-11-29T14:59:33+09:00",
+ "generated_at_epoch_ms": 1795931973000,
  "point": {
   "id": "okazaki",
   "name": "岡崎",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 11.5,
-  "apparent_temp_c": 7.0,
+  "apparent_temp_c": 6.6,
   "weather_code": 0,
   "wind_speed_kmh": 13.7,
   "wind_direction_deg": 315.0,
@@ -45,7 +43,7 @@
   "temp_min_c": 5.8,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.9,
-  "uv_index_max": 3.4,
+  "uv_index_max": 3.5,
   "wind_speed_max_kmh": 15.2,
   "humidity_avg_pct": 69,
   "jma_weather_code": "101",

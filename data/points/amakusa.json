@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T14:04:32+09:00",
- "generated_at_epoch_ms": 1795928672000,
- "current_updated_at": "2026-11-29T14:58:41+09:00",
- "current_updated_at_epoch_ms": 1795931921000,
+ "generated_at": "2026-11-29T14:59:33+09:00",
+ "generated_at_epoch_ms": 1795931973000,
  "point": {
   "id": "amakusa",
   "name": "天草",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 13.3,
-  "apparent_temp_c": 9.0,
+  "apparent_temp_c": 9.1,
   "weather_code": 0,
   "wind_speed_kmh": 6.5,
   "wind_direction_deg": 0.0,
@@ -89,7 +87,7 @@
   "temp_min_c": 13.6,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 3.1,
+  "uv_index_max": 3.4,
   "wind_speed_max_kmh": 7.6,
   "humidity_avg_pct": 79,
   "jma_weather_code": "100",
