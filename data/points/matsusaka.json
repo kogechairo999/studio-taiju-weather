@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T11:39:07+09:00",
  "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T11:50:51+09:00",
- "current_updated_at_epoch_ms": 1795920651000,
+ "current_updated_at": "2026-11-29T12:53:14+09:00",
+ "current_updated_at_epoch_ms": 1795924394000,
  "point": {
   "id": "matsusaka",
   "name": "松阪",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.3,
+  "temp_c": 9.5,
   "apparent_temp_c": 5.7,
   "weather_code": 1,
-  "wind_speed_kmh": 16.6,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 67,
-  "observed_at": "2026-11-29T11:40:00+09:00",
+  "humidity_pct": 65,
+  "observed_at": "2026-11-29T12:40:00+09:00",
   "amedas_station_code": "53196",
   "field_sources": {
    "temp_c": "jma",
