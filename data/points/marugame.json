@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T23:03:41+09:00",
  "generated_at_epoch_ms": 1795961021000,
+ "current_updated_at": "2026-11-29T23:04:47+09:00",
+ "current_updated_at_epoch_ms": 1795961087000,
  "point": {
   "id": "marugame",
   "name": "丸亀",
