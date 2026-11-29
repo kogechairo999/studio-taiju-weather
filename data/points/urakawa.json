@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-30T07:46:24+09:00",
  "generated_at_epoch_ms": 1795992384000,
+ "current_updated_at": "2026-11-30T07:47:18+09:00",
+ "current_updated_at_epoch_ms": 1795992438000,
  "point": {
   "id": "urakawa",
   "name": "浦河",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.6,
+  "temp_c": 3.7,
   "apparent_temp_c": -2.5,
   "weather_code": 1,
   "wind_speed_kmh": 18.4,
   "wind_direction_deg": 337.5,
   "humidity_pct": 55,
-  "observed_at": "2026-11-30T07:30:00+09:00",
+  "observed_at": "2026-11-30T07:40:00+09:00",
   "amedas_station_code": "22327",
   "field_sources": {
    "temp_c": "jma",
