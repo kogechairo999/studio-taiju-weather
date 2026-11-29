@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T10:03:29+09:00",
- "generated_at_epoch_ms": 1795914209000,
- "current_updated_at": "2026-11-29T10:52:29+09:00",
- "current_updated_at_epoch_ms": 1795917149000,
+ "generated_at": "2026-11-29T11:13:55+09:00",
+ "generated_at_epoch_ms": 1795918435000,
  "point": {
   "id": "joetsu",
   "name": "上越",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 7.7,
-  "apparent_temp_c": 2.5,
+  "apparent_temp_c": 1.6,
   "weather_code": 51,
-  "wind_speed_kmh": 21.2,
+  "wind_speed_kmh": 23.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 60,
-  "observed_at": "2026-11-29T10:40:00+09:00",
+  "humidity_pct": 57,
+  "observed_at": "2026-11-29T11:00:00+09:00",
   "amedas_station_code": "54651",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-11-29",
   "weather_code": 61,
-  "temp_max_c": 8.0,
+  "temp_max_c": 9.0,
   "temp_min_c": 6.2,
-  "precip_prob_max_pct": 90,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 27.2,
   "uv_index_max": 1.8,
   "wind_speed_max_kmh": 25.6,
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-01",
-  "weather_code": 61,
+  "weather_code": 80,
   "temp_max_c": 19.6,
   "temp_min_c": 8.8,
   "precip_prob_max_pct": 73,
@@ -92,9 +90,9 @@
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 20.8,
   "humidity_avg_pct": 64,
-  "jma_weather_code": null,
+  "jma_weather_code": "202",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T10:03:29+09:00",
- "generated_at_epoch_ms": 1795914209000,
- "current_updated_at": "2026-11-29T10:52:29+09:00",
- "current_updated_at_epoch_ms": 1795917149000,
+ "generated_at": "2026-11-29T11:13:55+09:00",
+ "generated_at_epoch_ms": 1795918435000,
  "point": {
   "id": "kitakyushu",
   "name": "北九州",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.0,
-  "apparent_temp_c": 5.5,
+  "temp_c": 11.0,
+  "apparent_temp_c": 5.8,
   "weather_code": 1,
-  "wind_speed_kmh": 16.6,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 38,
-  "observed_at": "2026-11-29T10:40:00+09:00",
+  "humidity_pct": 36,
+  "observed_at": "2026-11-29T11:00:00+09:00",
   "amedas_station_code": "82056",
   "field_sources": {
    "temp_c": "jma",
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-11-29",
-  "weather_code": 2,
+  "weather_code": 0,
   "temp_max_c": 12.0,
   "temp_min_c": 5.5,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.6,
   "uv_index_max": 3.8,
   "wind_speed_max_kmh": 18.7,
   "humidity_avg_pct": 63,
-  "jma_weather_code": "211",
+  "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-01",
-  "weather_code": 1,
+  "weather_code": 0,
   "temp_max_c": 21.3,
   "temp_min_c": 13.4,
   "precip_prob_max_pct": 16,
@@ -92,9 +90,9 @@
   "uv_index_max": 2.8,
   "wind_speed_max_kmh": 7.7,
   "humidity_avg_pct": 77,
-  "jma_weather_code": null,
+  "jma_weather_code": "100",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T10:03:29+09:00",
- "generated_at_epoch_ms": 1795914209000,
- "current_updated_at": "2026-11-29T10:52:29+09:00",
- "current_updated_at_epoch_ms": 1795917149000,
+ "generated_at": "2026-11-29T11:13:55+09:00",
+ "generated_at_epoch_ms": 1795918435000,
  "point": {
   "id": "yamatokoriyama",
   "name": "大和郡山",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.3,
-  "apparent_temp_c": 5.6,
+  "apparent_temp_c": 6.7,
   "weather_code": 1,
   "wind_speed_kmh": 14.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 62,
-  "observed_at": "2026-11-29T10:40:00+09:00",
+  "humidity_pct": 63,
+  "observed_at": "2026-11-29T11:00:00+09:00",
   "amedas_station_code": "64036",
   "field_sources": {
    "temp_c": "jma",
@@ -65,7 +63,7 @@
   "weather_code": 0,
   "temp_max_c": 16.0,
   "temp_min_c": 4.0,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 7.6,
@@ -92,9 +90,9 @@
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 9.0,
   "humidity_avg_pct": 79,
-  "jma_weather_code": null,
+  "jma_weather_code": "101",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

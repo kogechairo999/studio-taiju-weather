@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T10:03:29+09:00",
- "generated_at_epoch_ms": 1795914209000,
- "current_updated_at": "2026-11-29T10:52:29+09:00",
- "current_updated_at_epoch_ms": 1795917149000,
+ "generated_at": "2026-11-29T11:13:55+09:00",
+ "generated_at_epoch_ms": 1795918435000,
  "point": {
   "id": "aomori",
   "name": "青森",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 2.2,
-  "apparent_temp_c": -3.7,
-  "weather_code": 3,
-  "wind_speed_kmh": 23.8,
-  "wind_direction_deg": 247.5,
-  "humidity_pct": 75,
-  "observed_at": "2026-11-29T10:40:00+09:00",
+  "apparent_temp_c": -3.8,
+  "weather_code": 51,
+  "wind_speed_kmh": 34.2,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 70,
+  "observed_at": "2026-11-29T11:00:00+09:00",
   "amedas_station_code": "31312",
   "field_sources": {
    "temp_c": "jma",
@@ -41,14 +39,14 @@
  "today": {
   "date": "2026-11-29",
   "weather_code": 71,
-  "temp_max_c": 3.0,
+  "temp_max_c": 4.0,
   "temp_min_c": 0.8,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 1.6,
   "uv_index_max": 2.1,
   "wind_speed_max_kmh": 16.3,
   "humidity_avg_pct": 71,
-  "jma_weather_code": "402",
+  "jma_weather_code": "413",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-01",
-  "weather_code": 53,
+  "weather_code": 61,
   "temp_max_c": 11.8,
   "temp_min_c": 5.3,
   "precip_prob_max_pct": 100,
@@ -92,9 +90,9 @@
   "uv_index_max": 1.8,
   "wind_speed_max_kmh": 18.1,
   "humidity_avg_pct": 69,
-  "jma_weather_code": null,
+  "jma_weather_code": "313",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
