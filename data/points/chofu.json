@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T18:52:52+09:00",
- "generated_at_epoch_ms": 1795945972000,
- "current_updated_at": "2026-11-29T19:24:12+09:00",
- "current_updated_at_epoch_ms": 1795947852000,
+ "generated_at": "2026-11-29T19:52:22+09:00",
+ "generated_at_epoch_ms": 1795949542000,
  "point": {
   "id": "chofu",
   "name": "調布",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.5,
-  "apparent_temp_c": 4.6,
+  "temp_c": 8.1,
+  "apparent_temp_c": 3.9,
   "weather_code": 0,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 36,
-  "observed_at": "2026-11-29T19:10:00+09:00",
+  "observed_at": "2026-11-29T19:40:00+09:00",
   "amedas_station_code": "44116",
   "field_sources": {
    "temp_c": "jma",
@@ -210,7 +208,7 @@
    "temp_c": 11.2,
    "humidity_pct": 49,
    "wind_speed_kmh": 11.2,
-   "precip_prob_pct": 11,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -220,7 +218,7 @@
    "temp_c": 12.2,
    "humidity_pct": 44,
    "wind_speed_kmh": 12.1,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -230,7 +228,7 @@
    "temp_c": 13.3,
    "humidity_pct": 41,
    "wind_speed_kmh": 12.6,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -240,7 +238,7 @@
    "temp_c": 13.3,
    "humidity_pct": 39,
    "wind_speed_kmh": 12.9,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -250,7 +248,7 @@
    "temp_c": 13.0,
    "humidity_pct": 38,
    "wind_speed_kmh": 13.0,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

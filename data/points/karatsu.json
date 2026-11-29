@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-29T18:52:52+09:00",
- "generated_at_epoch_ms": 1795945972000,
- "current_updated_at": "2026-11-29T19:24:12+09:00",
- "current_updated_at_epoch_ms": 1795947852000,
+ "generated_at": "2026-11-29T19:52:22+09:00",
+ "generated_at_epoch_ms": 1795949542000,
  "point": {
   "id": "karatsu",
   "name": "唐津",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.5,
-  "apparent_temp_c": 7.2,
+  "temp_c": 8.5,
+  "apparent_temp_c": 6.5,
   "weather_code": 0,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 71,
-  "observed_at": "2026-11-29T19:10:00+09:00",
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 62,
+  "observed_at": "2026-11-29T19:40:00+09:00",
   "amedas_station_code": "85033",
   "field_sources": {
    "temp_c": "jma",
@@ -87,7 +85,7 @@
   "weather_code": 0,
   "temp_max_c": 20.8,
   "temp_min_c": 15.3,
-  "precip_prob_max_pct": 0,
+  "precip_prob_max_pct": 6,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 15.3,
@@ -720,7 +718,7 @@
    "temp_c": 20.7,
    "humidity_pct": 63,
    "wind_speed_kmh": 13.5,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -730,7 +728,7 @@
    "temp_c": 20.8,
    "humidity_pct": 63,
    "wind_speed_kmh": 12.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -740,7 +738,7 @@
    "temp_c": 20.7,
    "humidity_pct": 64,
    "wind_speed_kmh": 11.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -750,7 +748,7 @@
    "temp_c": 20.3,
    "humidity_pct": 66,
    "wind_speed_kmh": 10.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -760,7 +758,7 @@
    "temp_c": 19.3,
    "humidity_pct": 74,
    "wind_speed_kmh": 7.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
