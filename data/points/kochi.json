@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-11-29T11:39:07+09:00",
  "generated_at_epoch_ms": 1795919947000,
- "current_updated_at": "2026-11-29T11:39:59+09:00",
- "current_updated_at_epoch_ms": 1795919999000,
+ "current_updated_at": "2026-11-29T11:50:51+09:00",
+ "current_updated_at_epoch_ms": 1795920651000,
  "point": {
   "id": "kochi",
   "name": "高知",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.0,
+  "temp_c": 14.1,
   "apparent_temp_c": 8.6,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 35,
-  "observed_at": "2026-11-29T11:30:00+09:00",
+  "wind_speed_kmh": 8.6,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 33,
+  "observed_at": "2026-11-29T11:40:00+09:00",
   "amedas_station_code": "74182",
   "field_sources": {
    "temp_c": "jma",
