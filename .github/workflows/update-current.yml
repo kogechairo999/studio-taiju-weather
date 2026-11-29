@@ -17,6 +17,13 @@ on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+  # 全体生成が終わった直後にも現在値を更新する。GitHub の定期実行は
+  # 間引きや大幅な遅れが起きることがあり（2026-11-29 に実測で83分の
+  # 空白）、10分ごとの定期実行だけでは更新間隔が空きすぎるため、
+  # 毎時まわる全体生成の完了を保険の引き金にする。
+  workflow_run:
+    workflows: ["generate-weather"]
+    types: [completed]
 
 permissions:
   contents: write
@@ -28,6 +35,8 @@ concurrency:
 
 jobs:
   update:
+    # 全体生成が失敗したときは、その直後の現在値更新は行わない。
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
