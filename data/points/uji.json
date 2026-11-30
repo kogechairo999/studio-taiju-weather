@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-01T01:06:17+09:00",
- "generated_at_epoch_ms": 1796054777000,
- "current_updated_at": "2026-12-01T01:44:11+09:00",
- "current_updated_at_epoch_ms": 1796057051000,
+ "generated_at": "2026-12-01T02:08:38+09:00",
+ "generated_at_epoch_ms": 1796058518000,
  "point": {
   "id": "uji",
   "name": "宇治",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.2,
-  "apparent_temp_c": 8.3,
+  "temp_c": 7.7,
+  "apparent_temp_c": 8.4,
   "weather_code": 0,
-  "wind_speed_kmh": 4.7,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 95,
-  "observed_at": "2026-12-01T01:30:00+09:00",
+  "humidity_pct": 97,
+  "observed_at": "2026-12-01T02:00:00+09:00",
   "amedas_station_code": "61326",
   "field_sources": {
    "temp_c": "jma",
