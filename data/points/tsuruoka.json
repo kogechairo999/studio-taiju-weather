@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T01:06:17+09:00",
  "generated_at_epoch_ms": 1796054777000,
- "current_updated_at": "2026-12-01T01:07:20+09:00",
- "current_updated_at_epoch_ms": 1796054840000,
+ "current_updated_at": "2026-12-01T01:44:11+09:00",
+ "current_updated_at_epoch_ms": 1796057051000,
  "point": {
   "id": "tsuruoka",
   "name": "鶴岡",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.8,
+  "temp_c": 15.0,
   "apparent_temp_c": 10.5,
   "weather_code": 1,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 247.5,
-  "humidity_pct": 50,
-  "observed_at": "2026-12-01T01:00:00+09:00",
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 48,
+  "observed_at": "2026-12-01T01:30:00+09:00",
   "amedas_station_code": "35141",
   "field_sources": {
    "temp_c": "jma",

@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T01:06:17+09:00",
  "generated_at_epoch_ms": 1796054777000,
- "current_updated_at": "2026-12-01T01:07:20+09:00",
- "current_updated_at_epoch_ms": 1796054840000,
+ "current_updated_at": "2026-12-01T01:44:11+09:00",
+ "current_updated_at_epoch_ms": 1796057051000,
  "point": {
   "id": "nemuro",
   "name": "根室",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.5,
+  "temp_c": 5.9,
   "apparent_temp_c": 1.5,
   "weather_code": 2,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
-  "observed_at": "2026-12-01T01:00:00+09:00",
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 67,
+  "observed_at": "2026-12-01T01:30:00+09:00",
   "amedas_station_code": "18273",
   "field_sources": {
    "temp_c": "jma",
