@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T06:56:09+09:00",
  "generated_at_epoch_ms": 1796075769000,
- "current_updated_at": "2026-12-01T06:57:20+09:00",
- "current_updated_at_epoch_ms": 1796075840000,
+ "current_updated_at": "2026-12-01T07:52:57+09:00",
+ "current_updated_at_epoch_ms": 1796079177000,
  "point": {
   "id": "kitadaito",
   "name": "北大東",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 22.8,
+  "temp_c": 23.1,
   "apparent_temp_c": 22.2,
   "weather_code": 3,
-  "wind_speed_kmh": 31.7,
+  "wind_speed_kmh": 29.2,
   "wind_direction_deg": 67.5,
   "humidity_pct": 67,
-  "observed_at": "2026-12-01T06:50:00+09:00",
+  "observed_at": "2026-12-01T07:40:00+09:00",
   "amedas_station_code": "92006",
   "field_sources": {
    "temp_c": "jma",
