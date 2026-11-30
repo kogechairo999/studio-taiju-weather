@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T02:08:38+09:00",
  "generated_at_epoch_ms": 1796058518000,
+ "current_updated_at": "2026-12-01T02:09:49+09:00",
+ "current_updated_at_epoch_ms": 1796058589000,
  "point": {
   "id": "hikone",
   "name": "彦根",
