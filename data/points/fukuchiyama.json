@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T04:06:03+09:00",
  "generated_at_epoch_ms": 1796065563000,
+ "current_updated_at": "2026-12-01T04:07:03+09:00",
+ "current_updated_at_epoch_ms": 1796065623000,
  "point": {
   "id": "fukuchiyama",
   "name": "福知山",
