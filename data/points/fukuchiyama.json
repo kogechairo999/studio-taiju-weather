@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-30T19:21:49+09:00",
- "generated_at_epoch_ms": 1796034109000,
- "current_updated_at": "2026-11-30T20:55:59+09:00",
- "current_updated_at_epoch_ms": 1796039759000,
+ "generated_at": "2026-11-30T20:59:58+09:00",
+ "generated_at_epoch_ms": 1796039998000,
  "point": {
   "id": "fukuchiyama",
   "name": "福知山",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.0,
-  "apparent_temp_c": 6.0,
+  "temp_c": 5.8,
+  "apparent_temp_c": 5.0,
   "weather_code": 0,
-  "wind_speed_kmh": 2.5,
+  "wind_speed_kmh": 1.8,
   "wind_direction_deg": 292.5,
   "humidity_pct": 100,
-  "observed_at": "2026-11-30T20:40:00+09:00",
+  "observed_at": "2026-11-30T20:50:00+09:00",
   "amedas_station_code": "61187",
   "field_sources": {
    "temp_c": "jma",
@@ -490,7 +488,7 @@
    "temp_c": 18.4,
    "humidity_pct": 67,
    "wind_speed_kmh": 5.8,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -500,7 +498,7 @@
    "temp_c": 18.1,
    "humidity_pct": 68,
    "wind_speed_kmh": 4.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 12,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -510,7 +508,7 @@
    "temp_c": 17.1,
    "humidity_pct": 82,
    "wind_speed_kmh": 1.8,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 19,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -520,7 +518,7 @@
    "temp_c": 16.3,
    "humidity_pct": 79,
    "wind_speed_kmh": 3.5,
-   "precip_prob_pct": 19,
+   "precip_prob_pct": 27,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -530,7 +528,7 @@
    "temp_c": 14.9,
    "humidity_pct": 83,
    "wind_speed_kmh": 5.4,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 29,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -540,7 +538,7 @@
    "temp_c": 14.3,
    "humidity_pct": 82,
    "wind_speed_kmh": 3.1,
-   "precip_prob_pct": 15,
+   "precip_prob_pct": 22,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -550,7 +548,7 @@
    "temp_c": 14.0,
    "humidity_pct": 80,
    "wind_speed_kmh": 1.5,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 9,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"

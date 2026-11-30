@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-30T19:21:49+09:00",
- "generated_at_epoch_ms": 1796034109000,
- "current_updated_at": "2026-11-30T20:55:59+09:00",
- "current_updated_at_epoch_ms": 1796039759000,
+ "generated_at": "2026-11-30T20:59:58+09:00",
+ "generated_at_epoch_ms": 1796039998000,
  "point": {
   "id": "kishiwada",
   "name": "岸和田",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.1,
-  "apparent_temp_c": 12.8,
+  "apparent_temp_c": 13.2,
   "weather_code": 0,
-  "wind_speed_kmh": 6.1,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 91,
-  "observed_at": "2026-11-30T20:40:00+09:00",
+  "humidity_pct": 90,
+  "observed_at": "2026-11-30T20:50:00+09:00",
   "amedas_station_code": "62131",
   "field_sources": {
    "temp_c": "jma",
@@ -87,7 +85,7 @@
   "weather_code": 1,
   "temp_max_c": 17.8,
   "temp_min_c": 13.1,
-  "precip_prob_max_pct": 0,
+  "precip_prob_max_pct": 2,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 7.9,
@@ -540,7 +538,7 @@
    "temp_c": 16.1,
    "humidity_pct": 87,
    "wind_speed_kmh": 4.3,
-   "precip_prob_pct": 5,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -550,7 +548,7 @@
    "temp_c": 15.7,
    "humidity_pct": 89,
    "wind_speed_kmh": 5.7,
-   "precip_prob_pct": 11,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -560,7 +558,7 @@
    "temp_c": 15.5,
    "humidity_pct": 90,
    "wind_speed_kmh": 4.7,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -570,7 +568,7 @@
    "temp_c": 15.6,
    "humidity_pct": 88,
    "wind_speed_kmh": 1.8,
-   "precip_prob_pct": 11,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -580,7 +578,7 @@
    "temp_c": 15.3,
    "humidity_pct": 89,
    "wind_speed_kmh": 7.1,
-   "precip_prob_pct": 5,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -590,7 +588,7 @@
    "temp_c": 14.9,
    "humidity_pct": 88,
    "wind_speed_kmh": 7.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -600,7 +598,7 @@
    "temp_c": 14.3,
    "humidity_pct": 88,
    "wind_speed_kmh": 7.2,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

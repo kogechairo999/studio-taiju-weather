@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-30T19:21:49+09:00",
- "generated_at_epoch_ms": 1796034109000,
- "current_updated_at": "2026-11-30T20:55:59+09:00",
- "current_updated_at_epoch_ms": 1796039759000,
+ "generated_at": "2026-11-30T20:59:58+09:00",
+ "generated_at_epoch_ms": 1796039998000,
  "point": {
   "id": "ogaki",
   "name": "大垣",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.4,
-  "apparent_temp_c": 7.7,
+  "apparent_temp_c": 6.2,
   "weather_code": 0,
-  "wind_speed_kmh": 4.7,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 75,
-  "observed_at": "2026-11-30T20:40:00+09:00",
+  "humidity_pct": 74,
+  "observed_at": "2026-11-30T20:50:00+09:00",
   "amedas_station_code": "52581",
   "field_sources": {
    "temp_c": "jma",
@@ -480,7 +478,7 @@
    "temp_c": 15.5,
    "humidity_pct": 63,
    "wind_speed_kmh": 1.6,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -490,7 +488,7 @@
    "temp_c": 17.8,
    "humidity_pct": 62,
    "wind_speed_kmh": 3.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -500,7 +498,7 @@
    "temp_c": 18.5,
    "humidity_pct": 63,
    "wind_speed_kmh": 8.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -510,7 +508,7 @@
    "temp_c": 17.7,
    "humidity_pct": 67,
    "wind_speed_kmh": 7.5,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -520,7 +518,7 @@
    "temp_c": 16.3,
    "humidity_pct": 75,
    "wind_speed_kmh": 5.4,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -530,7 +528,7 @@
    "temp_c": 15.1,
    "humidity_pct": 81,
    "wind_speed_kmh": 6.8,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -540,7 +538,7 @@
    "temp_c": 14.4,
    "humidity_pct": 81,
    "wind_speed_kmh": 7.1,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -550,7 +548,7 @@
    "temp_c": 13.5,
    "humidity_pct": 81,
    "wind_speed_kmh": 7.1,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
