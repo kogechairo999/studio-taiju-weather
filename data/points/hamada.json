@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-01T05:52:59+09:00",
- "generated_at_epoch_ms": 1796071979000,
- "current_updated_at": "2026-12-01T06:40:18+09:00",
- "current_updated_at_epoch_ms": 1796074818000,
+ "generated_at": "2026-12-01T06:56:09+09:00",
+ "generated_at_epoch_ms": 1796075769000,
  "point": {
   "id": "hamada",
   "name": "浜田",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 17.6,
-  "apparent_temp_c": 13.0,
+  "apparent_temp_c": 13.6,
   "weather_code": 2,
-  "wind_speed_kmh": 26.3,
-  "wind_direction_deg": 202.5,
+  "wind_speed_kmh": 26.6,
+  "wind_direction_deg": 225.0,
   "humidity_pct": 66,
-  "observed_at": "2026-12-01T06:30:00+09:00",
+  "observed_at": "2026-12-01T06:40:00+09:00",
   "amedas_station_code": "68376",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-12-01",
-  "weather_code": 1,
+  "weather_code": 2,
   "temp_max_c": 20.0,
   "temp_min_c": 13.5,
   "precip_prob_max_pct": 10,
@@ -48,7 +46,7 @@
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 32.0,
   "humidity_avg_pct": 74,
-  "jma_weather_code": "101",
+  "jma_weather_code": "211",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
