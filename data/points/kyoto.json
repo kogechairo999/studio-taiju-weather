@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-30T20:59:58+09:00",
- "generated_at_epoch_ms": 1796039998000,
- "current_updated_at": "2026-11-30T22:07:48+09:00",
- "current_updated_at_epoch_ms": 1796044068000,
+ "generated_at": "2026-11-30T22:14:55+09:00",
+ "generated_at_epoch_ms": 1796044495000,
  "point": {
   "id": "kyoto",
   "name": "京都",
@@ -22,10 +20,10 @@
  ],
  "current": {
   "temp_c": 11.6,
-  "apparent_temp_c": 8.9,
+  "apparent_temp_c": 8.6,
   "weather_code": 0,
   "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 22.5,
+  "wind_direction_deg": 27,
   "humidity_pct": 74,
   "observed_at": "2026-11-30T22:00:00+09:00",
   "amedas_station_code": "61286",
@@ -34,7 +32,7 @@
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },

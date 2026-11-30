@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-11-30T20:59:58+09:00",
- "generated_at_epoch_ms": 1796039998000,
- "current_updated_at": "2026-11-30T22:07:48+09:00",
- "current_updated_at_epoch_ms": 1796044068000,
+ "generated_at": "2026-11-30T22:14:55+09:00",
+ "generated_at_epoch_ms": 1796044495000,
  "point": {
   "id": "kumagaya",
   "name": "熊谷",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 5.2,
-  "apparent_temp_c": 3.6,
+  "apparent_temp_c": 2.9,
   "weather_code": 0,
   "wind_speed_kmh": 5.4,
   "wind_direction_deg": 292.5,
