@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T02:56:18+09:00",
  "generated_at_epoch_ms": 1796147778000,
+ "current_updated_at": "2026-12-02T02:58:10+09:00",
+ "current_updated_at_epoch_ms": 1796147890000,
  "point": {
   "id": "amagasaki",
   "name": "尼崎",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.5,
+  "temp_c": 9.6,
   "apparent_temp_c": 10.9,
   "weather_code": 0,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 94,
-  "observed_at": "2026-12-02T02:40:00+09:00",
+  "observed_at": "2026-12-02T02:50:00+09:00",
   "amedas_station_code": "62051",
   "field_sources": {
    "temp_c": "jma",
