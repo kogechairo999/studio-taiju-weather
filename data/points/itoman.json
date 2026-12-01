@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-01T21:10:48+09:00",
  "generated_at_epoch_ms": 1796127048000,
- "current_updated_at": "2026-12-01T21:54:54+09:00",
- "current_updated_at_epoch_ms": 1796129694000,
+ "current_updated_at": "2026-12-02T00:00:31+09:00",
+ "current_updated_at_epoch_ms": 1796137231000,
  "point": {
   "id": "itoman",
   "name": "糸満",
@@ -24,10 +24,10 @@
   "temp_c": 23.1,
   "apparent_temp_c": 22.2,
   "weather_code": 2,
-  "wind_speed_kmh": 25.9,
+  "wind_speed_kmh": 23.4,
   "wind_direction_deg": 90.0,
   "humidity_pct": 71,
-  "observed_at": "2026-12-01T21:40:00+09:00",
+  "observed_at": "2026-12-01T23:50:00+09:00",
   "amedas_station_code": "91236",
   "field_sources": {
    "temp_c": "jma",
