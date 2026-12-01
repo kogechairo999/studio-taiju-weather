@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T08:42:24+09:00",
  "generated_at_epoch_ms": 1796168544000,
+ "current_updated_at": "2026-12-02T08:45:36+09:00",
+ "current_updated_at_epoch_ms": 1796168736000,
  "point": {
   "id": "nichinan",
   "name": "日南",
