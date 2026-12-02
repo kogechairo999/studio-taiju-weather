@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T08:42:24+09:00",
  "generated_at_epoch_ms": 1796168544000,
- "current_updated_at": "2026-12-02T08:45:36+09:00",
- "current_updated_at_epoch_ms": 1796168736000,
+ "current_updated_at": "2026-12-02T09:24:32+09:00",
+ "current_updated_at_epoch_ms": 1796171072000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.6,
+  "temp_c": 1.7,
   "apparent_temp_c": -4.3,
   "weather_code": 71,
-  "wind_speed_kmh": 16.6,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 13.7,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 56,
-  "observed_at": "2026-12-02T08:30:00+09:00",
+  "observed_at": "2026-12-02T09:10:00+09:00",
   "amedas_station_code": "16217",
   "field_sources": {
    "temp_c": "jma",

@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T08:42:24+09:00",
  "generated_at_epoch_ms": 1796168544000,
- "current_updated_at": "2026-12-02T08:45:36+09:00",
- "current_updated_at_epoch_ms": 1796168736000,
+ "current_updated_at": "2026-12-02T09:24:32+09:00",
+ "current_updated_at_epoch_ms": 1796171072000,
  "point": {
   "id": "fukuoka",
   "name": "福岡",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.9,
+  "temp_c": 15.0,
   "apparent_temp_c": 12.8,
   "weather_code": 1,
-  "wind_speed_kmh": 10.1,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 11.2,
+  "wind_direction_deg": 180.0,
   "humidity_pct": 90,
-  "observed_at": "2026-12-02T08:30:00+09:00",
+  "observed_at": "2026-12-02T09:10:00+09:00",
   "amedas_station_code": "82186",
   "field_sources": {
    "temp_c": "jma",
