@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-02T16:14:53+09:00",
- "generated_at_epoch_ms": 1796195693000,
- "current_updated_at": "2026-12-02T18:55:56+09:00",
- "current_updated_at_epoch_ms": 1796205356000,
+ "generated_at": "2026-12-02T19:31:45+09:00",
+ "generated_at_epoch_ms": 1796207505000,
  "point": {
   "id": "tsukuba",
   "name": "つくば",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.6,
-  "apparent_temp_c": 11.8,
+  "temp_c": 13.1,
+  "apparent_temp_c": 9.9,
   "weather_code": 1,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-02T18:40:00+09:00",
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 73,
+  "observed_at": "2026-12-02T19:20:00+09:00",
   "amedas_station_code": "40336",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-02",
   "weather_code": 3,
-  "temp_max_c": 18.0,
+  "temp_max_c": 16.2,
   "temp_min_c": 6.1,
   "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.0,
@@ -51,7 +49,7 @@
   "jma_weather_code": "200",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",

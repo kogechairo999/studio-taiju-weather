@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-02T16:14:53+09:00",
- "generated_at_epoch_ms": 1796195693000,
- "current_updated_at": "2026-12-02T18:55:56+09:00",
- "current_updated_at_epoch_ms": 1796205356000,
+ "generated_at": "2026-12-02T19:31:45+09:00",
+ "generated_at_epoch_ms": 1796207505000,
  "point": {
   "id": "hamada",
   "name": "浜田",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.1,
-  "apparent_temp_c": 18.0,
-  "weather_code": 0,
-  "wind_speed_kmh": 7.2,
+  "temp_c": 15.5,
+  "apparent_temp_c": 15.0,
+  "weather_code": 1,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 87,
-  "observed_at": "2026-12-02T18:40:00+09:00",
+  "humidity_pct": 89,
+  "observed_at": "2026-12-02T19:20:00+09:00",
   "amedas_station_code": "68376",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-02",
   "weather_code": 2,
-  "temp_max_c": 22.0,
+  "temp_max_c": 18.3,
   "temp_min_c": 14.1,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
@@ -51,7 +49,7 @@
   "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -64,7 +62,7 @@
   "date": "2026-12-03",
   "weather_code": 61,
   "temp_max_c": 20.0,
-  "temp_min_c": 14.0,
+  "temp_min_c": 15.0,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 11.8,
   "uv_index_max": 1.6,

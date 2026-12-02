@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-02T16:14:53+09:00",
- "generated_at_epoch_ms": 1796195693000,
- "current_updated_at": "2026-12-02T18:55:56+09:00",
- "current_updated_at_epoch_ms": 1796205356000,
+ "generated_at": "2026-12-02T19:31:45+09:00",
+ "generated_at_epoch_ms": 1796207505000,
  "point": {
   "id": "hyuga",
   "name": "日向",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 14.8,
-  "apparent_temp_c": 19.9,
-  "weather_code": 1,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-02T18:40:00+09:00",
+  "apparent_temp_c": 17.0,
+  "weather_code": 0,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 89,
+  "observed_at": "2026-12-02T19:20:00+09:00",
   "amedas_station_code": "87181",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-02",
   "weather_code": 2,
-  "temp_max_c": 21.0,
+  "temp_max_c": 19.9,
   "temp_min_c": 13.1,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
@@ -51,7 +49,7 @@
   "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -63,7 +61,7 @@
  "tomorrow": {
   "date": "2026-12-03",
   "weather_code": 80,
-  "temp_max_c": 23.0,
+  "temp_max_c": 21.0,
   "temp_min_c": 13.0,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 0.0,

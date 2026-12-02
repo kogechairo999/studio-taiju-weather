@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-02T16:14:53+09:00",
- "generated_at_epoch_ms": 1796195693000,
- "current_updated_at": "2026-12-02T18:55:56+09:00",
- "current_updated_at_epoch_ms": 1796205356000,
+ "generated_at": "2026-12-02T19:31:45+09:00",
+ "generated_at_epoch_ms": 1796207505000,
  "point": {
   "id": "nanao",
   "name": "七尾",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.6,
-  "apparent_temp_c": 11.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 45.0,
+  "temp_c": 9.7,
+  "apparent_temp_c": 10.2,
+  "weather_code": 0,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-02T18:40:00+09:00",
+  "observed_at": "2026-12-02T19:20:00+09:00",
   "amedas_station_code": "56146",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-02",
   "weather_code": 0,
-  "temp_max_c": 17.0,
+  "temp_max_c": 14.4,
   "temp_min_c": 10.7,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 2.6,
   "wind_speed_max_kmh": 10.6,
@@ -51,7 +49,7 @@
   "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -64,7 +62,7 @@
   "date": "2026-12-03",
   "weather_code": 80,
   "temp_max_c": 20.0,
-  "temp_min_c": 10.0,
+  "temp_min_c": 9.0,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 23.0,
   "uv_index_max": 3.1,
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-04",
-  "weather_code": 2,
+  "weather_code": 1,
   "temp_max_c": 11.3,
   "temp_min_c": 7.2,
   "precip_prob_max_pct": 22,
@@ -92,7 +90,7 @@
   "uv_index_max": 3.1,
   "wind_speed_max_kmh": 13.6,
   "humidity_avg_pct": 64,
-  "jma_weather_code": "211",
+  "jma_weather_code": "101",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "open-meteo",

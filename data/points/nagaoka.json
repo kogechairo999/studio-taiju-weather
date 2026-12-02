@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-02T16:14:53+09:00",
- "generated_at_epoch_ms": 1796195693000,
- "current_updated_at": "2026-12-02T18:55:56+09:00",
- "current_updated_at_epoch_ms": 1796205356000,
+ "generated_at": "2026-12-02T19:31:45+09:00",
+ "generated_at_epoch_ms": 1796207505000,
  "point": {
   "id": "nagaoka",
   "name": "長岡",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.6,
-  "apparent_temp_c": 9.5,
-  "weather_code": 1,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-02T18:40:00+09:00",
+  "temp_c": 8.1,
+  "apparent_temp_c": 6.8,
+  "weather_code": 0,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 82,
+  "observed_at": "2026-12-02T19:20:00+09:00",
   "amedas_station_code": "54501",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-02",
   "weather_code": 0,
-  "temp_max_c": 15.0,
+  "temp_max_c": 13.5,
   "temp_min_c": 7.2,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
@@ -51,7 +49,7 @@
   "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -62,15 +60,15 @@
  },
  "tomorrow": {
   "date": "2026-12-03",
-  "weather_code": 61,
+  "weather_code": 80,
   "temp_max_c": 19.0,
-  "temp_min_c": 5.0,
+  "temp_min_c": 6.0,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 18.2,
   "uv_index_max": 3.0,
   "wind_speed_max_kmh": 20.9,
   "humidity_avg_pct": 69,
-  "jma_weather_code": "114",
+  "jma_weather_code": "112",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -92,7 +90,7 @@
   "uv_index_max": 3.0,
   "wind_speed_max_kmh": 16.1,
   "humidity_avg_pct": 67,
-  "jma_weather_code": "202",
+  "jma_weather_code": "102",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "open-meteo",
