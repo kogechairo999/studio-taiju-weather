@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T13:16:54+09:00",
  "generated_at_epoch_ms": 1796185014000,
+ "current_updated_at": "2026-12-02T13:18:14+09:00",
+ "current_updated_at_epoch_ms": 1796185094000,
  "point": {
   "id": "hinokage",
   "name": "日之影",
