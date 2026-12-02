@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-03T08:54:11+09:00",
  "generated_at_epoch_ms": 1796255651000,
+ "current_updated_at": "2026-12-03T08:55:13+09:00",
+ "current_updated_at_epoch_ms": 1796255713000,
  "point": {
   "id": "kiryu",
   "name": "桐生",
