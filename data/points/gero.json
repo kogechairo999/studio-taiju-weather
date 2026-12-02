@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-02T19:31:45+09:00",
  "generated_at_epoch_ms": 1796207505000,
- "current_updated_at": "2026-12-02T19:33:17+09:00",
- "current_updated_at_epoch_ms": 1796207597000,
+ "current_updated_at": "2026-12-02T21:08:13+09:00",
+ "current_updated_at_epoch_ms": 1796213293000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -21,20 +21,20 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.6,
+  "temp_c": 5.3,
   "apparent_temp_c": 5.3,
   "weather_code": 0,
-  "wind_speed_kmh": 0.4,
-  "wind_direction_deg": 98,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-02T19:20:00+09:00",
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 98,
+  "observed_at": "2026-12-02T21:00:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "open-meteo",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },
