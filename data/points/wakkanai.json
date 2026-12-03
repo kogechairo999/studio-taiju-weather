@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T11:15:56+09:00",
- "generated_at_epoch_ms": 1796264156000,
- "current_updated_at": "2026-12-03T12:15:51+09:00",
- "current_updated_at_epoch_ms": 1796267751000,
+ "generated_at": "2026-12-03T14:08:19+09:00",
+ "generated_at_epoch_ms": 1796274499000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -0.6,
-  "apparent_temp_c": -3.1,
-  "weather_code": 71,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 82,
-  "observed_at": "2026-12-03T12:00:00+09:00",
+  "temp_c": -0.5,
+  "apparent_temp_c": -3.2,
+  "weather_code": 73,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 84,
+  "observed_at": "2026-12-03T14:00:00+09:00",
   "amedas_station_code": "11016",
   "field_sources": {
    "temp_c": "jma",
@@ -44,10 +42,10 @@
   "temp_max_c": 1.0,
   "temp_min_c": -0.3,
   "precip_prob_max_pct": 70,
-  "precip_sum_mm": 7.4,
+  "precip_sum_mm": 6.5,
   "uv_index_max": null,
   "wind_speed_max_kmh": 28.2,
-  "humidity_avg_pct": 80,
+  "humidity_avg_pct": 91,
   "jma_weather_code": "400",
   "field_sources": {
    "weather_code": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-03T12:00:00+09:00",
-   "temp_c": 0.0,
-   "humidity_pct": 69,
-   "wind_speed_kmh": 3.5,
-   "precip_prob_pct": 100,
-   "precip_mm": 1.0,
-   "weather_code": 71,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-03T15:00:00+09:00",
-   "temp_c": -0.1,
-   "humidity_pct": 77,
+   "temp_c": -0.3,
+   "humidity_pct": 91,
    "wind_speed_kmh": 6.8,
    "precip_prob_pct": 100,
    "precip_mm": 1.7,
@@ -124,8 +112,8 @@
   },
   {
    "time": "2026-12-03T18:00:00+09:00",
-   "temp_c": -0.1,
-   "humidity_pct": 86,
+   "temp_c": -0.3,
+   "humidity_pct": 92,
    "wind_speed_kmh": 8.4,
    "precip_prob_pct": 100,
    "precip_mm": 0.8,
