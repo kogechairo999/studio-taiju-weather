@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-03T20:21:44+09:00",
  "generated_at_epoch_ms": 1796296904000,
- "current_updated_at": "2026-12-03T20:22:51+09:00",
- "current_updated_at_epoch_ms": 1796296971000,
+ "current_updated_at": "2026-12-03T22:05:08+09:00",
+ "current_updated_at_epoch_ms": 1796303108000,
  "point": {
   "id": "gojo",
   "name": "五條",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.0,
+  "temp_c": 14.5,
   "apparent_temp_c": 16.2,
   "weather_code": 55,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-03T20:10:00+09:00",
+  "observed_at": "2026-12-03T21:50:00+09:00",
   "amedas_station_code": "64127",
   "field_sources": {
    "temp_c": "jma",
