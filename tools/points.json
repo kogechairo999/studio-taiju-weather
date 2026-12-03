@@ -4226,5 +4226,19 @@
   "amedas_station_name": "与那国島",
   "amedas_station_distance_km": 1.0,
   "amedas_station_humidity": true
+ },
+ {
+  "id": "nishitokyo",
+  "jma_office_code": "130000",
+  "latitude": 35.725,
+  "longitude": 139.54,
+  "name": "西東京",
+  "prefecture": "東京都",
+  "jma_area_code": "130010",
+  "jma_temps_area_code": "44132",
+  "amedas_station_code": "44071",
+  "amedas_station_name": "練馬",
+  "amedas_station_distance_km": 4.9,
+  "amedas_station_humidity": true
  }
 ]
