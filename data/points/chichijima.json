@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T23:08:47+09:00",
- "generated_at_epoch_ms": 1796306927000,
- "current_updated_at": "2026-12-03T23:10:02+09:00",
- "current_updated_at_epoch_ms": 1796307002000,
+ "generated_at": "2026-12-03T23:56:07+09:00",
+ "generated_at_epoch_ms": 1796309767000,
  "point": {
   "id": "chichijima",
   "name": "父島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 24.7,
-  "apparent_temp_c": 25.2,
+  "apparent_temp_c": 25.0,
   "weather_code": 0,
-  "wind_speed_kmh": 20.9,
+  "wind_speed_kmh": 23.8,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 87,
-  "observed_at": "2026-12-03T23:00:00+09:00",
+  "humidity_pct": 86,
+  "observed_at": "2026-12-03T23:40:00+09:00",
   "amedas_station_code": "44301",
   "field_sources": {
    "temp_c": "jma",

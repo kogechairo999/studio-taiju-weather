@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T23:08:47+09:00",
- "generated_at_epoch_ms": 1796306927000,
+ "generated_at": "2026-12-03T23:56:07+09:00",
+ "generated_at_epoch_ms": 1796309767000,
  "points": [
   {
    "id": "sapporo",
@@ -2418,6 +2418,14 @@
    "latitude": 24.4667,
    "longitude": 123.0,
    "file": "points/yonaguni.json"
+  },
+  {
+   "id": "nishitokyo",
+   "name": "西東京",
+   "prefecture": "東京都",
+   "latitude": 35.725,
+   "longitude": 139.54,
+   "file": "points/nishitokyo.json"
   }
  ]
 }

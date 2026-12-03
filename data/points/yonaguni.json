@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T23:08:47+09:00",
- "generated_at_epoch_ms": 1796306927000,
- "current_updated_at": "2026-12-03T23:10:02+09:00",
- "current_updated_at_epoch_ms": 1796307002000,
+ "generated_at": "2026-12-03T23:56:07+09:00",
+ "generated_at_epoch_ms": 1796309767000,
  "point": {
   "id": "yonaguni",
   "name": "与那国",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 24.3,
-  "apparent_temp_c": 26.4,
-  "weather_code": 0,
-  "wind_speed_kmh": 10.4,
+  "temp_c": 24.4,
+  "apparent_temp_c": 26.3,
+  "weather_code": 1,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 81,
-  "observed_at": "2026-12-03T23:00:00+09:00",
+  "humidity_pct": 80,
+  "observed_at": "2026-12-03T23:40:00+09:00",
   "amedas_station_code": "94017",
   "field_sources": {
    "temp_c": "jma",

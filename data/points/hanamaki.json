@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T23:08:47+09:00",
- "generated_at_epoch_ms": 1796306927000,
- "current_updated_at": "2026-12-03T23:10:02+09:00",
- "current_updated_at_epoch_ms": 1796307002000,
+ "generated_at": "2026-12-03T23:56:07+09:00",
+ "generated_at_epoch_ms": 1796309767000,
  "point": {
   "id": "hanamaki",
   "name": "花巻",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.1,
-  "apparent_temp_c": 3.5,
+  "temp_c": 7.6,
+  "apparent_temp_c": 2.4,
   "weather_code": 2,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 14.8,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-03T23:00:00+09:00",
+  "humidity_pct": 75,
+  "observed_at": "2026-12-03T23:40:00+09:00",
   "amedas_station_code": "33576",
   "field_sources": {
    "temp_c": "jma",

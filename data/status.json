@@ -1,10 +1,10 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-03T23:08:47+09:00",
- "generated_at_epoch_ms": 1796306927000,
+ "generated_at": "2026-12-03T23:56:07+09:00",
+ "generated_at_epoch_ms": 1796309767000,
  "run_result": "ok",
- "points_total": 302,
- "points_ok": 302,
+ "points_total": 303,
+ "points_ok": 303,
  "points_kept_previous": 0,
  "points_failed": 0,
  "points_detail": {
@@ -309,7 +309,8 @@
   "miyoshi": "ok",
   "hinokage": "ok",
   "kitadaito": "ok",
-  "yonaguni": "ok"
+  "yonaguni": "ok",
+  "nishitokyo": "ok"
  },
  "sources_status": {
   "jma": "ok",
@@ -320,12 +321,12 @@
  },
  "sources_detail": {
   "jma": {
-   "attempted": 302,
-   "ok": 302
+   "attempted": 303,
+   "ok": 303
   },
   "open-meteo": {
-   "attempted": 302,
-   "ok": 302
+   "attempted": 303,
+   "ok": 303
   },
   "openweather": {
    "attempted": 0,
