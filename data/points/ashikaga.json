@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T03:57:51+09:00",
  "generated_at_epoch_ms": 1796324271000,
- "current_updated_at": "2026-12-04T03:59:38+09:00",
- "current_updated_at_epoch_ms": 1796324378000,
+ "current_updated_at": "2026-12-04T04:31:09+09:00",
+ "current_updated_at_epoch_ms": 1796326269000,
  "point": {
   "id": "ashikaga",
   "name": "足利",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.1,
+  "temp_c": 11.5,
   "apparent_temp_c": 6.2,
   "weather_code": 0,
-  "wind_speed_kmh": 16.9,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 36,
-  "observed_at": "2026-12-04T03:50:00+09:00",
+  "wind_speed_kmh": 18.0,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 38,
+  "observed_at": "2026-12-04T04:20:00+09:00",
   "amedas_station_code": "41361",
   "field_sources": {
    "temp_c": "jma",

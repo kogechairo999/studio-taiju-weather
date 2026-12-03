@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T03:57:51+09:00",
  "generated_at_epoch_ms": 1796324271000,
- "current_updated_at": "2026-12-04T03:59:38+09:00",
- "current_updated_at_epoch_ms": 1796324378000,
+ "current_updated_at": "2026-12-04T04:31:09+09:00",
+ "current_updated_at_epoch_ms": 1796326269000,
  "point": {
   "id": "hitoyoshi",
   "name": "人吉",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.3,
+  "temp_c": 10.6,
   "apparent_temp_c": 13.4,
   "weather_code": 1,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-04T03:50:00+09:00",
+  "observed_at": "2026-12-04T04:20:00+09:00",
   "amedas_station_code": "86467",
   "field_sources": {
    "temp_c": "jma",
