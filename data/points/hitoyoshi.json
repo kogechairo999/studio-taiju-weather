@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T01:59:13+09:00",
  "generated_at_epoch_ms": 1796317153000,
+ "current_updated_at": "2026-12-04T02:01:29+09:00",
+ "current_updated_at_epoch_ms": 1796317289000,
  "point": {
   "id": "hitoyoshi",
   "name": "人吉",
