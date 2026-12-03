@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-04T06:03:02+09:00",
- "generated_at_epoch_ms": 1796331782000,
- "current_updated_at": "2026-12-04T06:36:14+09:00",
- "current_updated_at_epoch_ms": 1796333774000,
+ "generated_at": "2026-12-04T07:43:18+09:00",
+ "generated_at_epoch_ms": 1796337798000,
  "point": {
   "id": "ise",
   "name": "伊勢",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.2,
-  "apparent_temp_c": 6.0,
+  "apparent_temp_c": 5.7,
   "weather_code": 0,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 13.0,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-04T06:20:00+09:00",
+  "humidity_pct": 69,
+  "observed_at": "2026-12-04T07:30:00+09:00",
   "amedas_station_code": "53196",
   "field_sources": {
    "temp_c": "jma",
