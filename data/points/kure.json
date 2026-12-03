@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T01:59:13+09:00",
  "generated_at_epoch_ms": 1796317153000,
- "current_updated_at": "2026-12-04T02:01:29+09:00",
- "current_updated_at_epoch_ms": 1796317289000,
+ "current_updated_at": "2026-12-04T02:41:31+09:00",
+ "current_updated_at_epoch_ms": 1796319691000,
  "point": {
   "id": "kure",
   "name": "呉",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.5,
+  "temp_c": 13.1,
   "apparent_temp_c": 9.8,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 12.6,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 68,
-  "observed_at": "2026-12-04T01:50:00+09:00",
+  "humidity_pct": 67,
+  "observed_at": "2026-12-04T02:30:00+09:00",
   "amedas_station_code": "67511",
   "field_sources": {
    "temp_c": "jma",

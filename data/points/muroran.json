@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T01:59:13+09:00",
  "generated_at_epoch_ms": 1796317153000,
- "current_updated_at": "2026-12-04T02:01:29+09:00",
- "current_updated_at_epoch_ms": 1796317289000,
+ "current_updated_at": "2026-12-04T02:41:31+09:00",
+ "current_updated_at_epoch_ms": 1796319691000,
  "point": {
   "id": "muroran",
   "name": "室蘭",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.5,
+  "temp_c": 1.1,
   "apparent_temp_c": -6.9,
   "weather_code": 0,
-  "wind_speed_kmh": 33.8,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 56,
-  "observed_at": "2026-12-04T01:50:00+09:00",
+  "wind_speed_kmh": 31.0,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 65,
+  "observed_at": "2026-12-04T02:30:00+09:00",
   "amedas_station_code": "21323",
   "field_sources": {
    "temp_c": "jma",
