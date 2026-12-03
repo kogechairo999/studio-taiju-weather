@@ -1,11 +1,11 @@
 {
  "format_version": 1,
- "updated_at": "2026-12-03T23:10:02+09:00",
- "updated_at_epoch_ms": 1796307002000,
- "amedas_observed_at": "2026-12-03T23:00:00+09:00",
+ "updated_at": "2026-12-03T23:57:09+09:00",
+ "updated_at_epoch_ms": 1796309829000,
+ "amedas_observed_at": "2026-12-03T23:50:00+09:00",
  "run_result": "ok",
- "points_total": 302,
- "points_updated": 302,
+ "points_total": 303,
+ "points_updated": 303,
  "points_kept_previous": 0,
  "points_missing_file": 0,
  "points_detail": {
@@ -310,6 +310,7 @@
   "miyoshi": "updated",
   "hinokage": "updated",
   "kitadaito": "updated",
-  "yonaguni": "updated"
+  "yonaguni": "updated",
+  "nishitokyo": "updated"
  }
 }

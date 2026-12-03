@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-03T23:56:07+09:00",
  "generated_at_epoch_ms": 1796309767000,
+ "current_updated_at": "2026-12-03T23:57:09+09:00",
+ "current_updated_at_epoch_ms": 1796309829000,
  "point": {
   "id": "sumoto",
   "name": "洲本",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.6,
+  "temp_c": 14.2,
   "apparent_temp_c": 11.0,
   "weather_code": 2,
-  "wind_speed_kmh": 20.2,
+  "wind_speed_kmh": 23.8,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 83,
-  "observed_at": "2026-12-03T23:40:00+09:00",
+  "humidity_pct": 79,
+  "observed_at": "2026-12-03T23:50:00+09:00",
   "amedas_station_code": "63571",
   "field_sources": {
    "temp_c": "jma",
