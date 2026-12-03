@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-03T23:08:47+09:00",
  "generated_at_epoch_ms": 1796306927000,
+ "current_updated_at": "2026-12-03T23:10:02+09:00",
+ "current_updated_at_epoch_ms": 1796307002000,
  "point": {
   "id": "amakusa",
   "name": "天草",
