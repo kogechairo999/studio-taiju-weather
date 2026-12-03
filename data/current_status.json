@@ -1,8 +1,8 @@
 {
  "format_version": 1,
- "updated_at": "2026-12-03T19:42:05+09:00",
- "updated_at_epoch_ms": 1796294525000,
- "amedas_observed_at": "2026-12-03T19:30:00+09:00",
+ "updated_at": "2026-12-03T20:22:51+09:00",
+ "updated_at_epoch_ms": 1796296971000,
+ "amedas_observed_at": "2026-12-03T20:10:00+09:00",
  "run_result": "ok",
  "points_total": 302,
  "points_updated": 302,

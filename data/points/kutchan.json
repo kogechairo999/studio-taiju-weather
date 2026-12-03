@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-03T20:21:44+09:00",
  "generated_at_epoch_ms": 1796296904000,
+ "current_updated_at": "2026-12-03T20:22:51+09:00",
+ "current_updated_at_epoch_ms": 1796296971000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
