@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-04T16:17:45+09:00",
- "generated_at_epoch_ms": 1796368665000,
- "current_updated_at": "2026-12-04T17:21:42+09:00",
- "current_updated_at_epoch_ms": 1796372502000,
+ "generated_at": "2026-12-04T18:07:49+09:00",
+ "generated_at_epoch_ms": 1796375269000,
  "point": {
   "id": "kumejima",
   "name": "久米島",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 23.9,
-  "apparent_temp_c": 25.3,
+  "temp_c": 23.1,
+  "apparent_temp_c": 24.9,
   "weather_code": 2,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 90.0,
-  "humidity_pct": 73,
-  "observed_at": "2026-12-04T17:10:00+09:00",
+  "humidity_pct": 77,
+  "observed_at": "2026-12-04T18:00:00+09:00",
   "amedas_station_code": "91146",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-04",
   "weather_code": 0,
-  "temp_max_c": 26.0,
+  "temp_max_c": 23.9,
   "temp_min_c": 22.4,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.2,
@@ -51,7 +49,7 @@
   "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -62,7 +60,7 @@
  },
  "tomorrow": {
   "date": "2026-12-05",
-  "weather_code": 1,
+  "weather_code": 0,
   "temp_max_c": 27.0,
   "temp_min_c": 21.0,
   "precip_prob_max_pct": 10,
@@ -70,7 +68,7 @@
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 30.1,
   "humidity_avg_pct": 78,
-  "jma_weather_code": "101",
+  "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
