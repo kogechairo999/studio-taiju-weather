@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T19:58:27+09:00",
  "generated_at_epoch_ms": 1796381907000,
- "current_updated_at": "2026-12-04T19:59:38+09:00",
- "current_updated_at_epoch_ms": 1796381978000,
+ "current_updated_at": "2026-12-04T20:46:37+09:00",
+ "current_updated_at_epoch_ms": 1796384797000,
  "point": {
   "id": "higashiosaka",
   "name": "東大阪",
@@ -21,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 12.7,
+  "temp_c": 12.1,
   "apparent_temp_c": 10.1,
   "weather_code": 1,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 55,
-  "observed_at": "2026-12-04T19:50:00+09:00",
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 57,
+  "observed_at": "2026-12-04T20:30:00+09:00",
   "amedas_station_code": "62078",
   "field_sources": {
    "temp_c": "jma",
