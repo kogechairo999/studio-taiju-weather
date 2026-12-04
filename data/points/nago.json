@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-05T05:11:08+09:00",
  "generated_at_epoch_ms": 1796415068000,
+ "current_updated_at": "2026-12-05T05:12:43+09:00",
+ "current_updated_at_epoch_ms": 1796415163000,
  "point": {
   "id": "nago",
   "name": "名護",
