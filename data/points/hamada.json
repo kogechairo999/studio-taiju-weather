@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-05T01:06:03+09:00",
  "generated_at_epoch_ms": 1796400363000,
+ "current_updated_at": "2026-12-05T01:07:15+09:00",
+ "current_updated_at_epoch_ms": 1796400435000,
  "point": {
   "id": "hamada",
   "name": "浜田",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.0,
+  "temp_c": 16.1,
   "apparent_temp_c": 12.0,
   "weather_code": 1,
-  "wind_speed_kmh": 20.2,
+  "wind_speed_kmh": 21.2,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 68,
-  "observed_at": "2026-12-05T00:50:00+09:00",
+  "humidity_pct": 69,
+  "observed_at": "2026-12-05T01:00:00+09:00",
   "amedas_station_code": "68376",
   "field_sources": {
    "temp_c": "jma",
