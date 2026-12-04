@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-04T18:07:49+09:00",
- "generated_at_epoch_ms": 1796375269000,
- "current_updated_at": "2026-12-04T19:42:46+09:00",
- "current_updated_at_epoch_ms": 1796380966000,
+ "generated_at": "2026-12-04T19:58:27+09:00",
+ "generated_at_epoch_ms": 1796381907000,
  "point": {
   "id": "oshima-izu",
   "name": "大島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 12.8,
-  "apparent_temp_c": 12.0,
+  "apparent_temp_c": 11.7,
   "weather_code": 0,
-  "wind_speed_kmh": 18.0,
+  "wind_speed_kmh": 18.4,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 78,
-  "observed_at": "2026-12-04T19:30:00+09:00",
+  "humidity_pct": 77,
+  "observed_at": "2026-12-04T19:50:00+09:00",
   "amedas_station_code": "44172",
   "field_sources": {
    "temp_c": "jma",
