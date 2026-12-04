@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-04T10:14:54+09:00",
  "generated_at_epoch_ms": 1796346894000,
- "current_updated_at": "2026-12-04T10:36:44+09:00",
- "current_updated_at_epoch_ms": 1796348204000,
+ "current_updated_at": "2026-12-04T12:24:24+09:00",
+ "current_updated_at_epoch_ms": 1796354664000,
  "point": {
   "id": "minamisoma",
   "name": "南相馬",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.4,
+  "temp_c": 12.8,
   "apparent_temp_c": 4.3,
   "weather_code": 0,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 36,
-  "observed_at": "2026-12-04T10:20:00+09:00",
+  "wind_speed_kmh": 11.2,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 37,
+  "observed_at": "2026-12-04T12:10:00+09:00",
   "amedas_station_code": "36411",
   "field_sources": {
    "temp_c": "jma",
