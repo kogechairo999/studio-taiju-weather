@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-05T07:53:49+09:00",
  "generated_at_epoch_ms": 1796424829000,
- "current_updated_at": "2026-12-05T07:55:24+09:00",
- "current_updated_at_epoch_ms": 1796424924000,
+ "current_updated_at": "2026-12-05T08:35:21+09:00",
+ "current_updated_at_epoch_ms": 1796427321000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -24,10 +24,10 @@
   "temp_c": -3.4,
   "apparent_temp_c": -6.1,
   "weather_code": 71,
-  "wind_speed_kmh": 6.5,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 202.5,
   "humidity_pct": 90,
-  "observed_at": "2026-12-05T07:40:00+09:00",
+  "observed_at": "2026-12-05T08:20:00+09:00",
   "amedas_station_code": "11016",
   "field_sources": {
    "temp_c": "jma",
