@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T06:46:33+09:00",
- "generated_at_epoch_ms": 1796507193000,
- "current_updated_at": "2026-12-06T07:25:53+09:00",
- "current_updated_at_epoch_ms": 1796509553000,
+ "generated_at": "2026-12-06T07:45:03+09:00",
+ "generated_at_epoch_ms": 1796510703000,
  "point": {
   "id": "numata",
   "name": "沼田",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 7.3,
-  "apparent_temp_c": 6.1,
+  "apparent_temp_c": 6.3,
   "weather_code": 63,
-  "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 135.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-06T07:10:00+09:00",
+  "observed_at": "2026-12-06T07:30:00+09:00",
   "amedas_station_code": "42146",
   "field_sources": {
    "temp_c": "jma",
