@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T10:20:20+09:00",
- "generated_at_epoch_ms": 1796433620000,
- "current_updated_at": "2026-12-05T11:12:44+09:00",
- "current_updated_at_epoch_ms": 1796436764000,
+ "generated_at": "2026-12-05T11:57:35+09:00",
+ "generated_at_epoch_ms": 1796439455000,
  "point": {
   "id": "nishinoomote",
   "name": "西之表",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 23.2,
-  "apparent_temp_c": 22.4,
+  "apparent_temp_c": 23.1,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 67,
-  "observed_at": "2026-12-05T11:00:00+09:00",
+  "humidity_pct": 66,
+  "observed_at": "2026-12-05T11:50:00+09:00",
   "amedas_station_code": "88612",
   "field_sources": {
    "temp_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-07",
-  "weather_code": 1,
+  "weather_code": 80,
   "temp_max_c": 24.6,
   "temp_min_c": 22.4,
   "precip_prob_max_pct": 75,
@@ -92,9 +90,9 @@
   "uv_index_max": 4.2,
   "wind_speed_max_kmh": 24.2,
   "humidity_avg_pct": 88,
-  "jma_weather_code": null,
+  "jma_weather_code": "202",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

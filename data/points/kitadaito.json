@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T10:20:20+09:00",
- "generated_at_epoch_ms": 1796433620000,
- "current_updated_at": "2026-12-05T11:12:44+09:00",
- "current_updated_at_epoch_ms": 1796436764000,
+ "generated_at": "2026-12-05T11:57:35+09:00",
+ "generated_at_epoch_ms": 1796439455000,
  "point": {
   "id": "kitadaito",
   "name": "北大東",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 26.1,
-  "apparent_temp_c": 24.1,
-  "weather_code": 1,
+  "temp_c": 26.6,
+  "apparent_temp_c": 24.6,
+  "weather_code": 3,
   "wind_speed_kmh": 24.8,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-05T11:00:00+09:00",
+  "humidity_pct": 69,
+  "observed_at": "2026-12-05T11:50:00+09:00",
   "amedas_station_code": "92006",
   "field_sources": {
    "temp_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-07",
-  "weather_code": 2,
+  "weather_code": 1,
   "temp_max_c": 25.5,
   "temp_min_c": 24.7,
   "precip_prob_max_pct": 0,
@@ -92,9 +90,9 @@
   "uv_index_max": 5.1,
   "wind_speed_max_kmh": 21.0,
   "humidity_avg_pct": 76,
-  "jma_weather_code": null,
+  "jma_weather_code": "101",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

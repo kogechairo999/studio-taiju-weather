@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T10:20:20+09:00",
- "generated_at_epoch_ms": 1796433620000,
- "current_updated_at": "2026-12-05T11:12:44+09:00",
- "current_updated_at_epoch_ms": 1796436764000,
+ "generated_at": "2026-12-05T11:57:35+09:00",
+ "generated_at_epoch_ms": 1796439455000,
  "point": {
   "id": "yokote",
   "name": "横手",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.3,
-  "apparent_temp_c": 5.4,
+  "temp_c": 9.7,
+  "apparent_temp_c": 6.7,
   "weather_code": 0,
-  "wind_speed_kmh": 9.4,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-05T11:00:00+09:00",
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 68,
+  "observed_at": "2026-12-05T11:50:00+09:00",
   "amedas_station_code": "32596",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-12-05",
-  "weather_code": 1,
+  "weather_code": 2,
   "temp_max_c": 10.0,
   "temp_min_c": 4.8,
   "precip_prob_max_pct": 10,
@@ -48,7 +46,7 @@
   "uv_index_max": 2.8,
   "wind_speed_max_kmh": 14.1,
   "humidity_avg_pct": 77,
-  "jma_weather_code": "101",
+  "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -92,9 +90,9 @@
   "uv_index_max": 1.9,
   "wind_speed_max_kmh": 11.9,
   "humidity_avg_pct": 82,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
