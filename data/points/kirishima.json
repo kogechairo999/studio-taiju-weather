@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-05T17:51:03+09:00",
  "generated_at_epoch_ms": 1796460663000,
+ "current_updated_at": "2026-12-05T17:51:58+09:00",
+ "current_updated_at_epoch_ms": 1796460718000,
  "point": {
   "id": "kirishima",
   "name": "霧島",
