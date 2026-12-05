@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T12:59:38+09:00",
- "generated_at_epoch_ms": 1796443178000,
- "current_updated_at": "2026-12-05T13:33:14+09:00",
- "current_updated_at_epoch_ms": 1796445194000,
+ "generated_at": "2026-12-05T14:00:12+09:00",
+ "generated_at_epoch_ms": 1796446812000,
  "point": {
   "id": "kuwana",
   "name": "桑名",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 17.8,
-  "apparent_temp_c": 13.6,
+  "temp_c": 17.5,
+  "apparent_temp_c": 14.3,
   "weather_code": 0,
-  "wind_speed_kmh": 2.9,
+  "wind_speed_kmh": 5.8,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 56,
-  "observed_at": "2026-12-05T13:20:00+09:00",
+  "humidity_pct": 57,
+  "observed_at": "2026-12-05T13:50:00+09:00",
   "amedas_station_code": "53041",
   "field_sources": {
    "temp_c": "jma",
