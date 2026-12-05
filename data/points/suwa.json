@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T01:48:51+09:00",
  "generated_at_epoch_ms": 1796489331000,
- "current_updated_at": "2026-12-06T01:49:44+09:00",
- "current_updated_at_epoch_ms": 1796489384000,
+ "current_updated_at": "2026-12-06T02:18:21+09:00",
+ "current_updated_at_epoch_ms": 1796491101000,
  "point": {
   "id": "suwa",
   "name": "諏訪",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.4,
+  "temp_c": 7.0,
   "apparent_temp_c": 9.1,
   "weather_code": 3,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-06T01:40:00+09:00",
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 91,
+  "observed_at": "2026-12-06T02:10:00+09:00",
   "amedas_station_code": "48491",
   "field_sources": {
    "temp_c": "jma",
