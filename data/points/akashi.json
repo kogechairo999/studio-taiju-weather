@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-05T10:20:20+09:00",
  "generated_at_epoch_ms": 1796433620000,
- "current_updated_at": "2026-12-05T10:21:27+09:00",
- "current_updated_at_epoch_ms": 1796433687000,
+ "current_updated_at": "2026-12-05T11:12:44+09:00",
+ "current_updated_at_epoch_ms": 1796436764000,
  "point": {
   "id": "akashi",
   "name": "明石",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.3,
+  "temp_c": 15.0,
   "apparent_temp_c": 12.6,
   "weather_code": 1,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 135.0,
   "humidity_pct": 72,
-  "observed_at": "2026-12-05T10:10:00+09:00",
+  "observed_at": "2026-12-05T11:00:00+09:00",
   "amedas_station_code": "63496",
   "field_sources": {
    "temp_c": "jma",
