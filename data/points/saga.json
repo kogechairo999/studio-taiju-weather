@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T18:54:23+09:00",
- "generated_at_epoch_ms": 1796464463000,
- "current_updated_at": "2026-12-05T19:39:22+09:00",
- "current_updated_at_epoch_ms": 1796467162000,
+ "generated_at": "2026-12-05T19:54:45+09:00",
+ "generated_at_epoch_ms": 1796468085000,
  "point": {
   "id": "saga",
   "name": "佐賀",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 20.4,
-  "apparent_temp_c": 19.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 19.8,
+  "apparent_temp_c": 20.0,
+  "weather_code": 1,
+  "wind_speed_kmh": 22.7,
   "wind_direction_deg": 157.5,
   "humidity_pct": 78,
-  "observed_at": "2026-12-05T19:30:00+09:00",
+  "observed_at": "2026-12-05T19:40:00+09:00",
   "amedas_station_code": "85142",
   "field_sources": {
    "temp_c": "jma",
