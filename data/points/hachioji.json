@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T04:54:40+09:00",
- "generated_at_epoch_ms": 1796500480000,
- "current_updated_at": "2026-12-06T05:45:14+09:00",
- "current_updated_at_epoch_ms": 1796503514000,
+ "generated_at": "2026-12-06T05:49:43+09:00",
+ "generated_at_epoch_ms": 1796503783000,
  "point": {
   "id": "hachioji",
   "name": "八王子",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.2,
-  "apparent_temp_c": 8.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 91,
-  "observed_at": "2026-12-06T05:30:00+09:00",
+  "temp_c": 8.1,
+  "apparent_temp_c": 8.2,
+  "weather_code": 3,
+  "wind_speed_kmh": 6.8,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 92,
+  "observed_at": "2026-12-06T05:40:00+09:00",
   "amedas_station_code": "44112",
   "field_sources": {
    "temp_c": "jma",

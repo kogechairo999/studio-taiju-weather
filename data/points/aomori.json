@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T04:54:40+09:00",
- "generated_at_epoch_ms": 1796500480000,
- "current_updated_at": "2026-12-06T05:45:14+09:00",
- "current_updated_at_epoch_ms": 1796503514000,
+ "generated_at": "2026-12-06T05:49:43+09:00",
+ "generated_at_epoch_ms": 1796503783000,
  "point": {
   "id": "aomori",
   "name": "青森",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 4.1,
-  "apparent_temp_c": -0.2,
+  "apparent_temp_c": 0.2,
   "weather_code": 1,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 84,
-  "observed_at": "2026-12-06T05:30:00+09:00",
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 85,
+  "observed_at": "2026-12-06T05:40:00+09:00",
   "amedas_station_code": "31312",
   "field_sources": {
    "temp_c": "jma",

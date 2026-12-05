@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T04:54:40+09:00",
- "generated_at_epoch_ms": 1796500480000,
- "current_updated_at": "2026-12-06T05:45:14+09:00",
- "current_updated_at_epoch_ms": 1796503514000,
+ "generated_at": "2026-12-06T05:49:43+09:00",
+ "generated_at_epoch_ms": 1796503783000,
  "point": {
   "id": "nagasaki",
   "name": "長崎",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 22.8,
-  "apparent_temp_c": 23.0,
-  "weather_code": 63,
-  "wind_speed_kmh": 28.8,
+  "temp_c": 22.9,
+  "apparent_temp_c": 23.6,
+  "weather_code": 51,
+  "wind_speed_kmh": 29.2,
   "wind_direction_deg": 202.5,
   "humidity_pct": 85,
-  "observed_at": "2026-12-06T05:30:00+09:00",
+  "observed_at": "2026-12-06T05:40:00+09:00",
   "amedas_station_code": "84496",
   "field_sources": {
    "temp_c": "jma",

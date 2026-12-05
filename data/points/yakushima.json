@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T04:54:40+09:00",
- "generated_at_epoch_ms": 1796500480000,
- "current_updated_at": "2026-12-06T05:45:14+09:00",
- "current_updated_at_epoch_ms": 1796503514000,
+ "generated_at": "2026-12-06T05:49:43+09:00",
+ "generated_at_epoch_ms": 1796503783000,
  "point": {
   "id": "yakushima",
   "name": "屋久島",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 23.6,
-  "apparent_temp_c": 9.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 22.7,
+  "temp_c": 23.5,
+  "apparent_temp_c": 10.2,
+  "weather_code": 51,
+  "wind_speed_kmh": 21.2,
   "wind_direction_deg": 270.0,
   "humidity_pct": 86,
-  "observed_at": "2026-12-06T05:30:00+09:00",
+  "observed_at": "2026-12-06T05:40:00+09:00",
   "amedas_station_code": "88706",
   "field_sources": {
    "temp_c": "jma",
