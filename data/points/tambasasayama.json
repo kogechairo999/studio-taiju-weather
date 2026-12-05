@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T06:46:33+09:00",
  "generated_at_epoch_ms": 1796507193000,
- "current_updated_at": "2026-12-06T06:47:35+09:00",
- "current_updated_at_epoch_ms": 1796507255000,
+ "current_updated_at": "2026-12-06T07:25:53+09:00",
+ "current_updated_at_epoch_ms": 1796509553000,
  "point": {
   "id": "tambasasayama",
   "name": "丹波篠山",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 18.7,
+  "temp_c": 18.9,
   "apparent_temp_c": 18.0,
   "weather_code": 63,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 225.0,
-  "humidity_pct": 87,
-  "observed_at": "2026-12-06T06:40:00+09:00",
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 86,
+  "observed_at": "2026-12-06T07:10:00+09:00",
   "amedas_station_code": "63216",
   "field_sources": {
    "temp_c": "jma",
