@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T08:43:17+09:00",
  "generated_at_epoch_ms": 1796514197000,
+ "current_updated_at": "2026-12-06T08:44:24+09:00",
+ "current_updated_at_epoch_ms": 1796514264000,
  "point": {
   "id": "kuwana",
   "name": "桑名",
