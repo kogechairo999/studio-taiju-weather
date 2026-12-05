@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-05T16:07:57+09:00",
- "generated_at_epoch_ms": 1796454477000,
- "current_updated_at": "2026-12-05T17:45:28+09:00",
- "current_updated_at_epoch_ms": 1796460328000,
+ "generated_at": "2026-12-05T17:51:03+09:00",
+ "generated_at_epoch_ms": 1796460663000,
  "point": {
   "id": "maebashi",
   "name": "前橋",
@@ -21,29 +19,29 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.1,
-  "apparent_temp_c": 12.3,
+  "temp_c": 13.9,
+  "apparent_temp_c": 10.5,
   "weather_code": 0,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 90.0,
-  "humidity_pct": 47,
-  "observed_at": "2026-12-05T17:30:00+09:00",
+  "wind_speed_kmh": 0.4,
+  "wind_direction_deg": 277,
+  "humidity_pct": 48,
+  "observed_at": "2026-12-05T17:40:00+09:00",
   "amedas_station_code": "42251",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },
  "today": {
   "date": "2026-12-05",
   "weather_code": 2,
-  "temp_max_c": 20.0,
+  "temp_max_c": 17.8,
   "temp_min_c": 6.8,
-  "precip_prob_max_pct": 30,
+  "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.1,
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 15.6,
@@ -51,7 +49,7 @@
   "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -62,15 +60,15 @@
  },
  "tomorrow": {
   "date": "2026-12-06",
-  "weather_code": 61,
-  "temp_max_c": 17.0,
+  "weather_code": 80,
+  "temp_max_c": 18.0,
   "temp_min_c": 10.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 3.2,
   "uv_index_max": 2.4,
   "wind_speed_max_kmh": 5.9,
   "humidity_avg_pct": 88,
-  "jma_weather_code": "313",
+  "jma_weather_code": "202",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
