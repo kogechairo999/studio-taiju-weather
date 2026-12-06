@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T12:57:06+09:00",
- "generated_at_epoch_ms": 1796529426000,
- "current_updated_at": "2026-12-06T13:37:09+09:00",
- "current_updated_at_epoch_ms": 1796531829000,
+ "generated_at": "2026-12-06T14:01:53+09:00",
+ "generated_at_epoch_ms": 1796533313000,
  "point": {
   "id": "maizuru",
   "name": "舞鶴",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 19.5,
+  "temp_c": 19.7,
   "apparent_temp_c": 20.9,
   "weather_code": 3,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 98,
-  "observed_at": "2026-12-06T13:20:00+09:00",
+  "wind_speed_kmh": 12.6,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 90,
+  "observed_at": "2026-12-06T13:50:00+09:00",
   "amedas_station_code": "61111",
   "field_sources": {
    "temp_c": "jma",
