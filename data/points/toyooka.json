@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T17:50:40+09:00",
  "generated_at_epoch_ms": 1796547040000,
+ "current_updated_at": "2026-12-06T17:51:39+09:00",
+ "current_updated_at_epoch_ms": 1796547099000,
  "point": {
   "id": "toyooka",
   "name": "豊岡",
