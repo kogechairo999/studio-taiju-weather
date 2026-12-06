@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T10:04:16+09:00",
  "generated_at_epoch_ms": 1796519056000,
- "current_updated_at": "2026-12-06T10:05:06+09:00",
- "current_updated_at_epoch_ms": 1796519106000,
+ "current_updated_at": "2026-12-06T10:16:43+09:00",
+ "current_updated_at_epoch_ms": 1796519803000,
  "point": {
   "id": "tokushima",
   "name": "徳島",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 18.0,
+  "temp_c": 17.9,
   "apparent_temp_c": 20.1,
   "weather_code": 63,
-  "wind_speed_kmh": 12.2,
+  "wind_speed_kmh": 11.2,
   "wind_direction_deg": 202.5,
   "humidity_pct": 98,
-  "observed_at": "2026-12-06T09:50:00+09:00",
+  "observed_at": "2026-12-06T10:00:00+09:00",
   "amedas_station_code": "71106",
   "field_sources": {
    "temp_c": "jma",

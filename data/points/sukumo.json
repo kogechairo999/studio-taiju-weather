@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T10:04:16+09:00",
  "generated_at_epoch_ms": 1796519056000,
- "current_updated_at": "2026-12-06T10:05:06+09:00",
- "current_updated_at_epoch_ms": 1796519106000,
+ "current_updated_at": "2026-12-06T10:16:43+09:00",
+ "current_updated_at_epoch_ms": 1796519803000,
  "point": {
   "id": "sukumo",
   "name": "宿毛",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 24.2,
+  "temp_c": 24.3,
   "apparent_temp_c": 24.8,
   "weather_code": 61,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 15.8,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-06T09:50:00+09:00",
+  "humidity_pct": 77,
+  "observed_at": "2026-12-06T10:00:00+09:00",
   "amedas_station_code": "74447",
   "field_sources": {
    "temp_c": "jma",

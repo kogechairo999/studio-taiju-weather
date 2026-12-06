@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T10:04:16+09:00",
  "generated_at_epoch_ms": 1796519056000,
- "current_updated_at": "2026-12-06T10:05:06+09:00",
- "current_updated_at_epoch_ms": 1796519106000,
+ "current_updated_at": "2026-12-06T10:16:43+09:00",
+ "current_updated_at_epoch_ms": 1796519803000,
  "point": {
   "id": "ueda",
   "name": "上田",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.1,
+  "temp_c": 9.7,
   "apparent_temp_c": 13.3,
   "weather_code": 3,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-06T09:50:00+09:00",
+  "observed_at": "2026-12-06T10:00:00+09:00",
   "amedas_station_code": "48256",
   "field_sources": {
    "temp_c": "jma",
