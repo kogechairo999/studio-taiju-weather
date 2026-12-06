@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T23:01:37+09:00",
- "generated_at_epoch_ms": 1796565697000,
- "current_updated_at": "2026-12-06T23:32:07+09:00",
- "current_updated_at_epoch_ms": 1796567527000,
+ "generated_at": "2026-12-06T23:50:02+09:00",
+ "generated_at_epoch_ms": 1796568602000,
  "point": {
   "id": "omihachiman",
   "name": "近江八幡",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 15.3,
-  "apparent_temp_c": 15.9,
-  "weather_code": 3,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 315.0,
+  "apparent_temp_c": 15.2,
+  "weather_code": 2,
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-06T23:20:00+09:00",
+  "observed_at": "2026-12-06T23:40:00+09:00",
   "amedas_station_code": "60196",
   "field_sources": {
    "temp_c": "jma",
