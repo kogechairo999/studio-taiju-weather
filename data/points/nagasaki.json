@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T10:04:16+09:00",
- "generated_at_epoch_ms": 1796519056000,
- "current_updated_at": "2026-12-06T10:16:43+09:00",
- "current_updated_at_epoch_ms": 1796519803000,
+ "generated_at": "2026-12-06T11:16:04+09:00",
+ "generated_at_epoch_ms": 1796523364000,
  "point": {
   "id": "nagasaki",
   "name": "長崎",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 22.6,
-  "apparent_temp_c": 24.3,
+  "apparent_temp_c": 24.4,
   "weather_code": 63,
-  "wind_speed_kmh": 29.5,
+  "wind_speed_kmh": 29.2,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-06T10:00:00+09:00",
+  "humidity_pct": 89,
+  "observed_at": "2026-12-06T11:00:00+09:00",
   "amedas_station_code": "84496",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-06",
   "weather_code": 63,
-  "temp_max_c": 21.0,
+  "temp_max_c": 23.0,
   "temp_min_c": 20.5,
-  "precip_prob_max_pct": 90,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 95.0,
   "uv_index_max": 2.2,
   "wind_speed_max_kmh": 16.1,
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-08",
-  "weather_code": 53,
+  "weather_code": 80,
   "temp_max_c": 21.3,
   "temp_min_c": 16.1,
   "precip_prob_max_pct": 49,
@@ -92,9 +90,9 @@
   "uv_index_max": 2.0,
   "wind_speed_max_kmh": 12.2,
   "humidity_avg_pct": 90,
-  "jma_weather_code": null,
+  "jma_weather_code": "202",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
