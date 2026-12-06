@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T21:56:33+09:00",
  "generated_at_epoch_ms": 1796561793000,
- "current_updated_at": "2026-12-06T21:57:28+09:00",
- "current_updated_at_epoch_ms": 1796561848000,
+ "current_updated_at": "2026-12-06T22:43:53+09:00",
+ "current_updated_at_epoch_ms": 1796564633000,
  "point": {
   "id": "kashiwa",
   "name": "柏",
@@ -24,10 +24,10 @@
   "temp_c": 13.5,
   "apparent_temp_c": 13.1,
   "weather_code": 51,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 67.5,
   "humidity_pct": 89,
-  "observed_at": "2026-12-06T21:50:00+09:00",
+  "observed_at": "2026-12-06T22:30:00+09:00",
   "amedas_station_code": "45061",
   "field_sources": {
    "temp_c": "jma",
