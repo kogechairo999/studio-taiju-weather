@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T10:04:16+09:00",
  "generated_at_epoch_ms": 1796519056000,
+ "current_updated_at": "2026-12-06T10:05:06+09:00",
+ "current_updated_at_epoch_ms": 1796519106000,
  "point": {
   "id": "iwaki",
   "name": "いわき",
