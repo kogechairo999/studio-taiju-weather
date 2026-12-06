@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T08:43:17+09:00",
  "generated_at_epoch_ms": 1796514197000,
- "current_updated_at": "2026-12-06T08:44:24+09:00",
- "current_updated_at_epoch_ms": 1796514264000,
+ "current_updated_at": "2026-12-06T09:00:40+09:00",
+ "current_updated_at_epoch_ms": 1796515240000,
  "point": {
   "id": "kanonji",
   "name": "観音寺",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.5,
+  "temp_c": 16.5,
   "apparent_temp_c": 21.8,
   "weather_code": 63,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-06T08:30:00+09:00",
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 96,
+  "observed_at": "2026-12-06T08:50:00+09:00",
   "amedas_station_code": "73151",
   "field_sources": {
    "temp_c": "jma",
