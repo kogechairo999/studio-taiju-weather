@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T17:50:40+09:00",
- "generated_at_epoch_ms": 1796547040000,
- "current_updated_at": "2026-12-06T18:39:57+09:00",
- "current_updated_at_epoch_ms": 1796549997000,
+ "generated_at": "2026-12-06T18:52:55+09:00",
+ "generated_at_epoch_ms": 1796550775000,
  "point": {
   "id": "ono-fukui",
   "name": "大野",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 14.0,
-  "apparent_temp_c": 16.2,
+  "apparent_temp_c": 15.7,
   "weather_code": 2,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-06T18:30:00+09:00",
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 98,
+  "observed_at": "2026-12-06T18:40:00+09:00",
   "amedas_station_code": "57121",
   "field_sources": {
    "temp_c": "jma",
