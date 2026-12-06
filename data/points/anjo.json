@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T00:45:58+09:00",
  "generated_at_epoch_ms": 1796571958000,
+ "current_updated_at": "2026-12-07T00:47:28+09:00",
+ "current_updated_at_epoch_ms": 1796572048000,
  "point": {
   "id": "anjo",
   "name": "安城",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.5,
+  "temp_c": 14.4,
   "apparent_temp_c": 13.9,
   "weather_code": 3,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 202.5,
   "humidity_pct": 99,
-  "observed_at": "2026-12-07T00:30:00+09:00",
+  "observed_at": "2026-12-07T00:40:00+09:00",
   "amedas_station_code": "51226",
   "field_sources": {
    "temp_c": "jma",
