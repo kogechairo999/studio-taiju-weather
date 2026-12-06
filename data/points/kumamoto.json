@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T05:49:46+09:00",
- "generated_at_epoch_ms": 1796590186000,
- "current_updated_at": "2026-12-07T06:32:56+09:00",
- "current_updated_at_epoch_ms": 1796592776000,
+ "generated_at": "2026-12-07T06:47:59+09:00",
+ "generated_at_epoch_ms": 1796593679000,
  "point": {
   "id": "kumamoto",
   "name": "熊本",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 18.2,
-  "apparent_temp_c": 17.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 4.0,
-  "wind_direction_deg": 292.5,
+  "apparent_temp_c": 17.5,
+  "weather_code": 3,
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-07T06:20:00+09:00",
+  "observed_at": "2026-12-07T06:40:00+09:00",
   "amedas_station_code": "86141",
   "field_sources": {
    "temp_c": "jma",
