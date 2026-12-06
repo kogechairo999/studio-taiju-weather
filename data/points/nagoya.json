@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T18:52:55+09:00",
- "generated_at_epoch_ms": 1796550775000,
- "current_updated_at": "2026-12-06T19:38:37+09:00",
- "current_updated_at_epoch_ms": 1796553517000,
+ "generated_at": "2026-12-06T19:53:22+09:00",
+ "generated_at_epoch_ms": 1796554402000,
  "point": {
   "id": "nagoya",
   "name": "名古屋",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 14.4,
-  "apparent_temp_c": 13.9,
+  "apparent_temp_c": 13.8,
   "weather_code": 3,
-  "wind_speed_kmh": 6.8,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 98,
-  "observed_at": "2026-12-06T19:30:00+09:00",
+  "humidity_pct": 99,
+  "observed_at": "2026-12-06T19:40:00+09:00",
   "amedas_station_code": "51106",
   "field_sources": {
    "temp_c": "jma",
