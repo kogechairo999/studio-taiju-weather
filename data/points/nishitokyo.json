@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T06:47:59+09:00",
- "generated_at_epoch_ms": 1796593679000,
- "current_updated_at": "2026-12-07T07:27:11+09:00",
- "current_updated_at_epoch_ms": 1796596031000,
+ "generated_at": "2026-12-07T07:46:28+09:00",
+ "generated_at_epoch_ms": 1796597188000,
  "point": {
   "id": "nishitokyo",
   "name": "西東京",
@@ -24,10 +22,10 @@
   "temp_c": 11.8,
   "apparent_temp_c": 10.8,
   "weather_code": 2,
-  "wind_speed_kmh": 6.1,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 337.5,
   "humidity_pct": 95,
-  "observed_at": "2026-12-07T07:20:00+09:00",
+  "observed_at": "2026-12-07T07:30:00+09:00",
   "amedas_station_code": "44071",
   "field_sources": {
    "temp_c": "jma",
