@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T02:45:16+09:00",
  "generated_at_epoch_ms": 1796579116000,
+ "current_updated_at": "2026-12-07T02:46:16+09:00",
+ "current_updated_at_epoch_ms": 1796579176000,
  "point": {
   "id": "wajima",
   "name": "輪島",
