@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T00:45:58+09:00",
- "generated_at_epoch_ms": 1796571958000,
- "current_updated_at": "2026-12-07T01:20:59+09:00",
- "current_updated_at_epoch_ms": 1796574059000,
+ "generated_at": "2026-12-07T01:46:57+09:00",
+ "generated_at_epoch_ms": 1796575617000,
  "point": {
   "id": "kanazawa",
   "name": "金沢",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.8,
-  "apparent_temp_c": 12.8,
-  "weather_code": 51,
-  "wind_speed_kmh": 13.7,
+  "temp_c": 13.7,
+  "apparent_temp_c": 12.7,
+  "weather_code": 2,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 67.5,
   "humidity_pct": 91,
-  "observed_at": "2026-12-07T01:10:00+09:00",
+  "observed_at": "2026-12-07T01:30:00+09:00",
   "amedas_station_code": "56227",
   "field_sources": {
    "temp_c": "jma",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T00:45:58+09:00",
- "generated_at_epoch_ms": 1796571958000,
- "current_updated_at": "2026-12-07T01:20:59+09:00",
- "current_updated_at_epoch_ms": 1796574059000,
+ "generated_at": "2026-12-07T01:46:57+09:00",
+ "generated_at_epoch_ms": 1796575617000,
  "point": {
   "id": "akashi",
   "name": "明石",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 16.3,
-  "apparent_temp_c": 16.6,
-  "weather_code": 2,
+  "apparent_temp_c": 16.7,
+  "weather_code": 51,
   "wind_speed_kmh": 18.7,
-  "wind_direction_deg": 0.0,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 91,
-  "observed_at": "2026-12-07T01:10:00+09:00",
+  "observed_at": "2026-12-07T01:30:00+09:00",
   "amedas_station_code": "63496",
   "field_sources": {
    "temp_c": "jma",

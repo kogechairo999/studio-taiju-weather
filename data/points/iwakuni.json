@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T00:45:58+09:00",
- "generated_at_epoch_ms": 1796571958000,
- "current_updated_at": "2026-12-07T01:20:59+09:00",
- "current_updated_at_epoch_ms": 1796574059000,
+ "generated_at": "2026-12-07T01:46:57+09:00",
+ "generated_at_epoch_ms": 1796575617000,
  "point": {
   "id": "iwakuni",
   "name": "岩国",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 17.9,
-  "apparent_temp_c": 19.7,
+  "temp_c": 17.8,
+  "apparent_temp_c": 19.0,
   "weather_code": 61,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-07T01:10:00+09:00",
+  "observed_at": "2026-12-07T01:30:00+09:00",
   "amedas_station_code": "81321",
   "field_sources": {
    "temp_c": "jma",
