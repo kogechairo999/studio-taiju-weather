@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T21:56:33+09:00",
- "generated_at_epoch_ms": 1796561793000,
- "current_updated_at": "2026-12-06T22:43:53+09:00",
- "current_updated_at_epoch_ms": 1796564633000,
+ "generated_at": "2026-12-06T23:01:37+09:00",
+ "generated_at_epoch_ms": 1796565697000,
  "point": {
   "id": "ishigaki",
   "name": "石垣",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 26.4,
-  "apparent_temp_c": 28.2,
+  "apparent_temp_c": 27.9,
   "weather_code": 3,
-  "wind_speed_kmh": 23.0,
+  "wind_speed_kmh": 24.1,
   "wind_direction_deg": 157.5,
   "humidity_pct": 85,
-  "observed_at": "2026-12-06T22:30:00+09:00",
+  "observed_at": "2026-12-06T22:50:00+09:00",
   "amedas_station_code": "94081",
   "field_sources": {
    "temp_c": "jma",

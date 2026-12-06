@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T21:56:33+09:00",
- "generated_at_epoch_ms": 1796561793000,
- "current_updated_at": "2026-12-06T22:43:53+09:00",
- "current_updated_at_epoch_ms": 1796564633000,
+ "generated_at": "2026-12-06T23:01:37+09:00",
+ "generated_at_epoch_ms": 1796565697000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.5,
-  "apparent_temp_c": 15.8,
-  "weather_code": 51,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 292.5,
+  "temp_c": 14.6,
+  "apparent_temp_c": 15.7,
+  "weather_code": 3,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 97,
-  "observed_at": "2026-12-06T22:30:00+09:00",
+  "observed_at": "2026-12-06T22:50:00+09:00",
   "amedas_station_code": "52606",
   "field_sources": {
    "temp_c": "jma",

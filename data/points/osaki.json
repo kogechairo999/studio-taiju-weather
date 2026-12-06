@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T21:56:33+09:00",
- "generated_at_epoch_ms": 1796561793000,
- "current_updated_at": "2026-12-06T22:43:53+09:00",
- "current_updated_at_epoch_ms": 1796564633000,
+ "generated_at": "2026-12-06T23:01:37+09:00",
+ "generated_at_epoch_ms": 1796565697000,
  "point": {
   "id": "osaki",
   "name": "大崎",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.1,
-  "apparent_temp_c": 4.5,
+  "temp_c": 5.3,
+  "apparent_temp_c": 4.1,
   "weather_code": 3,
-  "wind_speed_kmh": 10.1,
+  "wind_speed_kmh": 11.9,
   "wind_direction_deg": 337.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-06T22:30:00+09:00",
+  "observed_at": "2026-12-06T22:50:00+09:00",
   "amedas_station_code": "34216",
   "field_sources": {
    "temp_c": "jma",
