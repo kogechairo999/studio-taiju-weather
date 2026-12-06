@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T11:16:04+09:00",
  "generated_at_epoch_ms": 1796523364000,
+ "current_updated_at": "2026-12-06T11:17:46+09:00",
+ "current_updated_at_epoch_ms": 1796523466000,
  "point": {
   "id": "mito",
   "name": "水戸",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.7,
+  "temp_c": 12.9,
   "apparent_temp_c": 11.9,
   "weather_code": 3,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 91,
-  "observed_at": "2026-12-06T11:00:00+09:00",
+  "observed_at": "2026-12-06T11:10:00+09:00",
   "amedas_station_code": "40201",
   "field_sources": {
    "temp_c": "jma",

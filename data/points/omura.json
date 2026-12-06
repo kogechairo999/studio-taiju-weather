@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T11:16:04+09:00",
  "generated_at_epoch_ms": 1796523364000,
+ "current_updated_at": "2026-12-06T11:17:46+09:00",
+ "current_updated_at_epoch_ms": 1796523466000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 19.8,
+  "temp_c": 19.6,
   "apparent_temp_c": 23.2,
   "weather_code": 61,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 337.5,
+  "wind_speed_kmh": 14.4,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 94,
-  "observed_at": "2026-12-06T11:00:00+09:00",
+  "observed_at": "2026-12-06T11:10:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
