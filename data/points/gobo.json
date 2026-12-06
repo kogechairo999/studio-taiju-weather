@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T16:07:15+09:00",
- "generated_at_epoch_ms": 1796540835000,
- "current_updated_at": "2026-12-06T17:45:40+09:00",
- "current_updated_at_epoch_ms": 1796546740000,
+ "generated_at": "2026-12-06T17:50:40+09:00",
+ "generated_at_epoch_ms": 1796547040000,
  "point": {
   "id": "gobo",
   "name": "御坊",
@@ -23,11 +21,11 @@
  "current": {
   "temp_c": 17.2,
   "apparent_temp_c": 22.1,
-  "weather_code": 63,
-  "wind_speed_kmh": 9.7,
+  "weather_code": 61,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 112.5,
   "humidity_pct": 98,
-  "observed_at": "2026-12-06T17:30:00+09:00",
+  "observed_at": "2026-12-06T17:40:00+09:00",
   "amedas_station_code": "65201",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-06",
   "weather_code": 63,
-  "temp_max_c": 22.0,
+  "temp_max_c": 21.4,
   "temp_min_c": 17.3,
-  "precip_prob_max_pct": 70,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 57.7,
   "uv_index_max": 1.2,
   "wind_speed_max_kmh": 19.1,
@@ -51,7 +49,7 @@
   "jma_weather_code": "300",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -63,9 +61,9 @@
  "tomorrow": {
   "date": "2026-12-07",
   "weather_code": 80,
-  "temp_max_c": 21.0,
+  "temp_max_c": 20.0,
   "temp_min_c": 17.0,
-  "precip_prob_max_pct": 70,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 4.7,
   "uv_index_max": 2.6,
   "wind_speed_max_kmh": 15.6,

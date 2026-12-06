@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-06T16:07:15+09:00",
- "generated_at_epoch_ms": 1796540835000,
- "current_updated_at": "2026-12-06T17:45:40+09:00",
- "current_updated_at_epoch_ms": 1796546740000,
+ "generated_at": "2026-12-06T17:50:40+09:00",
+ "generated_at_epoch_ms": 1796547040000,
  "point": {
   "id": "kitadaito",
   "name": "北大東",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 24.7,
-  "apparent_temp_c": 27.2,
+  "apparent_temp_c": 27.6,
   "weather_code": 1,
-  "wind_speed_kmh": 11.9,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 72,
-  "observed_at": "2026-12-06T17:30:00+09:00",
+  "humidity_pct": 71,
+  "observed_at": "2026-12-06T17:40:00+09:00",
   "amedas_station_code": "92006",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-06",
   "weather_code": 0,
-  "temp_max_c": 28.0,
+  "temp_max_c": 26.1,
   "temp_min_c": 24.7,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 5.1,
   "wind_speed_max_kmh": 23.1,
@@ -51,7 +49,7 @@
   "jma_weather_code": "100",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -63,7 +61,7 @@
  "tomorrow": {
   "date": "2026-12-07",
   "weather_code": 1,
-  "temp_max_c": 27.0,
+  "temp_max_c": 28.0,
   "temp_min_c": 22.0,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
