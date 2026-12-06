@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T17:50:40+09:00",
  "generated_at_epoch_ms": 1796547040000,
- "current_updated_at": "2026-12-06T17:51:39+09:00",
- "current_updated_at_epoch_ms": 1796547099000,
+ "current_updated_at": "2026-12-06T18:39:57+09:00",
+ "current_updated_at_epoch_ms": 1796549997000,
  "point": {
   "id": "oita",
   "name": "大分",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 18.3,
+  "temp_c": 18.5,
   "apparent_temp_c": 21.2,
   "weather_code": 63,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 112.5,
+  "wind_speed_kmh": 8.6,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-06T17:40:00+09:00",
+  "observed_at": "2026-12-06T18:30:00+09:00",
   "amedas_station_code": "83216",
   "field_sources": {
    "temp_c": "jma",
