@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T04:53:37+09:00",
- "generated_at_epoch_ms": 1796586817000,
- "current_updated_at": "2026-12-07T05:43:29+09:00",
- "current_updated_at_epoch_ms": 1796589809000,
+ "generated_at": "2026-12-07T05:49:46+09:00",
+ "generated_at_epoch_ms": 1796590186000,
  "point": {
   "id": "hiroshima",
   "name": "広島",
@@ -23,11 +21,11 @@
  "current": {
   "temp_c": 17.5,
   "apparent_temp_c": 16.7,
-  "weather_code": 2,
-  "wind_speed_kmh": 12.6,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-07T05:30:00+09:00",
+  "weather_code": 3,
+  "wind_speed_kmh": 14.4,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 87,
+  "observed_at": "2026-12-07T05:40:00+09:00",
   "amedas_station_code": "67437",
   "field_sources": {
    "temp_c": "jma",

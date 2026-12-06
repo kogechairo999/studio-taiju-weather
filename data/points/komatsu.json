@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T04:53:37+09:00",
- "generated_at_epoch_ms": 1796586817000,
- "current_updated_at": "2026-12-07T05:43:29+09:00",
- "current_updated_at_epoch_ms": 1796589809000,
+ "generated_at": "2026-12-07T05:49:46+09:00",
+ "generated_at_epoch_ms": 1796590186000,
  "point": {
   "id": "komatsu",
   "name": "小松",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 13.4,
-  "apparent_temp_c": 12.0,
-  "weather_code": 3,
-  "wind_speed_kmh": 11.9,
+  "apparent_temp_c": 11.3,
+  "weather_code": 2,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 22.5,
   "humidity_pct": 89,
-  "observed_at": "2026-12-07T05:30:00+09:00",
+  "observed_at": "2026-12-07T05:40:00+09:00",
   "amedas_station_code": "56276",
   "field_sources": {
    "temp_c": "jma",
