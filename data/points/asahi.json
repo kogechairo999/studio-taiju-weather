@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-06T20:49:02+09:00",
  "generated_at_epoch_ms": 1796557742000,
- "current_updated_at": "2026-12-06T20:49:48+09:00",
- "current_updated_at_epoch_ms": 1796557788000,
+ "current_updated_at": "2026-12-06T21:30:44+09:00",
+ "current_updated_at_epoch_ms": 1796560244000,
  "point": {
   "id": "asahi",
   "name": "旭",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.0,
+  "temp_c": 14.9,
   "apparent_temp_c": 14.9,
   "weather_code": 3,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 22.5,
   "humidity_pct": 88,
-  "observed_at": "2026-12-06T20:40:00+09:00",
+  "observed_at": "2026-12-06T21:20:00+09:00",
   "amedas_station_code": "45181",
   "field_sources": {
    "temp_c": "jma",
