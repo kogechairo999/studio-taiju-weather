@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T10:07:27+09:00",
  "generated_at_epoch_ms": 1796605647000,
- "current_updated_at": "2026-12-07T10:08:19+09:00",
- "current_updated_at_epoch_ms": 1796605699000,
+ "current_updated_at": "2026-12-07T10:20:44+09:00",
+ "current_updated_at_epoch_ms": 1796606444000,
  "point": {
   "id": "nishinomiya",
   "name": "西宮",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 18.7,
+  "temp_c": 18.9,
   "apparent_temp_c": 16.3,
   "weather_code": 2,
-  "wind_speed_kmh": 10.1,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 77,
-  "observed_at": "2026-12-07T10:00:00+09:00",
+  "humidity_pct": 75,
+  "observed_at": "2026-12-07T10:10:00+09:00",
   "amedas_station_code": "63518",
   "field_sources": {
    "temp_c": "jma",
