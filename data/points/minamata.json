@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T00:03:37+09:00",
  "generated_at_epoch_ms": 1796655817000,
+ "current_updated_at": "2026-12-08T00:05:00+09:00",
+ "current_updated_at_epoch_ms": 1796655900000,
  "point": {
   "id": "minamata",
   "name": "水俣",
