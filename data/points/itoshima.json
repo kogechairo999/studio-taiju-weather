@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T15:12:56+09:00",
  "generated_at_epoch_ms": 1796623976000,
- "current_updated_at": "2026-12-07T15:14:02+09:00",
- "current_updated_at_epoch_ms": 1796624042000,
+ "current_updated_at": "2026-12-07T17:02:02+09:00",
+ "current_updated_at_epoch_ms": 1796630522000,
  "point": {
   "id": "itoshima",
   "name": "糸島",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 19.1,
+  "temp_c": 18.9,
   "apparent_temp_c": 23.4,
   "weather_code": 55,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 112.5,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-07T15:00:00+09:00",
+  "observed_at": "2026-12-07T16:50:00+09:00",
   "amedas_station_code": "82171",
   "field_sources": {
    "temp_c": "jma",
