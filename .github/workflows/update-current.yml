@@ -49,18 +49,24 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then
-            echo "no changes"
-          else
+          for attempt in 1 2 3; do
+            git add data
+            if git diff --cached --quiet; then
+              echo "no changes"
+              break
+            fi
             git commit -m "current values update $(date -u +%Y-%m-%dT%H:%MZ)"
-            for attempt in 1 2 3; do
-              if git pull --rebase origin main && git push; then
-                break
-              fi
-              if [ "$attempt" = "3" ]; then
-                exit 1
-              fi
-              sleep 15
-            done
-          fi
+            if git pull --rebase origin main && git push; then
+              break
+            fi
+            if [ "$attempt" = "3" ]; then
+              exit 1
+            fi
+            # 競合で止まった rebase は、そのまま pull --rebase を繰り返しても直らない。
+            # 止まった rebase を捨て、最新の main の上で更新をやり直して作り直す。
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            python3 tools/update_current.py
+            sleep 15
+          done
