@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T05:55:06+09:00",
- "generated_at_epoch_ms": 1796676906000,
- "current_updated_at": "2026-12-08T06:30:41+09:00",
- "current_updated_at_epoch_ms": 1796679041000,
+ "generated_at": "2026-12-08T06:58:17+09:00",
+ "generated_at_epoch_ms": 1796680697000,
  "point": {
   "id": "ichinomiya",
   "name": "一宮",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 15.0,
-  "apparent_temp_c": 14.0,
-  "weather_code": 53,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 45.0,
+  "apparent_temp_c": 13.5,
+  "weather_code": 61,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 97,
-  "observed_at": "2026-12-08T06:20:00+09:00",
+  "observed_at": "2026-12-08T06:50:00+09:00",
   "amedas_station_code": "52586",
   "field_sources": {
    "temp_c": "jma",
