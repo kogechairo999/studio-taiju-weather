@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T10:07:27+09:00",
  "generated_at_epoch_ms": 1796605647000,
+ "current_updated_at": "2026-12-07T10:08:19+09:00",
+ "current_updated_at_epoch_ms": 1796605699000,
  "point": {
   "id": "kiryu",
   "name": "桐生",
@@ -22,10 +24,10 @@
   "temp_c": 12.7,
   "apparent_temp_c": 11.3,
   "weather_code": 3,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-07T09:50:00+09:00",
+  "observed_at": "2026-12-07T10:00:00+09:00",
   "amedas_station_code": "42266",
   "field_sources": {
    "temp_c": "jma",
