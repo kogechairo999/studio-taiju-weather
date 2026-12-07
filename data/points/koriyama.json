@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T13:56:37+09:00",
  "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T13:58:16+09:00",
- "current_updated_at_epoch_ms": 1796619496000,
+ "current_updated_at": "2026-12-07T15:10:55+09:00",
+ "current_updated_at_epoch_ms": 1796623855000,
  "point": {
   "id": "koriyama",
   "name": "郡山",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.3,
+  "temp_c": 9.1,
   "apparent_temp_c": 7.6,
   "weather_code": 3,
-  "wind_speed_kmh": 10.8,
-  "wind_direction_deg": 22.5,
+  "wind_speed_kmh": 13.3,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-07T13:50:00+09:00",
+  "observed_at": "2026-12-07T15:00:00+09:00",
   "amedas_station_code": "36476",
   "field_sources": {
    "temp_c": "jma",
