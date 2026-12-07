@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:09:14+09:00",
- "generated_at_epoch_ms": 1796616554000,
- "current_updated_at": "2026-12-07T13:10:09+09:00",
- "current_updated_at_epoch_ms": 1796616609000,
+ "generated_at": "2026-12-07T13:37:27+09:00",
+ "generated_at_epoch_ms": 1796618247000,
  "point": {
   "id": "kochi",
   "name": "高知",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 22.7,
-  "apparent_temp_c": 26.0,
-  "weather_code": 2,
-  "wind_speed_kmh": 11.2,
+  "apparent_temp_c": 26.2,
+  "weather_code": 1,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 247.5,
   "humidity_pct": 83,
-  "observed_at": "2026-12-07T13:00:00+09:00",
+  "observed_at": "2026-12-07T13:30:00+09:00",
   "amedas_station_code": "74182",
   "field_sources": {
    "temp_c": "jma",
