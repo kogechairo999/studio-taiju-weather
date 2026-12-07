@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T19:18:09+09:00",
  "generated_at_epoch_ms": 1796638689000,
- "current_updated_at": "2026-12-07T19:52:12+09:00",
- "current_updated_at_epoch_ms": 1796640732000,
+ "current_updated_at": "2026-12-07T20:53:06+09:00",
+ "current_updated_at_epoch_ms": 1796644386000,
  "point": {
   "id": "nichinan",
   "name": "日南",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 22.7,
+  "temp_c": 23.4,
   "apparent_temp_c": 26.2,
   "weather_code": 51,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 96,
-  "observed_at": "2026-12-07T19:40:00+09:00",
+  "wind_speed_kmh": 21.6,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 95,
+  "observed_at": "2026-12-07T20:40:00+09:00",
   "amedas_station_code": "87492",
   "field_sources": {
    "temp_c": "jma",
