@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "takatsuki",
   "name": "高槻",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 18.8,
-  "apparent_temp_c": 19.1,
-  "weather_code": 2,
+  "apparent_temp_c": 18.5,
+  "weather_code": 3,
   "wind_speed_kmh": 9.0,
   "wind_direction_deg": 67.5,
   "humidity_pct": 82,
@@ -67,7 +65,7 @@
   "temp_min_c": 16.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 11.3,
-  "uv_index_max": 2.8,
+  "uv_index_max": 3.4,
   "wind_speed_max_kmh": 13.4,
   "humidity_avg_pct": 86,
   "jma_weather_code": "313",

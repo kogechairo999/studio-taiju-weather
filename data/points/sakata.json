@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "sakata",
   "name": "酒田",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 13.2,
-  "apparent_temp_c": 8.7,
+  "apparent_temp_c": 8.1,
   "weather_code": 1,
   "wind_speed_kmh": 14.0,
   "wind_direction_deg": 90.0,
@@ -89,7 +87,7 @@
   "temp_min_c": 3.6,
   "precip_prob_max_pct": 75,
   "precip_sum_mm": 0.4,
-  "uv_index_max": 2.1,
+  "uv_index_max": 1.4,
   "wind_speed_max_kmh": 18.6,
   "humidity_avg_pct": 73,
   "jma_weather_code": "200",

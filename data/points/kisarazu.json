@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -23,7 +21,7 @@
  "current": {
   "temp_c": 12.5,
   "apparent_temp_c": 11.7,
-  "weather_code": 51,
+  "weather_code": 3,
   "wind_speed_kmh": 10.8,
   "wind_direction_deg": 22.5,
   "humidity_pct": 97,

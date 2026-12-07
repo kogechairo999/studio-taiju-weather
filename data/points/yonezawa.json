@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "yonezawa",
   "name": "米沢",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 8.3,
+  "apparent_temp_c": 8.4,
   "weather_code": 2,
   "wind_speed_kmh": 7.9,
   "wind_direction_deg": 135.0,
@@ -67,7 +65,7 @@
   "temp_min_c": 8.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 10.3,
-  "uv_index_max": 0.4,
+  "uv_index_max": 0.6,
   "wind_speed_max_kmh": 13.0,
   "humidity_avg_pct": 92,
   "jma_weather_code": "313",
@@ -89,7 +87,7 @@
   "temp_min_c": 3.7,
   "precip_prob_max_pct": 39,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 1.9,
+  "uv_index_max": 0.8,
   "wind_speed_max_kmh": 9.6,
   "humidity_avg_pct": 82,
   "jma_weather_code": "200",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "ichinomiya",
   "name": "一宮",
@@ -89,7 +87,7 @@
   "temp_min_c": 10.7,
   "precip_prob_max_pct": 25,
   "precip_sum_mm": 0.5,
-  "uv_index_max": 0.9,
+  "uv_index_max": 0.8,
   "wind_speed_max_kmh": 7.3,
   "humidity_avg_pct": 77,
   "jma_weather_code": "200",

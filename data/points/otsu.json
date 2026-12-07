@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "otsu",
   "name": "大津",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 16.5,
-  "apparent_temp_c": 17.3,
+  "apparent_temp_c": 17.0,
   "weather_code": 2,
   "wind_speed_kmh": 5.0,
   "wind_direction_deg": 315.0,
@@ -67,7 +65,7 @@
   "temp_min_c": 14.0,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 14.2,
-  "uv_index_max": 2.2,
+  "uv_index_max": 3.3,
   "wind_speed_max_kmh": 13.0,
   "humidity_avg_pct": 86,
   "jma_weather_code": "313",
@@ -89,7 +87,7 @@
   "temp_min_c": 10.6,
   "precip_prob_max_pct": 16,
   "precip_sum_mm": 0.3,
-  "uv_index_max": 1.2,
+  "uv_index_max": 0.9,
   "wind_speed_max_kmh": 8.6,
   "humidity_avg_pct": 75,
   "jma_weather_code": "200",

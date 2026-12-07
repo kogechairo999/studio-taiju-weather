@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "akashi",
   "name": "明石",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 18.4,
-  "apparent_temp_c": 19.7,
+  "apparent_temp_c": 19.5,
   "weather_code": 2,
   "wind_speed_kmh": 10.1,
   "wind_direction_deg": 135.0,
@@ -67,7 +65,7 @@
   "temp_min_c": 16.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 2.3,
-  "uv_index_max": 2.1,
+  "uv_index_max": 3.3,
   "wind_speed_max_kmh": 22.7,
   "humidity_avg_pct": 86,
   "jma_weather_code": "313",
@@ -89,7 +87,7 @@
   "temp_min_c": 11.6,
   "precip_prob_max_pct": 15,
   "precip_sum_mm": 0.3,
-  "uv_index_max": 1.1,
+  "uv_index_max": 1.8,
   "wind_speed_max_kmh": 14.0,
   "humidity_avg_pct": 78,
   "jma_weather_code": "200",

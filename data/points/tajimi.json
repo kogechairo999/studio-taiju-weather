@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 19.0,
-  "apparent_temp_c": 18.8,
+  "apparent_temp_c": 18.3,
   "weather_code": 2,
   "wind_speed_kmh": 2.5,
   "wind_direction_deg": 180.0,
@@ -45,7 +43,7 @@
   "temp_min_c": 14.2,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 7.6,
-  "uv_index_max": 3.2,
+  "uv_index_max": 3.1,
   "wind_speed_max_kmh": 5.3,
   "humidity_avg_pct": 97,
   "jma_weather_code": "214",
@@ -89,7 +87,7 @@
   "temp_min_c": 9.9,
   "precip_prob_max_pct": 41,
   "precip_sum_mm": 0.7,
-  "uv_index_max": 0.8,
+  "uv_index_max": 0.6,
   "wind_speed_max_kmh": 3.9,
   "humidity_avg_pct": 82,
   "jma_weather_code": "200",

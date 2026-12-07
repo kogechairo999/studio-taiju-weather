@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "chichijima",
   "name": "父島",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 24.7,
-  "apparent_temp_c": 25.0,
+  "apparent_temp_c": 24.5,
   "weather_code": 51,
   "wind_speed_kmh": 5.4,
   "wind_direction_deg": 22.5,
@@ -45,7 +43,7 @@
   "temp_min_c": 22.7,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 1.3,
-  "uv_index_max": 4.7,
+  "uv_index_max": 4.6,
   "wind_speed_max_kmh": 15.5,
   "humidity_avg_pct": 80,
   "jma_weather_code": "211",
@@ -89,7 +87,7 @@
   "temp_min_c": 23.4,
   "precip_prob_max_pct": 2,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 5.0,
+  "uv_index_max": 4.8,
   "wind_speed_max_kmh": 18.1,
   "humidity_avg_pct": 76,
   "jma_weather_code": "101",

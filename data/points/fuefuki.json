@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T13:56:37+09:00",
- "generated_at_epoch_ms": 1796619397000,
- "current_updated_at": "2026-12-07T15:10:55+09:00",
- "current_updated_at_epoch_ms": 1796623855000,
+ "generated_at": "2026-12-07T15:12:56+09:00",
+ "generated_at_epoch_ms": 1796623976000,
  "point": {
   "id": "fuefuki",
   "name": "笛吹",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 13.8,
-  "apparent_temp_c": 15.2,
+  "apparent_temp_c": 14.6,
   "weather_code": 1,
   "wind_speed_kmh": 5.0,
   "wind_direction_deg": 225.0,
@@ -45,7 +43,7 @@
   "temp_min_c": 12.4,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 6.2,
-  "uv_index_max": 0.6,
+  "uv_index_max": 0.7,
   "wind_speed_max_kmh": 7.2,
   "humidity_avg_pct": 87,
   "jma_weather_code": "203",
