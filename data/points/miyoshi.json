@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T20:57:47+09:00",
  "generated_at_epoch_ms": 1796644667000,
- "current_updated_at": "2026-12-07T20:58:38+09:00",
- "current_updated_at_epoch_ms": 1796644718000,
+ "current_updated_at": "2026-12-07T22:05:23+09:00",
+ "current_updated_at_epoch_ms": 1796648723000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.7,
+  "temp_c": 15.4,
   "apparent_temp_c": 16.3,
   "weather_code": 63,
-  "wind_speed_kmh": 5.8,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 95,
-  "observed_at": "2026-12-07T20:50:00+09:00",
+  "humidity_pct": 97,
+  "observed_at": "2026-12-07T21:50:00+09:00",
   "amedas_station_code": "67106",
   "field_sources": {
    "temp_c": "jma",
