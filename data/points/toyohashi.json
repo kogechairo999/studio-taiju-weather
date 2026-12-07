@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T06:58:17+09:00",
- "generated_at_epoch_ms": 1796680697000,
- "current_updated_at": "2026-12-08T07:39:28+09:00",
- "current_updated_at_epoch_ms": 1796683168000,
+ "generated_at": "2026-12-08T08:01:45+09:00",
+ "generated_at_epoch_ms": 1796684505000,
  "point": {
   "id": "toyohashi",
   "name": "豊橋",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.8,
-  "apparent_temp_c": 15.1,
+  "temp_c": 15.9,
+  "apparent_temp_c": 16.2,
   "weather_code": 1,
-  "wind_speed_kmh": 7.2,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-08T07:30:00+09:00",
+  "observed_at": "2026-12-08T07:50:00+09:00",
   "amedas_station_code": "51331",
   "field_sources": {
    "temp_c": "jma",
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-12-08",
-  "weather_code": 80,
+  "weather_code": 2,
   "temp_max_c": 20.0,
   "temp_min_c": 14.3,
-  "precip_prob_max_pct": 30,
+  "precip_prob_max_pct": 20,
   "precip_sum_mm": 12.0,
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 17.8,
   "humidity_avg_pct": 84,
-  "jma_weather_code": "202",
+  "jma_weather_code": "201",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
