@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T13:56:37+09:00",
  "generated_at_epoch_ms": 1796619397000,
+ "current_updated_at": "2026-12-07T13:57:48+09:00",
+ "current_updated_at_epoch_ms": 1796619468000,
  "point": {
   "id": "nishio",
   "name": "西尾",
@@ -22,10 +24,10 @@
   "temp_c": 17.4,
   "apparent_temp_c": 17.4,
   "weather_code": 51,
-  "wind_speed_kmh": 2.9,
+  "wind_speed_kmh": 3.2,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-07T13:40:00+09:00",
+  "humidity_pct": 94,
+  "observed_at": "2026-12-07T13:50:00+09:00",
   "amedas_station_code": "51226",
   "field_sources": {
    "temp_c": "jma",
