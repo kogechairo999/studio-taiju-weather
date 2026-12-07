@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T15:12:56+09:00",
- "generated_at_epoch_ms": 1796623976000,
- "current_updated_at": "2026-12-07T17:02:02+09:00",
- "current_updated_at_epoch_ms": 1796630522000,
+ "generated_at": "2026-12-07T17:35:53+09:00",
+ "generated_at_epoch_ms": 1796632553000,
  "point": {
   "id": "yokosuka",
   "name": "横須賀",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 13.0,
-  "apparent_temp_c": 11.1,
-  "weather_code": 3,
-  "wind_speed_kmh": 16.2,
+  "apparent_temp_c": 10.8,
+  "weather_code": 2,
+  "wind_speed_kmh": 14.8,
   "wind_direction_deg": 22.5,
   "humidity_pct": 92,
-  "observed_at": "2026-12-07T16:50:00+09:00",
+  "observed_at": "2026-12-07T17:20:00+09:00",
   "amedas_station_code": "46211",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-07",
   "weather_code": 61,
-  "temp_max_c": 15.0,
+  "temp_max_c": 14.7,
   "temp_min_c": 12.6,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 8.4,
   "uv_index_max": 0.8,
   "wind_speed_max_kmh": 23.0,
@@ -51,7 +49,7 @@
   "jma_weather_code": "302",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -63,7 +61,7 @@
  "tomorrow": {
   "date": "2026-12-08",
   "weather_code": 80,
-  "temp_max_c": 18.0,
+  "temp_max_c": 19.0,
   "temp_min_c": 11.0,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 10.7,
