@@ -12,6 +12,8 @@ name: update-current
 # 保存し、最大3回やり直す」形にしてある。
 # 失敗した実行は GitHub の通知で気づけるよう、更新自体の失敗は
 # ワークフローの失敗として残す。
+# あわせて、失敗したときはリポジトリの Issue にも自動で記録を残す
+# （末尾のステップ）。
 
 on:
   schedule:
@@ -27,6 +29,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: generate-weather
@@ -70,3 +73,29 @@ jobs:
             python3 tools/update_current.py
             sleep 15
           done
+
+      - name: 失敗を Issue に残す
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # 失敗した実行は GitHub の通知だけでは埋もれるため、リポジトリの
+          # Issue にも痕跡を残す。同じワークフローの未解決の自動 Issue が
+          # 既にあれば、新規作成せず再発としてコメントを足す。
+          title="【自動記録】${{ github.workflow }} の実行が失敗しました"
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          cat > /tmp/failure-issue-body.md <<EOF
+          ワークフロー ${{ github.workflow }} の実行が失敗しました。
+
+          - 実行: ${run_url}
+          - きっかけ: ${{ github.event_name }}
+          - ブランチ: ${{ github.ref_name }}
+
+          この Issue は、ワークフローの失敗時に自動で作成されます。原因を確認し、復旧したら閉じてください。
+          EOF
+          existing=$(gh issue list --state open --limit 100 --json number,title --jq '[.[] | select(.title | startswith("【自動記録】")) | select(.title | contains("${{ github.workflow }}"))][0].number // empty' || true)
+          if [ -n "${existing}" ]; then
+            gh issue comment "${existing}" --body "再発しました: ${run_url}（きっかけ: ${{ github.event_name }}）"
+          else
+            gh issue create --title "${title}" --body-file /tmp/failure-issue-body.md
+          fi
