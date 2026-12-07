@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T17:44:03+09:00",
- "generated_at_epoch_ms": 1796633043000,
- "current_updated_at": "2026-12-07T18:35:34+09:00",
- "current_updated_at_epoch_ms": 1796636134000,
+ "generated_at": "2026-12-07T19:18:09+09:00",
+ "generated_at_epoch_ms": 1796638689000,
  "point": {
   "id": "usa",
   "name": "宇佐",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 18.4,
-  "apparent_temp_c": 22.0,
-  "weather_code": 63,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 292.5,
+  "apparent_temp_c": 22.6,
+  "weather_code": 51,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-07T18:20:00+09:00",
+  "observed_at": "2026-12-07T19:10:00+09:00",
   "amedas_station_code": "83106",
   "field_sources": {
    "temp_c": "jma",
