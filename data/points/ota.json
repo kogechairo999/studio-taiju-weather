@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T06:58:17+09:00",
  "generated_at_epoch_ms": 1796680697000,
+ "current_updated_at": "2026-12-08T07:04:32+09:00",
+ "current_updated_at_epoch_ms": 1796681072000,
  "point": {
   "id": "ota",
   "name": "太田",
