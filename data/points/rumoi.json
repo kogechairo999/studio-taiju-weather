@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-07T10:07:27+09:00",
- "generated_at_epoch_ms": 1796605647000,
- "current_updated_at": "2026-12-07T11:36:03+09:00",
- "current_updated_at_epoch_ms": 1796610963000,
+ "generated_at": "2026-12-07T11:58:11+09:00",
+ "generated_at_epoch_ms": 1796612291000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.6,
-  "apparent_temp_c": -4.9,
+  "temp_c": -0.4,
+  "apparent_temp_c": -3.8,
   "weather_code": 3,
-  "wind_speed_kmh": 6.5,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 59,
-  "observed_at": "2026-12-07T11:20:00+09:00",
+  "humidity_pct": 60,
+  "observed_at": "2026-12-07T11:50:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-12-07",
-  "weather_code": 3,
+  "weather_code": 2,
   "temp_max_c": 0.0,
   "temp_min_c": -4.9,
   "precip_prob_max_pct": 10,
@@ -48,7 +46,7 @@
   "uv_index_max": 1.8,
   "wind_speed_max_kmh": 10.1,
   "humidity_avg_pct": 72,
-  "jma_weather_code": "200",
+  "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -92,9 +90,9 @@
   "uv_index_max": 1.4,
   "wind_speed_max_kmh": 18.5,
   "humidity_avg_pct": 78,
-  "jma_weather_code": null,
+  "jma_weather_code": "205",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
