@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-07T19:18:09+09:00",
  "generated_at_epoch_ms": 1796638689000,
- "current_updated_at": "2026-12-07T19:19:36+09:00",
- "current_updated_at_epoch_ms": 1796638776000,
+ "current_updated_at": "2026-12-07T19:52:12+09:00",
+ "current_updated_at_epoch_ms": 1796640732000,
  "point": {
   "id": "kitakyushu",
   "name": "北九州",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 21.4,
+  "temp_c": 21.5,
   "apparent_temp_c": 23.2,
   "weather_code": 51,
   "wind_speed_kmh": 9.0,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-07T19:10:00+09:00",
+  "humidity_pct": 99,
+  "observed_at": "2026-12-07T19:40:00+09:00",
   "amedas_station_code": "82056",
   "field_sources": {
    "temp_c": "jma",
