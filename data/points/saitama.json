@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T06:56:19+09:00",
- "generated_at_epoch_ms": 1796766979000,
- "current_updated_at": "2026-12-09T07:27:09+09:00",
- "current_updated_at_epoch_ms": 1796768829000,
+ "generated_at": "2026-12-09T07:58:02+09:00",
+ "generated_at_epoch_ms": 1796770682000,
  "point": {
   "id": "saitama",
   "name": "さいたま",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 11.1,
-  "apparent_temp_c": 9.3,
+  "apparent_temp_c": 9.2,
   "weather_code": 51,
-  "wind_speed_kmh": 7.9,
-  "wind_direction_deg": 67.5,
+  "wind_speed_kmh": 6.8,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-09T07:20:00+09:00",
+  "observed_at": "2026-12-09T07:50:00+09:00",
   "amedas_station_code": "43241",
   "field_sources": {
    "temp_c": "jma",
