@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T00:01:59+09:00",
- "generated_at_epoch_ms": 1796742119000,
- "current_updated_at": "2026-12-09T01:02:23+09:00",
- "current_updated_at_epoch_ms": 1796745743000,
+ "generated_at": "2026-12-09T01:03:57+09:00",
+ "generated_at_epoch_ms": 1796745837000,
  "point": {
   "id": "itoman",
   "name": "糸満",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 23.1,
-  "apparent_temp_c": 27.3,
+  "apparent_temp_c": 27.1,
   "weather_code": 1,
   "wind_speed_kmh": 7.2,
   "wind_direction_deg": 157.5,
