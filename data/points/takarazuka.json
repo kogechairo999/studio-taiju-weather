@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T10:10:25+09:00",
  "generated_at_epoch_ms": 1796692225000,
+ "current_updated_at": "2026-12-08T10:16:40+09:00",
+ "current_updated_at_epoch_ms": 1796692600000,
  "point": {
   "id": "takarazuka",
   "name": "宝塚",
