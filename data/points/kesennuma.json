@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T06:56:19+09:00",
  "generated_at_epoch_ms": 1796766979000,
+ "current_updated_at": "2026-12-09T07:03:26+09:00",
+ "current_updated_at_epoch_ms": 1796767406000,
  "point": {
   "id": "kesennuma",
   "name": "気仙沼",
@@ -22,10 +24,10 @@
   "temp_c": 6.3,
   "apparent_temp_c": 3.2,
   "weather_code": 1,
-  "wind_speed_kmh": 4.0,
-  "wind_direction_deg": 337.5,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 84,
-  "observed_at": "2026-12-09T06:40:00+09:00",
+  "observed_at": "2026-12-09T06:50:00+09:00",
   "amedas_station_code": "34026",
   "field_sources": {
    "temp_c": "jma",
