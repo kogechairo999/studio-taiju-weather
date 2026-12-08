@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T08:57:16+09:00",
  "generated_at_epoch_ms": 1796687836000,
- "current_updated_at": "2026-12-08T09:05:39+09:00",
- "current_updated_at_epoch_ms": 1796688339000,
+ "current_updated_at": "2026-12-08T09:35:43+09:00",
+ "current_updated_at_epoch_ms": 1796690143000,
  "point": {
   "id": "kakogawa",
   "name": "加古川",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 18.7,
+  "temp_c": 19.1,
   "apparent_temp_c": 19.5,
   "weather_code": 2,
-  "wind_speed_kmh": 12.2,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 90,
-  "observed_at": "2026-12-08T08:50:00+09:00",
+  "wind_speed_kmh": 13.7,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 88,
+  "observed_at": "2026-12-08T09:20:00+09:00",
   "amedas_station_code": "63496",
   "field_sources": {
    "temp_c": "jma",

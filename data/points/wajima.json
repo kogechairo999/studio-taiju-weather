@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T08:57:16+09:00",
  "generated_at_epoch_ms": 1796687836000,
- "current_updated_at": "2026-12-08T09:05:39+09:00",
- "current_updated_at_epoch_ms": 1796688339000,
+ "current_updated_at": "2026-12-08T09:35:43+09:00",
+ "current_updated_at_epoch_ms": 1796690143000,
  "point": {
   "id": "wajima",
   "name": "輪島",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.0,
+  "temp_c": 13.8,
   "apparent_temp_c": 10.8,
   "weather_code": 51,
-  "wind_speed_kmh": 28.8,
+  "wind_speed_kmh": 26.6,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 82,
-  "observed_at": "2026-12-08T08:50:00+09:00",
+  "humidity_pct": 85,
+  "observed_at": "2026-12-08T09:20:00+09:00",
   "amedas_station_code": "56052",
   "field_sources": {
    "temp_c": "jma",

@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T08:57:16+09:00",
  "generated_at_epoch_ms": 1796687836000,
- "current_updated_at": "2026-12-08T09:05:39+09:00",
- "current_updated_at_epoch_ms": 1796688339000,
+ "current_updated_at": "2026-12-08T09:35:43+09:00",
+ "current_updated_at_epoch_ms": 1796690143000,
  "point": {
   "id": "toyota",
   "name": "豊田",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.3,
+  "temp_c": 17.4,
   "apparent_temp_c": 17.6,
   "weather_code": 1,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 100,
-  "observed_at": "2026-12-08T08:50:00+09:00",
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 98,
+  "observed_at": "2026-12-08T09:20:00+09:00",
   "amedas_station_code": "51116",
   "field_sources": {
    "temp_c": "jma",
