@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T05:58:14+09:00",
  "generated_at_epoch_ms": 1796763494000,
+ "current_updated_at": "2026-12-09T06:04:05+09:00",
+ "current_updated_at_epoch_ms": 1796763845000,
  "point": {
   "id": "munakata",
   "name": "宗像",
