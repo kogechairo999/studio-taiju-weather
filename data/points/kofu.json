@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T16:22:23+09:00",
- "generated_at_epoch_ms": 1796714543000,
- "current_updated_at": "2026-12-08T17:58:44+09:00",
- "current_updated_at_epoch_ms": 1796720324000,
+ "generated_at": "2026-12-08T18:04:29+09:00",
+ "generated_at_epoch_ms": 1796720669000,
  "point": {
   "id": "kofu",
   "name": "甲府",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 16.7,
-  "apparent_temp_c": 19.4,
-  "weather_code": 0,
+  "apparent_temp_c": 16.3,
+  "weather_code": 2,
   "wind_speed_kmh": 4.3,
   "wind_direction_deg": 90.0,
   "humidity_pct": 74,
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-08",
   "weather_code": 2,
-  "temp_max_c": 21.0,
+  "temp_max_c": 23.0,
   "temp_min_c": 11.7,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 9.2,
@@ -51,7 +49,7 @@
   "jma_weather_code": "111",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -62,7 +60,7 @@
  },
  "tomorrow": {
   "date": "2026-12-09",
-  "weather_code": 61,
+  "weather_code": 80,
   "temp_max_c": 12.0,
   "temp_min_c": 11.0,
   "precip_prob_max_pct": 70,
@@ -70,7 +68,7 @@
   "uv_index_max": 0.3,
   "wind_speed_max_kmh": 6.6,
   "humidity_avg_pct": 88,
-  "jma_weather_code": "214",
+  "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",

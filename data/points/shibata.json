@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T16:22:23+09:00",
- "generated_at_epoch_ms": 1796714543000,
- "current_updated_at": "2026-12-08T17:58:44+09:00",
- "current_updated_at_epoch_ms": 1796720324000,
+ "generated_at": "2026-12-08T18:04:29+09:00",
+ "generated_at_epoch_ms": 1796720669000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -41,17 +39,17 @@
  "today": {
   "date": "2026-12-08",
   "weather_code": 61,
-  "temp_max_c": 14.0,
+  "temp_max_c": 13.1,
   "temp_min_c": 9.7,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 15.8,
   "uv_index_max": 0.3,
   "wind_speed_max_kmh": 19.5,
   "humidity_avg_pct": 88,
-  "jma_weather_code": "302",
+  "jma_weather_code": "214",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -70,7 +68,7 @@
   "uv_index_max": 0.6,
   "wind_speed_max_kmh": 12.2,
   "humidity_avg_pct": 86,
-  "jma_weather_code": "202",
+  "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
