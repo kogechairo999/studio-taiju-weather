@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T03:59:02+09:00",
- "generated_at_epoch_ms": 1796756342000,
- "current_updated_at": "2026-12-09T04:26:56+09:00",
- "current_updated_at_epoch_ms": 1796758016000,
+ "generated_at": "2026-12-09T05:05:21+09:00",
+ "generated_at_epoch_ms": 1796760321000,
  "point": {
   "id": "kumejima",
   "name": "久米島",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 24.0,
-  "apparent_temp_c": 26.5,
-  "weather_code": 1,
-  "wind_speed_kmh": 13.0,
+  "temp_c": 23.9,
+  "apparent_temp_c": 26.4,
+  "weather_code": 2,
+  "wind_speed_kmh": 11.2,
   "wind_direction_deg": 202.5,
   "humidity_pct": 91,
-  "observed_at": "2026-12-09T04:10:00+09:00",
+  "observed_at": "2026-12-09T04:50:00+09:00",
   "amedas_station_code": "91146",
   "field_sources": {
    "temp_c": "jma",
@@ -41,8 +39,8 @@
  "today": {
   "date": "2026-12-09",
   "weather_code": 80,
-  "temp_max_c": 26.0,
-  "temp_min_c": 23.0,
+  "temp_max_c": 27.0,
+  "temp_min_c": 22.6,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 10.6,
   "uv_index_max": 4.5,
@@ -52,7 +50,7 @@
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
-   "temp_min_c": "jma",
+   "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
@@ -63,9 +61,9 @@
  "tomorrow": {
   "date": "2026-12-10",
   "weather_code": 80,
-  "temp_max_c": 22.6,
-  "temp_min_c": 20.8,
-  "precip_prob_max_pct": 94,
+  "temp_max_c": 22.0,
+  "temp_min_c": 21.0,
+  "precip_prob_max_pct": 70,
   "precip_sum_mm": 50.5,
   "uv_index_max": 1.1,
   "wind_speed_max_kmh": 43.2,
@@ -73,9 +71,9 @@
   "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "open-meteo",
-   "temp_min_c": "open-meteo",
-   "precip_prob_max_pct": "open-meteo",
+   "temp_max_c": "jma",
+   "temp_min_c": "jma",
+   "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
