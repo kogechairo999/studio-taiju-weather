@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T06:56:19+09:00",
  "generated_at_epoch_ms": 1796766979000,
- "current_updated_at": "2026-12-09T07:03:26+09:00",
- "current_updated_at_epoch_ms": 1796767406000,
+ "current_updated_at": "2026-12-09T07:27:09+09:00",
+ "current_updated_at_epoch_ms": 1796768829000,
  "point": {
   "id": "sakata",
   "name": "酒田",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.9,
+  "temp_c": 7.8,
   "apparent_temp_c": 2.9,
   "weather_code": 51,
-  "wind_speed_kmh": 18.4,
+  "wind_speed_kmh": 17.3,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 69,
-  "observed_at": "2026-12-09T06:50:00+09:00",
+  "humidity_pct": 68,
+  "observed_at": "2026-12-09T07:20:00+09:00",
   "amedas_station_code": "35052",
   "field_sources": {
    "temp_c": "jma",
