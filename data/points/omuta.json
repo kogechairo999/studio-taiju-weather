@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T19:13:45+09:00",
  "generated_at_epoch_ms": 1796724825000,
+ "current_updated_at": "2026-12-08T19:15:03+09:00",
+ "current_updated_at_epoch_ms": 1796724903000,
  "point": {
   "id": "omuta",
   "name": "大牟田",
