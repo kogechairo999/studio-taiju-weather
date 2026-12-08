@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T07:58:02+09:00",
  "generated_at_epoch_ms": 1796770682000,
- "current_updated_at": "2026-12-09T08:07:19+09:00",
- "current_updated_at_epoch_ms": 1796771239000,
+ "current_updated_at": "2026-12-09T08:30:28+09:00",
+ "current_updated_at_epoch_ms": 1796772628000,
  "point": {
   "id": "otaru",
   "name": "小樽",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.3,
+  "temp_c": 0.2,
   "apparent_temp_c": -5.0,
   "weather_code": 51,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 13.3,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 63,
-  "observed_at": "2026-12-09T08:00:00+09:00",
+  "humidity_pct": 64,
+  "observed_at": "2026-12-09T08:20:00+09:00",
   "amedas_station_code": "16091",
   "field_sources": {
    "temp_c": "jma",
