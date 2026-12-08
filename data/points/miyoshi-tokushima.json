@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T18:04:29+09:00",
- "generated_at_epoch_ms": 1796720669000,
- "current_updated_at": "2026-12-08T19:11:42+09:00",
- "current_updated_at_epoch_ms": 1796724702000,
+ "generated_at": "2026-12-08T19:13:45+09:00",
+ "generated_at_epoch_ms": 1796724825000,
  "point": {
   "id": "miyoshi-tokushima",
   "name": "三好",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 19.0,
-  "apparent_temp_c": 14.1,
-  "weather_code": 51,
+  "apparent_temp_c": 14.0,
+  "weather_code": 3,
   "wind_speed_kmh": 4.3,
   "wind_direction_deg": 225.0,
   "humidity_pct": 80,
