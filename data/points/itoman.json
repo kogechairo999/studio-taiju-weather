@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T14:06:39+09:00",
- "generated_at_epoch_ms": 1796706399000,
- "current_updated_at": "2026-12-08T14:13:45+09:00",
- "current_updated_at_epoch_ms": 1796706825000,
+ "generated_at": "2026-12-08T15:05:52+09:00",
+ "generated_at_epoch_ms": 1796709952000,
  "point": {
   "id": "itoman",
   "name": "糸満",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 25.9,
-  "apparent_temp_c": 27.8,
+  "apparent_temp_c": 27.7,
   "weather_code": 51,
   "wind_speed_kmh": 16.2,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 84,
-  "observed_at": "2026-12-08T14:00:00+09:00",
+  "humidity_pct": 83,
+  "observed_at": "2026-12-08T14:50:00+09:00",
   "amedas_station_code": "91236",
   "field_sources": {
    "temp_c": "jma",
@@ -89,7 +87,7 @@
   "temp_min_c": 20.8,
   "precip_prob_max_pct": 89,
   "precip_sum_mm": 20.3,
-  "uv_index_max": 4.0,
+  "uv_index_max": 4.3,
   "wind_speed_max_kmh": 19.0,
   "humidity_avg_pct": 88,
   "jma_weather_code": "203",
