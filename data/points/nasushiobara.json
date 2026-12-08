@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T16:22:23+09:00",
  "generated_at_epoch_ms": 1796714543000,
+ "current_updated_at": "2026-12-08T16:29:25+09:00",
+ "current_updated_at_epoch_ms": 1796714965000,
  "point": {
   "id": "nasushiobara",
   "name": "那須塩原",
@@ -22,10 +24,10 @@
   "temp_c": 12.5,
   "apparent_temp_c": 9.5,
   "weather_code": 1,
-  "wind_speed_kmh": 20.5,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 55,
-  "observed_at": "2026-12-08T16:10:00+09:00",
+  "wind_speed_kmh": 16.6,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 53,
+  "observed_at": "2026-12-08T16:20:00+09:00",
   "amedas_station_code": "41091",
   "field_sources": {
    "temp_c": "jma",
