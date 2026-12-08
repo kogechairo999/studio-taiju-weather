@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-08T13:02:09+09:00",
- "generated_at_epoch_ms": 1796702529000,
- "current_updated_at": "2026-12-08T13:13:47+09:00",
- "current_updated_at_epoch_ms": 1796703227000,
+ "generated_at": "2026-12-08T14:06:39+09:00",
+ "generated_at_epoch_ms": 1796706399000,
  "point": {
   "id": "hatsukaichi",
   "name": "廿日市",
@@ -24,10 +22,10 @@
   "temp_c": 19.5,
   "apparent_temp_c": 21.3,
   "weather_code": 2,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 247.5,
+  "wind_speed_kmh": 10.8,
+  "wind_direction_deg": 225.0,
   "humidity_pct": 70,
-  "observed_at": "2026-12-08T13:00:00+09:00",
+  "observed_at": "2026-12-08T13:50:00+09:00",
   "amedas_station_code": "67421",
   "field_sources": {
    "temp_c": "jma",
