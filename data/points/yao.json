@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T10:10:25+09:00",
  "generated_at_epoch_ms": 1796692225000,
- "current_updated_at": "2026-12-08T10:16:40+09:00",
- "current_updated_at_epoch_ms": 1796692600000,
+ "current_updated_at": "2026-12-08T10:59:57+09:00",
+ "current_updated_at_epoch_ms": 1796695197000,
  "point": {
   "id": "yao",
   "name": "八尾",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 20.6,
+  "temp_c": 20.8,
   "apparent_temp_c": 18.7,
   "weather_code": 2,
-  "wind_speed_kmh": 12.6,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 270.0,
   "humidity_pct": 85,
-  "observed_at": "2026-12-08T10:00:00+09:00",
+  "observed_at": "2026-12-08T10:50:00+09:00",
   "amedas_station_code": "62096",
   "field_sources": {
    "temp_c": "jma",

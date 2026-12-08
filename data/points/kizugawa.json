@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-08T10:10:25+09:00",
  "generated_at_epoch_ms": 1796692225000,
- "current_updated_at": "2026-12-08T10:16:40+09:00",
- "current_updated_at_epoch_ms": 1796692600000,
+ "current_updated_at": "2026-12-08T10:59:57+09:00",
+ "current_updated_at_epoch_ms": 1796695197000,
  "point": {
   "id": "kizugawa",
   "name": "木津川",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 20.4,
+  "temp_c": 19.5,
   "apparent_temp_c": 17.3,
   "weather_code": 1,
   "wind_speed_kmh": 10.8,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 84,
-  "observed_at": "2026-12-08T10:00:00+09:00",
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 78,
+  "observed_at": "2026-12-08T10:50:00+09:00",
   "amedas_station_code": "64036",
   "field_sources": {
    "temp_c": "jma",
