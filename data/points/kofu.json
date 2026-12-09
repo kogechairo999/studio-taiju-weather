@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T16:46:12+09:00",
- "generated_at_epoch_ms": 1796802372000,
- "current_updated_at": "2026-12-09T17:52:35+09:00",
- "current_updated_at_epoch_ms": 1796806355000,
+ "generated_at": "2026-12-09T18:54:38+09:00",
+ "generated_at_epoch_ms": 1796810078000,
  "point": {
   "id": "kofu",
   "name": "甲府",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 10.2,
+  "apparent_temp_c": 9.4,
   "weather_code": 51,
-  "wind_speed_kmh": 7.2,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 157.5,
   "humidity_pct": 96,
-  "observed_at": "2026-12-09T17:40:00+09:00",
+  "observed_at": "2026-12-09T18:40:00+09:00",
   "amedas_station_code": "49142",
   "field_sources": {
    "temp_c": "jma",

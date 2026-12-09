@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T16:46:12+09:00",
- "generated_at_epoch_ms": 1796802372000,
- "current_updated_at": "2026-12-09T17:52:35+09:00",
- "current_updated_at_epoch_ms": 1796806355000,
+ "generated_at": "2026-12-09T18:54:38+09:00",
+ "generated_at_epoch_ms": 1796810078000,
  "point": {
   "id": "shimoda",
   "name": "下田",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.3,
-  "apparent_temp_c": 11.5,
-  "weather_code": 51,
-  "wind_speed_kmh": 23.4,
+  "temp_c": 12.0,
+  "apparent_temp_c": 9.9,
+  "weather_code": 53,
+  "wind_speed_kmh": 24.8,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 91,
-  "observed_at": "2026-12-09T17:40:00+09:00",
+  "humidity_pct": 92,
+  "observed_at": "2026-12-09T18:40:00+09:00",
   "amedas_station_code": "50561",
   "field_sources": {
    "temp_c": "jma",
