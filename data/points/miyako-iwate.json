@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T10:18:25+09:00",
  "generated_at_epoch_ms": 1796779105000,
- "current_updated_at": "2026-12-09T10:29:14+09:00",
- "current_updated_at_epoch_ms": 1796779754000,
+ "current_updated_at": "2026-12-09T11:00:13+09:00",
+ "current_updated_at_epoch_ms": 1796781613000,
  "point": {
   "id": "miyako-iwate",
   "name": "宮古",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.3,
+  "temp_c": 6.0,
   "apparent_temp_c": 3.8,
   "weather_code": 1,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 9.7,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 77,
-  "observed_at": "2026-12-09T10:20:00+09:00",
+  "humidity_pct": 78,
+  "observed_at": "2026-12-09T10:50:00+09:00",
   "amedas_station_code": "33472",
   "field_sources": {
    "temp_c": "jma",
