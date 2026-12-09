@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-09T08:58:03+09:00",
- "generated_at_epoch_ms": 1796774283000,
- "current_updated_at": "2026-12-09T09:35:52+09:00",
- "current_updated_at_epoch_ms": 1796776552000,
+ "generated_at": "2026-12-09T10:18:25+09:00",
+ "generated_at_epoch_ms": 1796779105000,
  "point": {
   "id": "otaru",
   "name": "小樽",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -0.4,
-  "apparent_temp_c": -5.6,
-  "weather_code": 71,
-  "wind_speed_kmh": 11.5,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
-  "observed_at": "2026-12-09T09:20:00+09:00",
+  "apparent_temp_c": -6.0,
+  "weather_code": 85,
+  "wind_speed_kmh": 14.4,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 70,
+  "observed_at": "2026-12-09T10:10:00+09:00",
   "amedas_station_code": "16091",
   "field_sources": {
    "temp_c": "jma",
