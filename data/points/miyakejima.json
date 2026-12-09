@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T14:30:49+09:00",
  "generated_at_epoch_ms": 1796794249000,
- "current_updated_at": "2026-12-09T14:36:42+09:00",
- "current_updated_at_epoch_ms": 1796794602000,
+ "current_updated_at": "2026-12-09T15:41:06+09:00",
+ "current_updated_at_epoch_ms": 1796798466000,
  "point": {
   "id": "miyakejima",
   "name": "三宅島",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.1,
+  "temp_c": 15.4,
   "apparent_temp_c": 10.5,
   "weather_code": 3,
-  "wind_speed_kmh": 27.0,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 31.0,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 95,
-  "observed_at": "2026-12-09T14:20:00+09:00",
+  "observed_at": "2026-12-09T15:30:00+09:00",
   "amedas_station_code": "44228",
   "field_sources": {
    "temp_c": "jma",

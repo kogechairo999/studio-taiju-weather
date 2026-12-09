@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T14:30:49+09:00",
  "generated_at_epoch_ms": 1796794249000,
- "current_updated_at": "2026-12-09T14:36:42+09:00",
- "current_updated_at_epoch_ms": 1796794602000,
+ "current_updated_at": "2026-12-09T15:41:06+09:00",
+ "current_updated_at_epoch_ms": 1796798466000,
  "point": {
   "id": "kesennuma",
   "name": "気仙沼",
@@ -21,20 +21,20 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.3,
+  "temp_c": 7.0,
   "apparent_temp_c": 5.6,
   "weather_code": 2,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 264,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-09T14:20:00+09:00",
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 83,
+  "observed_at": "2026-12-09T15:30:00+09:00",
   "amedas_station_code": "34026",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "open-meteo",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },

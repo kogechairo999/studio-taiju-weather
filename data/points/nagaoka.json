@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T14:30:49+09:00",
  "generated_at_epoch_ms": 1796794249000,
- "current_updated_at": "2026-12-09T14:36:42+09:00",
- "current_updated_at_epoch_ms": 1796794602000,
+ "current_updated_at": "2026-12-09T15:41:06+09:00",
+ "current_updated_at_epoch_ms": 1796798466000,
  "point": {
   "id": "nagaoka",
   "name": "長岡",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.0,
+  "temp_c": 8.4,
   "apparent_temp_c": 6.5,
   "weather_code": 55,
-  "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 22.5,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 94,
-  "observed_at": "2026-12-09T14:20:00+09:00",
+  "observed_at": "2026-12-09T15:30:00+09:00",
   "amedas_station_code": "54501",
   "field_sources": {
    "temp_c": "jma",
