@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T22:32:56+09:00",
  "generated_at_epoch_ms": 1796823176000,
+ "current_updated_at": "2026-12-09T22:38:09+09:00",
+ "current_updated_at_epoch_ms": 1796823489000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -19,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -3.7,
+  "temp_c": -3.4,
   "apparent_temp_c": -8.5,
   "weather_code": 71,
-  "wind_speed_kmh": 28.4,
+  "wind_speed_kmh": 22.7,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-09T22:20:00+09:00",
+  "humidity_pct": 75,
+  "observed_at": "2026-12-09T22:30:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
    "temp_c": "jma",
