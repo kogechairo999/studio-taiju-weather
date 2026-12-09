@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T05:17:34+09:00",
  "generated_at_epoch_ms": 1796847454000,
+ "current_updated_at": "2026-12-10T05:24:01+09:00",
+ "current_updated_at_epoch_ms": 1796847841000,
  "point": {
   "id": "sukumo",
   "name": "宿毛",
@@ -22,10 +24,10 @@
   "temp_c": 15.0,
   "apparent_temp_c": 13.5,
   "weather_code": 2,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 135.0,
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-10T05:00:00+09:00",
+  "observed_at": "2026-12-10T05:10:00+09:00",
   "amedas_station_code": "74447",
   "field_sources": {
    "temp_c": "jma",
