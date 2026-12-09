@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T16:46:12+09:00",
  "generated_at_epoch_ms": 1796802372000,
+ "current_updated_at": "2026-12-09T16:53:16+09:00",
+ "current_updated_at_epoch_ms": 1796802796000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -22,10 +24,10 @@
   "temp_c": 16.9,
   "apparent_temp_c": 12.7,
   "weather_code": 3,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-09T16:30:00+09:00",
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 73,
+  "observed_at": "2026-12-09T16:40:00+09:00",
   "amedas_station_code": "73166",
   "field_sources": {
    "temp_c": "jma",
