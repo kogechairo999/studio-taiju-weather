@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T22:32:56+09:00",
  "generated_at_epoch_ms": 1796823176000,
- "current_updated_at": "2026-12-09T22:38:09+09:00",
- "current_updated_at_epoch_ms": 1796823489000,
+ "current_updated_at": "2026-12-09T23:14:23+09:00",
+ "current_updated_at_epoch_ms": 1796825663000,
  "point": {
   "id": "nishitokyo",
   "name": "西東京",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.0,
+  "temp_c": 8.6,
   "apparent_temp_c": 6.6,
   "weather_code": 51,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-09T22:30:00+09:00",
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 95,
+  "observed_at": "2026-12-09T23:00:00+09:00",
   "amedas_station_code": "44071",
   "field_sources": {
    "temp_c": "jma",
