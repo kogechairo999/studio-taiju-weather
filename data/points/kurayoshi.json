@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T05:17:34+09:00",
  "generated_at_epoch_ms": 1796847454000,
- "current_updated_at": "2026-12-10T05:24:01+09:00",
- "current_updated_at_epoch_ms": 1796847841000,
+ "current_updated_at": "2026-12-10T06:09:32+09:00",
+ "current_updated_at_epoch_ms": 1796850572000,
  "point": {
   "id": "kurayoshi",
   "name": "倉吉",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.2,
+  "temp_c": 9.8,
   "apparent_temp_c": 9.7,
   "weather_code": 51,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 202.5,
   "humidity_pct": 96,
-  "observed_at": "2026-12-10T05:10:00+09:00",
+  "observed_at": "2026-12-10T06:00:00+09:00",
   "amedas_station_code": "69101",
   "field_sources": {
    "temp_c": "jma",
