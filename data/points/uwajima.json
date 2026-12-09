@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T03:58:54+09:00",
  "generated_at_epoch_ms": 1796842734000,
- "current_updated_at": "2026-12-10T04:06:34+09:00",
- "current_updated_at_epoch_ms": 1796843194000,
+ "current_updated_at": "2026-12-10T04:57:44+09:00",
+ "current_updated_at_epoch_ms": 1796846264000,
  "point": {
   "id": "uwajima",
   "name": "宇和島",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.5,
+  "temp_c": 15.4,
   "apparent_temp_c": 13.3,
   "weather_code": 2,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 90,
-  "observed_at": "2026-12-10T03:50:00+09:00",
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 91,
+  "observed_at": "2026-12-10T04:50:00+09:00",
   "amedas_station_code": "73442",
   "field_sources": {
    "temp_c": "jma",
