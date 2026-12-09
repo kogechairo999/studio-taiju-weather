@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-09T12:09:30+09:00",
  "generated_at_epoch_ms": 1796785770000,
- "current_updated_at": "2026-12-09T12:15:14+09:00",
- "current_updated_at_epoch_ms": 1796786114000,
+ "current_updated_at": "2026-12-09T12:18:58+09:00",
+ "current_updated_at_epoch_ms": 1796786338000,
  "point": {
   "id": "odawara",
   "name": "小田原",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.7,
+  "temp_c": 12.0,
   "apparent_temp_c": 9.8,
   "weather_code": 3,
-  "wind_speed_kmh": 1.8,
+  "wind_speed_kmh": 0.7,
   "wind_direction_deg": 67.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-09T12:00:00+09:00",
+  "observed_at": "2026-12-09T12:10:00+09:00",
   "amedas_station_code": "46166",
   "field_sources": {
    "temp_c": "jma",
