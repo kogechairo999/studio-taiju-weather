@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-10T18:36:59+09:00",
- "generated_at_epoch_ms": 1796895419000,
- "current_updated_at": "2026-12-10T18:42:44+09:00",
- "current_updated_at_epoch_ms": 1796895764000,
+ "generated_at": "2026-12-10T19:32:35+09:00",
+ "generated_at_epoch_ms": 1796898755000,
  "point": {
   "id": "machida",
   "name": "町田",
@@ -23,11 +21,11 @@
  "current": {
   "temp_c": 7.7,
   "apparent_temp_c": 3.8,
-  "weather_code": 61,
+  "weather_code": 53,
   "wind_speed_kmh": 12.2,
   "wind_direction_deg": 0.0,
   "humidity_pct": 94,
-  "observed_at": "2026-12-10T18:30:00+09:00",
+  "observed_at": "2026-12-10T19:20:00+09:00",
   "amedas_station_code": "46091",
   "field_sources": {
    "temp_c": "jma",
