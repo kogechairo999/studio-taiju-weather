@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T22:32:25+09:00",
  "generated_at_epoch_ms": 1796909545000,
+ "current_updated_at": "2026-12-10T22:43:44+09:00",
+ "current_updated_at_epoch_ms": 1796910224000,
  "point": {
   "id": "toyooka",
   "name": "豊岡",
@@ -22,10 +24,10 @@
   "temp_c": 11.1,
   "apparent_temp_c": 8.9,
   "weather_code": 51,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 135.0,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 98,
-  "observed_at": "2026-12-10T22:20:00+09:00",
+  "observed_at": "2026-12-10T22:30:00+09:00",
   "amedas_station_code": "63051",
   "field_sources": {
    "temp_c": "jma",
