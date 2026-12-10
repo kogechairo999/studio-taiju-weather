@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-11T00:32:08+09:00",
  "generated_at_epoch_ms": 1796916728000,
+ "current_updated_at": "2026-12-11T00:40:39+09:00",
+ "current_updated_at_epoch_ms": 1796917239000,
  "point": {
   "id": "soja",
   "name": "総社",
@@ -19,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 11.6,
+  "temp_c": 11.7,
   "apparent_temp_c": 13.1,
   "weather_code": 3,
-  "wind_speed_kmh": 2.2,
+  "wind_speed_kmh": 0.7,
   "wind_direction_deg": 157.5,
   "humidity_pct": 95,
-  "observed_at": "2026-12-11T00:20:00+09:00",
+  "observed_at": "2026-12-11T00:30:00+09:00",
   "amedas_station_code": "66446",
   "field_sources": {
    "temp_c": "jma",

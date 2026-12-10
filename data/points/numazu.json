@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-11T00:32:08+09:00",
  "generated_at_epoch_ms": 1796916728000,
+ "current_updated_at": "2026-12-11T00:40:39+09:00",
+ "current_updated_at_epoch_ms": 1796917239000,
  "point": {
   "id": "numazu",
   "name": "沼津",
@@ -22,10 +24,10 @@
   "temp_c": 10.4,
   "apparent_temp_c": 9.9,
   "weather_code": 55,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-11T00:20:00+09:00",
+  "observed_at": "2026-12-11T00:30:00+09:00",
   "amedas_station_code": "50206",
   "field_sources": {
    "temp_c": "jma",
