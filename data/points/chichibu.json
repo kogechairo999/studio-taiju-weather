@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T13:32:32+09:00",
  "generated_at_epoch_ms": 1796877152000,
+ "current_updated_at": "2026-12-10T13:40:06+09:00",
+ "current_updated_at_epoch_ms": 1796877606000,
  "point": {
   "id": "chichibu",
   "name": "秩父",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.6,
+  "temp_c": 7.5,
   "apparent_temp_c": 5.1,
   "weather_code": 51,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-10T13:20:00+09:00",
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 86,
+  "observed_at": "2026-12-10T13:30:00+09:00",
   "amedas_station_code": "43156",
   "field_sources": {
    "temp_c": "jma",
