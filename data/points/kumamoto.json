@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T09:53:22+09:00",
  "generated_at_epoch_ms": 1796864002000,
+ "current_updated_at": "2026-12-10T10:03:23+09:00",
+ "current_updated_at_epoch_ms": 1796864603000,
  "point": {
   "id": "kumamoto",
   "name": "熊本",
@@ -19,20 +21,20 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.8,
+  "temp_c": 15.9,
   "apparent_temp_c": 14.1,
   "weather_code": 2,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 333,
-  "humidity_pct": 89,
-  "observed_at": "2026-12-10T09:40:00+09:00",
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 87,
+  "observed_at": "2026-12-10T09:50:00+09:00",
   "amedas_station_code": "86141",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "open-meteo",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },
