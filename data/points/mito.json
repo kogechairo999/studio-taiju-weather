@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-10T16:32:17+09:00",
- "generated_at_epoch_ms": 1796887937000,
- "current_updated_at": "2026-12-10T16:38:06+09:00",
- "current_updated_at_epoch_ms": 1796888286000,
+ "generated_at": "2026-12-10T18:36:59+09:00",
+ "generated_at_epoch_ms": 1796895419000,
  "point": {
   "id": "mito",
   "name": "水戸",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 7.2,
-  "apparent_temp_c": 5.4,
-  "weather_code": 65,
-  "wind_speed_kmh": 15.1,
+  "temp_c": 6.8,
+  "apparent_temp_c": 4.2,
+  "weather_code": 63,
+  "wind_speed_kmh": 13.0,
   "wind_direction_deg": 0.0,
   "humidity_pct": 95,
-  "observed_at": "2026-12-10T16:30:00+09:00",
+  "observed_at": "2026-12-10T18:20:00+09:00",
   "amedas_station_code": "40201",
   "field_sources": {
    "temp_c": "jma",
@@ -40,18 +38,18 @@
  },
  "today": {
   "date": "2026-12-10",
-  "weather_code": 61,
-  "temp_max_c": 9.0,
-  "temp_min_c": 7.4,
+  "weather_code": 63,
+  "temp_max_c": 7.5,
+  "temp_min_c": 7.1,
   "precip_prob_max_pct": 80,
-  "precip_sum_mm": 5.8,
+  "precip_sum_mm": 2.9,
   "uv_index_max": null,
   "wind_speed_max_kmh": 18.8,
-  "humidity_avg_pct": 98,
-  "jma_weather_code": "214",
+  "humidity_avg_pct": 97,
+  "jma_weather_code": "300",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "openweather",
    "temp_min_c": "openweather",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "openweather",
@@ -62,7 +60,7 @@
  "tomorrow": {
   "date": "2026-12-11",
   "weather_code": 80,
-  "temp_max_c": 13.0,
+  "temp_max_c": 14.0,
   "temp_min_c": 7.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 2.8,
@@ -103,18 +101,8 @@
  },
  "hourly": [
   {
-   "time": "2026-12-10T18:00:00+09:00",
-   "temp_c": 8.0,
-   "humidity_pct": 100,
-   "wind_speed_kmh": 15.3,
-   "precip_prob_pct": 100,
-   "precip_mm": 2.9,
-   "weather_code": 61,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-10T21:00:00+09:00",
-   "temp_c": 7.8,
+   "temp_c": 7.1,
    "humidity_pct": 97,
    "wind_speed_kmh": 18.8,
    "precip_prob_pct": 100,
@@ -124,7 +112,7 @@
   },
   {
    "time": "2026-12-11T00:00:00+09:00",
-   "temp_c": 7.1,
+   "temp_c": 6.8,
    "humidity_pct": 91,
    "wind_speed_kmh": 19.4,
    "precip_prob_pct": 100,

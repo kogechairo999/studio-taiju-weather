@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-10T16:32:17+09:00",
- "generated_at_epoch_ms": 1796887937000,
- "current_updated_at": "2026-12-10T16:38:06+09:00",
- "current_updated_at_epoch_ms": 1796888286000,
+ "generated_at": "2026-12-10T18:36:59+09:00",
+ "generated_at_epoch_ms": 1796895419000,
  "point": {
   "id": "akita",
   "name": "秋田",
@@ -21,27 +19,27 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.6,
-  "apparent_temp_c": 1.5,
+  "temp_c": 5.2,
+  "apparent_temp_c": 0.6,
   "weather_code": 2,
-  "wind_speed_kmh": 3.2,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 55,
-  "observed_at": "2026-12-10T16:30:00+09:00",
-  "amedas_station_code": "32451",
+  "humidity_pct": 66,
+  "observed_at": "2026-12-10T18:20:00+09:00",
+  "amedas_station_code": "32402",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
    "wind_direction_deg": "jma",
-   "humidity_pct": "open-meteo"
+   "humidity_pct": "jma"
   }
  },
  "today": {
   "date": "2026-12-10",
   "weather_code": 80,
-  "temp_max_c": 7.0,
+  "temp_max_c": 5.6,
   "temp_min_c": -0.9,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 3.8,
@@ -51,7 +49,7 @@
   "jma_weather_code": "218",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -65,7 +63,7 @@
   "weather_code": 80,
   "temp_max_c": 9.0,
   "temp_min_c": 3.0,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 4.1,
   "uv_index_max": 0.7,
   "wind_speed_max_kmh": 10.5,
