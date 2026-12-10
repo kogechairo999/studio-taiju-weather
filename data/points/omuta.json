@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T20:13:07+09:00",
  "generated_at_epoch_ms": 1796901187000,
+ "current_updated_at": "2026-12-10T20:20:06+09:00",
+ "current_updated_at_epoch_ms": 1796901606000,
  "point": {
   "id": "omuta",
   "name": "大牟田",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.5,
+  "temp_c": 14.4,
   "apparent_temp_c": 12.5,
   "weather_code": 3,
-  "wind_speed_kmh": 19.1,
+  "wind_speed_kmh": 17.6,
   "wind_direction_deg": 292.5,
   "humidity_pct": 87,
-  "observed_at": "2026-12-10T20:00:00+09:00",
+  "observed_at": "2026-12-10T20:10:00+09:00",
   "amedas_station_code": "82361",
   "field_sources": {
    "temp_c": "jma",
