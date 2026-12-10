@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-10T12:23:17+09:00",
- "generated_at_epoch_ms": 1796872997000,
- "current_updated_at": "2026-12-10T12:27:58+09:00",
- "current_updated_at_epoch_ms": 1796873278000,
+ "generated_at": "2026-12-10T12:30:36+09:00",
+ "generated_at_epoch_ms": 1796873436000,
  "point": {
   "id": "hirosaki",
   "name": "弘前",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 3.2,
-  "apparent_temp_c": -0.9,
+  "apparent_temp_c": -0.7,
   "weather_code": 1,
   "wind_speed_kmh": 6.5,
   "wind_direction_deg": 67.5,

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-10T12:23:17+09:00",
- "generated_at_epoch_ms": 1796872997000,
- "current_updated_at": "2026-12-10T12:27:58+09:00",
- "current_updated_at_epoch_ms": 1796873278000,
+ "generated_at": "2026-12-10T12:30:36+09:00",
+ "generated_at_epoch_ms": 1796873436000,
  "point": {
   "id": "onomichi",
   "name": "尾道",
