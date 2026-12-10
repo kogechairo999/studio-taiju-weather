@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-10T21:37:23+09:00",
  "generated_at_epoch_ms": 1796906243000,
+ "current_updated_at": "2026-12-10T21:42:31+09:00",
+ "current_updated_at_epoch_ms": 1796906551000,
  "point": {
   "id": "sagamihara",
   "name": "相模原",
