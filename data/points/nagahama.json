@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T17:02:06+09:00",
- "generated_at_epoch_ms": 1796976126000,
- "current_updated_at": "2026-12-11T17:09:16+09:00",
- "current_updated_at_epoch_ms": 1796976556000,
+ "generated_at": "2026-12-11T17:11:22+09:00",
+ "generated_at_epoch_ms": 1796976682000,
  "point": {
   "id": "nagahama",
   "name": "長浜",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 13.6,
-  "apparent_temp_c": 9.9,
-  "weather_code": 3,
+  "apparent_temp_c": 9.8,
+  "weather_code": 2,
   "wind_speed_kmh": 5.0,
   "wind_direction_deg": 315.0,
   "humidity_pct": 83,

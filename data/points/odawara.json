@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T17:02:06+09:00",
- "generated_at_epoch_ms": 1796976126000,
- "current_updated_at": "2026-12-11T17:09:16+09:00",
- "current_updated_at_epoch_ms": 1796976556000,
+ "generated_at": "2026-12-11T17:11:22+09:00",
+ "generated_at_epoch_ms": 1796976682000,
  "point": {
   "id": "odawara",
   "name": "小田原",
