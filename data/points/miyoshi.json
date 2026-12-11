@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T08:02:27+09:00",
  "generated_at_epoch_ms": 1797030147000,
+ "current_updated_at": "2026-12-12T08:03:14+09:00",
+ "current_updated_at_epoch_ms": 1797030194000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
