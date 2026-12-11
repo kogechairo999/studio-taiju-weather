@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T07:02:49+09:00",
  "generated_at_epoch_ms": 1797026569000,
+ "current_updated_at": "2026-12-12T07:09:43+09:00",
+ "current_updated_at_epoch_ms": 1797026983000,
  "point": {
   "id": "kumagaya",
   "name": "熊谷",
@@ -22,10 +24,10 @@
   "temp_c": 9.4,
   "apparent_temp_c": 6.2,
   "weather_code": 1,
-  "wind_speed_kmh": 1.8,
+  "wind_speed_kmh": 2.2,
   "wind_direction_deg": 292.5,
   "humidity_pct": 94,
-  "observed_at": "2026-12-12T06:50:00+09:00",
+  "observed_at": "2026-12-12T07:00:00+09:00",
   "amedas_station_code": "43056",
   "field_sources": {
    "temp_c": "jma",
