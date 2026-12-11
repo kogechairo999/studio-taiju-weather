@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T17:11:22+09:00",
- "generated_at_epoch_ms": 1796976682000,
- "current_updated_at": "2026-12-11T17:17:04+09:00",
- "current_updated_at_epoch_ms": 1796977024000,
+ "generated_at": "2026-12-11T18:01:59+09:00",
+ "generated_at_epoch_ms": 1796979719000,
  "point": {
   "id": "miyazaki",
   "name": "宮崎",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 15.0,
-  "apparent_temp_c": 14.3,
-  "weather_code": 63,
-  "wind_speed_kmh": 16.2,
+  "temp_c": 14.6,
+  "apparent_temp_c": 14.2,
+  "weather_code": 3,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 64,
-  "observed_at": "2026-12-11T17:00:00+09:00",
+  "humidity_pct": 65,
+  "observed_at": "2026-12-11T17:50:00+09:00",
   "amedas_station_code": "87376",
   "field_sources": {
    "temp_c": "jma",
@@ -41,13 +39,13 @@
  "today": {
   "date": "2026-12-11",
   "weather_code": 3,
-  "temp_max_c": 14.3,
-  "temp_min_c": 13.0,
+  "temp_max_c": 14.2,
+  "temp_min_c": 12.7,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 9.9,
-  "humidity_avg_pct": 70,
+  "humidity_avg_pct": 67,
   "jma_weather_code": "200",
   "field_sources": {
    "weather_code": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-11T18:00:00+09:00",
-   "temp_c": 14.3,
-   "humidity_pct": 69,
-   "wind_speed_kmh": 8.9,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-11T21:00:00+09:00",
-   "temp_c": 13.9,
-   "humidity_pct": 70,
+   "temp_c": 14.2,
+   "humidity_pct": 67,
    "wind_speed_kmh": 9.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -124,8 +112,8 @@
   },
   {
    "time": "2026-12-12T00:00:00+09:00",
-   "temp_c": 12.7,
-   "humidity_pct": 75,
+   "temp_c": 12.9,
+   "humidity_pct": 73,
    "wind_speed_kmh": 10.6,
    "precip_prob_pct": 32,
    "precip_mm": 0.2,
