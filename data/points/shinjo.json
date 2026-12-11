@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T13:02:17+09:00",
- "generated_at_epoch_ms": 1796961737000,
- "current_updated_at": "2026-12-11T13:12:29+09:00",
- "current_updated_at_epoch_ms": 1796962349000,
+ "generated_at": "2026-12-11T14:02:18+09:00",
+ "generated_at_epoch_ms": 1796965338000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.9,
-  "apparent_temp_c": 5.2,
+  "temp_c": 5.6,
+  "apparent_temp_c": 5.5,
   "weather_code": 51,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-11T13:00:00+09:00",
+  "humidity_pct": 88,
+  "observed_at": "2026-12-11T13:50:00+09:00",
   "amedas_station_code": "35162",
   "field_sources": {
    "temp_c": "jma",
