@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T22:02:01+09:00",
- "generated_at_epoch_ms": 1796994121000,
- "current_updated_at": "2026-12-11T22:11:27+09:00",
- "current_updated_at_epoch_ms": 1796994687000,
+ "generated_at": "2026-12-11T23:02:12+09:00",
+ "generated_at_epoch_ms": 1796997732000,
  "point": {
   "id": "fukui",
   "name": "福井",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.2,
+  "temp_c": 11.4,
   "apparent_temp_c": 7.8,
   "weather_code": 2,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-11T22:00:00+09:00",
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 92,
+  "observed_at": "2026-12-11T22:50:00+09:00",
   "amedas_station_code": "57066",
   "field_sources": {
    "temp_c": "jma",
