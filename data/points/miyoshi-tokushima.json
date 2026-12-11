@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-11T20:02:08+09:00",
- "generated_at_epoch_ms": 1796986928000,
- "current_updated_at": "2026-12-11T20:13:17+09:00",
- "current_updated_at_epoch_ms": 1796987597000,
+ "generated_at": "2026-12-11T21:02:20+09:00",
+ "generated_at_epoch_ms": 1796990540000,
  "point": {
   "id": "miyoshi-tokushima",
   "name": "三好",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.3,
-  "apparent_temp_c": 3.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 2.9,
+  "temp_c": 10.6,
+  "apparent_temp_c": 3.5,
+  "weather_code": 3,
+  "wind_speed_kmh": 4.3,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 75,
-  "observed_at": "2026-12-11T20:00:00+09:00",
+  "humidity_pct": 84,
+  "observed_at": "2026-12-11T20:50:00+09:00",
   "amedas_station_code": "71066",
   "field_sources": {
    "temp_c": "jma",
@@ -89,7 +87,7 @@
   "temp_min_c": 3.9,
   "precip_prob_max_pct": 94,
   "precip_sum_mm": 6.1,
-  "uv_index_max": 2.2,
+  "uv_index_max": 2.0,
   "wind_speed_max_kmh": 7.5,
   "humidity_avg_pct": 77,
   "jma_weather_code": "212",
