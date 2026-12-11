@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T08:15:31+09:00",
  "generated_at_epoch_ms": 1797030931000,
+ "current_updated_at": "2026-12-12T08:16:56+09:00",
+ "current_updated_at_epoch_ms": 1797031016000,
  "point": {
   "id": "yonezawa",
   "name": "米沢",
