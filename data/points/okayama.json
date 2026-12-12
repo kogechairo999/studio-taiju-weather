@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T05:00:46+09:00",
- "generated_at_epoch_ms": 1797105646000,
- "current_updated_at": "2026-12-13T05:06:26+09:00",
- "current_updated_at_epoch_ms": 1797105986000,
+ "generated_at": "2026-12-13T06:00:45+09:00",
+ "generated_at_epoch_ms": 1797109245000,
  "point": {
   "id": "okayama",
   "name": "岡山",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 6.0,
-  "apparent_temp_c": 6.8,
+  "temp_c": 5.5,
+  "apparent_temp_c": 6.4,
   "weather_code": 3,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 90,
-  "observed_at": "2026-12-13T04:50:00+09:00",
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 92,
+  "observed_at": "2026-12-13T05:50:00+09:00",
   "amedas_station_code": "66408",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-13",
   "weather_code": 61,
   "temp_max_c": 14.0,
-  "temp_min_c": 7.4,
+  "temp_min_c": 8.8,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 4.1,
   "uv_index_max": null,
   "wind_speed_max_kmh": 13.4,
-  "humidity_avg_pct": 75,
+  "humidity_avg_pct": 76,
   "jma_weather_code": "214",
   "field_sources": {
    "weather_code": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-13T06:00:00+09:00",
-   "temp_c": 8.3,
-   "humidity_pct": 80,
-   "wind_speed_kmh": 7.6,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-13T09:00:00+09:00",
-   "temp_c": 9.3,
-   "humidity_pct": 77,
+   "temp_c": 8.8,
+   "humidity_pct": 82,
    "wind_speed_kmh": 10.8,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -124,8 +112,8 @@
   },
   {
    "time": "2026-12-13T12:00:00+09:00",
-   "temp_c": 12.4,
-   "humidity_pct": 68,
+   "temp_c": 12.2,
+   "humidity_pct": 71,
    "wind_speed_kmh": 13.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

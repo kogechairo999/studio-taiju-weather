@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T05:00:46+09:00",
- "generated_at_epoch_ms": 1797105646000,
- "current_updated_at": "2026-12-13T05:06:26+09:00",
- "current_updated_at_epoch_ms": 1797105986000,
+ "generated_at": "2026-12-13T06:00:45+09:00",
+ "generated_at_epoch_ms": 1797109245000,
  "point": {
   "id": "numazu",
   "name": "沼津",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 8.8,
-  "apparent_temp_c": 8.2,
+  "temp_c": 7.8,
+  "apparent_temp_c": 9.5,
   "weather_code": 3,
-  "wind_speed_kmh": 6.8,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 84,
-  "observed_at": "2026-12-13T04:50:00+09:00",
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 90,
+  "observed_at": "2026-12-13T05:50:00+09:00",
   "amedas_station_code": "50206",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-13",
   "weather_code": 61,
   "temp_max_c": 15.0,
-  "temp_min_c": 10.0,
+  "temp_min_c": 10.4,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 15.0,
-  "humidity_avg_pct": 68,
+  "humidity_avg_pct": 73,
   "jma_weather_code": "214",
   "field_sources": {
    "weather_code": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-13T06:00:00+09:00",
-   "temp_c": 10.0,
-   "humidity_pct": 45,
-   "wind_speed_kmh": 12.8,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-13T09:00:00+09:00",
-   "temp_c": 10.9,
-   "humidity_pct": 54,
+   "temp_c": 10.4,
+   "humidity_pct": 55,
    "wind_speed_kmh": 12.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -124,8 +112,8 @@
   },
   {
    "time": "2026-12-13T12:00:00+09:00",
-   "temp_c": 14.7,
-   "humidity_pct": 64,
+   "temp_c": 14.5,
+   "humidity_pct": 65,
    "wind_speed_kmh": 8.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

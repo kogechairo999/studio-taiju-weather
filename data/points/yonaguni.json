@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T05:00:46+09:00",
- "generated_at_epoch_ms": 1797105646000,
- "current_updated_at": "2026-12-13T05:06:26+09:00",
- "current_updated_at_epoch_ms": 1797105986000,
+ "generated_at": "2026-12-13T06:00:45+09:00",
+ "generated_at_epoch_ms": 1797109245000,
  "point": {
   "id": "yonaguni",
   "name": "与那国",
@@ -24,10 +22,10 @@
   "temp_c": 25.0,
   "apparent_temp_c": 25.8,
   "weather_code": 3,
-  "wind_speed_kmh": 27.0,
+  "wind_speed_kmh": 24.5,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-13T04:50:00+09:00",
+  "humidity_pct": 87,
+  "observed_at": "2026-12-13T05:50:00+09:00",
   "amedas_station_code": "94017",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-13",
   "weather_code": 80,
   "temp_max_c": 28.0,
-  "temp_min_c": 24.9,
+  "temp_min_c": 25.0,
   "precip_prob_max_pct": 50,
-  "precip_sum_mm": 1.9,
+  "precip_sum_mm": 1.2,
   "uv_index_max": null,
   "wind_speed_max_kmh": 29.2,
-  "humidity_avg_pct": 86,
+  "humidity_avg_pct": 85,
   "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-13T06:00:00+09:00",
-   "temp_c": 24.9,
-   "humidity_pct": 88,
-   "wind_speed_kmh": 25.2,
-   "precip_prob_pct": 100,
-   "precip_mm": 0.8,
-   "weather_code": 61,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-13T09:00:00+09:00",
    "temp_c": 25.0,
-   "humidity_pct": 87,
+   "humidity_pct": 86,
    "wind_speed_kmh": 29.2,
    "precip_prob_pct": 100,
    "precip_mm": 0.3,
