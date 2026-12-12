@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T06:00:45+09:00",
- "generated_at_epoch_ms": 1797109245000,
- "current_updated_at": "2026-12-13T06:03:31+09:00",
- "current_updated_at_epoch_ms": 1797109411000,
+ "generated_at": "2026-12-13T07:00:41+09:00",
+ "generated_at_epoch_ms": 1797112841000,
  "point": {
   "id": "shingu",
   "name": "新宮",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 10.7,
+  "temp_c": 12.6,
   "apparent_temp_c": 9.0,
   "weather_code": 3,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 67,
-  "observed_at": "2026-12-13T05:50:00+09:00",
+  "wind_speed_kmh": 8.3,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 60,
+  "observed_at": "2026-12-13T06:50:00+09:00",
   "amedas_station_code": "65276",
   "field_sources": {
    "temp_c": "jma",
@@ -42,7 +40,7 @@
   "date": "2026-12-13",
   "weather_code": 61,
   "temp_max_c": 16.0,
-  "temp_min_c": 10.8,
+  "temp_min_c": 10.6,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 9.8,
   "uv_index_max": null,
@@ -104,8 +102,8 @@
  "hourly": [
   {
    "time": "2026-12-13T09:00:00+09:00",
-   "temp_c": 10.8,
-   "humidity_pct": 70,
+   "temp_c": 10.6,
+   "humidity_pct": 69,
    "wind_speed_kmh": 6.1,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -114,8 +112,8 @@
   },
   {
    "time": "2026-12-13T12:00:00+09:00",
-   "temp_c": 13.0,
-   "humidity_pct": 64,
+   "temp_c": 12.9,
+   "humidity_pct": 65,
    "wind_speed_kmh": 7.1,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
