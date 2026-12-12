@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T15:02:40+09:00",
  "generated_at_epoch_ms": 1797055360000,
+ "current_updated_at": "2026-12-12T15:12:10+09:00",
+ "current_updated_at_epoch_ms": 1797055930000,
  "point": {
   "id": "yamatokoriyama",
   "name": "大和郡山",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.6,
+  "temp_c": 15.5,
   "apparent_temp_c": 12.5,
   "weather_code": 1,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 315.0,
+  "wind_speed_kmh": 7.9,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 48,
-  "observed_at": "2026-12-12T14:50:00+09:00",
+  "observed_at": "2026-12-12T15:00:00+09:00",
   "amedas_station_code": "64036",
   "field_sources": {
    "temp_c": "jma",
