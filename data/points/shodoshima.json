@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T20:03:00+09:00",
  "generated_at_epoch_ms": 1797073380000,
+ "current_updated_at": "2026-12-12T20:10:30+09:00",
+ "current_updated_at_epoch_ms": 1797073830000,
  "point": {
   "id": "shodoshima",
   "name": "小豆島",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.0,
+  "temp_c": 10.9,
   "apparent_temp_c": 4.7,
   "weather_code": 0,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 82,
-  "observed_at": "2026-12-12T19:50:00+09:00",
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 85,
+  "observed_at": "2026-12-12T20:00:00+09:00",
   "amedas_station_code": "72061",
   "field_sources": {
    "temp_c": "jma",

@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T20:03:00+09:00",
  "generated_at_epoch_ms": 1797073380000,
+ "current_updated_at": "2026-12-12T20:10:30+09:00",
+ "current_updated_at_epoch_ms": 1797073830000,
  "point": {
   "id": "tanabe",
   "name": "田辺",
@@ -22,10 +24,10 @@
   "temp_c": 12.5,
   "apparent_temp_c": 8.1,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 337.5,
   "humidity_pct": 76,
-  "observed_at": "2026-12-12T19:50:00+09:00",
+  "observed_at": "2026-12-12T20:00:00+09:00",
   "amedas_station_code": "65288",
   "field_sources": {
    "temp_c": "jma",

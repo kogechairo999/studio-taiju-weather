@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T20:03:00+09:00",
  "generated_at_epoch_ms": 1797073380000,
+ "current_updated_at": "2026-12-12T20:10:30+09:00",
+ "current_updated_at_epoch_ms": 1797073830000,
  "point": {
   "id": "nanao",
   "name": "七尾",
@@ -22,10 +24,10 @@
   "temp_c": 7.3,
   "apparent_temp_c": 5.9,
   "weather_code": 2,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-12T19:50:00+09:00",
+  "observed_at": "2026-12-12T20:00:00+09:00",
   "amedas_station_code": "56146",
   "field_sources": {
    "temp_c": "jma",

@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T20:03:00+09:00",
  "generated_at_epoch_ms": 1797073380000,
+ "current_updated_at": "2026-12-12T20:10:30+09:00",
+ "current_updated_at_epoch_ms": 1797073830000,
  "point": {
   "id": "okinoshima",
   "name": "隠岐の島",
@@ -22,10 +24,10 @@
   "temp_c": 11.4,
   "apparent_temp_c": 7.2,
   "weather_code": 1,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 18.7,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 77,
-  "observed_at": "2026-12-12T19:50:00+09:00",
+  "humidity_pct": 75,
+  "observed_at": "2026-12-12T20:00:00+09:00",
   "amedas_station_code": "68022",
   "field_sources": {
    "temp_c": "jma",

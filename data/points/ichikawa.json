@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T20:03:00+09:00",
  "generated_at_epoch_ms": 1797073380000,
+ "current_updated_at": "2026-12-12T20:10:30+09:00",
+ "current_updated_at_epoch_ms": 1797073830000,
  "point": {
   "id": "ichikawa",
   "name": "市川",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.3,
+  "temp_c": 11.0,
   "apparent_temp_c": 8.0,
   "weather_code": 2,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 19.4,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 78,
-  "observed_at": "2026-12-12T19:50:00+09:00",
+  "observed_at": "2026-12-12T20:00:00+09:00",
   "amedas_station_code": "44136",
   "field_sources": {
    "temp_c": "jma",
