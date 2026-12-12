@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T18:02:28+09:00",
  "generated_at_epoch_ms": 1797066148000,
- "current_updated_at": "2026-12-12T18:09:55+09:00",
- "current_updated_at_epoch_ms": 1797066595000,
+ "current_updated_at": "2026-12-12T19:07:00+09:00",
+ "current_updated_at_epoch_ms": 1797070020000,
  "point": {
   "id": "funabashi",
   "name": "船橋",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.9,
+  "temp_c": 11.3,
   "apparent_temp_c": 9.9,
   "weather_code": 1,
-  "wind_speed_kmh": 9.7,
-  "wind_direction_deg": 22.5,
+  "wind_speed_kmh": 12.2,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 79,
-  "observed_at": "2026-12-12T18:00:00+09:00",
+  "observed_at": "2026-12-12T19:00:00+09:00",
   "amedas_station_code": "45106",
   "field_sources": {
    "temp_c": "jma",
