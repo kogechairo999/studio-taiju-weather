@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-12T17:02:33+09:00",
  "generated_at_epoch_ms": 1797062553000,
+ "current_updated_at": "2026-12-12T17:10:54+09:00",
+ "current_updated_at_epoch_ms": 1797063054000,
  "point": {
   "id": "amakusa",
   "name": "天草",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.6,
+  "temp_c": 14.3,
   "apparent_temp_c": 13.3,
   "weather_code": 1,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 64,
-  "observed_at": "2026-12-12T16:50:00+09:00",
+  "humidity_pct": 66,
+  "observed_at": "2026-12-12T17:00:00+09:00",
   "amedas_station_code": "86316",
   "field_sources": {
    "temp_c": "jma",
