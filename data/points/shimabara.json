@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T14:04:39+09:00",
- "generated_at_epoch_ms": 1797051879000,
- "current_updated_at": "2026-12-12T14:11:42+09:00",
- "current_updated_at_epoch_ms": 1797052302000,
+ "generated_at": "2026-12-12T15:02:40+09:00",
+ "generated_at_epoch_ms": 1797055360000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.9,
-  "apparent_temp_c": 11.7,
+  "temp_c": 16.0,
+  "apparent_temp_c": 11.9,
   "weather_code": 0,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 12.6,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 44,
-  "observed_at": "2026-12-12T14:00:00+09:00",
+  "humidity_pct": 46,
+  "observed_at": "2026-12-12T14:50:00+09:00",
   "amedas_station_code": "84523",
   "field_sources": {
    "temp_c": "jma",
@@ -67,7 +65,7 @@
   "temp_min_c": 10.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 26.4,
-  "uv_index_max": 0.9,
+  "uv_index_max": 0.7,
   "wind_speed_max_kmh": 20.6,
   "humidity_avg_pct": 86,
   "jma_weather_code": "214",
@@ -89,7 +87,7 @@
   "temp_min_c": 13.1,
   "precip_prob_max_pct": 100,
   "precip_sum_mm": 3.6,
-  "uv_index_max": 1.4,
+  "uv_index_max": 1.9,
   "wind_speed_max_kmh": 26.1,
   "humidity_avg_pct": 87,
   "jma_weather_code": "302",

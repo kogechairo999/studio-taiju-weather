@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T14:04:39+09:00",
- "generated_at_epoch_ms": 1797051879000,
- "current_updated_at": "2026-12-12T14:11:42+09:00",
- "current_updated_at_epoch_ms": 1797052302000,
+ "generated_at": "2026-12-12T15:02:40+09:00",
+ "generated_at_epoch_ms": 1797055360000,
  "point": {
   "id": "itoigawa",
   "name": "糸魚川",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.5,
-  "apparent_temp_c": 4.2,
+  "temp_c": 8.8,
+  "apparent_temp_c": 4.6,
   "weather_code": 53,
-  "wind_speed_kmh": 23.4,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-12T14:00:00+09:00",
+  "humidity_pct": 80,
+  "observed_at": "2026-12-12T14:50:00+09:00",
   "amedas_station_code": "54711",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
   "temp_min_c": 7.3,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 4.5,
-  "uv_index_max": 2.0,
+  "uv_index_max": 2.6,
   "wind_speed_max_kmh": 31.7,
   "humidity_avg_pct": 81,
   "jma_weather_code": "313",
