@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T18:02:28+09:00",
- "generated_at_epoch_ms": 1797066148000,
- "current_updated_at": "2026-12-12T19:07:00+09:00",
- "current_updated_at_epoch_ms": 1797070020000,
+ "generated_at": "2026-12-12T20:03:00+09:00",
+ "generated_at_epoch_ms": 1797073380000,
  "point": {
   "id": "kurashiki",
   "name": "倉敷",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 12.4,
-  "apparent_temp_c": 14.1,
-  "weather_code": 0,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 59,
-  "observed_at": "2026-12-12T19:00:00+09:00",
+  "temp_c": 10.6,
+  "apparent_temp_c": 12.1,
+  "weather_code": 1,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 69,
+  "observed_at": "2026-12-12T19:50:00+09:00",
   "amedas_station_code": "66446",
   "field_sources": {
    "temp_c": "jma",
@@ -41,13 +39,13 @@
  "today": {
   "date": "2026-12-12",
   "weather_code": 1,
-  "temp_max_c": 14.0,
-  "temp_min_c": 12.0,
+  "temp_max_c": 12.8,
+  "temp_min_c": 11.5,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 7.9,
-  "humidity_avg_pct": 65,
+  "humidity_avg_pct": 75,
   "jma_weather_code": "101",
   "field_sources": {
    "weather_code": "jma",
@@ -104,18 +102,18 @@
  "hourly": [
   {
    "time": "2026-12-12T21:00:00+09:00",
-   "temp_c": 14.0,
-   "humidity_pct": 65,
+   "temp_c": 12.8,
+   "humidity_pct": 75,
    "wind_speed_kmh": 7.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "openweather"
   },
   {
    "time": "2026-12-13T00:00:00+09:00",
-   "temp_c": 12.3,
-   "humidity_pct": 67,
+   "temp_c": 12.2,
+   "humidity_pct": 73,
    "wind_speed_kmh": 6.8,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -124,7 +122,7 @@
   },
   {
    "time": "2026-12-13T03:00:00+09:00",
-   "temp_c": 10.8,
+   "temp_c": 11.5,
    "humidity_pct": 73,
    "wind_speed_kmh": 7.9,
    "precip_prob_pct": 0,
