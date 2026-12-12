@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T07:00:41+09:00",
- "generated_at_epoch_ms": 1797112841000,
+ "generated_at": "2026-12-13T07:12:22+09:00",
+ "generated_at_epoch_ms": 1797113542000,
  "point": {
   "id": "takaoka",
   "name": "高岡",
@@ -22,10 +22,10 @@
   "temp_c": 8.9,
   "apparent_temp_c": 5.3,
   "weather_code": 2,
-  "wind_speed_kmh": 17.3,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-13T06:50:00+09:00",
+  "humidity_pct": 85,
+  "observed_at": "2026-12-13T07:00:00+09:00",
   "amedas_station_code": "55091",
   "field_sources": {
    "temp_c": "jma",
