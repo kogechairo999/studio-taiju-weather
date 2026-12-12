@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T22:17:38+09:00",
- "generated_at_epoch_ms": 1797081458000,
- "current_updated_at": "2026-12-12T22:29:05+09:00",
- "current_updated_at_epoch_ms": 1797082145000,
+ "generated_at": "2026-12-12T23:00:42+09:00",
+ "generated_at_epoch_ms": 1797084042000,
  "point": {
   "id": "funabashi",
   "name": "船橋",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 9.0,
+  "temp_c": 8.9,
   "apparent_temp_c": 10.1,
   "weather_code": 3,
-  "wind_speed_kmh": 3.2,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 84,
-  "observed_at": "2026-12-12T22:20:00+09:00",
+  "humidity_pct": 83,
+  "observed_at": "2026-12-12T22:50:00+09:00",
   "amedas_station_code": "45106",
   "field_sources": {
    "temp_c": "jma",
@@ -63,7 +61,7 @@
   "precip_sum_mm": 3.3,
   "uv_index_max": null,
   "wind_speed_max_kmh": 21.8,
-  "humidity_avg_pct": 70,
+  "humidity_avg_pct": 71,
   "jma_weather_code": "212",
   "field_sources": {
    "weather_code": "jma",
@@ -99,8 +97,8 @@
  "hourly": [
   {
    "time": "2026-12-13T00:00:00+09:00",
-   "temp_c": 10.4,
-   "humidity_pct": 77,
+   "temp_c": 10.8,
+   "humidity_pct": 78,
    "wind_speed_kmh": 16.6,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -109,8 +107,8 @@
   },
   {
    "time": "2026-12-13T03:00:00+09:00",
-   "temp_c": 9.9,
-   "humidity_pct": 70,
+   "temp_c": 10.4,
+   "humidity_pct": 74,
    "wind_speed_kmh": 11.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -119,8 +117,8 @@
   },
   {
    "time": "2026-12-13T06:00:00+09:00",
-   "temp_c": 8.9,
-   "humidity_pct": 63,
+   "temp_c": 9.6,
+   "humidity_pct": 68,
    "wind_speed_kmh": 14.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

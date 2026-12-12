@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T22:17:38+09:00",
- "generated_at_epoch_ms": 1797081458000,
- "current_updated_at": "2026-12-12T22:29:05+09:00",
- "current_updated_at_epoch_ms": 1797082145000,
+ "generated_at": "2026-12-12T23:00:42+09:00",
+ "generated_at_epoch_ms": 1797084042000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 5.8,
-  "apparent_temp_c": 10.0,
+  "apparent_temp_c": 9.0,
   "weather_code": 0,
-  "wind_speed_kmh": 2.2,
+  "wind_speed_kmh": 2.5,
   "wind_direction_deg": 90.0,
-  "humidity_pct": 90,
-  "observed_at": "2026-12-12T22:20:00+09:00",
+  "humidity_pct": 91,
+  "observed_at": "2026-12-12T22:50:00+09:00",
   "amedas_station_code": "52606",
   "field_sources": {
    "temp_c": "jma",
@@ -63,7 +61,7 @@
   "precip_sum_mm": 0.1,
   "uv_index_max": null,
   "wind_speed_max_kmh": 6.7,
-  "humidity_avg_pct": 72,
+  "humidity_avg_pct": 73,
   "jma_weather_code": "212",
   "field_sources": {
    "weather_code": "jma",
@@ -99,28 +97,28 @@
  "hourly": [
   {
    "time": "2026-12-13T00:00:00+09:00",
-   "temp_c": 10.4,
-   "humidity_pct": 72,
+   "temp_c": 9.8,
+   "humidity_pct": 74,
    "wind_speed_kmh": 6.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "openweather"
   },
   {
    "time": "2026-12-13T03:00:00+09:00",
-   "temp_c": 9.7,
-   "humidity_pct": 72,
+   "temp_c": 9.5,
+   "humidity_pct": 73,
    "wind_speed_kmh": 6.6,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "openweather"
   },
   {
    "time": "2026-12-13T06:00:00+09:00",
-   "temp_c": 9.2,
-   "humidity_pct": 69,
+   "temp_c": 9.4,
+   "humidity_pct": 70,
    "wind_speed_kmh": 6.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
