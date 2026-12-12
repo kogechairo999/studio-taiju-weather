@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-12T23:00:42+09:00",
- "generated_at_epoch_ms": 1797084042000,
- "current_updated_at": "2026-12-12T23:06:42+09:00",
- "current_updated_at_epoch_ms": 1797084402000,
+ "generated_at": "2026-12-12T23:39:06+09:00",
+ "generated_at_epoch_ms": 1797086346000,
  "point": {
   "id": "ikoma",
   "name": "生駒",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 6.7,
-  "apparent_temp_c": 5.7,
+  "apparent_temp_c": 5.6,
   "weather_code": 0,
-  "wind_speed_kmh": 9.0,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-12T22:50:00+09:00",
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 76,
+  "observed_at": "2026-12-12T23:30:00+09:00",
   "amedas_station_code": "62081",
   "field_sources": {
    "temp_c": "jma",
