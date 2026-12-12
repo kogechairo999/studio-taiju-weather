@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-13T03:00:41+09:00",
  "generated_at_epoch_ms": 1797098441000,
+ "current_updated_at": "2026-12-13T03:09:08+09:00",
+ "current_updated_at_epoch_ms": 1797098948000,
  "point": {
   "id": "shunan",
   "name": "周南",
@@ -22,10 +24,10 @@
   "temp_c": 7.5,
   "apparent_temp_c": 4.9,
   "weather_code": 0,
-  "wind_speed_kmh": 6.1,
+  "wind_speed_kmh": 4.7,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-13T02:50:00+09:00",
+  "humidity_pct": 85,
+  "observed_at": "2026-12-13T03:00:00+09:00",
   "amedas_station_code": "81386",
   "field_sources": {
    "temp_c": "jma",

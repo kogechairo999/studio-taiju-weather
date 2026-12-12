@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-13T03:00:41+09:00",
  "generated_at_epoch_ms": 1797098441000,
+ "current_updated_at": "2026-12-13T03:09:08+09:00",
+ "current_updated_at_epoch_ms": 1797098948000,
  "point": {
   "id": "okinoshima",
   "name": "隠岐の島",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.9,
+  "temp_c": 11.0,
   "apparent_temp_c": 7.3,
   "weather_code": 2,
-  "wind_speed_kmh": 23.4,
+  "wind_speed_kmh": 22.7,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-13T02:50:00+09:00",
+  "humidity_pct": 77,
+  "observed_at": "2026-12-13T03:00:00+09:00",
   "amedas_station_code": "68022",
   "field_sources": {
    "temp_c": "jma",
