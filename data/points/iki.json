@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T13:00:52+09:00",
- "generated_at_epoch_ms": 1797134452000,
- "current_updated_at": "2026-12-13T13:02:43+09:00",
- "current_updated_at_epoch_ms": 1797134563000,
+ "generated_at": "2026-12-13T14:00:51+09:00",
+ "generated_at_epoch_ms": 1797138051000,
  "point": {
   "id": "iki",
   "name": "壱岐",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.1,
-  "apparent_temp_c": 13.6,
-  "weather_code": 3,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-13T12:50:00+09:00",
+  "temp_c": 14.7,
+  "apparent_temp_c": 13.8,
+  "weather_code": 51,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 74,
+  "observed_at": "2026-12-13T13:50:00+09:00",
   "amedas_station_code": "84121",
   "field_sources": {
    "temp_c": "jma",
