@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T00:00:43+09:00",
  "generated_at_epoch_ms": 1797174043000,
- "current_updated_at": "2026-12-14T00:06:35+09:00",
- "current_updated_at_epoch_ms": 1797174395000,
+ "current_updated_at": "2026-12-14T00:52:16+09:00",
+ "current_updated_at_epoch_ms": 1797177136000,
  "point": {
   "id": "yonago",
   "name": "米子",
@@ -21,13 +21,13 @@
   "気象データ：MET Norway（api.met.no）"
  ],
  "current": {
-  "temp_c": 10.8,
+  "temp_c": 10.7,
   "apparent_temp_c": null,
   "weather_code": 65,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 135.0,
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 97,
-  "observed_at": "2026-12-13T23:50:00+09:00",
+  "observed_at": "2026-12-14T00:40:00+09:00",
   "amedas_station_code": "69076",
   "field_sources": {
    "temp_c": "jma",
