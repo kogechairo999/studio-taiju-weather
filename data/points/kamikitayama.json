@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-14T01:00:47+09:00",
- "generated_at_epoch_ms": 1797177647000,
- "current_updated_at": "2026-12-14T01:01:36+09:00",
- "current_updated_at_epoch_ms": 1797177696000,
+ "generated_at": "2026-12-14T02:00:44+09:00",
+ "generated_at_epoch_ms": 1797181244000,
  "point": {
   "id": "kamikitayama",
   "name": "上北山",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.1,
-  "apparent_temp_c": 10.8,
+  "apparent_temp_c": 11.2,
   "weather_code": 63,
   "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 14,
+  "wind_direction_deg": 18,
   "humidity_pct": 99,
-  "observed_at": "2026-12-14T00:50:00+09:00",
+  "observed_at": "2026-12-14T01:50:00+09:00",
   "amedas_station_code": "64206",
   "field_sources": {
    "temp_c": "jma",
