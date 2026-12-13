@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T10:00:55+09:00",
- "generated_at_epoch_ms": 1797123655000,
- "current_updated_at": "2026-12-13T10:59:17+09:00",
- "current_updated_at_epoch_ms": 1797127157000,
+ "generated_at": "2026-12-13T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797127247000,
  "point": {
   "id": "naha",
   "name": "那覇",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 26.0,
-  "apparent_temp_c": 25.8,
+  "apparent_temp_c": 26.1,
   "weather_code": 51,
   "wind_speed_kmh": 23.4,
   "wind_direction_deg": 135.0,
@@ -41,14 +39,14 @@
  "today": {
   "date": "2026-12-13",
   "weather_code": 80,
-  "temp_max_c": 28.0,
+  "temp_max_c": 27.0,
   "temp_min_c": 21.8,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 8.5,
   "uv_index_max": 5.0,
   "wind_speed_max_kmh": 25.1,
   "humidity_avg_pct": 86,
-  "jma_weather_code": "203",
+  "jma_weather_code": "202",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-15",
-  "weather_code": 51,
+  "weather_code": 2,
   "temp_max_c": 21.6,
   "temp_min_c": 19.1,
   "precip_prob_max_pct": 8,
@@ -92,9 +90,9 @@
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 23.7,
   "humidity_avg_pct": 77,
-  "jma_weather_code": null,
+  "jma_weather_code": "201",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

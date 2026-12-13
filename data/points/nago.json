@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T10:00:55+09:00",
- "generated_at_epoch_ms": 1797123655000,
- "current_updated_at": "2026-12-13T10:59:17+09:00",
- "current_updated_at_epoch_ms": 1797127157000,
+ "generated_at": "2026-12-13T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797127247000,
  "point": {
   "id": "nago",
   "name": "名護",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 25.5,
-  "apparent_temp_c": 25.1,
-  "weather_code": 51,
+  "apparent_temp_c": 24.4,
+  "weather_code": 95,
   "wind_speed_kmh": 18.7,
   "wind_direction_deg": 135.0,
   "humidity_pct": 87,
@@ -48,7 +46,7 @@
   "uv_index_max": 4.9,
   "wind_speed_max_kmh": 23.7,
   "humidity_avg_pct": 90,
-  "jma_weather_code": "203",
+  "jma_weather_code": "202",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-15",
-  "weather_code": 51,
+  "weather_code": 2,
   "temp_max_c": 21.1,
   "temp_min_c": 18.3,
   "precip_prob_max_pct": 4,
@@ -92,9 +90,9 @@
   "uv_index_max": 4.2,
   "wind_speed_max_kmh": 23.0,
   "humidity_avg_pct": 78,
-  "jma_weather_code": null,
+  "jma_weather_code": "201",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

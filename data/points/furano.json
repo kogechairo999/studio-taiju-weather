@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T10:00:55+09:00",
- "generated_at_epoch_ms": 1797123655000,
- "current_updated_at": "2026-12-13T10:59:17+09:00",
- "current_updated_at_epoch_ms": 1797127157000,
+ "generated_at": "2026-12-13T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797127247000,
  "point": {
   "id": "furano",
   "name": "富良野",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": -6.0,
-  "apparent_temp_c": -7.1,
+  "apparent_temp_c": -7.2,
   "weather_code": 71,
   "wind_speed_kmh": 2.2,
   "wind_direction_deg": 22.5,
@@ -92,9 +90,9 @@
   "uv_index_max": 2.3,
   "wind_speed_max_kmh": 5.1,
   "humidity_avg_pct": 75,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
