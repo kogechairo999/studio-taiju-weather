@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T08:02:53+09:00",
  "generated_at_epoch_ms": 1797202973000,
+ "current_updated_at": "2026-12-14T08:10:24+09:00",
+ "current_updated_at_epoch_ms": 1797203424000,
  "point": {
   "id": "sado",
   "name": "佐渡",
@@ -22,10 +24,10 @@
   "temp_c": 8.0,
   "apparent_temp_c": 3.4,
   "weather_code": 61,
-  "wind_speed_kmh": 41.4,
+  "wind_speed_kmh": 44.6,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-14T07:50:00+09:00",
+  "humidity_pct": 85,
+  "observed_at": "2026-12-14T08:00:00+09:00",
   "amedas_station_code": "54166",
   "field_sources": {
    "temp_c": "jma",
