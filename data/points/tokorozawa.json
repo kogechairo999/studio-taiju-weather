@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T03:00:43+09:00",
  "generated_at_epoch_ms": 1797184843000,
+ "current_updated_at": "2026-12-14T03:05:15+09:00",
+ "current_updated_at_epoch_ms": 1797185115000,
  "point": {
   "id": "tokorozawa",
   "name": "所沢",
