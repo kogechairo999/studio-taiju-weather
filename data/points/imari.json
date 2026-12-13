@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T06:18:33+09:00",
  "generated_at_epoch_ms": 1797196713000,
+ "current_updated_at": "2026-12-14T06:25:38+09:00",
+ "current_updated_at_epoch_ms": 1797197138000,
  "point": {
   "id": "imari",
   "name": "伊万里",
