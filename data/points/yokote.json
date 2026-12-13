@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-13T17:00:46+09:00",
- "generated_at_epoch_ms": 1797148846000,
- "current_updated_at": "2026-12-13T17:07:42+09:00",
- "current_updated_at_epoch_ms": 1797149262000,
+ "generated_at": "2026-12-13T18:00:46+09:00",
+ "generated_at_epoch_ms": 1797152446000,
  "point": {
   "id": "yokote",
   "name": "横手",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.3,
-  "apparent_temp_c": 1.0,
+  "temp_c": 2.6,
+  "apparent_temp_c": -0.1,
   "weather_code": 2,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 92,
-  "observed_at": "2026-12-13T17:00:00+09:00",
+  "humidity_pct": 96,
+  "observed_at": "2026-12-13T17:50:00+09:00",
   "amedas_station_code": "32596",
   "field_sources": {
    "temp_c": "jma",
