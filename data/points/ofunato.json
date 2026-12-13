@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-13T09:16:52+09:00",
  "generated_at_epoch_ms": 1797121012000,
+ "current_updated_at": "2026-12-13T09:26:30+09:00",
+ "current_updated_at_epoch_ms": 1797121590000,
  "point": {
   "id": "ofunato",
   "name": "大船渡",
