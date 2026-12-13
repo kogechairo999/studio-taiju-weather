@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-14T00:00:43+09:00",
- "generated_at_epoch_ms": 1797174043000,
- "current_updated_at": "2026-12-14T00:52:16+09:00",
- "current_updated_at_epoch_ms": 1797177136000,
+ "generated_at": "2026-12-14T01:00:47+09:00",
+ "generated_at_epoch_ms": 1797177647000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -22,19 +20,19 @@
  ],
  "current": {
   "temp_c": 7.3,
-  "apparent_temp_c": 5.8,
-  "weather_code": 3,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 202.5,
+  "apparent_temp_c": 5.7,
+  "weather_code": 51,
+  "wind_speed_kmh": 0.7,
+  "wind_direction_deg": 56,
   "humidity_pct": 97,
-  "observed_at": "2026-12-14T00:40:00+09:00",
+  "observed_at": "2026-12-14T00:50:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },
