@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T05:00:48+09:00",
- "generated_at_epoch_ms": 1797278448000,
- "current_updated_at": "2026-12-15T05:01:35+09:00",
- "current_updated_at_epoch_ms": 1797278495000,
+ "generated_at": "2026-12-15T06:00:43+09:00",
+ "generated_at_epoch_ms": 1797282043000,
  "point": {
   "id": "sakata",
   "name": "酒田",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 1.4,
-  "apparent_temp_c": -2.5,
-  "weather_code": 2,
-  "wind_speed_kmh": 7.2,
+  "apparent_temp_c": -3.3,
+  "weather_code": 0,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 157.5,
   "humidity_pct": 93,
-  "observed_at": "2026-12-15T04:50:00+09:00",
+  "observed_at": "2026-12-15T05:50:00+09:00",
   "amedas_station_code": "35052",
   "field_sources": {
    "temp_c": "jma",

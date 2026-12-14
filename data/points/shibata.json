@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T05:00:48+09:00",
- "generated_at_epoch_ms": 1797278448000,
- "current_updated_at": "2026-12-15T05:01:35+09:00",
- "current_updated_at_epoch_ms": 1797278495000,
+ "generated_at": "2026-12-15T06:00:43+09:00",
+ "generated_at_epoch_ms": 1797282043000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.5,
-  "apparent_temp_c": 0.8,
-  "weather_code": 3,
-  "wind_speed_kmh": 7.9,
-  "wind_direction_deg": 67.5,
-  "humidity_pct": 72,
-  "observed_at": "2026-12-15T04:50:00+09:00",
+  "temp_c": 3.7,
+  "apparent_temp_c": 0.6,
+  "weather_code": 2,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 64,
+  "observed_at": "2026-12-15T05:50:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
    "temp_c": "jma",
