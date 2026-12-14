@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T23:00:47+09:00",
  "generated_at_epoch_ms": 1797256847000,
+ "current_updated_at": "2026-12-14T23:04:49+09:00",
+ "current_updated_at_epoch_ms": 1797257089000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
