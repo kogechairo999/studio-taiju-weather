@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-14T15:00:49+09:00",
  "generated_at_epoch_ms": 1797228049000,
+ "current_updated_at": "2026-12-14T15:03:13+09:00",
+ "current_updated_at_epoch_ms": 1797228193000,
  "point": {
   "id": "ichinomiya",
   "name": "一宮",
