@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-14T08:02:53+09:00",
- "generated_at_epoch_ms": 1797202973000,
- "current_updated_at": "2026-12-14T08:10:24+09:00",
- "current_updated_at_epoch_ms": 1797203424000,
+ "generated_at": "2026-12-14T09:00:44+09:00",
+ "generated_at_epoch_ms": 1797206444000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.0,
-  "apparent_temp_c": -10.2,
+  "temp_c": -1.5,
+  "apparent_temp_c": -8.9,
   "weather_code": 71,
-  "wind_speed_kmh": 10.1,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 54,
-  "observed_at": "2026-12-14T08:00:00+09:00",
+  "humidity_pct": 46,
+  "observed_at": "2026-12-14T08:50:00+09:00",
   "amedas_station_code": "14163",
   "field_sources": {
    "temp_c": "jma",

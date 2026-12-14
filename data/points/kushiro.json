@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-14T08:02:53+09:00",
- "generated_at_epoch_ms": 1797202973000,
- "current_updated_at": "2026-12-14T08:10:24+09:00",
- "current_updated_at_epoch_ms": 1797203424000,
+ "generated_at": "2026-12-14T09:00:44+09:00",
+ "generated_at_epoch_ms": 1797206444000,
  "point": {
   "id": "kushiro",
   "name": "釧路",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.6,
-  "apparent_temp_c": -11.8,
-  "weather_code": 45,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-14T08:00:00+09:00",
+  "temp_c": -9.9,
+  "apparent_temp_c": -9.3,
+  "weather_code": 2,
+  "wind_speed_kmh": 12.6,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 82,
+  "observed_at": "2026-12-14T08:50:00+09:00",
   "amedas_station_code": "19432",
   "field_sources": {
    "temp_c": "jma",
