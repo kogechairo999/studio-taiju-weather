@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T06:00:43+09:00",
- "generated_at_epoch_ms": 1797282043000,
- "current_updated_at": "2026-12-15T06:08:16+09:00",
- "current_updated_at_epoch_ms": 1797282496000,
+ "generated_at": "2026-12-15T07:00:44+09:00",
+ "generated_at_epoch_ms": 1797285644000,
  "point": {
   "id": "sakai",
   "name": "堺",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 10.2,
-  "apparent_temp_c": 10.1,
+  "temp_c": 9.9,
+  "apparent_temp_c": 9.4,
   "weather_code": 3,
-  "wind_speed_kmh": 8.3,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-15T06:00:00+09:00",
+  "humidity_pct": 77,
+  "observed_at": "2026-12-15T06:50:00+09:00",
   "amedas_station_code": "62091",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 19.5,
-  "humidity_avg_pct": 56,
+  "humidity_avg_pct": 57,
   "jma_weather_code": "201",
   "field_sources": {
    "weather_code": "jma",
@@ -104,8 +102,8 @@
  "hourly": [
   {
    "time": "2026-12-15T09:00:00+09:00",
-   "temp_c": 10.9,
-   "humidity_pct": 67,
+   "temp_c": 10.5,
+   "humidity_pct": 68,
    "wind_speed_kmh": 15.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -114,8 +112,8 @@
   },
   {
    "time": "2026-12-15T12:00:00+09:00",
-   "temp_c": 11.8,
-   "humidity_pct": 57,
+   "temp_c": 11.4,
+   "humidity_pct": 60,
    "wind_speed_kmh": 19.5,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

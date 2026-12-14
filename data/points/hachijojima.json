@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T06:00:43+09:00",
- "generated_at_epoch_ms": 1797282043000,
- "current_updated_at": "2026-12-15T06:08:16+09:00",
- "current_updated_at_epoch_ms": 1797282496000,
+ "generated_at": "2026-12-15T07:00:44+09:00",
+ "generated_at_epoch_ms": 1797285644000,
  "point": {
   "id": "hachijojima",
   "name": "八丈島",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 14.9,
-  "apparent_temp_c": 16.4,
-  "weather_code": 3,
-  "wind_speed_kmh": 38.2,
+  "temp_c": 14.8,
+  "apparent_temp_c": 16.2,
+  "weather_code": 61,
+  "wind_speed_kmh": 36.0,
   "wind_direction_deg": 45.0,
   "humidity_pct": 79,
-  "observed_at": "2026-12-15T06:00:00+09:00",
+  "observed_at": "2026-12-15T06:50:00+09:00",
   "amedas_station_code": "44262",
   "field_sources": {
    "temp_c": "jma",

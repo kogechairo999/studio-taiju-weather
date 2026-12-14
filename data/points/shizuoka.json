@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T06:00:43+09:00",
- "generated_at_epoch_ms": 1797282043000,
- "current_updated_at": "2026-12-15T06:08:16+09:00",
- "current_updated_at_epoch_ms": 1797282496000,
+ "generated_at": "2026-12-15T07:00:44+09:00",
+ "generated_at_epoch_ms": 1797285644000,
  "point": {
   "id": "shizuoka",
   "name": "静岡",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 11.0,
-  "apparent_temp_c": 7.1,
+  "temp_c": 10.7,
+  "apparent_temp_c": 6.9,
   "weather_code": 3,
-  "wind_speed_kmh": 11.5,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-15T06:00:00+09:00",
+  "wind_speed_kmh": 19.1,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 73,
+  "observed_at": "2026-12-15T06:50:00+09:00",
   "amedas_station_code": "50331",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 0.8,
   "uv_index_max": null,
   "wind_speed_max_kmh": 19.3,
-  "humidity_avg_pct": 79,
+  "humidity_avg_pct": 80,
   "jma_weather_code": "200",
   "field_sources": {
    "weather_code": "jma",
@@ -105,7 +103,7 @@
   {
    "time": "2026-12-15T09:00:00+09:00",
    "temp_c": 9.5,
-   "humidity_pct": 82,
+   "humidity_pct": 86,
    "wind_speed_kmh": 19.3,
    "precip_prob_pct": 83,
    "precip_mm": 0.6,
@@ -115,7 +113,7 @@
   {
    "time": "2026-12-15T12:00:00+09:00",
    "temp_c": 11.1,
-   "humidity_pct": 83,
+   "humidity_pct": 85,
    "wind_speed_kmh": 18.8,
    "precip_prob_pct": 20,
    "precip_mm": 0.2,

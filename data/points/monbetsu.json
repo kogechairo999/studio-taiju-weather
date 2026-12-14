@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T06:00:43+09:00",
- "generated_at_epoch_ms": 1797282043000,
- "current_updated_at": "2026-12-15T06:08:16+09:00",
- "current_updated_at_epoch_ms": 1797282496000,
+ "generated_at": "2026-12-15T07:00:44+09:00",
+ "generated_at_epoch_ms": 1797285644000,
  "point": {
   "id": "monbetsu",
   "name": "紋別",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -8.2,
+  "temp_c": -7.2,
   "apparent_temp_c": -16.2,
   "weather_code": 3,
-  "wind_speed_kmh": 12.6,
-  "wind_direction_deg": 225.0,
-  "humidity_pct": 67,
-  "observed_at": "2026-12-15T06:00:00+09:00",
+  "wind_speed_kmh": 12.2,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 61,
+  "observed_at": "2026-12-15T06:50:00+09:00",
   "amedas_station_code": "17112",
   "field_sources": {
    "temp_c": "jma",
@@ -42,7 +40,7 @@
   "date": "2026-12-15",
   "weather_code": 2,
   "temp_max_c": -2.0,
-  "temp_min_c": -8.5,
+  "temp_min_c": -8.6,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
@@ -104,8 +102,8 @@
  "hourly": [
   {
    "time": "2026-12-15T09:00:00+09:00",
-   "temp_c": -8.5,
-   "humidity_pct": 76,
+   "temp_c": -8.6,
+   "humidity_pct": 77,
    "wind_speed_kmh": 14.3,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -115,7 +113,7 @@
   {
    "time": "2026-12-15T12:00:00+09:00",
    "temp_c": -5.6,
-   "humidity_pct": 69,
+   "humidity_pct": 70,
    "wind_speed_kmh": 10.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

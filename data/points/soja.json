@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T06:00:43+09:00",
- "generated_at_epoch_ms": 1797282043000,
- "current_updated_at": "2026-12-15T06:08:16+09:00",
- "current_updated_at_epoch_ms": 1797282496000,
+ "generated_at": "2026-12-15T07:00:44+09:00",
+ "generated_at_epoch_ms": 1797285644000,
  "point": {
   "id": "soja",
   "name": "総社",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 9.6,
-  "apparent_temp_c": 7.0,
+  "temp_c": 9.2,
+  "apparent_temp_c": 5.8,
   "weather_code": 3,
-  "wind_speed_kmh": 5.4,
+  "wind_speed_kmh": 2.9,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-15T06:00:00+09:00",
+  "humidity_pct": 72,
+  "observed_at": "2026-12-15T06:50:00+09:00",
   "amedas_station_code": "66446",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-15",
   "weather_code": 2,
   "temp_max_c": 14.0,
-  "temp_min_c": 9.1,
+  "temp_min_c": 8.8,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 15.0,
-  "humidity_avg_pct": 71,
+  "humidity_avg_pct": 74,
   "jma_weather_code": "211",
   "field_sources": {
    "weather_code": "jma",
@@ -104,8 +102,8 @@
  "hourly": [
   {
    "time": "2026-12-15T09:00:00+09:00",
-   "temp_c": 9.6,
-   "humidity_pct": 77,
+   "temp_c": 8.8,
+   "humidity_pct": 83,
    "wind_speed_kmh": 15.0,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -114,8 +112,8 @@
   },
   {
    "time": "2026-12-15T12:00:00+09:00",
-   "temp_c": 13.8,
-   "humidity_pct": 66,
+   "temp_c": 12.9,
+   "humidity_pct": 71,
    "wind_speed_kmh": 12.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
