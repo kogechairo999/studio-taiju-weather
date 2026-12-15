@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T06:00:42+09:00",
- "generated_at_epoch_ms": 1797368442000,
+ "generated_at": "2026-12-16T07:00:49+09:00",
+ "generated_at_epoch_ms": 1797372049000,
  "point": {
   "id": "ota",
   "name": "太田",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 5.0,
-  "apparent_temp_c": 0.9,
+  "apparent_temp_c": 0.8,
   "weather_code": 2,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-16T05:50:00+09:00",
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 92,
+  "observed_at": "2026-12-16T06:50:00+09:00",
   "amedas_station_code": "42266",
   "field_sources": {
    "temp_c": "jma",

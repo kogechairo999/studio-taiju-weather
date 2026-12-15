@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T06:00:42+09:00",
- "generated_at_epoch_ms": 1797368442000,
+ "generated_at": "2026-12-16T07:00:49+09:00",
+ "generated_at_epoch_ms": 1797372049000,
  "point": {
   "id": "goto",
   "name": "五島",
@@ -19,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.3,
-  "apparent_temp_c": 12.7,
-  "weather_code": 2,
-  "wind_speed_kmh": 10.8,
-  "wind_direction_deg": 45.0,
+  "temp_c": 14.5,
+  "apparent_temp_c": 13.0,
+  "weather_code": 3,
+  "wind_speed_kmh": 9.7,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 71,
-  "observed_at": "2026-12-16T05:50:00+09:00",
+  "observed_at": "2026-12-16T06:50:00+09:00",
   "amedas_station_code": "84536",
   "field_sources": {
    "temp_c": "jma",

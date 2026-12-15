@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T06:00:42+09:00",
- "generated_at_epoch_ms": 1797368442000,
+ "generated_at": "2026-12-16T07:00:49+09:00",
+ "generated_at_epoch_ms": 1797372049000,
  "point": {
   "id": "minamata",
   "name": "水俣",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 11.3,
-  "apparent_temp_c": 12.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 90.0,
+  "apparent_temp_c": 13.7,
+  "weather_code": 3,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 94,
-  "observed_at": "2026-12-16T05:50:00+09:00",
+  "observed_at": "2026-12-16T06:50:00+09:00",
   "amedas_station_code": "86451",
   "field_sources": {
    "temp_c": "jma",
