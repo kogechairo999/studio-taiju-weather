@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T04:00:44+09:00",
- "generated_at_epoch_ms": 1797361244000,
- "current_updated_at": "2026-12-16T04:11:10+09:00",
- "current_updated_at_epoch_ms": 1797361870000,
+ "generated_at": "2026-12-16T05:00:45+09:00",
+ "generated_at_epoch_ms": 1797364845000,
  "point": {
   "id": "shizuoka",
   "name": "静岡",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.3,
-  "apparent_temp_c": 5.3,
+  "temp_c": 9.4,
+  "apparent_temp_c": 5.2,
   "weather_code": 2,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 9.7,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 71,
-  "observed_at": "2026-12-16T04:00:00+09:00",
+  "humidity_pct": 67,
+  "observed_at": "2026-12-16T04:50:00+09:00",
   "amedas_station_code": "50331",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-16",
   "weather_code": 2,
-  "temp_max_c": 14.0,
-  "temp_min_c": 8.0,
-  "precip_prob_max_pct": 20,
+  "temp_max_c": 12.0,
+  "temp_min_c": 7.3,
+  "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": 2.3,
   "wind_speed_max_kmh": 6.7,
@@ -52,7 +50,7 @@
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
-   "temp_min_c": "jma",
+   "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
@@ -63,9 +61,9 @@
  "tomorrow": {
   "date": "2026-12-17",
   "weather_code": 80,
-  "temp_max_c": 11.8,
-  "temp_min_c": 8.1,
-  "precip_prob_max_pct": 100,
+  "temp_max_c": 12.0,
+  "temp_min_c": 8.0,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 20.2,
   "uv_index_max": 1.1,
   "wind_speed_max_kmh": 9.2,
@@ -73,9 +71,9 @@
   "jma_weather_code": "203",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "open-meteo",
-   "temp_min_c": "open-meteo",
-   "precip_prob_max_pct": "open-meteo",
+   "temp_max_c": "jma",
+   "temp_min_c": "jma",
+   "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
