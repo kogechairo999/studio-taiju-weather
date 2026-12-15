@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T02:00:49+09:00",
- "generated_at_epoch_ms": 1797354049000,
- "current_updated_at": "2026-12-16T02:03:17+09:00",
- "current_updated_at_epoch_ms": 1797354197000,
+ "generated_at": "2026-12-16T03:00:43+09:00",
+ "generated_at_epoch_ms": 1797357643000,
  "point": {
   "id": "yokote",
   "name": "横手",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -2.9,
-  "apparent_temp_c": -0.2,
+  "temp_c": -3.1,
+  "apparent_temp_c": -0.3,
   "weather_code": 3,
   "wind_speed_kmh": 6.8,
   "wind_direction_deg": 157.5,
   "humidity_pct": 90,
-  "observed_at": "2026-12-16T01:50:00+09:00",
+  "observed_at": "2026-12-16T02:50:00+09:00",
   "amedas_station_code": "32596",
   "field_sources": {
    "temp_c": "jma",
@@ -103,19 +101,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-16T03:00:00+09:00",
-   "temp_c": -0.2,
-   "humidity_pct": 64,
-   "wind_speed_kmh": 1.7,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-16T06:00:00+09:00",
    "temp_c": -0.3,
-   "humidity_pct": 63,
+   "humidity_pct": 64,
    "wind_speed_kmh": 3.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
