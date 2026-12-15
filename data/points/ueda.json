@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-15T17:00:50+09:00",
  "generated_at_epoch_ms": 1797321650000,
+ "current_updated_at": "2026-12-15T17:01:43+09:00",
+ "current_updated_at_epoch_ms": 1797321703000,
  "point": {
   "id": "ueda",
   "name": "上田",
