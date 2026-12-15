@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T09:00:45+09:00",
- "generated_at_epoch_ms": 1797292845000,
- "current_updated_at": "2026-12-15T09:07:02+09:00",
- "current_updated_at_epoch_ms": 1797293222000,
+ "generated_at": "2026-12-15T10:00:48+09:00",
+ "generated_at_epoch_ms": 1797296448000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -12.9,
-  "apparent_temp_c": -21.4,
+  "temp_c": -10.5,
+  "apparent_temp_c": -18.1,
   "weather_code": 45,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-15T08:50:00+09:00",
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 68,
+  "observed_at": "2026-12-15T09:50:00+09:00",
   "amedas_station_code": "20432",
   "field_sources": {
    "temp_c": "jma",
