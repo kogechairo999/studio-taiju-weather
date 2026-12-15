@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T10:00:48+09:00",
- "generated_at_epoch_ms": 1797296448000,
- "current_updated_at": "2026-12-15T10:44:49+09:00",
- "current_updated_at_epoch_ms": 1797299089000,
+ "generated_at": "2026-12-15T11:00:44+09:00",
+ "generated_at_epoch_ms": 1797300044000,
  "point": {
   "id": "tomakomai",
   "name": "苫小牧",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -2.6,
-  "apparent_temp_c": -9.1,
+  "apparent_temp_c": -7.7,
   "weather_code": 0,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 22.5,
   "humidity_pct": 66,
-  "observed_at": "2026-12-15T10:30:00+09:00",
+  "observed_at": "2026-12-15T10:50:00+09:00",
   "amedas_station_code": "21187",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +41,7 @@
   "weather_code": 1,
   "temp_max_c": 3.0,
   "temp_min_c": -7.7,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 2.5,
   "wind_speed_max_kmh": 11.9,
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-17",
-  "weather_code": 55,
+  "weather_code": 80,
   "temp_max_c": 5.6,
   "temp_min_c": -5.5,
   "precip_prob_max_pct": 86,
@@ -92,9 +90,9 @@
   "uv_index_max": 1.4,
   "wind_speed_max_kmh": 10.6,
   "humidity_avg_pct": 90,
-  "jma_weather_code": null,
+  "jma_weather_code": "218",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

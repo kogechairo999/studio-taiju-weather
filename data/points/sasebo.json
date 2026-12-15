@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-15T10:00:48+09:00",
- "generated_at_epoch_ms": 1797296448000,
- "current_updated_at": "2026-12-15T10:44:49+09:00",
- "current_updated_at_epoch_ms": 1797299089000,
+ "generated_at": "2026-12-15T11:00:44+09:00",
+ "generated_at_epoch_ms": 1797300044000,
  "point": {
   "id": "sasebo",
   "name": "佐世保",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.5,
-  "apparent_temp_c": 10.0,
-  "weather_code": 1,
-  "wind_speed_kmh": 10.1,
+  "temp_c": 15.0,
+  "apparent_temp_c": 10.8,
+  "weather_code": 0,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 60,
-  "observed_at": "2026-12-15T10:30:00+09:00",
+  "humidity_pct": 61,
+  "observed_at": "2026-12-15T10:50:00+09:00",
   "amedas_station_code": "84266",
   "field_sources": {
    "temp_c": "jma",
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-12-15",
-  "weather_code": 3,
+  "weather_code": 2,
   "temp_max_c": 16.0,
   "temp_min_c": 10.8,
   "precip_prob_max_pct": 20,
@@ -48,7 +46,7 @@
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 16.6,
   "humidity_avg_pct": 71,
-  "jma_weather_code": "200",
+  "jma_weather_code": "201",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -63,8 +61,8 @@
  "tomorrow": {
   "date": "2026-12-16",
   "weather_code": 61,
-  "temp_max_c": 14.0,
-  "temp_min_c": 12.0,
+  "temp_max_c": 15.0,
+  "temp_min_c": 11.0,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 3.9,
   "uv_index_max": 2.5,
@@ -84,7 +82,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-17",
-  "weather_code": 51,
+  "weather_code": 61,
   "temp_max_c": 15.7,
   "temp_min_c": 10.3,
   "precip_prob_max_pct": 100,
@@ -92,9 +90,9 @@
   "uv_index_max": 1.6,
   "wind_speed_max_kmh": 13.7,
   "humidity_avg_pct": 83,
-  "jma_weather_code": null,
+  "jma_weather_code": "313",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
