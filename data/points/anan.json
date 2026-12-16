@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-16T10:00:50+09:00",
  "generated_at_epoch_ms": 1797382850000,
+ "current_updated_at": "2026-12-16T10:09:52+09:00",
+ "current_updated_at_epoch_ms": 1797383392000,
  "point": {
   "id": "anan",
   "name": "阿南",
@@ -22,10 +24,10 @@
   "temp_c": 11.3,
   "apparent_temp_c": 10.2,
   "weather_code": 3,
-  "wind_speed_kmh": 10.1,
-  "wind_direction_deg": 67.5,
-  "humidity_pct": 64,
-  "observed_at": "2026-12-16T09:50:00+09:00",
+  "wind_speed_kmh": 11.5,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 65,
+  "observed_at": "2026-12-16T10:00:00+09:00",
   "amedas_station_code": "71231",
   "field_sources": {
    "temp_c": "jma",
