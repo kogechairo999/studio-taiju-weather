@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T08:10:28+09:00",
- "generated_at_epoch_ms": 1797462628000,
- "current_updated_at": "2026-12-17T08:16:16+09:00",
- "current_updated_at_epoch_ms": 1797462976000,
+ "generated_at": "2026-12-17T08:54:46+09:00",
+ "generated_at_epoch_ms": 1797465286000,
  "point": {
   "id": "miyakojima",
   "name": "宮古島",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 21.6,
-  "apparent_temp_c": 22.8,
+  "temp_c": 22.3,
+  "apparent_temp_c": 23.1,
   "weather_code": 1,
-  "wind_speed_kmh": 14.0,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 76,
-  "observed_at": "2026-12-17T08:00:00+09:00",
+  "humidity_pct": 74,
+  "observed_at": "2026-12-17T08:40:00+09:00",
   "amedas_station_code": "93042",
   "field_sources": {
    "temp_c": "jma",
@@ -45,10 +43,12 @@
   "temp_min_c": 20.7,
   "precip_prob_max_pct": 40,
   "precip_sum_mm": 17.4,
-  "uv_index_max": 5.3,
+  "uv_index_max": 4.7,
   "wind_speed_max_kmh": 33.2,
   "humidity_avg_pct": 79,
   "jma_weather_code": "201",
+  "sunrise": "2026-12-17T07:16",
+  "sunset": "2026-12-17T17:52",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -57,7 +57,9 @@
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
-   "humidity_avg_pct": "open-meteo"
+   "humidity_avg_pct": "open-meteo",
+   "sunrise": "open-meteo",
+   "sunset": "open-meteo"
   }
  },
  "tomorrow": {
@@ -67,10 +69,12 @@
   "temp_min_c": 20.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 30.3,
-  "uv_index_max": 4.7,
+  "uv_index_max": 3.3,
   "wind_speed_max_kmh": 38.4,
   "humidity_avg_pct": 89,
   "jma_weather_code": "302",
+  "sunrise": "2026-12-18T07:16",
+  "sunset": "2026-12-18T17:53",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -79,7 +83,9 @@
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
-   "humidity_avg_pct": "open-meteo"
+   "humidity_avg_pct": "open-meteo",
+   "sunrise": "open-meteo",
+   "sunset": "open-meteo"
   }
  },
  "day_after_tomorrow": {
@@ -93,6 +99,8 @@
   "wind_speed_max_kmh": 24.1,
   "humidity_avg_pct": 90,
   "jma_weather_code": null,
+  "sunrise": "2026-12-19T07:17",
+  "sunset": "2026-12-19T17:53",
   "field_sources": {
    "weather_code": "open-meteo",
    "temp_max_c": "open-meteo",
@@ -101,7 +109,9 @@
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
-   "humidity_avg_pct": "open-meteo"
+   "humidity_avg_pct": "open-meteo",
+   "sunrise": "open-meteo",
+   "sunset": "open-meteo"
   }
  },
  "hourly": [
