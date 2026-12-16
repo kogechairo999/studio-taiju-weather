@@ -376,7 +376,7 @@ def fetch_open_meteo(point):
         "weather_code,relative_humidity_2m,wind_speed_10m"
         "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
         "precipitation_probability_max,precipitation_sum,uv_index_max,"
-        "wind_speed_10m_max"
+        "wind_speed_10m_max,sunrise,sunset"
         "&timezone=Asia%2FTokyo&forecast_days=3"
     )
     raw = fetch_json(url)
@@ -427,6 +427,8 @@ def fetch_open_meteo(point):
             "precip_sum_mm": dcol("precipitation_sum")[i],
             "uv_index_max": dcol("uv_index_max")[i],
             "wind_speed_max_kmh": dcol("wind_speed_10m_max")[i],
+            "sunrise": dcol("sunrise")[i],
+            "sunset": dcol("sunset")[i],
             "humidity_avg_pct": None,  # 時間別から集計する
         }
     return {"source": "open-meteo", "hour_step": 1, "current": current,
@@ -621,6 +623,11 @@ def build_day(date_str, series_daily, series_source, jma_days):
     for f in ("temp_max_c", "temp_min_c", "precip_sum_mm", "uv_index_max",
               "wind_speed_max_kmh"):
         day[f] = r1(day[f])
+    # 日の出・日の入（v1.0.68）：出どころは Open-Meteo 固定
+    for f in ("sunrise", "sunset"):
+        day[f] = base.get(f)
+        if base.get(f) is not None:
+            sources[f] = "open-meteo"
     day["field_sources"] = sources
     return day
 
