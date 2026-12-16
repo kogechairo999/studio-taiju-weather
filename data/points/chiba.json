@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T02:00:45+09:00",
  "generated_at_epoch_ms": 1797440445000,
+ "current_updated_at": "2026-12-17T02:08:42+09:00",
+ "current_updated_at_epoch_ms": 1797440922000,
  "point": {
   "id": "chiba",
   "name": "千葉",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.9,
+  "temp_c": 8.0,
   "apparent_temp_c": 3.7,
   "weather_code": 2,
   "wind_speed_kmh": 10.4,
-  "wind_direction_deg": 0.0,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 73,
-  "observed_at": "2026-12-17T01:50:00+09:00",
+  "observed_at": "2026-12-17T02:00:00+09:00",
   "amedas_station_code": "45212",
   "field_sources": {
    "temp_c": "jma",
