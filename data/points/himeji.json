@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T08:54:46+09:00",
  "generated_at_epoch_ms": 1797465286000,
+ "current_updated_at": "2026-12-17T08:59:54+09:00",
+ "current_updated_at_epoch_ms": 1797465594000,
  "point": {
   "id": "himeji",
   "name": "姫路",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.7,
+  "temp_c": 9.8,
   "apparent_temp_c": 8.0,
   "weather_code": 2,
-  "wind_speed_kmh": 3.2,
+  "wind_speed_kmh": 0.7,
   "wind_direction_deg": 90.0,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-17T08:40:00+09:00",
+  "humidity_pct": 98,
+  "observed_at": "2026-12-17T08:50:00+09:00",
   "amedas_station_code": "63383",
   "field_sources": {
    "temp_c": "jma",

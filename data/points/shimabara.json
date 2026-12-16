@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T08:54:46+09:00",
  "generated_at_epoch_ms": 1797465286000,
+ "current_updated_at": "2026-12-17T08:59:54+09:00",
+ "current_updated_at_epoch_ms": 1797465594000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -23,9 +25,9 @@
   "apparent_temp_c": 12.5,
   "weather_code": 2,
   "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 94,
-  "observed_at": "2026-12-17T08:40:00+09:00",
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 95,
+  "observed_at": "2026-12-17T08:50:00+09:00",
   "amedas_station_code": "84523",
   "field_sources": {
    "temp_c": "jma",

@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T08:54:46+09:00",
  "generated_at_epoch_ms": 1797465286000,
+ "current_updated_at": "2026-12-17T08:59:54+09:00",
+ "current_updated_at_epoch_ms": 1797465594000,
  "point": {
   "id": "wakayama",
   "name": "和歌山",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.6,
+  "temp_c": 11.5,
   "apparent_temp_c": 15.2,
   "weather_code": 2,
-  "wind_speed_kmh": 11.5,
+  "wind_speed_kmh": 9.0,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-17T08:40:00+09:00",
+  "humidity_pct": 94,
+  "observed_at": "2026-12-17T08:50:00+09:00",
   "amedas_station_code": "65042",
   "field_sources": {
    "temp_c": "jma",
