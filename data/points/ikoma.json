@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T00:00:46+09:00",
  "generated_at_epoch_ms": 1797433246000,
+ "current_updated_at": "2026-12-17T00:05:55+09:00",
+ "current_updated_at_epoch_ms": 1797433555000,
  "point": {
   "id": "ikoma",
   "name": "生駒",
