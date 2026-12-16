@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-17T03:00:43+09:00",
  "generated_at_epoch_ms": 1797444043000,
+ "current_updated_at": "2026-12-17T03:08:36+09:00",
+ "current_updated_at_epoch_ms": 1797444516000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -22,10 +24,10 @@
   "temp_c": 13.8,
   "apparent_temp_c": 12.8,
   "weather_code": 2,
-  "wind_speed_kmh": 7.9,
-  "wind_direction_deg": 90.0,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-17T02:50:00+09:00",
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 92,
+  "observed_at": "2026-12-17T03:00:00+09:00",
   "amedas_station_code": "81428",
   "field_sources": {
    "temp_c": "jma",
