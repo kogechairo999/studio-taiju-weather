@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-16T14:00:41+09:00",
- "generated_at_epoch_ms": 1797397241000,
- "current_updated_at": "2026-12-16T14:07:39+09:00",
- "current_updated_at_epoch_ms": 1797397659000,
+ "generated_at": "2026-12-16T15:00:45+09:00",
+ "generated_at_epoch_ms": 1797400845000,
  "point": {
   "id": "oita",
   "name": "大分",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 14.2,
-  "apparent_temp_c": 13.1,
+  "temp_c": 13.8,
+  "apparent_temp_c": 12.3,
   "weather_code": 3,
-  "wind_speed_kmh": 11.5,
-  "wind_direction_deg": 67.5,
-  "humidity_pct": 65,
-  "observed_at": "2026-12-16T14:00:00+09:00",
+  "wind_speed_kmh": 14.4,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 68,
+  "observed_at": "2026-12-16T14:50:00+09:00",
   "amedas_station_code": "83216",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 2.2,
   "uv_index_max": null,
   "wind_speed_max_kmh": 8.7,
-  "humidity_avg_pct": 77,
+  "humidity_avg_pct": 80,
   "jma_weather_code": "214",
   "field_sources": {
    "weather_code": "jma",
@@ -103,18 +101,8 @@
  },
  "hourly": [
   {
-   "time": "2026-12-16T15:00:00+09:00",
-   "temp_c": 13.7,
-   "humidity_pct": 69,
-   "wind_speed_kmh": 2.6,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-16T18:00:00+09:00",
-   "temp_c": 12.9,
+   "temp_c": 12.5,
    "humidity_pct": 74,
    "wind_speed_kmh": 4.0,
    "precip_prob_pct": 58,
@@ -124,7 +112,7 @@
   },
   {
    "time": "2026-12-16T21:00:00+09:00",
-   "temp_c": 11.8,
+   "temp_c": 11.6,
    "humidity_pct": 87,
    "wind_speed_kmh": 8.7,
    "precip_prob_pct": 100,
