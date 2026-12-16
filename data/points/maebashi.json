@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-16T15:00:45+09:00",
  "generated_at_epoch_ms": 1797400845000,
+ "current_updated_at": "2026-12-16T15:04:46+09:00",
+ "current_updated_at_epoch_ms": 1797401086000,
  "point": {
   "id": "maebashi",
   "name": "前橋",
