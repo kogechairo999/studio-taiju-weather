@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T00:16:00+09:00",
- "generated_at_epoch_ms": 1797434160000,
- "current_updated_at": "2026-12-17T00:22:54+09:00",
- "current_updated_at_epoch_ms": 1797434574000,
+ "generated_at": "2026-12-17T00:36:03+09:00",
+ "generated_at_epoch_ms": 1797435363000,
  "point": {
   "id": "yakushima",
   "name": "屋久島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 19.1,
-  "apparent_temp_c": 5.5,
+  "apparent_temp_c": 5.3,
   "weather_code": 51,
-  "wind_speed_kmh": 19.8,
+  "wind_speed_kmh": 20.2,
   "wind_direction_deg": 270.0,
   "humidity_pct": 86,
-  "observed_at": "2026-12-17T00:10:00+09:00",
+  "observed_at": "2026-12-17T00:20:00+09:00",
   "amedas_station_code": "88706",
   "field_sources": {
    "temp_c": "jma",
