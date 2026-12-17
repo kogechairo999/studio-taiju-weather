@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T02:00:48+09:00",
- "generated_at_epoch_ms": 1797526848000,
- "current_updated_at": "2026-12-18T02:07:05+09:00",
- "current_updated_at_epoch_ms": 1797527225000,
+ "generated_at": "2026-12-18T02:10:27+09:00",
+ "generated_at_epoch_ms": 1797527427000,
  "point": {
   "id": "nakatsugawa",
   "name": "中津川",
