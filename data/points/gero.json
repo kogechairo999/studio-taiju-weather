@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T06:57:30+09:00",
- "generated_at_epoch_ms": 1797544650000,
+ "generated_at": "2026-12-18T07:07:33+09:00",
+ "generated_at_epoch_ms": 1797545253000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -22,10 +22,10 @@
   "temp_c": 4.2,
   "apparent_temp_c": 0.9,
   "weather_code": 2,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 112.5,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 135.0,
   "humidity_pct": 95,
-  "observed_at": "2026-12-18T06:50:00+09:00",
+  "observed_at": "2026-12-18T07:00:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
