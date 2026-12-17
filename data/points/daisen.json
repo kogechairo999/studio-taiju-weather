@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-18T06:00:53+09:00",
  "generated_at_epoch_ms": 1797541253000,
+ "current_updated_at": "2026-12-18T06:11:04+09:00",
+ "current_updated_at_epoch_ms": 1797541864000,
  "point": {
   "id": "daisen",
   "name": "大仙",
@@ -22,10 +24,10 @@
   "temp_c": 7.3,
   "apparent_temp_c": 2.4,
   "weather_code": 61,
-  "wind_speed_kmh": 27.0,
+  "wind_speed_kmh": 28.1,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-18T05:50:00+09:00",
+  "humidity_pct": 82,
+  "observed_at": "2026-12-18T06:00:00+09:00",
   "amedas_station_code": "32551",
   "field_sources": {
    "temp_c": "jma",
