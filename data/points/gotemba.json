@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T12:28:38+09:00",
- "generated_at_epoch_ms": 1797478118000,
- "current_updated_at": "2026-12-17T12:34:25+09:00",
- "current_updated_at_epoch_ms": 1797478465000,
+ "generated_at": "2026-12-17T13:00:44+09:00",
+ "generated_at_epoch_ms": 1797480044000,
  "point": {
   "id": "gotemba",
   "name": "御殿場",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.4,
-  "apparent_temp_c": 8.8,
+  "temp_c": 7.3,
+  "apparent_temp_c": 9.6,
   "weather_code": 61,
-  "wind_speed_kmh": 5.0,
+  "wind_speed_kmh": 4.3,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 99,
-  "observed_at": "2026-12-17T12:20:00+09:00",
+  "humidity_pct": 98,
+  "observed_at": "2026-12-17T12:50:00+09:00",
   "amedas_station_code": "50136",
   "field_sources": {
    "temp_c": "jma",
