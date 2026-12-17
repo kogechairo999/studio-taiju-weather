@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T03:00:50+09:00",
- "generated_at_epoch_ms": 1797530450000,
- "current_updated_at": "2026-12-18T03:09:08+09:00",
- "current_updated_at_epoch_ms": 1797530948000,
+ "generated_at": "2026-12-18T04:00:53+09:00",
+ "generated_at_epoch_ms": 1797534053000,
  "point": {
   "id": "nago",
   "name": "名護",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 19.7,
-  "apparent_temp_c": 19.6,
+  "temp_c": 20.1,
+  "apparent_temp_c": 19.5,
   "weather_code": 51,
-  "wind_speed_kmh": 10.1,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 86,
-  "observed_at": "2026-12-18T03:00:00+09:00",
+  "wind_speed_kmh": 13.0,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 82,
+  "observed_at": "2026-12-18T03:50:00+09:00",
   "amedas_station_code": "91107",
   "field_sources": {
    "temp_c": "jma",
