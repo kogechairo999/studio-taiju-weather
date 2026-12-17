@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T19:00:45+09:00",
- "generated_at_epoch_ms": 1797501645000,
- "current_updated_at": "2026-12-17T19:05:57+09:00",
- "current_updated_at_epoch_ms": 1797501957000,
+ "generated_at": "2026-12-17T19:27:09+09:00",
+ "generated_at_epoch_ms": 1797503229000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 1.0,
-  "apparent_temp_c": 2.5,
+  "temp_c": 1.1,
+  "apparent_temp_c": 3.1,
   "weather_code": 3,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-17T18:50:00+09:00",
+  "observed_at": "2026-12-17T19:20:00+09:00",
   "amedas_station_code": "35162",
   "field_sources": {
    "temp_c": "jma",
@@ -41,8 +39,8 @@
  "today": {
   "date": "2026-12-17",
   "weather_code": 63,
-  "temp_max_c": 3.4,
-  "temp_min_c": 2.8,
+  "temp_max_c": 3.6,
+  "temp_min_c": 3.6,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 2.2,
   "uv_index_max": null,
@@ -70,7 +68,7 @@
   "precip_sum_mm": 13.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 40.3,
-  "humidity_avg_pct": 77,
+  "humidity_avg_pct": 78,
   "jma_weather_code": "302",
   "sunrise": null,
   "sunset": null,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-17T21:00:00+09:00",
-   "temp_c": 2.8,
+   "temp_c": 3.6,
    "humidity_pct": 99,
    "wind_speed_kmh": 4.2,
    "precip_prob_pct": 100,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-18T00:00:00+09:00",
-   "temp_c": 6.8,
-   "humidity_pct": 90,
+   "temp_c": 5.2,
+   "humidity_pct": 94,
    "wind_speed_kmh": 21.0,
    "precip_prob_pct": 100,
    "precip_mm": 3.7,
@@ -130,8 +128,8 @@
   },
   {
    "time": "2026-12-18T03:00:00+09:00",
-   "temp_c": 8.4,
-   "humidity_pct": 77,
+   "temp_c": 6.8,
+   "humidity_pct": 84,
    "wind_speed_kmh": 38.3,
    "precip_prob_pct": 100,
    "precip_mm": 1.2,
