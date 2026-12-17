@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T19:52:58+09:00",
- "generated_at_epoch_ms": 1797504778000,
- "current_updated_at": "2026-12-17T19:58:06+09:00",
- "current_updated_at_epoch_ms": 1797505086000,
+ "generated_at": "2026-12-17T20:00:50+09:00",
+ "generated_at_epoch_ms": 1797505250000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 1.3,
-  "apparent_temp_c": 3.9,
+  "apparent_temp_c": 4.1,
   "weather_code": 61,
   "wind_speed_kmh": 4.0,
   "wind_direction_deg": 202.5,
