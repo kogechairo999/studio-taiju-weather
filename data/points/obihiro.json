@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T22:00:55+09:00",
- "generated_at_epoch_ms": 1797512455000,
- "current_updated_at": "2026-12-17T22:01:38+09:00",
- "current_updated_at_epoch_ms": 1797512498000,
+ "generated_at": "2026-12-17T23:00:45+09:00",
+ "generated_at_epoch_ms": 1797516045000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -3.0,
-  "apparent_temp_c": -6.7,
+  "apparent_temp_c": -5.9,
   "weather_code": 45,
-  "wind_speed_kmh": 1.4,
+  "wind_speed_kmh": 2.5,
   "wind_direction_deg": 180.0,
   "humidity_pct": 98,
-  "observed_at": "2026-12-17T21:50:00+09:00",
+  "observed_at": "2026-12-17T22:50:00+09:00",
   "amedas_station_code": "20432",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-17",
   "weather_code": 73,
-  "temp_max_c": -2.6,
+  "temp_max_c": -3.2,
   "temp_min_c": -15.6,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 5.4,
@@ -93,8 +91,8 @@
  "day_after_tomorrow": {
   "date": "2026-12-19",
   "weather_code": 1,
-  "temp_max_c": -2.1,
-  "temp_min_c": -5.5,
+  "temp_max_c": -2.0,
+  "temp_min_c": -5.4,
   "precip_prob_max_pct": 4,
   "precip_sum_mm": 0.1,
   "uv_index_max": 2.4,
@@ -454,7 +452,7 @@
    "wind_speed_kmh": 30.0,
    "precip_prob_pct": 31,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 1,
    "source": "open-meteo"
   },
   {
@@ -464,7 +462,7 @@
    "wind_speed_kmh": 27.3,
    "precip_prob_pct": 24,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -474,7 +472,7 @@
    "wind_speed_kmh": 17.8,
    "precip_prob_pct": 10,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -484,7 +482,7 @@
    "wind_speed_kmh": 17.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -534,7 +532,7 @@
    "wind_speed_kmh": 23.1,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -544,7 +542,7 @@
    "wind_speed_kmh": 21.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 3,
    "source": "open-meteo"
   },
   {
@@ -564,7 +562,7 @@
    "wind_speed_kmh": 18.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -574,7 +572,7 @@
    "wind_speed_kmh": 28.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 3,
    "source": "open-meteo"
   },
   {
@@ -604,7 +602,7 @@
    "wind_speed_kmh": 30.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -724,7 +722,7 @@
    "wind_speed_kmh": 27.0,
    "precip_prob_pct": 2,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 1,
    "source": "open-meteo"
   },
   {
@@ -744,7 +742,7 @@
    "wind_speed_kmh": 26.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 1,
    "source": "open-meteo"
   },
   {
@@ -754,7 +752,7 @@
    "wind_speed_kmh": 27.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -764,7 +762,7 @@
    "wind_speed_kmh": 27.3,
    "precip_prob_pct": 1,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -774,7 +772,7 @@
    "wind_speed_kmh": 26.8,
    "precip_prob_pct": 1,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 1,
    "source": "open-meteo"
   },
   {
