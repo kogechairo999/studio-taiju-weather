@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T08:54:46+09:00",
- "generated_at_epoch_ms": 1797465286000,
- "current_updated_at": "2026-12-17T08:59:54+09:00",
- "current_updated_at_epoch_ms": 1797465594000,
+ "generated_at": "2026-12-17T09:00:48+09:00",
+ "generated_at_epoch_ms": 1797465648000,
  "point": {
   "id": "kasugai",
   "name": "春日井",
