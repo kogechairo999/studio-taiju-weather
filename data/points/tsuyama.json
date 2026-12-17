@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T13:00:44+09:00",
- "generated_at_epoch_ms": 1797480044000,
- "current_updated_at": "2026-12-17T13:08:19+09:00",
- "current_updated_at_epoch_ms": 1797480499000,
+ "generated_at": "2026-12-17T14:00:45+09:00",
+ "generated_at_epoch_ms": 1797483645000,
  "point": {
   "id": "tsuyama",
   "name": "津山",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 9.9,
-  "apparent_temp_c": 12.2,
+  "temp_c": 10.9,
+  "apparent_temp_c": 12.8,
   "weather_code": 3,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 96,
-  "observed_at": "2026-12-17T13:00:00+09:00",
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 94,
+  "observed_at": "2026-12-17T13:50:00+09:00",
   "amedas_station_code": "66186",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 0.3,
   "uv_index_max": null,
   "wind_speed_max_kmh": 17.0,
-  "humidity_avg_pct": 85,
+  "humidity_avg_pct": 86,
   "jma_weather_code": "200",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-17T15:00:00+09:00",
-   "temp_c": 12.2,
-   "humidity_pct": 90,
+   "temp_c": 12.8,
+   "humidity_pct": 88,
    "wind_speed_kmh": 14.0,
    "precip_prob_pct": 22,
    "precip_mm": 0.2,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-17T18:00:00+09:00",
-   "temp_c": 11.1,
-   "humidity_pct": 85,
+   "temp_c": 12.2,
+   "humidity_pct": 86,
    "wind_speed_kmh": 17.0,
    "precip_prob_pct": 35,
    "precip_mm": 0.2,
@@ -130,8 +128,8 @@
   },
   {
    "time": "2026-12-17T21:00:00+09:00",
-   "temp_c": 8.5,
-   "humidity_pct": 81,
+   "temp_c": 9.9,
+   "humidity_pct": 83,
    "wind_speed_kmh": 13.0,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
