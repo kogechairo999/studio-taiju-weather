@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-18T07:07:33+09:00",
  "generated_at_epoch_ms": 1797545253000,
- "current_updated_at": "2026-12-18T07:13:01+09:00",
- "current_updated_at_epoch_ms": 1797545581000,
+ "current_updated_at": "2026-12-18T07:53:59+09:00",
+ "current_updated_at_epoch_ms": 1797548039000,
  "point": {
   "id": "goshogawara",
   "name": "五所川原",
@@ -21,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 6.3,
+  "temp_c": 5.2,
   "apparent_temp_c": 2.0,
   "weather_code": 61,
-  "wind_speed_kmh": 29.9,
+  "wind_speed_kmh": 27.4,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 76,
-  "observed_at": "2026-12-18T07:00:00+09:00",
+  "humidity_pct": 80,
+  "observed_at": "2026-12-18T07:40:00+09:00",
   "amedas_station_code": "31296",
   "field_sources": {
    "temp_c": "jma",
