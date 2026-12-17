@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-17T14:00:45+09:00",
- "generated_at_epoch_ms": 1797483645000,
- "current_updated_at": "2026-12-17T14:09:45+09:00",
- "current_updated_at_epoch_ms": 1797484185000,
+ "generated_at": "2026-12-17T15:00:47+09:00",
+ "generated_at_epoch_ms": 1797487247000,
  "point": {
   "id": "fukuoka",
   "name": "福岡",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 12.4,
-  "apparent_temp_c": 11.6,
+  "temp_c": 12.8,
+  "apparent_temp_c": 12.1,
   "weather_code": 3,
-  "wind_speed_kmh": 19.1,
+  "wind_speed_kmh": 19.8,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 82,
-  "observed_at": "2026-12-17T14:00:00+09:00",
+  "humidity_pct": 67,
+  "observed_at": "2026-12-17T14:50:00+09:00",
   "amedas_station_code": "82186",
   "field_sources": {
    "temp_c": "jma",
@@ -44,10 +42,10 @@
   "temp_max_c": 15.0,
   "temp_min_c": 10.4,
   "precip_prob_max_pct": 20,
-  "precip_sum_mm": 0.3,
+  "precip_sum_mm": 0.0,
   "uv_index_max": null,
-  "wind_speed_max_kmh": 21.8,
-  "humidity_avg_pct": 78,
+  "wind_speed_max_kmh": 20.4,
+  "humidity_avg_pct": 70,
   "jma_weather_code": "211",
   "sunrise": null,
   "sunset": null,
@@ -109,19 +107,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-17T15:00:00+09:00",
-   "temp_c": 12.2,
-   "humidity_pct": 82,
-   "wind_speed_kmh": 21.8,
-   "precip_prob_pct": 69,
-   "precip_mm": 0.3,
-   "weather_code": 61,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-17T18:00:00+09:00",
-   "temp_c": 12.1,
-   "humidity_pct": 78,
+   "temp_c": 12.7,
+   "humidity_pct": 68,
    "wind_speed_kmh": 20.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -130,8 +118,8 @@
   },
   {
    "time": "2026-12-17T21:00:00+09:00",
-   "temp_c": 11.0,
-   "humidity_pct": 75,
+   "temp_c": 11.2,
+   "humidity_pct": 71,
    "wind_speed_kmh": 15.3,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
