@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T01:00:51+09:00",
- "generated_at_epoch_ms": 1797609651000,
- "current_updated_at": "2026-12-19T01:06:24+09:00",
- "current_updated_at_epoch_ms": 1797609984000,
+ "generated_at": "2026-12-19T02:00:50+09:00",
+ "generated_at_epoch_ms": 1797613250000,
  "point": {
   "id": "ome",
   "name": "青梅",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.5,
-  "apparent_temp_c": 4.4,
+  "temp_c": 5.8,
+  "apparent_temp_c": 4.5,
   "weather_code": 2,
-  "wind_speed_kmh": 3.6,
+  "wind_speed_kmh": 2.2,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 91,
-  "observed_at": "2026-12-19T00:50:00+09:00",
+  "humidity_pct": 90,
+  "observed_at": "2026-12-19T01:50:00+09:00",
   "amedas_station_code": "44056",
   "field_sources": {
    "temp_c": "jma",
