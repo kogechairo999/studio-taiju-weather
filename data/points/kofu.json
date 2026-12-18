@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:11:40+09:00",
- "generated_at_epoch_ms": 1797556300000,
- "current_updated_at": "2026-12-18T10:20:46+09:00",
- "current_updated_at_epoch_ms": 1797556846000,
+ "generated_at": "2026-12-18T10:22:54+09:00",
+ "generated_at_epoch_ms": 1797556974000,
  "point": {
   "id": "kofu",
   "name": "甲府",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 15.0,
-  "apparent_temp_c": 8.5,
+  "apparent_temp_c": 8.8,
   "weather_code": 0,
   "wind_speed_kmh": 46.8,
   "wind_direction_deg": 337.5,

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:11:40+09:00",
- "generated_at_epoch_ms": 1797556300000,
- "current_updated_at": "2026-12-18T10:20:46+09:00",
- "current_updated_at_epoch_ms": 1797556846000,
+ "generated_at": "2026-12-18T10:22:54+09:00",
+ "generated_at_epoch_ms": 1797556974000,
  "point": {
   "id": "goshogawara",
   "name": "五所川原",
@@ -23,7 +21,7 @@
  "current": {
   "temp_c": 6.0,
   "apparent_temp_c": -1.2,
-  "weather_code": 55,
+  "weather_code": 61,
   "wind_speed_kmh": 25.2,
   "wind_direction_deg": 270.0,
   "humidity_pct": 74,
