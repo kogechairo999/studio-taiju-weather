@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-18T20:00:48+09:00",
  "generated_at_epoch_ms": 1797591648000,
+ "current_updated_at": "2026-12-18T20:05:51+09:00",
+ "current_updated_at_epoch_ms": 1797591951000,
  "point": {
   "id": "machida",
   "name": "町田",
