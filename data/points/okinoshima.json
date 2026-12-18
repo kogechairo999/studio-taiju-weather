@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-18T09:01:09+09:00",
  "generated_at_epoch_ms": 1797552069000,
+ "current_updated_at": "2026-12-18T09:02:25+09:00",
+ "current_updated_at_epoch_ms": 1797552145000,
  "point": {
   "id": "okinoshima",
   "name": "隠岐の島",
