@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T04:00:55+09:00",
- "generated_at_epoch_ms": 1797620455000,
+ "generated_at": "2026-12-19T04:17:17+09:00",
+ "generated_at_epoch_ms": 1797621437000,
  "point": {
   "id": "ogaki",
   "name": "大垣",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.2,
-  "apparent_temp_c": 5.6,
+  "apparent_temp_c": 5.5,
   "weather_code": 1,
-  "wind_speed_kmh": 5.4,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 270.0,
   "humidity_pct": 67,
-  "observed_at": "2026-12-19T03:50:00+09:00",
+  "observed_at": "2026-12-19T04:00:00+09:00",
   "amedas_station_code": "52581",
   "field_sources": {
    "temp_c": "jma",
