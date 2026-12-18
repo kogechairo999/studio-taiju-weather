@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-18T17:12:59+09:00",
  "generated_at_epoch_ms": 1797581579000,
+ "current_updated_at": "2026-12-18T17:20:51+09:00",
+ "current_updated_at_epoch_ms": 1797582051000,
  "point": {
   "id": "takamatsu",
   "name": "高松",
@@ -22,10 +24,10 @@
   "temp_c": 12.7,
   "apparent_temp_c": 13.0,
   "weather_code": 3,
-  "wind_speed_kmh": 8.3,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 270.0,
   "humidity_pct": 52,
-  "observed_at": "2026-12-18T17:00:00+09:00",
+  "observed_at": "2026-12-18T17:10:00+09:00",
   "amedas_station_code": "72086",
   "field_sources": {
    "temp_c": "jma",
