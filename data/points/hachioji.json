@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-19T04:39:29+09:00",
  "generated_at_epoch_ms": 1797622769000,
+ "current_updated_at": "2026-12-19T04:44:04+09:00",
+ "current_updated_at_epoch_ms": 1797623044000,
  "point": {
   "id": "hachioji",
   "name": "八王子",
