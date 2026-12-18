@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T09:57:04+09:00",
- "generated_at_epoch_ms": 1797555424000,
+ "generated_at": "2026-12-18T10:11:40+09:00",
+ "generated_at_epoch_ms": 1797556300000,
  "point": {
   "id": "asahikawa",
   "name": "旭川",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": -1.2,
-  "apparent_temp_c": -3.6,
+  "apparent_temp_c": -3.4,
   "weather_code": 71,
   "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 92,
-  "observed_at": "2026-12-18T09:50:00+09:00",
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 94,
+  "observed_at": "2026-12-18T10:00:00+09:00",
   "amedas_station_code": "12442",
   "field_sources": {
    "temp_c": "jma",

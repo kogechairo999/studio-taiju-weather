@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T09:57:04+09:00",
- "generated_at_epoch_ms": 1797555424000,
+ "generated_at": "2026-12-18T10:11:40+09:00",
+ "generated_at_epoch_ms": 1797556300000,
  "point": {
   "id": "tsuyama",
   "name": "津山",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 4.3,
-  "apparent_temp_c": 7.2,
+  "apparent_temp_c": 7.8,
   "weather_code": 0,
   "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 202.5,
+  "wind_direction_deg": 225.0,
   "humidity_pct": 99,
-  "observed_at": "2026-12-18T09:50:00+09:00",
+  "observed_at": "2026-12-18T10:00:00+09:00",
   "amedas_station_code": "66186",
   "field_sources": {
    "temp_c": "jma",
