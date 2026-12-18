@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T08:15:14+09:00",
- "generated_at_epoch_ms": 1797635714000,
- "current_updated_at": "2026-12-19T08:25:53+09:00",
- "current_updated_at_epoch_ms": 1797636353000,
+ "generated_at": "2026-12-19T08:31:26+09:00",
+ "generated_at_epoch_ms": 1797636686000,
  "point": {
   "id": "tokorozawa",
   "name": "所沢",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.0,
-  "apparent_temp_c": 3.0,
-  "weather_code": 0,
+  "temp_c": 7.3,
+  "apparent_temp_c": 3.6,
+  "weather_code": 1,
   "wind_speed_kmh": 2.5,
   "wind_direction_deg": 292.5,
   "humidity_pct": 84,
-  "observed_at": "2026-12-19T08:10:00+09:00",
+  "observed_at": "2026-12-19T08:20:00+09:00",
   "amedas_station_code": "43266",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
   "temp_min_c": 4.0,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 3.1,
+  "uv_index_max": 3.0,
   "wind_speed_max_kmh": 6.2,
   "humidity_avg_pct": 68,
   "jma_weather_code": "200",
@@ -71,7 +69,7 @@
   "temp_min_c": 6.0,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 12.5,
-  "uv_index_max": 0.3,
+  "uv_index_max": 0.6,
   "wind_speed_max_kmh": 8.8,
   "humidity_avg_pct": 79,
   "jma_weather_code": "218",
