@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 4.0,
-  "apparent_temp_c": -2.8,
+  "apparent_temp_c": -2.7,
   "weather_code": 51,
   "wind_speed_kmh": 11.2,
   "wind_direction_deg": 315.0,
@@ -40,7 +38,7 @@
  },
  "today": {
   "date": "2026-12-18",
-  "weather_code": 71,
+  "weather_code": 61,
   "temp_max_c": 5.0,
   "temp_min_c": -3.6,
   "precip_prob_max_pct": 50,
@@ -48,7 +46,7 @@
   "uv_index_max": 1.9,
   "wind_speed_max_kmh": 21.1,
   "humidity_avg_pct": 82,
-  "jma_weather_code": "402",
+  "jma_weather_code": "315",
   "sunrise": "2026-12-18T07:00",
   "sunset": "2026-12-18T16:00",
   "field_sources": {
@@ -100,11 +98,11 @@
   "uv_index_max": 1.9,
   "wind_speed_max_kmh": 18.8,
   "humidity_avg_pct": 62,
-  "jma_weather_code": null,
+  "jma_weather_code": "411",
   "sunrise": "2026-12-20T07:01",
   "sunset": "2026-12-20T16:01",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 1.3,
-  "apparent_temp_c": -3.1,
+  "apparent_temp_c": -3.7,
   "weather_code": 53,
   "wind_speed_kmh": 20.9,
   "wind_direction_deg": 292.5,
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-12-18",
-  "weather_code": 73,
+  "weather_code": 61,
   "temp_max_c": 3.0,
   "temp_min_c": -6.1,
-  "precip_prob_max_pct": 70,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 10.7,
   "uv_index_max": 1.4,
   "wind_speed_max_kmh": 21.3,
   "humidity_avg_pct": 89,
-  "jma_weather_code": "400",
+  "jma_weather_code": "315",
   "sunrise": "2026-12-18T07:02",
   "sunset": "2026-12-18T16:04",
   "field_sources": {
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-20",
-  "weather_code": 85,
+  "weather_code": 71,
   "temp_max_c": -6.1,
   "temp_min_c": -11.4,
   "precip_prob_max_pct": 94,
@@ -100,11 +98,11 @@
   "uv_index_max": 1.7,
   "wind_speed_max_kmh": 16.8,
   "humidity_avg_pct": 78,
-  "jma_weather_code": null,
+  "jma_weather_code": "413",
   "sunrise": "2026-12-20T07:03",
   "sunset": "2026-12-20T16:04",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

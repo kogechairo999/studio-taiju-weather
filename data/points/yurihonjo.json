@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "yurihonjo",
   "name": "由利本荘",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 8.2,
-  "apparent_temp_c": 0.9,
+  "apparent_temp_c": 1.0,
   "weather_code": 51,
   "wind_speed_kmh": 24.8,
   "wind_direction_deg": 292.5,
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-12-18",
-  "weather_code": 65,
-  "temp_max_c": 7.0,
+  "weather_code": 61,
+  "temp_max_c": 9.0,
   "temp_min_c": 4.0,
-  "precip_prob_max_pct": 80,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 6.7,
   "uv_index_max": 2.2,
   "wind_speed_max_kmh": 39.7,
   "humidity_avg_pct": 68,
-  "jma_weather_code": "308",
+  "jma_weather_code": "317",
   "sunrise": "2026-12-18T06:54",
   "sunset": "2026-12-18T16:18",
   "field_sources": {
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-20",
-  "weather_code": 3,
+  "weather_code": 85,
   "temp_max_c": 2.1,
   "temp_min_c": -1.0,
   "precip_prob_max_pct": 80,
@@ -100,11 +98,11 @@
   "uv_index_max": 2.0,
   "wind_speed_max_kmh": 22.2,
   "humidity_avg_pct": 63,
-  "jma_weather_code": null,
+  "jma_weather_code": "204",
   "sunrise": "2026-12-20T06:55",
   "sunset": "2026-12-20T16:18",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "odawara",
   "name": "小田原",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 17.1,
-  "apparent_temp_c": 10.7,
+  "apparent_temp_c": 11.6,
   "weather_code": 0,
   "wind_speed_kmh": 5.4,
   "wind_direction_deg": 225.0,
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-20",
-  "weather_code": 63,
+  "weather_code": 3,
   "temp_max_c": 9.9,
   "temp_min_c": 3.2,
   "precip_prob_max_pct": 100,
@@ -100,11 +98,11 @@
   "uv_index_max": 0.7,
   "wind_speed_max_kmh": 31.8,
   "humidity_avg_pct": 77,
-  "jma_weather_code": null,
+  "jma_weather_code": "281",
   "sunrise": "2026-12-20T06:47",
   "sunset": "2026-12-20T16:34",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

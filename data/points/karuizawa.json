@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "karuizawa",
   "name": "軽井沢",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 7.7,
-  "apparent_temp_c": 0.5,
+  "apparent_temp_c": 1.2,
   "weather_code": 0,
   "wind_speed_kmh": 16.6,
   "wind_direction_deg": 270.0,
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-18",
   "weather_code": 0,
-  "temp_max_c": 8.0,
+  "temp_max_c": 9.0,
   "temp_min_c": 1.0,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.3,
   "wind_speed_max_kmh": 18.5,
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-20",
-  "weather_code": 75,
+  "weather_code": 3,
   "temp_max_c": 0.4,
   "temp_min_c": -3.9,
   "precip_prob_max_pct": 100,
@@ -100,11 +98,11 @@
   "uv_index_max": 1.3,
   "wind_speed_max_kmh": 7.2,
   "humidity_avg_pct": 87,
-  "jma_weather_code": null,
+  "jma_weather_code": "281",
   "sunrise": "2026-12-20T06:52",
   "sunset": "2026-12-20T16:33",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

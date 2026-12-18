@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-18T10:22:54+09:00",
- "generated_at_epoch_ms": 1797556974000,
- "current_updated_at": "2026-12-18T10:58:32+09:00",
- "current_updated_at_epoch_ms": 1797559112000,
+ "generated_at": "2026-12-18T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797559247000,
  "point": {
   "id": "hamamatsu",
   "name": "浜松",
@@ -22,11 +20,11 @@
  ],
  "current": {
   "temp_c": 14.6,
-  "apparent_temp_c": 9.0,
+  "apparent_temp_c": 9.4,
   "weather_code": 0,
   "wind_speed_kmh": 27.7,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 45,
+  "humidity_pct": 54,
   "observed_at": "2026-12-18T10:50:00+09:00",
   "amedas_station_code": "50456",
   "field_sources": {
@@ -35,13 +33,13 @@
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
    "wind_direction_deg": "jma",
-   "humidity_pct": "jma"
+   "humidity_pct": "open-meteo"
   }
  },
  "today": {
   "date": "2026-12-18",
   "weather_code": 0,
-  "temp_max_c": 16.0,
+  "temp_max_c": 17.0,
   "temp_min_c": 10.4,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-20",
-  "weather_code": 63,
+  "weather_code": 80,
   "temp_max_c": 10.2,
   "temp_min_c": 6.5,
   "precip_prob_max_pct": 100,
@@ -100,11 +98,11 @@
   "uv_index_max": 0.5,
   "wind_speed_max_kmh": 18.2,
   "humidity_avg_pct": 78,
-  "jma_weather_code": null,
+  "jma_weather_code": "203",
   "sunrise": "2026-12-20T06:51",
   "sunset": "2026-12-20T16:41",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
