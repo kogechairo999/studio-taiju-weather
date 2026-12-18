@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T04:17:17+09:00",
- "generated_at_epoch_ms": 1797621437000,
- "current_updated_at": "2026-12-19T04:38:52+09:00",
- "current_updated_at_epoch_ms": 1797622732000,
+ "generated_at": "2026-12-19T04:39:29+09:00",
+ "generated_at_epoch_ms": 1797622769000,
  "point": {
   "id": "toyama",
   "name": "富山",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 6.9,
-  "apparent_temp_c": 4.4,
+  "apparent_temp_c": 4.2,
   "weather_code": 3,
   "wind_speed_kmh": 6.5,
   "wind_direction_deg": 202.5,
