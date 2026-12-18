@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T00:00:50+09:00",
- "generated_at_epoch_ms": 1797606050000,
- "current_updated_at": "2026-12-19T00:05:24+09:00",
- "current_updated_at_epoch_ms": 1797606324000,
+ "generated_at": "2026-12-19T01:00:51+09:00",
+ "generated_at_epoch_ms": 1797609651000,
  "point": {
   "id": "saku",
   "name": "佐久",
@@ -24,10 +22,10 @@
   "temp_c": 1.1,
   "apparent_temp_c": -0.5,
   "weather_code": 1,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 78,
-  "observed_at": "2026-12-18T23:50:00+09:00",
+  "observed_at": "2026-12-19T00:50:00+09:00",
   "amedas_station_code": "48386",
   "field_sources": {
    "temp_c": "jma",
