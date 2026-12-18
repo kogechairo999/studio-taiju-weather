@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T06:01:00+09:00",
- "generated_at_epoch_ms": 1797627660000,
- "current_updated_at": "2026-12-19T06:02:17+09:00",
- "current_updated_at_epoch_ms": 1797627737000,
+ "generated_at": "2026-12-19T07:00:53+09:00",
+ "generated_at_epoch_ms": 1797631253000,
  "point": {
   "id": "nago",
   "name": "名護",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 20.0,
-  "apparent_temp_c": 23.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 22.7,
+  "apparent_temp_c": 23.7,
+  "weather_code": 81,
+  "wind_speed_kmh": 18.4,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 96,
-  "observed_at": "2026-12-19T05:50:00+09:00",
+  "humidity_pct": 97,
+  "observed_at": "2026-12-19T06:50:00+09:00",
   "amedas_station_code": "91107",
   "field_sources": {
    "temp_c": "jma",
