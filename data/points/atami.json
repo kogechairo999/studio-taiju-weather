@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T08:31:26+09:00",
- "generated_at_epoch_ms": 1797636686000,
- "current_updated_at": "2026-12-19T08:36:36+09:00",
- "current_updated_at_epoch_ms": 1797636996000,
+ "generated_at": "2026-12-19T09:00:57+09:00",
+ "generated_at_epoch_ms": 1797638457000,
  "point": {
   "id": "atami",
   "name": "熱海",
@@ -22,19 +20,19 @@
  ],
  "current": {
   "temp_c": 11.5,
-  "apparent_temp_c": 6.9,
+  "apparent_temp_c": 7.1,
   "weather_code": 2,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 87,
-  "humidity_pct": 74,
-  "observed_at": "2026-12-19T08:20:00+09:00",
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 72,
+  "observed_at": "2026-12-19T08:50:00+09:00",
   "amedas_station_code": "50281",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "open-meteo",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },
