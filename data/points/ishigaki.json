@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-19T18:00:47+09:00",
  "generated_at_epoch_ms": 1797670847000,
+ "current_updated_at": "2026-12-19T18:05:26+09:00",
+ "current_updated_at_epoch_ms": 1797671126000,
  "point": {
   "id": "ishigaki",
   "name": "石垣",
