@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-20T01:01:02+09:00",
  "generated_at_epoch_ms": 1797696062000,
+ "current_updated_at": "2026-12-20T01:02:58+09:00",
+ "current_updated_at_epoch_ms": 1797696178000,
  "point": {
   "id": "daisen",
   "name": "大仙",
