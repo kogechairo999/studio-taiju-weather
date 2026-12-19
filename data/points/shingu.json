@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T05:00:46+09:00",
- "generated_at_epoch_ms": 1797710446000,
- "current_updated_at": "2026-12-20T06:00:46+09:00",
- "current_updated_at_epoch_ms": 1797714046000,
+ "generated_at": "2026-12-20T06:09:45+09:00",
+ "generated_at_epoch_ms": 1797714585000,
  "point": {
   "id": "shingu",
   "name": "新宮",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 10.2,
-  "apparent_temp_c": 9.2,
+  "temp_c": 9.6,
+  "apparent_temp_c": 8.4,
   "weather_code": 65,
-  "wind_speed_kmh": 23.8,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 70,
-  "observed_at": "2026-12-20T05:50:00+09:00",
+  "wind_speed_kmh": 18.7,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 77,
+  "observed_at": "2026-12-20T06:00:00+09:00",
   "amedas_station_code": "65276",
   "field_sources": {
    "temp_c": "jma",
@@ -44,10 +42,10 @@
   "temp_max_c": 10.0,
   "temp_min_c": 8.3,
   "precip_prob_max_pct": 90,
-  "precip_sum_mm": 22.6,
+  "precip_sum_mm": 18.9,
   "uv_index_max": null,
   "wind_speed_max_kmh": 10.2,
-  "humidity_avg_pct": 90,
+  "humidity_avg_pct": 92,
   "jma_weather_code": "302",
   "sunrise": null,
   "sunset": null,
@@ -109,19 +107,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-20T06:00:00+09:00",
-   "temp_c": 9.7,
-   "humidity_pct": 82,
-   "wind_speed_kmh": 5.7,
-   "precip_prob_pct": 100,
-   "precip_mm": 3.8,
-   "weather_code": 63,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-20T09:00:00+09:00",
-   "temp_c": 9.5,
-   "humidity_pct": 85,
+   "temp_c": 9.0,
+   "humidity_pct": 87,
    "wind_speed_kmh": 5.9,
    "precip_prob_pct": 100,
    "precip_mm": 4.1,
@@ -130,8 +118,8 @@
   },
   {
    "time": "2026-12-20T12:00:00+09:00",
-   "temp_c": 9.2,
-   "humidity_pct": 90,
+   "temp_c": 8.9,
+   "humidity_pct": 91,
    "wind_speed_kmh": 6.9,
    "precip_prob_pct": 100,
    "precip_mm": 3.4,
