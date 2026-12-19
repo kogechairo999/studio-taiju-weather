@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T03:44:04+09:00",
- "generated_at_epoch_ms": 1797705844000,
- "current_updated_at": "2026-12-20T03:44:51+09:00",
- "current_updated_at_epoch_ms": 1797705891000,
+ "generated_at": "2026-12-20T04:00:47+09:00",
+ "generated_at_epoch_ms": 1797706847000,
  "point": {
   "id": "itoshima",
   "name": "糸島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 8.5,
-  "apparent_temp_c": 5.5,
+  "apparent_temp_c": 5.4,
   "weather_code": 61,
-  "wind_speed_kmh": 15.8,
+  "wind_speed_kmh": 20.9,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-20T03:30:00+09:00",
+  "humidity_pct": 81,
+  "observed_at": "2026-12-20T03:50:00+09:00",
   "amedas_station_code": "82171",
   "field_sources": {
    "temp_c": "jma",
