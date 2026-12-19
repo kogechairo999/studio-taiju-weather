@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T10:00:52+09:00",
- "generated_at_epoch_ms": 1797642052000,
- "current_updated_at": "2026-12-19T10:09:45+09:00",
- "current_updated_at_epoch_ms": 1797642585000,
+ "generated_at": "2026-12-19T11:00:47+09:00",
+ "generated_at_epoch_ms": 1797645647000,
  "point": {
   "id": "kawaguchi",
   "name": "川口",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.6,
-  "apparent_temp_c": 6.8,
+  "temp_c": 11.2,
+  "apparent_temp_c": 8.1,
   "weather_code": 1,
-  "wind_speed_kmh": 5.8,
+  "wind_speed_kmh": 5.4,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 50,
-  "observed_at": "2026-12-19T10:00:00+09:00",
+  "humidity_pct": 49,
+  "observed_at": "2026-12-19T10:50:00+09:00",
   "amedas_station_code": "43256",
   "field_sources": {
    "temp_c": "jma",
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-21",
-  "weather_code": 61,
+  "weather_code": 3,
   "temp_max_c": 4.6,
   "temp_min_c": 0.8,
   "precip_prob_max_pct": 100,
@@ -100,11 +98,11 @@
   "uv_index_max": 1.7,
   "wind_speed_max_kmh": 10.0,
   "humidity_avg_pct": 93,
-  "jma_weather_code": null,
+  "jma_weather_code": "260",
   "sunrise": "2026-12-21T06:47",
   "sunset": "2026-12-21T16:31",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
