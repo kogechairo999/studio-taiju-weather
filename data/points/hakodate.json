@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T16:01:00+09:00",
- "generated_at_epoch_ms": 1797663660000,
- "current_updated_at": "2026-12-19T16:48:52+09:00",
- "current_updated_at_epoch_ms": 1797666532000,
+ "generated_at": "2026-12-19T17:00:48+09:00",
+ "generated_at_epoch_ms": 1797667248000,
  "point": {
   "id": "hakodate",
   "name": "函館",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -2.7,
-  "apparent_temp_c": -8.4,
+  "apparent_temp_c": -8.5,
   "weather_code": 1,
-  "wind_speed_kmh": 23.0,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 79,
-  "observed_at": "2026-12-19T16:40:00+09:00",
+  "wind_speed_kmh": 16.9,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 82,
+  "observed_at": "2026-12-19T16:50:00+09:00",
   "amedas_station_code": "23232",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-19",
   "weather_code": 85,
-  "temp_max_c": 0.0,
+  "temp_max_c": 0.1,
   "temp_min_c": -2.4,
   "precip_prob_max_pct": 40,
   "precip_sum_mm": 1.8,
@@ -53,7 +51,7 @@
   "sunset": "2026-12-19T16:08",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
