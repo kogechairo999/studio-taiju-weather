@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-19T11:00:47+09:00",
  "generated_at_epoch_ms": 1797645647000,
+ "current_updated_at": "2026-12-19T11:09:42+09:00",
+ "current_updated_at_epoch_ms": 1797646182000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.1,
+  "temp_c": 11.9,
   "apparent_temp_c": 9.1,
   "weather_code": 2,
-  "wind_speed_kmh": 12.6,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 47,
-  "observed_at": "2026-12-19T10:50:00+09:00",
+  "humidity_pct": 48,
+  "observed_at": "2026-12-19T11:00:00+09:00",
   "amedas_station_code": "45282",
   "field_sources": {
    "temp_c": "jma",
