@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-19T23:01:05+09:00",
- "generated_at_epoch_ms": 1797688865000,
+ "generated_at": "2026-12-19T23:32:37+09:00",
+ "generated_at_epoch_ms": 1797690757000,
  "run_result": "ok",
  "points_total": 303,
  "points_ok": 303,
@@ -326,11 +326,11 @@
   },
   "open-meteo": {
    "attempted": 303,
-   "ok": 302
+   "ok": 292
   },
   "openweather": {
-   "attempted": 1,
-   "ok": 1
+   "attempted": 11,
+   "ok": 11
   },
   "met-norway": {
    "attempted": 0,
