@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T22:00:47+09:00",
- "generated_at_epoch_ms": 1797771647000,
- "current_updated_at": "2026-12-20T22:06:36+09:00",
- "current_updated_at_epoch_ms": 1797771996000,
+ "generated_at": "2026-12-20T22:42:09+09:00",
+ "generated_at_epoch_ms": 1797774129000,
  "point": {
   "id": "sakaiminato",
   "name": "境港",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.6,
-  "apparent_temp_c": 2.8,
+  "temp_c": 8.4,
+  "apparent_temp_c": 3.0,
   "weather_code": 51,
   "wind_speed_kmh": 21.2,
   "wind_direction_deg": 45.0,
   "humidity_pct": 68,
-  "observed_at": "2026-12-20T21:50:00+09:00",
+  "observed_at": "2026-12-20T22:30:00+09:00",
   "amedas_station_code": "69006",
   "field_sources": {
    "temp_c": "jma",
