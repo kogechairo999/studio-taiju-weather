@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T07:00:59+09:00",
- "generated_at_epoch_ms": 1797804059000,
- "current_updated_at": "2026-12-21T07:02:08+09:00",
- "current_updated_at_epoch_ms": 1797804128000,
+ "generated_at": "2026-12-21T07:05:23+09:00",
+ "generated_at_epoch_ms": 1797804323000,
  "point": {
   "id": "yamaguchi",
   "name": "山口",
@@ -42,12 +40,12 @@
   "date": "2026-12-21",
   "weather_code": 61,
   "temp_max_c": 13.0,
-  "temp_min_c": 5.0,
+  "temp_min_c": 5.1,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 3.5,
   "uv_index_max": null,
   "wind_speed_max_kmh": 12.0,
-  "humidity_avg_pct": 79,
+  "humidity_avg_pct": 80,
   "jma_weather_code": "313",
   "sunrise": null,
   "sunset": null,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-21T09:00:00+09:00",
-   "temp_c": 5.5,
+   "temp_c": 5.6,
    "humidity_pct": 87,
    "wind_speed_kmh": 12.0,
    "precip_prob_pct": 100,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 7.3,
-   "humidity_pct": 79,
+   "temp_c": 7.1,
+   "humidity_pct": 80,
    "wind_speed_kmh": 9.7,
    "precip_prob_pct": 100,
    "precip_mm": 1.2,
