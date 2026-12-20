@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T17:05:21+09:00",
- "generated_at_epoch_ms": 1797753921000,
- "current_updated_at": "2026-12-20T17:10:40+09:00",
- "current_updated_at_epoch_ms": 1797754240000,
+ "generated_at": "2026-12-20T18:01:00+09:00",
+ "generated_at_epoch_ms": 1797757260000,
  "point": {
   "id": "miyakejima",
   "name": "三宅島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 0.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 65.5,
+  "apparent_temp_c": -0.1,
+  "weather_code": 55,
+  "wind_speed_kmh": 65.9,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 96,
-  "observed_at": "2026-12-20T17:00:00+09:00",
+  "humidity_pct": 95,
+  "observed_at": "2026-12-20T17:50:00+09:00",
   "amedas_station_code": "44228",
   "field_sources": {
    "temp_c": "jma",
