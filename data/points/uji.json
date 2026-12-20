@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T19:00:49+09:00",
- "generated_at_epoch_ms": 1797760849000,
- "current_updated_at": "2026-12-20T19:08:28+09:00",
- "current_updated_at_epoch_ms": 1797761308000,
+ "generated_at": "2026-12-20T20:00:50+09:00",
+ "generated_at_epoch_ms": 1797764450000,
  "point": {
   "id": "uji",
   "name": "宇治",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.6,
+  "temp_c": 6.4,
   "apparent_temp_c": 3.8,
   "weather_code": 2,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 97,
-  "observed_at": "2026-12-20T19:00:00+09:00",
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 100,
+  "observed_at": "2026-12-20T19:50:00+09:00",
   "amedas_station_code": "61326",
   "field_sources": {
    "temp_c": "jma",
@@ -95,7 +93,7 @@
   "weather_code": 1,
   "temp_max_c": 13.1,
   "temp_min_c": 2.0,
-  "precip_prob_max_pct": 3,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 5.8,
@@ -302,7 +300,7 @@
    "temp_c": 5.8,
    "humidity_pct": 93,
    "wind_speed_kmh": 3.1,
-   "precip_prob_pct": 100,
+   "precip_prob_pct": 98,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -312,7 +310,7 @@
    "temp_c": 5.6,
    "humidity_pct": 93,
    "wind_speed_kmh": 2.6,
-   "precip_prob_pct": 100,
+   "precip_prob_pct": 85,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -322,7 +320,7 @@
    "temp_c": 5.5,
    "humidity_pct": 94,
    "wind_speed_kmh": 2.3,
-   "precip_prob_pct": 99,
+   "precip_prob_pct": 67,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -332,7 +330,7 @@
    "temp_c": 5.5,
    "humidity_pct": 94,
    "wind_speed_kmh": 1.1,
-   "precip_prob_pct": 94,
+   "precip_prob_pct": 49,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -342,7 +340,7 @@
    "temp_c": 5.5,
    "humidity_pct": 94,
    "wind_speed_kmh": 1.5,
-   "precip_prob_pct": 82,
+   "precip_prob_pct": 32,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -352,7 +350,7 @@
    "temp_c": 5.5,
    "humidity_pct": 93,
    "wind_speed_kmh": 2.6,
-   "precip_prob_pct": 65,
+   "precip_prob_pct": 14,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -362,7 +360,7 @@
    "temp_c": 5.4,
    "humidity_pct": 95,
    "wind_speed_kmh": 1.9,
-   "precip_prob_pct": 49,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -372,7 +370,7 @@
    "temp_c": 5.4,
    "humidity_pct": 95,
    "wind_speed_kmh": 1.0,
-   "precip_prob_pct": 35,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -382,7 +380,7 @@
    "temp_c": 5.4,
    "humidity_pct": 94,
    "wind_speed_kmh": 2.6,
-   "precip_prob_pct": 22,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -392,7 +390,7 @@
    "temp_c": 5.2,
    "humidity_pct": 87,
    "wind_speed_kmh": 3.8,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -402,7 +400,7 @@
    "temp_c": 4.9,
    "humidity_pct": 84,
    "wind_speed_kmh": 4.0,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -412,7 +410,7 @@
    "temp_c": 4.7,
    "humidity_pct": 85,
    "wind_speed_kmh": 4.1,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -822,7 +820,7 @@
    "temp_c": 5.4,
    "humidity_pct": 56,
    "wind_speed_kmh": 4.1,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -832,7 +830,7 @@
    "temp_c": 5.0,
    "humidity_pct": 59,
    "wind_speed_kmh": 4.5,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
