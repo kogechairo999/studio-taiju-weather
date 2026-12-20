@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-20T08:00:51+09:00",
- "generated_at_epoch_ms": 1797721251000,
- "current_updated_at": "2026-12-20T08:51:11+09:00",
- "current_updated_at_epoch_ms": 1797724271000,
+ "generated_at": "2026-12-20T09:00:56+09:00",
+ "generated_at_epoch_ms": 1797724856000,
  "point": {
   "id": "tambasasayama",
   "name": "丹波篠山",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 7.1,
-  "apparent_temp_c": 2.8,
+  "temp_c": 7.2,
+  "apparent_temp_c": 2.7,
   "weather_code": 65,
-  "wind_speed_kmh": 1.1,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 89,
-  "observed_at": "2026-12-20T08:40:00+09:00",
+  "humidity_pct": 88,
+  "observed_at": "2026-12-20T08:50:00+09:00",
   "amedas_station_code": "63216",
   "field_sources": {
    "temp_c": "jma",
@@ -44,10 +42,10 @@
   "temp_max_c": 10.0,
   "temp_min_c": 3.9,
   "precip_prob_max_pct": 70,
-  "precip_sum_mm": 2.9,
+  "precip_sum_mm": 2.5,
   "uv_index_max": null,
   "wind_speed_max_kmh": 23.7,
-  "humidity_avg_pct": 89,
+  "humidity_avg_pct": 90,
   "jma_weather_code": "302",
   "sunrise": null,
   "sunset": null,
@@ -109,19 +107,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-20T09:00:00+09:00",
-   "temp_c": 6.5,
-   "humidity_pct": 86,
-   "wind_speed_kmh": 21.7,
-   "precip_prob_pct": 100,
-   "precip_mm": 0.4,
-   "weather_code": 61,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-20T12:00:00+09:00",
-   "temp_c": 6.4,
-   "humidity_pct": 86,
+   "temp_c": 6.3,
+   "humidity_pct": 88,
    "wind_speed_kmh": 23.5,
    "precip_prob_pct": 21,
    "precip_mm": 0.1,
@@ -131,7 +119,7 @@
   {
    "time": "2026-12-20T15:00:00+09:00",
    "temp_c": 6.7,
-   "humidity_pct": 90,
+   "humidity_pct": 91,
    "wind_speed_kmh": 23.7,
    "precip_prob_pct": 75,
    "precip_mm": 0.6,
