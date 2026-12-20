@@ -25,6 +25,7 @@ import json
 import math
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -36,6 +37,13 @@ POINTS_DIR = os.path.join(DATA_DIR, "points")
 POINTS_DEF = os.path.join(BASE, "tools", "points.json")
 UA = "studio-taiju-weather/1.0 (+https://github.com/kogechairo999/studio-taiju-weather)"
 TIMEOUT = 30
+# OpenWeather 無料枠は 60回/分。1地点で2回呼ぶため、呼び出し間隔を
+# 1.1秒以上あけて上限（約54回/分）を超えないようにする。
+# 2026-12-21未明、Open-Meteo失敗が重なった回に間隔なしで連続呼び出しし、
+# 鍵が一時ブロックされた（OpenWeatherからの通知メール）。
+OW_MIN_INTERVAL = 1.1
+_ow_last_call = 0.0
+_ow_blocked = False
 
 ATTRIBUTIONS = {
     "jma": "気象データ：気象庁（jma.go.jp）",
@@ -435,13 +443,30 @@ def fetch_open_meteo(point):
             "hours": hours, "daily": daily}
 
 
+def _ow_fetch_json(url):
+    global _ow_last_call, _ow_blocked
+    if _ow_blocked:
+        raise ValueError("openweather: skipped after rate-limit/block response")
+    wait = OW_MIN_INTERVAL - (time.monotonic() - _ow_last_call)
+    if wait > 0:
+        time.sleep(wait)
+    _ow_last_call = time.monotonic()
+    try:
+        return fetch_json(url)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 429):
+            # ブロック/上限に達したら、この実行では以後呼ばず次の段へ回す。
+            _ow_blocked = True
+        raise
+
+
 def fetch_openweather(point, api_key):
     lat, lon = point["latitude"], point["longitude"]
     base = "https://api.openweathermap.org/data/2.5"
-    cur_raw = fetch_json(f"{base}/weather?lat={lat}&lon={lon}"
-                         f"&appid={api_key}&units=metric")
-    fc_raw = fetch_json(f"{base}/forecast?lat={lat}&lon={lon}"
-                        f"&appid={api_key}&units=metric")
+    cur_raw = _ow_fetch_json(f"{base}/weather?lat={lat}&lon={lon}"
+                             f"&appid={api_key}&units=metric")
+    fc_raw = _ow_fetch_json(f"{base}/forecast?lat={lat}&lon={lon}"
+                            f"&appid={api_key}&units=metric")
     main = cur_raw.get("main") or {}
     wind = cur_raw.get("wind") or {}
     weather0 = (cur_raw.get("weather") or [{}])[0]
