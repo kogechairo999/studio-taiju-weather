@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-21T03:45:53+09:00",
  "generated_at_epoch_ms": 1797792353000,
+ "current_updated_at": "2026-12-21T03:46:59+09:00",
+ "current_updated_at_epoch_ms": 1797792419000,
  "point": {
   "id": "muroran",
   "name": "室蘭",
@@ -22,10 +24,10 @@
   "temp_c": -3.8,
   "apparent_temp_c": -7.7,
   "weather_code": 3,
-  "wind_speed_kmh": 17.6,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 62,
-  "observed_at": "2026-12-21T03:30:00+09:00",
+  "humidity_pct": 61,
+  "observed_at": "2026-12-21T03:40:00+09:00",
   "amedas_station_code": "21323",
   "field_sources": {
    "temp_c": "jma",

@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-21T03:45:53+09:00",
  "generated_at_epoch_ms": 1797792353000,
+ "current_updated_at": "2026-12-21T03:46:59+09:00",
+ "current_updated_at_epoch_ms": 1797792419000,
  "point": {
   "id": "hitachinaka",
   "name": "ひたちなか",
@@ -22,10 +24,10 @@
   "temp_c": 1.2,
   "apparent_temp_c": -2.0,
   "weather_code": 73,
-  "wind_speed_kmh": 7.9,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 337.5,
   "humidity_pct": 92,
-  "observed_at": "2026-12-21T03:30:00+09:00",
+  "observed_at": "2026-12-21T03:40:00+09:00",
   "amedas_station_code": "40201",
   "field_sources": {
    "temp_c": "jma",
