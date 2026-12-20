@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "asahi",
   "name": "旭",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 2.3,
-  "apparent_temp_c": -4.3,
-  "weather_code": 73,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 0.0,
+  "temp_c": 2.9,
+  "apparent_temp_c": -2.8,
+  "weather_code": 65,
+  "wind_speed_kmh": 14.0,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 93,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "45181",
   "field_sources": {
    "temp_c": "jma",
@@ -42,7 +40,7 @@
   "date": "2026-12-21",
   "weather_code": 71,
   "temp_max_c": 8.0,
-  "temp_min_c": 2.5,
+  "temp_min_c": 3.1,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 7.5,
   "uv_index_max": null,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-21T09:00:00+09:00",
-   "temp_c": 2.5,
+   "temp_c": 3.1,
    "humidity_pct": 88,
    "wind_speed_kmh": 24.0,
    "precip_prob_pct": 100,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 4.8,
-   "humidity_pct": 84,
+   "temp_c": 4.7,
+   "humidity_pct": 85,
    "wind_speed_kmh": 23.4,
    "precip_prob_pct": 100,
    "precip_mm": 1.6,

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "saijo",
   "name": "西条",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 4.6,
-  "apparent_temp_c": 2.9,
+  "temp_c": 5.3,
+  "apparent_temp_c": 2.7,
   "weather_code": 3,
-  "wind_speed_kmh": 8.3,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "humidity_pct": 92,
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "73126",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-21",
   "weather_code": 2,
   "temp_max_c": 10.0,
-  "temp_min_c": 6.7,
+  "temp_min_c": 6.6,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.9,
   "uv_index_max": null,
   "wind_speed_max_kmh": 15.7,
-  "humidity_avg_pct": 81,
+  "humidity_avg_pct": 80,
   "jma_weather_code": "211",
   "sunrise": null,
   "sunset": null,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-21T09:00:00+09:00",
-   "temp_c": 6.7,
+   "temp_c": 6.6,
    "humidity_pct": 82,
    "wind_speed_kmh": 15.7,
    "precip_prob_pct": 20,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 8.5,
-   "humidity_pct": 86,
+   "temp_c": 8.2,
+   "humidity_pct": 85,
    "wind_speed_kmh": 14.0,
    "precip_prob_pct": 67,
    "precip_mm": 0.3,

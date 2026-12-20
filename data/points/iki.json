@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "iki",
   "name": "壱岐",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 7.6,
-  "apparent_temp_c": 3.8,
-  "weather_code": 61,
-  "wind_speed_kmh": 20.9,
+  "temp_c": 7.4,
+  "apparent_temp_c": 4.5,
+  "weather_code": 63,
+  "wind_speed_kmh": 15.8,
   "wind_direction_deg": 22.5,
   "humidity_pct": 90,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "84121",
   "field_sources": {
    "temp_c": "jma",
@@ -111,7 +109,7 @@
   {
    "time": "2026-12-21T09:00:00+09:00",
    "temp_c": 9.3,
-   "humidity_pct": 87,
+   "humidity_pct": 85,
    "wind_speed_kmh": 37.2,
    "precip_prob_pct": 100,
    "precip_mm": 5.0,
@@ -120,7 +118,7 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 10.1,
+   "temp_c": 10.0,
    "humidity_pct": 79,
    "wind_speed_kmh": 36.4,
    "precip_prob_pct": 100,

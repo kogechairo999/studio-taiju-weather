@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "hachinohe",
   "name": "八戸",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -4.3,
+  "temp_c": -4.4,
   "apparent_temp_c": -5.2,
   "weather_code": 2,
-  "wind_speed_kmh": 14.0,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 76,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "humidity_pct": 78,
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "31602",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 13.0,
-  "humidity_avg_pct": 64,
+  "humidity_avg_pct": 65,
   "jma_weather_code": "211",
   "sunrise": null,
   "sunset": null,
@@ -111,7 +109,7 @@
   {
    "time": "2026-12-21T09:00:00+09:00",
    "temp_c": -2.2,
-   "humidity_pct": 68,
+   "humidity_pct": 70,
    "wind_speed_kmh": 5.5,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 0.0,
-   "humidity_pct": 56,
+   "temp_c": -0.0,
+   "humidity_pct": 59,
    "wind_speed_kmh": 3.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,

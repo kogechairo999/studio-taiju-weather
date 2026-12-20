@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 2.8,
-  "apparent_temp_c": -1.4,
+  "temp_c": 3.0,
+  "apparent_temp_c": -1.3,
   "weather_code": 63,
-  "wind_speed_kmh": 17.3,
+  "wind_speed_kmh": 10.4,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 88,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "humidity_pct": 93,
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "45282",
   "field_sources": {
    "temp_c": "jma",
@@ -42,7 +40,7 @@
   "date": "2026-12-21",
   "weather_code": 71,
   "temp_max_c": 5.0,
-  "temp_min_c": 3.4,
+  "temp_min_c": 3.3,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 5.3,
   "uv_index_max": null,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-21T09:00:00+09:00",
-   "temp_c": 3.8,
+   "temp_c": 3.7,
    "humidity_pct": 90,
    "wind_speed_kmh": 29.8,
    "precip_prob_pct": 63,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-21T12:00:00+09:00",
-   "temp_c": 4.0,
-   "humidity_pct": 93,
+   "temp_c": 3.9,
+   "humidity_pct": 92,
    "wind_speed_kmh": 27.2,
    "precip_prob_pct": 100,
    "precip_mm": 1.3,

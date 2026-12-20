@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T06:00:47+09:00",
- "generated_at_epoch_ms": 1797800447000,
- "current_updated_at": "2026-12-21T06:05:54+09:00",
- "current_updated_at_epoch_ms": 1797800754000,
+ "generated_at": "2026-12-21T07:00:59+09:00",
+ "generated_at_epoch_ms": 1797804059000,
  "point": {
   "id": "toyooka",
   "name": "豊岡",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 5.5,
-  "apparent_temp_c": 5.7,
+  "apparent_temp_c": 6.5,
   "weather_code": 61,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 67.5,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 247.5,
   "humidity_pct": 97,
-  "observed_at": "2026-12-21T05:50:00+09:00",
+  "observed_at": "2026-12-21T06:50:00+09:00",
   "amedas_station_code": "63051",
   "field_sources": {
    "temp_c": "jma",
@@ -111,7 +109,7 @@
   {
    "time": "2026-12-21T09:00:00+09:00",
    "temp_c": 7.8,
-   "humidity_pct": 78,
+   "humidity_pct": 79,
    "wind_speed_kmh": 6.3,
    "precip_prob_pct": 31,
    "precip_mm": 0.1,
@@ -121,7 +119,7 @@
   {
    "time": "2026-12-21T12:00:00+09:00",
    "temp_c": 9.5,
-   "humidity_pct": 66,
+   "humidity_pct": 68,
    "wind_speed_kmh": 11.8,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
