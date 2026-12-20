@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T08:00:52+09:00",
- "generated_at_epoch_ms": 1797807652000,
- "current_updated_at": "2026-12-21T08:10:35+09:00",
- "current_updated_at_epoch_ms": 1797808235000,
+ "generated_at": "2026-12-21T08:20:50+09:00",
+ "generated_at_epoch_ms": 1797808850000,
  "point": {
   "id": "utsunomiya",
   "name": "宇都宮",
@@ -21,13 +19,13 @@
   "気象データ：MET Norway（api.met.no）"
  ],
  "current": {
-  "temp_c": 1.1,
+  "temp_c": 1.2,
   "apparent_temp_c": null,
-  "weather_code": 3,
-  "wind_speed_kmh": 10.4,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 85,
-  "observed_at": "2026-12-21T08:00:00+09:00",
+  "weather_code": 2,
+  "wind_speed_kmh": 12.6,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 84,
+  "observed_at": "2026-12-21T08:10:00+09:00",
   "amedas_station_code": "41277",
   "field_sources": {
    "temp_c": "jma",
@@ -46,7 +44,7 @@
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 10.8,
-  "humidity_avg_pct": 75,
+  "humidity_avg_pct": 74,
   "jma_weather_code": "204",
   "sunrise": null,
   "sunset": null,
@@ -89,7 +87,7 @@
   "temp_max_c": 11.3,
   "temp_min_c": -2.7,
   "precip_prob_max_pct": null,
-  "precip_sum_mm": 0.4,
+  "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 11.5,
   "humidity_avg_pct": 65,
@@ -106,16 +104,6 @@
   }
  },
  "hourly": [
-  {
-   "time": "2026-12-21T07:00:00+09:00",
-   "temp_c": -0.5,
-   "humidity_pct": 84.8,
-   "wind_speed_kmh": 10.1,
-   "precip_prob_pct": null,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-21T08:00:00+09:00",
    "temp_c": 0.2,
@@ -732,7 +720,7 @@
    "humidity_pct": 76.3,
    "wind_speed_kmh": 6.5,
    "precip_prob_pct": null,
-   "precip_mm": 0.4,
+   "precip_mm": 0.0,
    "weather_code": 3,
    "source": "met-norway"
   }
