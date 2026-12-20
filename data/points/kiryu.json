@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-20T09:00:56+09:00",
  "generated_at_epoch_ms": 1797724856000,
+ "current_updated_at": "2026-12-20T09:08:42+09:00",
+ "current_updated_at_epoch_ms": 1797725322000,
  "point": {
   "id": "kiryu",
   "name": "桐生",
@@ -19,20 +21,20 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.3,
+  "temp_c": 6.0,
   "apparent_temp_c": 2.2,
   "weather_code": 53,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 79,
-  "humidity_pct": 96,
-  "observed_at": "2026-12-20T08:50:00+09:00",
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 94,
+  "observed_at": "2026-12-20T09:00:00+09:00",
   "amedas_station_code": "42266",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "open-meteo",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },

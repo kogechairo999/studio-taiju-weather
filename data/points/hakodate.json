@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-20T09:00:56+09:00",
  "generated_at_epoch_ms": 1797724856000,
+ "current_updated_at": "2026-12-20T09:08:42+09:00",
+ "current_updated_at_epoch_ms": 1797725322000,
  "point": {
   "id": "hakodate",
   "name": "函館",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -5.2,
+  "temp_c": -5.1,
   "apparent_temp_c": -11.6,
   "weather_code": 0,
-  "wind_speed_kmh": 16.9,
+  "wind_speed_kmh": 17.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 55,
-  "observed_at": "2026-12-20T08:50:00+09:00",
+  "humidity_pct": 57,
+  "observed_at": "2026-12-20T09:00:00+09:00",
   "amedas_station_code": "23232",
   "field_sources": {
    "temp_c": "jma",
