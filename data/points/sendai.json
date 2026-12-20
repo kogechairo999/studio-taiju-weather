@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T07:43:40+09:00",
- "generated_at_epoch_ms": 1797806620000,
- "current_updated_at": "2026-12-21T07:51:16+09:00",
- "current_updated_at_epoch_ms": 1797807076000,
+ "generated_at": "2026-12-21T08:00:52+09:00",
+ "generated_at_epoch_ms": 1797807652000,
  "point": {
   "id": "sendai",
   "name": "仙台",
@@ -24,10 +22,10 @@
   "temp_c": -0.9,
   "apparent_temp_c": -5.2,
   "weather_code": 1,
-  "wind_speed_kmh": 15.8,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 337.5,
   "humidity_pct": 65,
-  "observed_at": "2026-12-21T07:40:00+09:00",
+  "observed_at": "2026-12-21T07:50:00+09:00",
   "amedas_station_code": "34392",
   "field_sources": {
    "temp_c": "jma",
@@ -122,7 +120,7 @@
    "temp_c": -0.2,
    "humidity_pct": 60,
    "wind_speed_kmh": 3.2,
-   "precip_prob_pct": 51,
+   "precip_prob_pct": 82,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -132,7 +130,7 @@
    "temp_c": -0.5,
    "humidity_pct": 61,
    "wind_speed_kmh": 4.1,
-   "precip_prob_pct": 36,
+   "precip_prob_pct": 62,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -142,7 +140,7 @@
    "temp_c": -0.7,
    "humidity_pct": 62,
    "wind_speed_kmh": 5.2,
-   "precip_prob_pct": 18,
+   "precip_prob_pct": 31,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -152,7 +150,7 @@
    "temp_c": -1.0,
    "humidity_pct": 62,
    "wind_speed_kmh": 5.1,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
