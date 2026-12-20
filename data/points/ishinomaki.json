@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-20T16:53:52+09:00",
  "generated_at_epoch_ms": 1797753232000,
+ "current_updated_at": "2026-12-20T17:00:49+09:00",
+ "current_updated_at_epoch_ms": 1797753649000,
  "point": {
   "id": "ishinomaki",
   "name": "石巻",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.1,
+  "temp_c": 0.0,
   "apparent_temp_c": -3.5,
   "weather_code": 3,
-  "wind_speed_kmh": 19.8,
+  "wind_speed_kmh": 20.5,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 61,
-  "observed_at": "2026-12-20T16:40:00+09:00",
+  "humidity_pct": 63,
+  "observed_at": "2026-12-20T16:50:00+09:00",
   "amedas_station_code": "34292",
   "field_sources": {
    "temp_c": "jma",

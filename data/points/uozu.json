@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-20T16:53:52+09:00",
  "generated_at_epoch_ms": 1797753232000,
+ "current_updated_at": "2026-12-20T17:00:49+09:00",
+ "current_updated_at_epoch_ms": 1797753649000,
  "point": {
   "id": "uozu",
   "name": "魚津",
@@ -19,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.4,
+  "temp_c": 3.3,
   "apparent_temp_c": -1.0,
   "weather_code": 51,
-  "wind_speed_kmh": 10.8,
+  "wind_speed_kmh": 11.2,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 92,
-  "observed_at": "2026-12-20T16:40:00+09:00",
+  "humidity_pct": 91,
+  "observed_at": "2026-12-20T16:50:00+09:00",
   "amedas_station_code": "55056",
   "field_sources": {
    "temp_c": "jma",
