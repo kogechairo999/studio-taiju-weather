@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T07:29:28+09:00",
- "generated_at_epoch_ms": 1797892168000,
- "current_updated_at": "2026-12-22T07:41:19+09:00",
- "current_updated_at_epoch_ms": 1797892879000,
+ "generated_at": "2026-12-22T08:00:53+09:00",
+ "generated_at_epoch_ms": 1797894053000,
  "point": {
   "id": "fukushima",
   "name": "福島",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -3.1,
-  "apparent_temp_c": -3.9,
+  "temp_c": -2.7,
+  "apparent_temp_c": -0.6,
   "weather_code": 0,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 89,
-  "observed_at": "2026-12-22T07:30:00+09:00",
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 88,
+  "observed_at": "2026-12-22T07:50:00+09:00",
   "amedas_station_code": "36127",
   "field_sources": {
    "temp_c": "jma",
@@ -42,12 +40,12 @@
   "date": "2026-12-22",
   "weather_code": 1,
   "temp_max_c": 8.0,
-  "temp_min_c": -0.6,
+  "temp_min_c": 2.2,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 6.7,
-  "humidity_avg_pct": 77,
+  "humidity_avg_pct": 70,
   "jma_weather_code": "101",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-22T09:00:00+09:00",
-   "temp_c": -0.6,
-   "humidity_pct": 89,
+   "temp_c": 2.6,
+   "humidity_pct": 63,
    "wind_speed_kmh": 6.7,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -120,22 +118,22 @@
   },
   {
    "time": "2026-12-22T12:00:00+09:00",
-   "temp_c": 4.9,
-   "humidity_pct": 66,
+   "temp_c": 4.5,
+   "humidity_pct": 58,
    "wind_speed_kmh": 5.8,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 1,
    "source": "openweather"
   },
   {
    "time": "2026-12-22T15:00:00+09:00",
-   "temp_c": 10.0,
+   "temp_c": 7.5,
    "humidity_pct": 62,
    "wind_speed_kmh": 2.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "openweather"
   },
   {

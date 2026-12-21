@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T07:29:28+09:00",
- "generated_at_epoch_ms": 1797892168000,
- "current_updated_at": "2026-12-22T07:41:19+09:00",
- "current_updated_at_epoch_ms": 1797892879000,
+ "generated_at": "2026-12-22T08:00:53+09:00",
+ "generated_at_epoch_ms": 1797894053000,
  "point": {
   "id": "amagasaki",
   "name": "尼崎",
@@ -21,20 +19,20 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 3.0,
-  "apparent_temp_c": 5.8,
-  "weather_code": 0,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 292.5,
+  "temp_c": 3.6,
+  "apparent_temp_c": 4.1,
+  "weather_code": 1,
+  "wind_speed_kmh": 0.0,
+  "wind_direction_deg": 60,
   "humidity_pct": 81,
-  "observed_at": "2026-12-22T07:30:00+09:00",
+  "observed_at": "2026-12-22T07:50:00+09:00",
   "amedas_station_code": "62051",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "openweather",
    "weather_code": "openweather",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "openweather",
    "humidity_pct": "openweather"
   }
  },
@@ -42,12 +40,12 @@
   "date": "2026-12-22",
   "weather_code": 0,
   "temp_max_c": 13.0,
-  "temp_min_c": 5.7,
+  "temp_min_c": 6.4,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 5.4,
-  "humidity_avg_pct": 58,
+  "humidity_avg_pct": 57,
   "jma_weather_code": "100",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-22T09:00:00+09:00",
-   "temp_c": 5.8,
-   "humidity_pct": 83,
+   "temp_c": 6.7,
+   "humidity_pct": 81,
    "wind_speed_kmh": 5.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-22T12:00:00+09:00",
-   "temp_c": 7.7,
-   "humidity_pct": 74,
+   "temp_c": 8.3,
+   "humidity_pct": 72,
    "wind_speed_kmh": 5.2,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -130,8 +128,8 @@
   },
   {
    "time": "2026-12-22T15:00:00+09:00",
-   "temp_c": 11.0,
-   "humidity_pct": 52,
+   "temp_c": 11.3,
+   "humidity_pct": 51,
    "wind_speed_kmh": 1.6,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
