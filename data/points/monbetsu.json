@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T02:00:49+09:00",
- "generated_at_epoch_ms": 1797872449000,
- "current_updated_at": "2026-12-22T02:06:11+09:00",
- "current_updated_at_epoch_ms": 1797872771000,
+ "generated_at": "2026-12-22T03:00:55+09:00",
+ "generated_at_epoch_ms": 1797876055000,
  "point": {
   "id": "monbetsu",
   "name": "紋別",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.3,
-  "apparent_temp_c": -8.5,
+  "temp_c": -4.2,
+  "apparent_temp_c": -9.1,
   "weather_code": 2,
-  "wind_speed_kmh": 8.6,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 83,
-  "observed_at": "2026-12-22T01:50:00+09:00",
+  "humidity_pct": 81,
+  "observed_at": "2026-12-22T02:50:00+09:00",
   "amedas_station_code": "17112",
   "field_sources": {
    "temp_c": "jma",
@@ -71,7 +69,7 @@
   "temp_min_c": -3.5,
   "precip_prob_max_pct": 29,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 1.8,
+  "uv_index_max": 1.9,
   "wind_speed_max_kmh": 13.6,
   "humidity_avg_pct": 76,
   "jma_weather_code": "111",

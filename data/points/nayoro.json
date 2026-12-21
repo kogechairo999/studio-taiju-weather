@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T02:00:49+09:00",
- "generated_at_epoch_ms": 1797872449000,
- "current_updated_at": "2026-12-22T02:06:11+09:00",
- "current_updated_at_epoch_ms": 1797872771000,
+ "generated_at": "2026-12-22T03:00:55+09:00",
+ "generated_at_epoch_ms": 1797876055000,
  "point": {
   "id": "nayoro",
   "name": "名寄",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -4.6,
-  "apparent_temp_c": -9.1,
+  "apparent_temp_c": -9.2,
   "weather_code": 71,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 202.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-22T01:50:00+09:00",
+  "observed_at": "2026-12-22T02:50:00+09:00",
   "amedas_station_code": "12181",
   "field_sources": {
    "temp_c": "jma",
@@ -71,7 +69,7 @@
   "temp_min_c": -4.7,
   "precip_prob_max_pct": 92,
   "precip_sum_mm": 1.9,
-  "uv_index_max": 1.9,
+  "uv_index_max": 1.7,
   "wind_speed_max_kmh": 12.1,
   "humidity_avg_pct": 86,
   "jma_weather_code": "215",
