@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T04:01:03+09:00",
- "generated_at_epoch_ms": 1797879663000,
- "current_updated_at": "2026-12-22T04:09:00+09:00",
- "current_updated_at_epoch_ms": 1797880140000,
+ "generated_at": "2026-12-22T04:23:40+09:00",
+ "generated_at_epoch_ms": 1797881020000,
  "point": {
   "id": "nagahama",
   "name": "長浜",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 0.1,
-  "apparent_temp_c": 2.4,
+  "apparent_temp_c": 2.5,
   "weather_code": 0,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 93,
-  "observed_at": "2026-12-22T04:00:00+09:00",
+  "observed_at": "2026-12-22T04:10:00+09:00",
   "amedas_station_code": "60061",
   "field_sources": {
    "temp_c": "jma",
