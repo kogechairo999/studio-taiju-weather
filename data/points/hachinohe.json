@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-21T14:00:50+09:00",
  "generated_at_epoch_ms": 1797829250000,
+ "current_updated_at": "2026-12-21T14:06:51+09:00",
+ "current_updated_at_epoch_ms": 1797829611000,
  "point": {
   "id": "hachinohe",
   "name": "八戸",
