@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T07:01:04+09:00",
- "generated_at_epoch_ms": 1797890464000,
- "current_updated_at": "2026-12-22T07:02:45+09:00",
- "current_updated_at_epoch_ms": 1797890565000,
+ "generated_at": "2026-12-22T07:29:28+09:00",
+ "generated_at_epoch_ms": 1797892168000,
  "point": {
   "id": "nishitokyo",
   "name": "西東京",
@@ -21,20 +19,20 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": -1.1,
-  "apparent_temp_c": -1.4,
+  "temp_c": -0.7,
+  "apparent_temp_c": -0.9,
   "weather_code": 1,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 344,
-  "humidity_pct": 95,
-  "observed_at": "2026-12-22T06:50:00+09:00",
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 94,
+  "observed_at": "2026-12-22T07:20:00+09:00",
   "amedas_station_code": "44071",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "openweather",
    "weather_code": "openweather",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "openweather",
+   "wind_direction_deg": "jma",
    "humidity_pct": "jma"
   }
  },
@@ -42,12 +40,12 @@
   "date": "2026-12-22",
   "weather_code": 0,
   "temp_max_c": 11.0,
-  "temp_min_c": 1.7,
+  "temp_min_c": 1.8,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 7.0,
-  "humidity_avg_pct": 55,
+  "humidity_avg_pct": 53,
   "jma_weather_code": "100",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-22T09:00:00+09:00",
-   "temp_c": 1.7,
-   "humidity_pct": 80,
+   "temp_c": 1.8,
+   "humidity_pct": 65,
    "wind_speed_kmh": 7.0,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-22T12:00:00+09:00",
-   "temp_c": 4.2,
-   "humidity_pct": 63,
+   "temp_c": 3.0,
+   "humidity_pct": 60,
    "wind_speed_kmh": 4.6,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -130,12 +128,12 @@
   },
   {
    "time": "2026-12-22T15:00:00+09:00",
-   "temp_c": 7.6,
-   "humidity_pct": 41,
+   "temp_c": 5.7,
+   "humidity_pct": 49,
    "wind_speed_kmh": 4.9,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 2,
    "source": "openweather"
   },
   {
