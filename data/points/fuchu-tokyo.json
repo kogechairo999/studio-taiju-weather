@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-21T18:33:58+09:00",
- "generated_at_epoch_ms": 1797845638000,
- "current_updated_at": "2026-12-21T18:34:53+09:00",
- "current_updated_at_epoch_ms": 1797845693000,
+ "generated_at": "2026-12-21T19:00:52+09:00",
+ "generated_at_epoch_ms": 1797847252000,
  "point": {
   "id": "fuchu-tokyo",
   "name": "府中",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 3.9,
-  "apparent_temp_c": -0.5,
+  "apparent_temp_c": -0.9,
   "weather_code": 0,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 337.5,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 77,
-  "observed_at": "2026-12-21T18:20:00+09:00",
+  "observed_at": "2026-12-21T18:50:00+09:00",
   "amedas_station_code": "44116",
   "field_sources": {
    "temp_c": "jma",
