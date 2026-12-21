@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-21T19:00:52+09:00",
  "generated_at_epoch_ms": 1797847252000,
+ "current_updated_at": "2026-12-21T19:06:12+09:00",
+ "current_updated_at_epoch_ms": 1797847572000,
  "point": {
   "id": "anjo",
   "name": "安城",
