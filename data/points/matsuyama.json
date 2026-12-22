@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-23T00:01:13+09:00",
  "generated_at_epoch_ms": 1797951673000,
+ "current_updated_at": "2026-12-23T00:02:09+09:00",
+ "current_updated_at_epoch_ms": 1797951729000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
