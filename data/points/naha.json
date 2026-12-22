@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-22T20:00:51+09:00",
  "generated_at_epoch_ms": 1797937251000,
+ "current_updated_at": "2026-12-22T20:05:43+09:00",
+ "current_updated_at_epoch_ms": 1797937543000,
  "point": {
   "id": "naha",
   "name": "那覇",
