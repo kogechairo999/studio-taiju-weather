@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T18:00:52+09:00",
- "generated_at_epoch_ms": 1797930052000,
- "current_updated_at": "2026-12-22T18:11:46+09:00",
- "current_updated_at_epoch_ms": 1797930706000,
+ "generated_at": "2026-12-22T18:28:10+09:00",
+ "generated_at_epoch_ms": 1797931690000,
  "point": {
   "id": "shiroishi",
   "name": "白石",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 3.8,
-  "apparent_temp_c": 2.4,
+  "temp_c": 2.8,
+  "apparent_temp_c": 2.2,
   "weather_code": 0,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 82,
-  "observed_at": "2026-12-22T18:00:00+09:00",
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 87,
+  "observed_at": "2026-12-22T18:20:00+09:00",
   "amedas_station_code": "34461",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-22",
   "weather_code": 3,
-  "temp_max_c": 3.4,
+  "temp_max_c": 3.1,
   "temp_min_c": 1.1,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
@@ -110,7 +108,7 @@
  "hourly": [
   {
    "time": "2026-12-22T21:00:00+09:00",
-   "temp_c": 3.4,
+   "temp_c": 3.1,
    "humidity_pct": 79,
    "wind_speed_kmh": 6.6,
    "precip_prob_pct": 0,
@@ -120,7 +118,7 @@
   },
   {
    "time": "2026-12-23T00:00:00+09:00",
-   "temp_c": 1.0,
+   "temp_c": 0.8,
    "humidity_pct": 83,
    "wind_speed_kmh": 5.3,
    "precip_prob_pct": 0,

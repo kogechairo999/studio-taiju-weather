@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T18:00:52+09:00",
- "generated_at_epoch_ms": 1797930052000,
- "current_updated_at": "2026-12-22T18:11:46+09:00",
- "current_updated_at_epoch_ms": 1797930706000,
+ "generated_at": "2026-12-22T18:28:10+09:00",
+ "generated_at_epoch_ms": 1797931690000,
  "point": {
   "id": "nayoro",
   "name": "名寄",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.8,
-  "apparent_temp_c": -6.0,
+  "temp_c": -2.0,
+  "apparent_temp_c": -6.2,
   "weather_code": 3,
-  "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 180.0,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-22T18:00:00+09:00",
+  "observed_at": "2026-12-22T18:20:00+09:00",
   "amedas_station_code": "12181",
   "field_sources": {
    "temp_c": "jma",
@@ -554,7 +552,7 @@
    "wind_speed_kmh": 9.4,
    "precip_prob_pct": 31,
    "precip_mm": 0.2,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -594,7 +592,7 @@
    "wind_speed_kmh": 9.9,
    "precip_prob_pct": 86,
    "precip_mm": 0.2,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -604,7 +602,7 @@
    "wind_speed_kmh": 10.3,
    "precip_prob_pct": 84,
    "precip_mm": 0.3,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -754,7 +752,7 @@
    "wind_speed_kmh": 4.5,
    "precip_prob_pct": 41,
    "precip_mm": 0.2,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -774,7 +772,7 @@
    "wind_speed_kmh": 8.3,
    "precip_prob_pct": 32,
    "precip_mm": 0.3,
-   "weather_code": 73,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -784,7 +782,7 @@
    "wind_speed_kmh": 11.8,
    "precip_prob_pct": 27,
    "precip_mm": 0.1,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {

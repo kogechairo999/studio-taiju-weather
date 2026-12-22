@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T18:00:52+09:00",
- "generated_at_epoch_ms": 1797930052000,
- "current_updated_at": "2026-12-22T18:11:46+09:00",
- "current_updated_at_epoch_ms": 1797930706000,
+ "generated_at": "2026-12-22T18:28:10+09:00",
+ "generated_at_epoch_ms": 1797931690000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.0,
-  "apparent_temp_c": -4.0,
+  "temp_c": 1.7,
+  "apparent_temp_c": -4.3,
   "weather_code": 3,
-  "wind_speed_kmh": 11.9,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 71,
-  "observed_at": "2026-12-22T18:00:00+09:00",
+  "wind_speed_kmh": 10.8,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 70,
+  "observed_at": "2026-12-22T18:20:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
    "temp_c": "jma",
@@ -94,7 +92,7 @@
   "date": "2026-12-24",
   "weather_code": 85,
   "temp_max_c": 3.2,
-  "temp_min_c": -3.2,
+  "temp_min_c": -3.0,
   "precip_prob_max_pct": 94,
   "precip_sum_mm": 8.7,
   "uv_index_max": 1.4,
@@ -594,7 +592,7 @@
    "wind_speed_kmh": 6.9,
    "precip_prob_pct": 99,
    "precip_mm": 0.7,
-   "weather_code": 73,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -664,7 +662,7 @@
    "wind_speed_kmh": 15.4,
    "precip_prob_pct": 39,
    "precip_mm": 0.2,
-   "weather_code": 71,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
@@ -774,7 +772,7 @@
    "wind_speed_kmh": 20.9,
    "precip_prob_pct": 85,
    "precip_mm": 0.3,
-   "weather_code": 73,
+   "weather_code": 85,
    "source": "open-meteo"
   },
   {
