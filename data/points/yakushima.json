@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T16:00:55+09:00",
- "generated_at_epoch_ms": 1797922855000,
- "current_updated_at": "2026-12-22T16:09:17+09:00",
- "current_updated_at_epoch_ms": 1797923357000,
+ "generated_at": "2026-12-22T17:01:07+09:00",
+ "generated_at_epoch_ms": 1797926467000,
  "point": {
   "id": "yakushima",
   "name": "屋久島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 15.6,
-  "apparent_temp_c": -0.1,
+  "apparent_temp_c": -1.3,
   "weather_code": 1,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 58,
-  "observed_at": "2026-12-22T16:00:00+09:00",
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 57,
+  "observed_at": "2026-12-22T16:50:00+09:00",
   "amedas_station_code": "88706",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-22",
   "weather_code": 1,
-  "temp_max_c": 17.0,
+  "temp_max_c": 3.4,
   "temp_min_c": -1.1,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.6,
@@ -53,7 +51,7 @@
   "sunset": "2026-12-22T17:22",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -66,15 +64,15 @@
  },
  "tomorrow": {
   "date": "2026-12-23",
-  "weather_code": 3,
-  "temp_max_c": 19.0,
-  "temp_min_c": 13.0,
+  "weather_code": 2,
+  "temp_max_c": 18.0,
+  "temp_min_c": 12.0,
   "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 5.9,
   "humidity_avg_pct": 85,
-  "jma_weather_code": "200",
+  "jma_weather_code": "201",
   "sunrise": "2026-12-23T07:11",
   "sunset": "2026-12-23T17:22",
   "field_sources": {
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-24",
-  "weather_code": 2,
+  "weather_code": 1,
   "temp_max_c": 8.5,
   "temp_min_c": 2.5,
   "precip_prob_max_pct": 4,
@@ -100,7 +98,7 @@
   "uv_index_max": 4.2,
   "wind_speed_max_kmh": 5.1,
   "humidity_avg_pct": 74,
-  "jma_weather_code": "201",
+  "jma_weather_code": "101",
   "sunrise": "2026-12-24T07:11",
   "sunset": "2026-12-24T17:23",
   "field_sources": {
