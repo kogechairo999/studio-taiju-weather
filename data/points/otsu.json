@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T07:22:11+09:00",
- "generated_at_epoch_ms": 1797978131000,
- "current_updated_at": "2026-12-23T07:27:28+09:00",
- "current_updated_at_epoch_ms": 1797978448000,
+ "generated_at": "2026-12-23T08:00:54+09:00",
+ "generated_at_epoch_ms": 1797980454000,
  "point": {
   "id": "otsu",
   "name": "大津",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.7,
-  "apparent_temp_c": 4.0,
+  "temp_c": 3.0,
+  "apparent_temp_c": 4.3,
   "weather_code": 0,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 180.0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 92,
-  "observed_at": "2026-12-23T07:20:00+09:00",
+  "observed_at": "2026-12-23T07:50:00+09:00",
   "amedas_station_code": "60216",
   "field_sources": {
    "temp_c": "jma",
