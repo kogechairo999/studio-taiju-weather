@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T20:00:51+09:00",
- "generated_at_epoch_ms": 1797937251000,
- "current_updated_at": "2026-12-22T20:05:43+09:00",
- "current_updated_at_epoch_ms": 1797937543000,
+ "generated_at": "2026-12-22T20:19:31+09:00",
+ "generated_at_epoch_ms": 1797938371000,
  "point": {
   "id": "naha",
   "name": "那覇",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 19.3,
-  "apparent_temp_c": 17.0,
-  "weather_code": 2,
-  "wind_speed_kmh": 22.3,
+  "apparent_temp_c": 16.8,
+  "weather_code": 3,
+  "wind_speed_kmh": 20.9,
   "wind_direction_deg": 22.5,
   "humidity_pct": 64,
-  "observed_at": "2026-12-22T19:50:00+09:00",
+  "observed_at": "2026-12-22T20:10:00+09:00",
   "amedas_station_code": "91197",
   "field_sources": {
    "temp_c": "jma",
