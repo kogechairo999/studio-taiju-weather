@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-23T01:01:03+09:00",
  "generated_at_epoch_ms": 1797955263000,
+ "current_updated_at": "2026-12-23T01:01:55+09:00",
+ "current_updated_at_epoch_ms": 1797955315000,
  "point": {
   "id": "takasaki",
   "name": "高崎",
