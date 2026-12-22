@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-22T18:28:10+09:00",
- "generated_at_epoch_ms": 1797931690000,
- "current_updated_at": "2026-12-22T18:33:22+09:00",
- "current_updated_at_epoch_ms": 1797932002000,
+ "generated_at": "2026-12-22T19:00:54+09:00",
+ "generated_at_epoch_ms": 1797933654000,
  "point": {
   "id": "yokote",
   "name": "横手",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 2.3,
-  "apparent_temp_c": 1.6,
-  "weather_code": 2,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 180.0,
+  "apparent_temp_c": 1.0,
+  "weather_code": 1,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-22T18:20:00+09:00",
+  "observed_at": "2026-12-22T18:50:00+09:00",
   "amedas_station_code": "32596",
   "field_sources": {
    "temp_c": "jma",
