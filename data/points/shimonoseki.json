@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-24T00:01:02+09:00",
  "generated_at_epoch_ms": 1798038062000,
+ "current_updated_at": "2026-12-24T00:01:58+09:00",
+ "current_updated_at_epoch_ms": 1798038118000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
