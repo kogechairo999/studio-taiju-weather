@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-23T09:20:04+09:00",
  "generated_at_epoch_ms": 1797985204000,
- "current_updated_at": "2026-12-23T09:27:36+09:00",
- "current_updated_at_epoch_ms": 1797985656000,
+ "current_updated_at": "2026-12-23T09:49:23+09:00",
+ "current_updated_at_epoch_ms": 1797986963000,
  "point": {
   "id": "obama",
   "name": "小浜",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.6,
+  "temp_c": 5.2,
   "apparent_temp_c": 6.9,
   "weather_code": 0,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 90.0,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 100,
-  "observed_at": "2026-12-23T09:20:00+09:00",
+  "observed_at": "2026-12-23T09:40:00+09:00",
   "amedas_station_code": "57317",
   "field_sources": {
    "temp_c": "jma",
