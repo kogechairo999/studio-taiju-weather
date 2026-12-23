@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T02:00:55+09:00",
- "generated_at_epoch_ms": 1798045255000,
- "current_updated_at": "2026-12-24T02:09:02+09:00",
- "current_updated_at_epoch_ms": 1798045742000,
+ "generated_at": "2026-12-24T03:00:53+09:00",
+ "generated_at_epoch_ms": 1798048853000,
  "point": {
   "id": "utsunomiya",
   "name": "宇都宮",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 5.1,
-  "apparent_temp_c": 2.4,
+  "temp_c": 5.4,
+  "apparent_temp_c": 3.6,
   "weather_code": 65,
-  "wind_speed_kmh": 15.5,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 91,
-  "observed_at": "2026-12-24T02:00:00+09:00",
+  "wind_speed_kmh": 11.9,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 93,
+  "observed_at": "2026-12-24T02:50:00+09:00",
   "amedas_station_code": "41277",
   "field_sources": {
    "temp_c": "jma",
@@ -44,10 +42,10 @@
   "temp_max_c": 14.0,
   "temp_min_c": 4.0,
   "precip_prob_max_pct": 70,
-  "precip_sum_mm": 18.2,
+  "precip_sum_mm": 8.5,
   "uv_index_max": null,
   "wind_speed_max_kmh": 7.6,
-  "humidity_avg_pct": 75,
+  "humidity_avg_pct": 72,
   "jma_weather_code": "202",
   "sunrise": null,
   "sunset": null,
@@ -109,18 +107,8 @@
  },
  "hourly": [
   {
-   "time": "2026-12-24T03:00:00+09:00",
-   "temp_c": 4.7,
-   "humidity_pct": 91,
-   "wind_speed_kmh": 6.0,
-   "precip_prob_pct": 100,
-   "precip_mm": 9.7,
-   "weather_code": 63,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-24T06:00:00+09:00",
-   "temp_c": 4.8,
+   "temp_c": 5.0,
    "humidity_pct": 91,
    "wind_speed_kmh": 5.1,
    "precip_prob_pct": 100,
@@ -130,7 +118,7 @@
   },
   {
    "time": "2026-12-24T09:00:00+09:00",
-   "temp_c": 6.4,
+   "temp_c": 6.5,
    "humidity_pct": 85,
    "wind_speed_kmh": 3.2,
    "precip_prob_pct": 80,
