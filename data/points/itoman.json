@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T19:01:07+09:00",
- "generated_at_epoch_ms": 1798020067000,
- "current_updated_at": "2026-12-23T19:10:14+09:00",
- "current_updated_at_epoch_ms": 1798020614000,
+ "generated_at": "2026-12-23T19:46:27+09:00",
+ "generated_at_epoch_ms": 1798022787000,
  "point": {
   "id": "itoman",
   "name": "糸満",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 19.7,
-  "apparent_temp_c": 20.4,
-  "weather_code": 63,
-  "wind_speed_kmh": 14.8,
+  "temp_c": 19.4,
+  "apparent_temp_c": 19.4,
+  "weather_code": 3,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 92,
-  "observed_at": "2026-12-23T19:00:00+09:00",
+  "humidity_pct": 88,
+  "observed_at": "2026-12-23T19:30:00+09:00",
   "amedas_station_code": "91236",
   "field_sources": {
    "temp_c": "jma",
@@ -41,13 +39,13 @@
  "today": {
   "date": "2026-12-23",
   "weather_code": 63,
-  "temp_max_c": 19.7,
-  "temp_min_c": 19.4,
+  "temp_max_c": 19.2,
+  "temp_min_c": 19.1,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 1.7,
   "uv_index_max": null,
   "wind_speed_max_kmh": 18.0,
-  "humidity_avg_pct": 91,
+  "humidity_avg_pct": 88,
   "jma_weather_code": "300",
   "sunrise": null,
   "sunset": null,
@@ -70,7 +68,7 @@
   "precip_sum_mm": 10.1,
   "uv_index_max": null,
   "wind_speed_max_kmh": 23.3,
-  "humidity_avg_pct": 87,
+  "humidity_avg_pct": 86,
   "jma_weather_code": "203",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-23T21:00:00+09:00",
-   "temp_c": 19.7,
-   "humidity_pct": 91,
+   "temp_c": 19.1,
+   "humidity_pct": 88,
    "wind_speed_kmh": 18.0,
    "precip_prob_pct": 100,
    "precip_mm": 1.7,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-24T00:00:00+09:00",
-   "temp_c": 19.9,
-   "humidity_pct": 88,
+   "temp_c": 19.3,
+   "humidity_pct": 87,
    "wind_speed_kmh": 19.9,
    "precip_prob_pct": 73,
    "precip_mm": 0.5,
@@ -130,7 +128,7 @@
   },
   {
    "time": "2026-12-24T03:00:00+09:00",
-   "temp_c": 19.5,
+   "temp_c": 19.4,
    "humidity_pct": 87,
    "wind_speed_kmh": 10.8,
    "precip_prob_pct": 100,
