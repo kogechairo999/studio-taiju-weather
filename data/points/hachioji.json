@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T00:01:02+09:00",
- "generated_at_epoch_ms": 1798038062000,
- "current_updated_at": "2026-12-24T00:01:58+09:00",
- "current_updated_at_epoch_ms": 1798038118000,
+ "generated_at": "2026-12-24T01:00:54+09:00",
+ "generated_at_epoch_ms": 1798041654000,
  "point": {
   "id": "hachioji",
   "name": "八王子",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 5.5,
-  "apparent_temp_c": 4.1,
+  "apparent_temp_c": 3.7,
   "weather_code": 61,
-  "wind_speed_kmh": 14.8,
-  "wind_direction_deg": 315.0,
+  "wind_speed_kmh": 12.2,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 95,
-  "observed_at": "2026-12-23T23:50:00+09:00",
+  "observed_at": "2026-12-24T00:50:00+09:00",
   "amedas_station_code": "44112",
   "field_sources": {
    "temp_c": "jma",
