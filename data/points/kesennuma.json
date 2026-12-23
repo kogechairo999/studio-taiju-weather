@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T12:00:54+09:00",
- "generated_at_epoch_ms": 1797994854000,
- "current_updated_at": "2026-12-23T12:08:34+09:00",
- "current_updated_at_epoch_ms": 1797995314000,
+ "generated_at": "2026-12-23T13:00:53+09:00",
+ "generated_at_epoch_ms": 1797998453000,
  "point": {
   "id": "kesennuma",
   "name": "気仙沼",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 11.0,
-  "apparent_temp_c": 9.0,
+  "temp_c": 11.2,
+  "apparent_temp_c": 8.9,
   "weather_code": 0,
-  "wind_speed_kmh": 7.9,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 57,
-  "observed_at": "2026-12-23T12:00:00+09:00",
+  "wind_speed_kmh": 11.2,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 55,
+  "observed_at": "2026-12-23T12:50:00+09:00",
   "amedas_station_code": "34026",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 7.2,
-  "humidity_avg_pct": 73,
+  "humidity_avg_pct": 74,
   "jma_weather_code": "111",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-23T15:00:00+09:00",
-   "temp_c": 9.2,
-   "humidity_pct": 64,
+   "temp_c": 9.0,
+   "humidity_pct": 67,
    "wind_speed_kmh": 6.0,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -120,7 +118,7 @@
   },
   {
    "time": "2026-12-23T18:00:00+09:00",
-   "temp_c": 6.8,
+   "temp_c": 6.7,
    "humidity_pct": 76,
    "wind_speed_kmh": 7.2,
    "precip_prob_pct": 0,
