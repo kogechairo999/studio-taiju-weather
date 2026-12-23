@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T17:00:53+09:00",
- "generated_at_epoch_ms": 1798012853000,
- "current_updated_at": "2026-12-23T17:05:40+09:00",
- "current_updated_at_epoch_ms": 1798013140000,
+ "generated_at": "2026-12-23T18:01:00+09:00",
+ "generated_at_epoch_ms": 1798016460000,
  "point": {
   "id": "iida",
   "name": "飯田",
@@ -22,19 +20,19 @@
  ],
  "current": {
   "temp_c": 2.9,
-  "apparent_temp_c": 7.7,
-  "weather_code": 2,
-  "wind_speed_kmh": 7.2,
-  "wind_direction_deg": 90.0,
+  "apparent_temp_c": 6.6,
+  "weather_code": 3,
+  "wind_speed_kmh": 0.4,
+  "wind_direction_deg": 302,
   "humidity_pct": 89,
-  "observed_at": "2026-12-23T16:50:00+09:00",
+  "observed_at": "2026-12-23T17:50:00+09:00",
   "amedas_station_code": "48767",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },

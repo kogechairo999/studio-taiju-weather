@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T17:00:53+09:00",
- "generated_at_epoch_ms": 1798012853000,
- "current_updated_at": "2026-12-23T17:05:40+09:00",
- "current_updated_at_epoch_ms": 1798013140000,
+ "generated_at": "2026-12-23T18:01:00+09:00",
+ "generated_at_epoch_ms": 1798016460000,
  "point": {
   "id": "satsumasendai",
   "name": "薩摩川内",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.3,
-  "apparent_temp_c": 9.1,
-  "weather_code": 0,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 67,
-  "observed_at": "2026-12-23T16:50:00+09:00",
+  "temp_c": 10.9,
+  "apparent_temp_c": 8.1,
+  "weather_code": 2,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 85,
+  "observed_at": "2026-12-23T17:50:00+09:00",
   "amedas_station_code": "88151",
   "field_sources": {
    "temp_c": "jma",
