@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T13:00:53+09:00",
- "generated_at_epoch_ms": 1797998453000,
- "current_updated_at": "2026-12-23T13:24:57+09:00",
- "current_updated_at_epoch_ms": 1797999897000,
+ "generated_at": "2026-12-23T13:44:31+09:00",
+ "generated_at_epoch_ms": 1798001071000,
  "point": {
   "id": "sakai",
   "name": "堺",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 11.3,
-  "apparent_temp_c": 8.8,
+  "apparent_temp_c": 9.3,
   "weather_code": 2,
-  "wind_speed_kmh": 5.4,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 54,
-  "observed_at": "2026-12-23T13:10:00+09:00",
+  "humidity_pct": 53,
+  "observed_at": "2026-12-23T13:30:00+09:00",
   "amedas_station_code": "62091",
   "field_sources": {
    "temp_c": "jma",
