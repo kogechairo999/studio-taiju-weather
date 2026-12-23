@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-24T03:08:58+09:00",
  "generated_at_epoch_ms": 1798049338000,
+ "current_updated_at": "2026-12-24T03:14:13+09:00",
+ "current_updated_at_epoch_ms": 1798049653000,
  "point": {
   "id": "yokote",
   "name": "横手",
