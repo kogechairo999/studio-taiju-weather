@@ -41,6 +41,7 @@ Python 標準ライブラリのみ。共通の定数・関数は generate.py か
 import json
 import os
 import sys
+import time
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -54,6 +55,32 @@ AMEDAS_LATEST_URL = "https://www.jma.go.jp/bosai/amedas/data/latest_time.txt"
 AMEDAS_MAP_URL = "https://www.jma.go.jp/bosai/amedas/data/map/{}.json"
 CANONICAL_SOURCES = ["jma", "open-meteo", "openweather", "met-norway", "7timer"]
 FALLBACK_MAX_KM = 60.0
+# 気象庁は最新時刻ファイルの切り替えが観測マップの公開より早いことが
+# あり、その境目では観測マップが 404 になる（2026-12-23 に実発生し、
+# その回の更新が丸ごと落ちた）。少し待って最新時刻から取り直せば
+# 大抵はそろうので、取得は数回まで粘る。全て失敗したときの扱いは
+# 従来どおり（その回は書き換えず、終了コード 1 で終わる）。
+FETCH_ATTEMPTS = 4
+FETCH_WAIT_SEC = 30
+
+
+def fetch_amedas():
+    """最新時刻と観測マップを取得する。失敗したら例外を上げる。"""
+    last_error = None
+    for attempt in range(FETCH_ATTEMPTS):
+        try:
+            latest = fetch_text(AMEDAS_LATEST_URL)
+            moment = datetime.fromisoformat(latest)
+            amedas_map = fetch_json(
+                AMEDAS_MAP_URL.format(moment.strftime("%Y%m%d%H%M%S")))
+            return moment, amedas_map
+        except Exception as e:
+            last_error = e
+            if attempt + 1 < FETCH_ATTEMPTS:
+                print(f"[warn] amedas fetch attempt {attempt + 1} failed:"
+                      f" {e}; retrying", file=sys.stderr)
+                time.sleep(FETCH_WAIT_SEC)
+    raise last_error
 
 
 def extract_values(entry):
@@ -152,11 +179,9 @@ def main():
     now = datetime.now(JST).replace(microsecond=0)
 
     # アメダスの取得が失敗したら、その回は一切書き換えずに失敗で終わる。
+    # 取得自体は fetch_amedas が数回まで粘る（境目の 404 対策）。
     try:
-        latest = fetch_text(AMEDAS_LATEST_URL)
-        moment = datetime.fromisoformat(latest)
-        amedas_map = fetch_json(
-            AMEDAS_MAP_URL.format(moment.strftime("%Y%m%d%H%M%S")))
+        moment, amedas_map = fetch_amedas()
     except Exception as e:
         print(f"[error] amedas fetch failed: {e}", file=sys.stderr)
         return 1
