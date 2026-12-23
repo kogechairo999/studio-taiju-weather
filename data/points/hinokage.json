@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T16:00:49+09:00",
- "generated_at_epoch_ms": 1798009249000,
+ "generated_at": "2026-12-23T16:13:13+09:00",
+ "generated_at_epoch_ms": 1798009993000,
  "point": {
   "id": "hinokage",
   "name": "日之影",
@@ -19,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 11.9,
+  "temp_c": 11.8,
   "apparent_temp_c": 9.3,
   "weather_code": 3,
-  "wind_speed_kmh": 6.8,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 60,
-  "observed_at": "2026-12-23T15:50:00+09:00",
+  "humidity_pct": 61,
+  "observed_at": "2026-12-23T16:00:00+09:00",
   "amedas_station_code": "87041",
   "field_sources": {
    "temp_c": "jma",
@@ -108,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-23T18:00:00+09:00",
-   "temp_c": 9.9,
-   "humidity_pct": 70,
+   "temp_c": 9.8,
+   "humidity_pct": 71,
    "wind_speed_kmh": 4.3,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
@@ -118,7 +118,7 @@
   },
   {
    "time": "2026-12-23T21:00:00+09:00",
-   "temp_c": 7.8,
+   "temp_c": 7.7,
    "humidity_pct": 81,
    "wind_speed_kmh": 6.3,
    "precip_prob_pct": 0,
