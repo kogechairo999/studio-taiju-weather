@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T18:01:00+09:00",
- "generated_at_epoch_ms": 1798016460000,
- "current_updated_at": "2026-12-23T18:05:48+09:00",
- "current_updated_at_epoch_ms": 1798016748000,
+ "generated_at": "2026-12-23T19:01:07+09:00",
+ "generated_at_epoch_ms": 1798020067000,
  "point": {
   "id": "ise",
   "name": "伊勢",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 7.8,
-  "apparent_temp_c": 6.7,
-  "weather_code": 65,
+  "temp_c": 7.5,
+  "apparent_temp_c": 6.3,
+  "weather_code": 63,
   "wind_speed_kmh": 6.5,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 92,
-  "observed_at": "2026-12-23T17:50:00+09:00",
+  "humidity_pct": 95,
+  "observed_at": "2026-12-23T18:50:00+09:00",
   "amedas_station_code": "53196",
   "field_sources": {
    "temp_c": "jma",
@@ -41,13 +39,13 @@
  "today": {
   "date": "2026-12-23",
   "weather_code": 63,
-  "temp_max_c": 7.3,
-  "temp_min_c": 6.1,
+  "temp_max_c": 6.7,
+  "temp_min_c": 6.3,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 1.6,
   "uv_index_max": null,
   "wind_speed_max_kmh": 7.7,
-  "humidity_avg_pct": 89,
+  "humidity_avg_pct": 94,
   "jma_weather_code": "300",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-23T21:00:00+09:00",
-   "temp_c": 7.3,
-   "humidity_pct": 89,
+   "temp_c": 6.7,
+   "humidity_pct": 94,
    "wind_speed_kmh": 7.7,
    "precip_prob_pct": 100,
    "precip_mm": 1.6,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-24T00:00:00+09:00",
-   "temp_c": 6.5,
-   "humidity_pct": 94,
+   "temp_c": 6.3,
+   "humidity_pct": 95,
    "wind_speed_kmh": 12.3,
    "precip_prob_pct": 100,
    "precip_mm": 3.0,
