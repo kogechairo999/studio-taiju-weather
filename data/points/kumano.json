@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T22:00:51+09:00",
- "generated_at_epoch_ms": 1798030851000,
- "current_updated_at": "2026-12-23T22:06:11+09:00",
- "current_updated_at_epoch_ms": 1798031171000,
+ "generated_at": "2026-12-23T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798034452000,
  "point": {
   "id": "kumano",
   "name": "熊野",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.8,
-  "apparent_temp_c": 10.5,
+  "apparent_temp_c": 10.7,
   "weather_code": 3,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 315.0,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 95,
-  "observed_at": "2026-12-23T21:50:00+09:00",
+  "observed_at": "2026-12-23T22:50:00+09:00",
   "amedas_station_code": "53401",
   "field_sources": {
    "temp_c": "jma",
