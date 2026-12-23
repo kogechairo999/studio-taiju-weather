@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-23T11:00:50+09:00",
- "generated_at_epoch_ms": 1797991250000,
- "current_updated_at": "2026-12-23T11:08:21+09:00",
- "current_updated_at_epoch_ms": 1797991701000,
+ "generated_at": "2026-12-23T11:50:25+09:00",
+ "generated_at_epoch_ms": 1797994225000,
  "point": {
   "id": "ube",
   "name": "宇部",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 11.3,
-  "apparent_temp_c": 8.9,
-  "weather_code": 0,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 62,
-  "observed_at": "2026-12-23T11:00:00+09:00",
+  "apparent_temp_c": 9.7,
+  "weather_code": 1,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 60,
+  "observed_at": "2026-12-23T11:40:00+09:00",
   "amedas_station_code": "81436",
   "field_sources": {
    "temp_c": "jma",
