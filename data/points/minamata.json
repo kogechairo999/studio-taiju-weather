@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T07:00:50+09:00",
- "generated_at_epoch_ms": 1798063250000,
- "current_updated_at": "2026-12-24T07:08:09+09:00",
- "current_updated_at_epoch_ms": 1798063689000,
+ "generated_at": "2026-12-24T08:00:55+09:00",
+ "generated_at_epoch_ms": 1798066855000,
  "point": {
   "id": "minamata",
   "name": "水俣",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.4,
-  "apparent_temp_c": 9.1,
+  "temp_c": 8.6,
+  "apparent_temp_c": 9.0,
   "weather_code": 2,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 91,
-  "observed_at": "2026-12-24T07:00:00+09:00",
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 87,
+  "observed_at": "2026-12-24T07:50:00+09:00",
   "amedas_station_code": "86451",
   "field_sources": {
    "temp_c": "jma",
