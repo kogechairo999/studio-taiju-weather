@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T14:00:51+09:00",
- "generated_at_epoch_ms": 1798088451000,
- "current_updated_at": "2026-12-24T14:05:33+09:00",
- "current_updated_at_epoch_ms": 1798088733000,
+ "generated_at": "2026-12-24T15:00:53+09:00",
+ "generated_at_epoch_ms": 1798092053000,
  "point": {
   "id": "kanazawa",
   "name": "金沢",
@@ -21,13 +19,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 12.5,
+  "temp_c": 11.5,
   "apparent_temp_c": 11.0,
   "weather_code": 3,
-  "wind_speed_kmh": 12.6,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 58,
-  "observed_at": "2026-12-24T13:50:00+09:00",
+  "wind_speed_kmh": 31.3,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 63,
+  "observed_at": "2026-12-24T14:50:00+09:00",
   "amedas_station_code": "56227",
   "field_sources": {
    "temp_c": "jma",
@@ -44,9 +42,9 @@
   "temp_max_c": 14.0,
   "temp_min_c": 8.6,
   "precip_prob_max_pct": 20,
-  "precip_sum_mm": 0.5,
+  "precip_sum_mm": 0.2,
   "uv_index_max": null,
-  "wind_speed_max_kmh": 18.8,
+  "wind_speed_max_kmh": 18.4,
   "humidity_avg_pct": 64,
   "jma_weather_code": "200",
   "sunrise": null,
@@ -109,19 +107,9 @@
  },
  "hourly": [
   {
-   "time": "2026-12-24T15:00:00+09:00",
-   "temp_c": 12.0,
-   "humidity_pct": 66,
-   "wind_speed_kmh": 18.8,
-   "precip_prob_pct": 84,
-   "precip_mm": 0.3,
-   "weather_code": 61,
-   "source": "openweather"
-  },
-  {
    "time": "2026-12-24T18:00:00+09:00",
    "temp_c": 11.3,
-   "humidity_pct": 65,
+   "humidity_pct": 66,
    "wind_speed_kmh": 17.2,
    "precip_prob_pct": 20,
    "precip_mm": 0.2,
@@ -131,7 +119,7 @@
   {
    "time": "2026-12-24T21:00:00+09:00",
    "temp_c": 9.7,
-   "humidity_pct": 62,
+   "humidity_pct": 63,
    "wind_speed_kmh": 18.4,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
