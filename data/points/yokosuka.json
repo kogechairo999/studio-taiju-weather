@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T22:00:52+09:00",
- "generated_at_epoch_ms": 1798117252000,
- "current_updated_at": "2026-12-24T22:09:55+09:00",
- "current_updated_at_epoch_ms": 1798117795000,
+ "generated_at": "2026-12-24T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798120853000,
  "point": {
   "id": "yokosuka",
   "name": "横須賀",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.4,
-  "apparent_temp_c": 6.9,
+  "apparent_temp_c": 6.7,
   "weather_code": 0,
-  "wind_speed_kmh": 11.9,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 58,
-  "observed_at": "2026-12-24T22:00:00+09:00",
+  "humidity_pct": 55,
+  "observed_at": "2026-12-24T22:50:00+09:00",
   "amedas_station_code": "46211",
   "field_sources": {
    "temp_c": "jma",
