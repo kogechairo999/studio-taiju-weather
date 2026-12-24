@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T06:55:42+09:00",
- "generated_at_epoch_ms": 1798149342000,
- "current_updated_at": "2026-12-25T06:59:45+09:00",
- "current_updated_at_epoch_ms": 1798149585000,
+ "generated_at": "2026-12-25T07:00:49+09:00",
+ "generated_at_epoch_ms": 1798149649000,
  "point": {
   "id": "fukuchiyama",
   "name": "福知山",
@@ -22,10 +20,10 @@
  ],
  "current": {
   "temp_c": 6.5,
-  "apparent_temp_c": 3.3,
+  "apparent_temp_c": 3.2,
   "weather_code": 61,
   "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 90.0,
+  "wind_direction_deg": 14,
   "humidity_pct": 99,
   "observed_at": "2026-12-25T06:50:00+09:00",
   "amedas_station_code": "61187",
@@ -34,7 +32,7 @@
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },
