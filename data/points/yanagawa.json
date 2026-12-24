@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T12:00:53+09:00",
- "generated_at_epoch_ms": 1798081253000,
- "current_updated_at": "2026-12-24T12:07:28+09:00",
- "current_updated_at_epoch_ms": 1798081648000,
+ "generated_at": "2026-12-24T12:39:22+09:00",
+ "generated_at_epoch_ms": 1798083562000,
  "point": {
   "id": "yanagawa",
   "name": "柳川",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.7,
-  "apparent_temp_c": 11.1,
+  "temp_c": 13.0,
+  "apparent_temp_c": 11.4,
   "weather_code": 1,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 65,
-  "observed_at": "2026-12-24T11:50:00+09:00",
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 63,
+  "observed_at": "2026-12-24T12:30:00+09:00",
   "amedas_station_code": "85176",
   "field_sources": {
    "temp_c": "jma",
