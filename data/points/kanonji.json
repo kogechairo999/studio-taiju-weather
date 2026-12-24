@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T10:19:27+09:00",
- "generated_at_epoch_ms": 1798075167000,
- "current_updated_at": "2026-12-24T10:25:25+09:00",
- "current_updated_at_epoch_ms": 1798075525000,
+ "generated_at": "2026-12-24T11:00:52+09:00",
+ "generated_at_epoch_ms": 1798077652000,
  "point": {
   "id": "kanonji",
   "name": "観音寺",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.0,
-  "apparent_temp_c": 9.6,
+  "temp_c": 10.9,
+  "apparent_temp_c": 9.5,
   "weather_code": 1,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 83,
-  "observed_at": "2026-12-24T10:10:00+09:00",
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 73,
+  "observed_at": "2026-12-24T10:50:00+09:00",
   "amedas_station_code": "73151",
   "field_sources": {
    "temp_c": "jma",
@@ -92,7 +90,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-26",
-  "weather_code": 51,
+  "weather_code": 3,
   "temp_max_c": 8.9,
   "temp_min_c": 4.0,
   "precip_prob_max_pct": 99,
@@ -100,11 +98,11 @@
   "uv_index_max": 2.8,
   "wind_speed_max_kmh": 40.6,
   "humidity_avg_pct": 62,
-  "jma_weather_code": null,
+  "jma_weather_code": "260",
   "sunrise": "2026-12-26T07:09",
   "sunset": "2026-12-26T17:02",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
