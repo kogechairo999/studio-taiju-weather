@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-24T19:01:07+09:00",
  "generated_at_epoch_ms": 1798106467000,
+ "current_updated_at": "2026-12-24T19:02:21+09:00",
+ "current_updated_at_epoch_ms": 1798106541000,
  "point": {
   "id": "tachikawa",
   "name": "立川",
