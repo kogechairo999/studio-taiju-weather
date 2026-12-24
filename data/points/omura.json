@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-24T10:00:50+09:00",
- "generated_at_epoch_ms": 1798074050000,
- "current_updated_at": "2026-12-24T10:09:21+09:00",
- "current_updated_at_epoch_ms": 1798074561000,
+ "generated_at": "2026-12-24T10:19:27+09:00",
+ "generated_at_epoch_ms": 1798075167000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 12.2,
-  "apparent_temp_c": 11.1,
+  "apparent_temp_c": 11.3,
   "weather_code": 2,
-  "wind_speed_kmh": 7.2,
+  "wind_speed_kmh": 9.4,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 65,
-  "observed_at": "2026-12-24T10:00:00+09:00",
+  "humidity_pct": 64,
+  "observed_at": "2026-12-24T10:10:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
