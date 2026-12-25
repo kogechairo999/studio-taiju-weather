@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T07:00:49+09:00",
- "generated_at_epoch_ms": 1798236049000,
- "current_updated_at": "2026-12-26T07:40:36+09:00",
- "current_updated_at_epoch_ms": 1798238436000,
+ "generated_at": "2026-12-26T07:43:41+09:00",
+ "generated_at_epoch_ms": 1798238621000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 0.8,
-  "apparent_temp_c": -3.5,
+  "apparent_temp_c": -3.0,
   "weather_code": 73,
   "wind_speed_kmh": 11.2,
   "wind_direction_deg": 292.5,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-26T09:00:00+09:00",
-   "temp_c": 0.7,
-   "humidity_pct": 85,
+   "temp_c": 1.0,
+   "humidity_pct": 86,
    "wind_speed_kmh": 13.2,
    "precip_prob_pct": 99,
    "precip_mm": 0.6,
@@ -120,8 +118,8 @@
   },
   {
    "time": "2026-12-26T12:00:00+09:00",
-   "temp_c": 1.7,
-   "humidity_pct": 90,
+   "temp_c": 1.4,
+   "humidity_pct": 88,
    "wind_speed_kmh": 15.3,
    "precip_prob_pct": 100,
    "precip_mm": 4.2,
@@ -130,7 +128,7 @@
   },
   {
    "time": "2026-12-26T15:00:00+09:00",
-   "temp_c": 1.2,
+   "temp_c": 1.1,
    "humidity_pct": 85,
    "wind_speed_kmh": 20.3,
    "precip_prob_pct": 100,
