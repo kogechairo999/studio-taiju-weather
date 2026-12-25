@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T03:00:53+09:00",
  "generated_at_epoch_ms": 1798221653000,
- "current_updated_at": "2026-12-26T03:40:37+09:00",
- "current_updated_at_epoch_ms": 1798224037000,
+ "current_updated_at": "2026-12-26T03:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798224637000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
@@ -24,10 +24,10 @@
   "temp_c": 1.5,
   "apparent_temp_c": -0.8,
   "weather_code": 51,
-  "wind_speed_kmh": 6.5,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 292.5,
   "humidity_pct": 93,
-  "observed_at": "2026-12-26T03:30:00+09:00",
+  "observed_at": "2026-12-26T03:40:00+09:00",
   "amedas_station_code": "67106",
   "field_sources": {
    "temp_c": "jma",
