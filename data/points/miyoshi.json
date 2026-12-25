@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T06:00:51+09:00",
- "generated_at_epoch_ms": 1798232451000,
- "current_updated_at": "2026-12-26T06:50:36+09:00",
- "current_updated_at_epoch_ms": 1798235436000,
+ "generated_at": "2026-12-26T07:00:49+09:00",
+ "generated_at_epoch_ms": 1798236049000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 0.7,
-  "apparent_temp_c": -3.7,
-  "weather_code": 71,
-  "wind_speed_kmh": 10.1,
+  "apparent_temp_c": -3.5,
+  "weather_code": 73,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 292.5,
   "humidity_pct": 94,
-  "observed_at": "2026-12-26T06:40:00+09:00",
+  "observed_at": "2026-12-26T06:50:00+09:00",
   "amedas_station_code": "67106",
   "field_sources": {
    "temp_c": "jma",
@@ -47,7 +45,7 @@
   "precip_sum_mm": 7.7,
   "uv_index_max": null,
   "wind_speed_max_kmh": 20.3,
-  "humidity_avg_pct": 86,
+  "humidity_avg_pct": 85,
   "jma_weather_code": "402",
   "sunrise": null,
   "sunset": null,
@@ -110,8 +108,8 @@
  "hourly": [
   {
    "time": "2026-12-26T09:00:00+09:00",
-   "temp_c": 1.1,
-   "humidity_pct": 87,
+   "temp_c": 0.7,
+   "humidity_pct": 85,
    "wind_speed_kmh": 13.2,
    "precip_prob_pct": 99,
    "precip_mm": 0.6,
@@ -120,12 +118,12 @@
   },
   {
    "time": "2026-12-26T12:00:00+09:00",
-   "temp_c": 1.9,
-   "humidity_pct": 92,
+   "temp_c": 1.7,
+   "humidity_pct": 90,
    "wind_speed_kmh": 15.3,
    "precip_prob_pct": 100,
    "precip_mm": 4.2,
-   "weather_code": 73,
+   "weather_code": 63,
    "source": "openweather"
   },
   {
