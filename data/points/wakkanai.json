@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T04:00:49+09:00",
- "generated_at_epoch_ms": 1798225249000,
- "current_updated_at": "2026-12-26T04:50:37+09:00",
- "current_updated_at_epoch_ms": 1798228237000,
+ "generated_at": "2026-12-26T05:00:50+09:00",
+ "generated_at_epoch_ms": 1798228850000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -6.9,
-  "apparent_temp_c": -14.4,
-  "weather_code": 75,
-  "wind_speed_kmh": 37.8,
+  "apparent_temp_c": -13.9,
+  "weather_code": 73,
+  "wind_speed_kmh": 38.2,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 89,
-  "observed_at": "2026-12-26T04:40:00+09:00",
+  "humidity_pct": 88,
+  "observed_at": "2026-12-26T04:50:00+09:00",
   "amedas_station_code": "11016",
   "field_sources": {
    "temp_c": "jma",
@@ -41,9 +39,9 @@
  "today": {
   "date": "2026-12-26",
   "weather_code": 75,
-  "temp_max_c": -7.0,
-  "temp_min_c": -8.0,
-  "precip_prob_max_pct": 80,
+  "temp_max_c": -8.0,
+  "temp_min_c": -10.6,
+  "precip_prob_max_pct": 70,
   "precip_sum_mm": 14.2,
   "uv_index_max": 0.9,
   "wind_speed_max_kmh": 44.7,
@@ -54,7 +52,7 @@
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
-   "temp_min_c": "jma",
+   "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
@@ -67,9 +65,9 @@
  "tomorrow": {
   "date": "2026-12-27",
   "weather_code": 71,
-  "temp_max_c": -7.3,
-  "temp_min_c": -10.7,
-  "precip_prob_max_pct": 88,
+  "temp_max_c": -7.0,
+  "temp_min_c": -11.0,
+  "precip_prob_max_pct": 40,
   "precip_sum_mm": 5.2,
   "uv_index_max": 1.6,
   "wind_speed_max_kmh": 33.4,
@@ -79,9 +77,9 @@
   "sunset": "2026-12-27T15:56",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "open-meteo",
-   "temp_min_c": "open-meteo",
-   "precip_prob_max_pct": "open-meteo",
+   "temp_max_c": "jma",
+   "temp_min_c": "jma",
+   "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
    "uv_index_max": "open-meteo",
    "wind_speed_max_kmh": "open-meteo",
@@ -624,7 +622,7 @@
    "wind_speed_kmh": 22.1,
    "precip_prob_pct": 6,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 3,
    "source": "open-meteo"
   },
   {
@@ -634,7 +632,7 @@
    "wind_speed_kmh": 20.2,
    "precip_prob_pct": 6,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 3,
    "source": "open-meteo"
   },
   {
