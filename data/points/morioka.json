@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T17:00:53+09:00",
- "generated_at_epoch_ms": 1798185653000,
- "current_updated_at": "2026-12-25T17:50:38+09:00",
- "current_updated_at_epoch_ms": 1798188638000,
+ "generated_at": "2026-12-25T18:01:06+09:00",
+ "generated_at_epoch_ms": 1798189266000,
  "point": {
   "id": "morioka",
   "name": "盛岡",
@@ -24,10 +22,10 @@
   "temp_c": -0.5,
   "apparent_temp_c": -1.9,
   "weather_code": 63,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 67.5,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 45.0,
   "humidity_pct": 97,
-  "observed_at": "2026-12-25T17:40:00+09:00",
+  "observed_at": "2026-12-25T17:50:00+09:00",
   "amedas_station_code": "33431",
   "field_sources": {
    "temp_c": "jma",
