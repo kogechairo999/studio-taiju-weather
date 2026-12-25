@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T04:00:49+09:00",
  "generated_at_epoch_ms": 1798225249000,
- "current_updated_at": "2026-12-26T04:40:35+09:00",
- "current_updated_at_epoch_ms": 1798227635000,
+ "current_updated_at": "2026-12-26T04:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798228237000,
  "point": {
   "id": "hitoyoshi",
   "name": "人吉",
@@ -27,7 +27,7 @@
   "wind_speed_kmh": 7.9,
   "wind_direction_deg": 315.0,
   "humidity_pct": 59,
-  "observed_at": "2026-12-26T04:30:00+09:00",
+  "observed_at": "2026-12-26T04:40:00+09:00",
   "amedas_station_code": "86467",
   "field_sources": {
    "temp_c": "jma",
