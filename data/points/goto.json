@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-25T18:01:06+09:00",
  "generated_at_epoch_ms": 1798189266000,
- "current_updated_at": "2026-12-25T18:40:47+09:00",
- "current_updated_at_epoch_ms": 1798191647000,
+ "current_updated_at": "2026-12-25T18:50:36+09:00",
+ "current_updated_at_epoch_ms": 1798192236000,
  "point": {
   "id": "goto",
   "name": "五島",
@@ -26,8 +26,8 @@
   "weather_code": 3,
   "wind_speed_kmh": 28.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 55,
-  "observed_at": "2026-12-25T18:30:00+09:00",
+  "humidity_pct": 54,
+  "observed_at": "2026-12-25T18:40:00+09:00",
   "amedas_station_code": "84536",
   "field_sources": {
    "temp_c": "jma",
