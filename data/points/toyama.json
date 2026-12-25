@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T10:00:53+09:00",
- "generated_at_epoch_ms": 1798160453000,
- "current_updated_at": "2026-12-25T10:05:02+09:00",
- "current_updated_at_epoch_ms": 1798160702000,
+ "generated_at": "2026-12-25T11:00:52+09:00",
+ "generated_at_epoch_ms": 1798164052000,
  "point": {
   "id": "toyama",
   "name": "富山",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 6.0,
-  "apparent_temp_c": 3.0,
-  "weather_code": 61,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 93,
-  "observed_at": "2026-12-25T09:50:00+09:00",
+  "apparent_temp_c": 3.7,
+  "weather_code": 55,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 94,
+  "observed_at": "2026-12-25T10:50:00+09:00",
   "amedas_station_code": "55102",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-25",
   "weather_code": 63,
-  "temp_max_c": 9.0,
+  "temp_max_c": 10.0,
   "temp_min_c": 4.1,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 18.3,
@@ -67,7 +65,7 @@
  "tomorrow": {
   "date": "2026-12-26",
   "weather_code": 71,
-  "temp_max_c": 3.0,
+  "temp_max_c": 2.0,
   "temp_min_c": 1.0,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 3.9,
@@ -100,11 +98,11 @@
   "uv_index_max": 2.5,
   "wind_speed_max_kmh": 12.8,
   "humidity_avg_pct": 82,
-  "jma_weather_code": null,
+  "jma_weather_code": "340",
   "sunrise": "2026-12-27T07:02",
   "sunset": "2026-12-27T16:42",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",

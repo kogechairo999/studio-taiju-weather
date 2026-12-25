@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T10:00:53+09:00",
- "generated_at_epoch_ms": 1798160453000,
- "current_updated_at": "2026-12-25T10:05:02+09:00",
- "current_updated_at_epoch_ms": 1798160702000,
+ "generated_at": "2026-12-25T11:00:52+09:00",
+ "generated_at_epoch_ms": 1798164052000,
  "point": {
   "id": "odawara",
   "name": "小田原",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.2,
-  "apparent_temp_c": 7.3,
+  "temp_c": 9.9,
+  "apparent_temp_c": 7.2,
   "weather_code": 61,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 180.0,
   "humidity_pct": 100,
-  "observed_at": "2026-12-25T09:50:00+09:00",
+  "observed_at": "2026-12-25T10:50:00+09:00",
   "amedas_station_code": "46166",
   "field_sources": {
    "temp_c": "jma",
@@ -41,7 +39,7 @@
  "today": {
   "date": "2026-12-25",
   "weather_code": 61,
-  "temp_max_c": 9.0,
+  "temp_max_c": 10.0,
   "temp_min_c": 8.0,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 29.6,
@@ -100,11 +98,11 @@
   "uv_index_max": 3.1,
   "wind_speed_max_kmh": 19.3,
   "humidity_avg_pct": 51,
-  "jma_weather_code": null,
+  "jma_weather_code": "101",
   "sunrise": "2026-12-27T06:50",
   "sunset": "2026-12-27T16:37",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
