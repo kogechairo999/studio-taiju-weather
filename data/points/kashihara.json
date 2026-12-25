@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-25T15:00:50+09:00",
  "generated_at_epoch_ms": 1798178450000,
- "current_updated_at": "2026-12-25T15:31:02+09:00",
- "current_updated_at_epoch_ms": 1798180262000,
+ "current_updated_at": "2026-12-25T15:40:36+09:00",
+ "current_updated_at_epoch_ms": 1798180836000,
  "point": {
   "id": "kashihara",
   "name": "橿原",
@@ -24,10 +24,10 @@
   "temp_c": 7.0,
   "apparent_temp_c": 6.8,
   "weather_code": 53,
-  "wind_speed_kmh": 1.8,
+  "wind_speed_kmh": 1.1,
   "wind_direction_deg": 112.5,
   "humidity_pct": 98,
-  "observed_at": "2026-12-25T15:20:00+09:00",
+  "observed_at": "2026-12-25T15:30:00+09:00",
   "amedas_station_code": "64101",
   "field_sources": {
    "temp_c": "jma",
