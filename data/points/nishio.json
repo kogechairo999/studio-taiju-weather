@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T02:00:47+09:00",
- "generated_at_epoch_ms": 1798218047000,
- "current_updated_at": "2026-12-26T02:30:46+09:00",
- "current_updated_at_epoch_ms": 1798219846000,
+ "generated_at": "2026-12-26T02:36:40+09:00",
+ "generated_at_epoch_ms": 1798220200000,
  "point": {
   "id": "nishio",
   "name": "西尾",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 7.2,
-  "apparent_temp_c": 3.4,
+  "apparent_temp_c": 3.0,
   "weather_code": 1,
   "wind_speed_kmh": 9.7,
   "wind_direction_deg": 292.5,

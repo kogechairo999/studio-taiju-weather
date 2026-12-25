@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T02:00:47+09:00",
- "generated_at_epoch_ms": 1798218047000,
- "current_updated_at": "2026-12-26T02:30:46+09:00",
- "current_updated_at_epoch_ms": 1798219846000,
+ "generated_at": "2026-12-26T02:36:40+09:00",
+ "generated_at_epoch_ms": 1798220200000,
  "point": {
   "id": "fuji",
   "name": "富士",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 8.3,
-  "apparent_temp_c": 5.6,
+  "apparent_temp_c": 5.2,
   "weather_code": 0,
   "wind_speed_kmh": 7.6,
   "wind_direction_deg": 90.0,
@@ -45,7 +43,7 @@
   "temp_min_c": 6.0,
   "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 1.4,
+  "uv_index_max": 1.8,
   "wind_speed_max_kmh": 27.5,
   "humidity_avg_pct": 48,
   "jma_weather_code": "101",
