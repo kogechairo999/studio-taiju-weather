@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-25T14:00:51+09:00",
  "generated_at_epoch_ms": 1798174851000,
- "current_updated_at": "2026-12-25T14:20:39+09:00",
- "current_updated_at_epoch_ms": 1798176039000,
+ "current_updated_at": "2026-12-25T14:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798176650000,
  "point": {
   "id": "ube",
   "name": "宇部",
@@ -21,13 +21,13 @@
   "Weather data provided by OpenWeather"
  ],
  "current": {
-  "temp_c": 12.4,
+  "temp_c": 12.3,
   "apparent_temp_c": 11.4,
   "weather_code": 3,
-  "wind_speed_kmh": 29.2,
+  "wind_speed_kmh": 31.0,
   "wind_direction_deg": 270.0,
   "humidity_pct": 85,
-  "observed_at": "2026-12-25T14:10:00+09:00",
+  "observed_at": "2026-12-25T14:20:00+09:00",
   "amedas_station_code": "81436",
   "field_sources": {
    "temp_c": "jma",
