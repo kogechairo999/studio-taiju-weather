@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T03:00:53+09:00",
  "generated_at_epoch_ms": 1798221653000,
- "current_updated_at": "2026-12-26T03:30:53+09:00",
- "current_updated_at_epoch_ms": 1798223453000,
+ "current_updated_at": "2026-12-26T03:40:37+09:00",
+ "current_updated_at_epoch_ms": 1798224037000,
  "point": {
   "id": "saijo",
   "name": "西条",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.3,
+  "temp_c": 5.4,
   "apparent_temp_c": -0.2,
   "weather_code": 0,
-  "wind_speed_kmh": 5.4,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 54,
-  "observed_at": "2026-12-26T03:20:00+09:00",
+  "humidity_pct": 55,
+  "observed_at": "2026-12-26T03:30:00+09:00",
   "amedas_station_code": "73126",
   "field_sources": {
    "temp_c": "jma",
