@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-25T18:01:06+09:00",
  "generated_at_epoch_ms": 1798189266000,
- "current_updated_at": "2026-12-25T18:30:47+09:00",
- "current_updated_at_epoch_ms": 1798191047000,
+ "current_updated_at": "2026-12-25T18:40:47+09:00",
+ "current_updated_at_epoch_ms": 1798191647000,
  "point": {
   "id": "gobo",
   "name": "御坊",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.0,
+  "temp_c": 11.3,
   "apparent_temp_c": 8.8,
   "weather_code": 1,
-  "wind_speed_kmh": 10.4,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 78,
-  "observed_at": "2026-12-25T18:20:00+09:00",
+  "humidity_pct": 76,
+  "observed_at": "2026-12-25T18:30:00+09:00",
   "amedas_station_code": "65201",
   "field_sources": {
    "temp_c": "jma",
