@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T13:00:52+09:00",
- "generated_at_epoch_ms": 1798171252000,
- "current_updated_at": "2026-12-25T13:50:36+09:00",
- "current_updated_at_epoch_ms": 1798174236000,
+ "generated_at": "2026-12-25T14:00:51+09:00",
+ "generated_at_epoch_ms": 1798174851000,
  "point": {
   "id": "yamagata",
   "name": "山形",
@@ -22,19 +20,19 @@
  ],
  "current": {
   "temp_c": 0.1,
-  "apparent_temp_c": -1.0,
+  "apparent_temp_c": -0.8,
   "weather_code": 61,
   "wind_speed_kmh": 0.0,
-  "wind_direction_deg": 0.0,
+  "wind_direction_deg": 337,
   "humidity_pct": 98,
-  "observed_at": "2026-12-25T13:40:00+09:00",
+  "observed_at": "2026-12-25T13:50:00+09:00",
   "amedas_station_code": "35426",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma"
   }
  },
