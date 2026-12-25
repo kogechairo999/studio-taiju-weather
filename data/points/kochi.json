@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-25T19:11:57+09:00",
- "generated_at_epoch_ms": 1798193517000,
- "current_updated_at": "2026-12-25T19:50:36+09:00",
- "current_updated_at_epoch_ms": 1798195836000,
+ "generated_at": "2026-12-25T20:01:02+09:00",
+ "generated_at_epoch_ms": 1798196462000,
  "point": {
   "id": "kochi",
   "name": "高知",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 13.5,
-  "apparent_temp_c": 11.2,
-  "weather_code": 2,
-  "wind_speed_kmh": 28.1,
+  "apparent_temp_c": 8.6,
+  "weather_code": 1,
+  "wind_speed_kmh": 23.0,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 48,
-  "observed_at": "2026-12-25T19:40:00+09:00",
+  "humidity_pct": 47,
+  "observed_at": "2026-12-25T19:50:00+09:00",
   "amedas_station_code": "74182",
   "field_sources": {
    "temp_c": "jma",
@@ -252,7 +250,7 @@
    "temp_c": 15.6,
    "humidity_pct": 70,
    "wind_speed_kmh": 12.3,
-   "precip_prob_pct": 74,
+   "precip_prob_pct": 73,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -262,7 +260,7 @@
    "temp_c": 16.4,
    "humidity_pct": 60,
    "wind_speed_kmh": 9.4,
-   "precip_prob_pct": 37,
+   "precip_prob_pct": 36,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -272,7 +270,7 @@
    "temp_c": 16.0,
    "humidity_pct": 58,
    "wind_speed_kmh": 10.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
