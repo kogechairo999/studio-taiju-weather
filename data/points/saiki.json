@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T06:00:51+09:00",
  "generated_at_epoch_ms": 1798232451000,
- "current_updated_at": "2026-12-26T06:30:47+09:00",
- "current_updated_at_epoch_ms": 1798234247000,
+ "current_updated_at": "2026-12-26T06:40:37+09:00",
+ "current_updated_at_epoch_ms": 1798234837000,
  "point": {
   "id": "saiki",
   "name": "佐伯",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.2,
+  "temp_c": 4.4,
   "apparent_temp_c": -1.2,
   "weather_code": 1,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 9.7,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 51,
-  "observed_at": "2026-12-26T06:20:00+09:00",
+  "humidity_pct": 49,
+  "observed_at": "2026-12-26T06:30:00+09:00",
   "amedas_station_code": "83401",
   "field_sources": {
    "temp_c": "jma",
