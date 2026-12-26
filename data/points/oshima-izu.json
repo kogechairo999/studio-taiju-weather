@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T20:46:06+09:00",
- "generated_at_epoch_ms": 1798285566000,
+ "generated_at": "2026-12-26T21:00:51+09:00",
+ "generated_at_epoch_ms": 1798286451000,
  "point": {
   "id": "oshima-izu",
   "name": "大島",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.1,
+  "temp_c": 4.2,
   "apparent_temp_c": 0.5,
   "weather_code": 1,
-  "wind_speed_kmh": 15.8,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 75,
-  "pressure_hpa": 1012.7,
-  "dew_point_c": -1.6,
-  "observed_at": "2026-12-26T20:30:00+09:00",
+  "humidity_pct": 74,
+  "pressure_hpa": 1012.8,
+  "dew_point_c": -1.9,
+  "observed_at": "2026-12-26T20:50:00+09:00",
   "amedas_station_code": "44172",
   "field_sources": {
    "temp_c": "jma",

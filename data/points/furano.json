@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T20:46:06+09:00",
- "generated_at_epoch_ms": 1798285566000,
+ "generated_at": "2026-12-26T21:00:51+09:00",
+ "generated_at_epoch_ms": 1798286451000,
  "point": {
   "id": "furano",
   "name": "富良野",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.4,
-  "apparent_temp_c": -17.2,
+  "temp_c": -10.0,
+  "apparent_temp_c": -17.0,
   "weather_code": 71,
-  "wind_speed_kmh": 7.2,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 94,
-  "pressure_hpa": 1008.2,
-  "dew_point_c": -16.5,
-  "observed_at": "2026-12-26T20:30:00+09:00",
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 75,
+  "pressure_hpa": 1008.3,
+  "dew_point_c": -16.4,
+  "observed_at": "2026-12-26T20:50:00+09:00",
   "amedas_station_code": "12626",
   "field_sources": {
    "temp_c": "jma",

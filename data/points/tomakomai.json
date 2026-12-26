@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T20:46:06+09:00",
- "generated_at_epoch_ms": 1798285566000,
+ "generated_at": "2026-12-26T21:00:51+09:00",
+ "generated_at_epoch_ms": 1798286451000,
  "point": {
   "id": "tomakomai",
   "name": "苫小牧",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -10.0,
+  "temp_c": -9.8,
   "apparent_temp_c": -15.1,
   "weather_code": 0,
-  "wind_speed_kmh": 14.0,
-  "wind_direction_deg": 315.0,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 56,
-  "pressure_hpa": 1010.2,
-  "dew_point_c": -16.4,
-  "observed_at": "2026-12-26T20:30:00+09:00",
+  "pressure_hpa": 1010.3,
+  "dew_point_c": -16.3,
+  "observed_at": "2026-12-26T20:50:00+09:00",
   "amedas_station_code": "21187",
   "field_sources": {
    "temp_c": "jma",
