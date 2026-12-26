@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T18:01:01+09:00",
  "generated_at_epoch_ms": 1798275661000,
- "current_updated_at": "2026-12-26T18:10:49+09:00",
- "current_updated_at_epoch_ms": 1798276249000,
+ "current_updated_at": "2026-12-26T18:20:40+09:00",
+ "current_updated_at_epoch_ms": 1798276840000,
  "point": {
   "id": "ono-fukui",
   "name": "大野",
@@ -21,13 +21,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.6,
+  "temp_c": -2.1,
   "apparent_temp_c": -4.7,
   "weather_code": 1,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 83,
-  "observed_at": "2026-12-26T18:00:00+09:00",
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 87,
+  "observed_at": "2026-12-26T18:10:00+09:00",
   "amedas_station_code": "57121",
   "field_sources": {
    "temp_c": "jma",
