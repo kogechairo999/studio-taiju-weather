@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T02:00:52+09:00",
- "generated_at_epoch_ms": 1798304452000,
- "current_updated_at": "2026-12-27T02:56:28+09:00",
- "current_updated_at_epoch_ms": 1798307788000,
+ "generated_at": "2026-12-27T03:00:51+09:00",
+ "generated_at_epoch_ms": 1798308051000,
  "point": {
   "id": "matsudo",
   "name": "松戸",
@@ -21,15 +19,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 0.7,
+  "temp_c": 0.5,
   "apparent_temp_c": null,
-  "weather_code": 1,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 51,
-  "pressure_hpa": 1013.1,
+  "weather_code": 0,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 52,
+  "pressure_hpa": 1012.7,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T02:40:00+09:00",
+  "observed_at": "2026-12-27T02:50:00+09:00",
   "amedas_station_code": "45106",
   "field_sources": {
    "temp_c": "jma",
@@ -320,32 +318,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-27T01:00:00+09:00",
-   "temp_c": -0.3,
-   "humidity_pct": 68.8,
-   "wind_speed_kmh": 6.8,
-   "wind_direction_deg": 338.3,
-   "dew_point_c": null,
-   "pressure_hpa": 1013.1,
-   "precip_prob_pct": null,
-   "precip_mm": 0.0,
-   "weather_code": 1,
-   "source": "met-norway"
-  },
-  {
-   "time": "2026-12-27T02:00:00+09:00",
-   "temp_c": -0.8,
-   "humidity_pct": 70.2,
-   "wind_speed_kmh": 7.2,
-   "wind_direction_deg": 342.5,
-   "dew_point_c": null,
-   "pressure_hpa": 1012.8,
-   "precip_prob_pct": null,
-   "precip_mm": 0.0,
-   "weather_code": 1,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-27T03:00:00+09:00",
    "temp_c": -1.3,
