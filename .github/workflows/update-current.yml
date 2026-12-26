@@ -47,6 +47,10 @@ jobs:
 
       - name: Update current values from AMeDAS
         run: python3 tools/update_current.py
+              - name: Build live report summary
+                env:
+                  SORAIRA_API_KEY: ${{ secrets.SORAIRA_API_KEY }}
+                          run: python3 tools/report_summary.py
 
       - name: Commit and push
         run: |
