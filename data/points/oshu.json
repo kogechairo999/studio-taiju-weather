@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T01:13:40+09:00",
  "generated_at_epoch_ms": 1798301620000,
+ "current_updated_at": "2026-12-27T01:15:00+09:00",
+ "current_updated_at_epoch_ms": 1798301700000,
  "point": {
   "id": "oshu",
   "name": "奥州",
