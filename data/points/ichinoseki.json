@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T07:00:52+09:00",
- "generated_at_epoch_ms": 1798322452000,
- "current_updated_at": "2026-12-27T07:50:35+09:00",
- "current_updated_at_epoch_ms": 1798325435000,
+ "generated_at": "2026-12-27T08:00:52+09:00",
+ "generated_at_epoch_ms": 1798326052000,
  "point": {
   "id": "ichinoseki",
   "name": "一関",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.4,
-  "apparent_temp_c": -11.9,
+  "temp_c": -7.6,
+  "apparent_temp_c": -10.7,
   "weather_code": 0,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 81,
-  "pressure_hpa": 1014.9,
-  "dew_point_c": -9.8,
-  "observed_at": "2026-12-27T07:40:00+09:00",
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 80,
+  "pressure_hpa": 1015.6,
+  "dew_point_c": -9.7,
+  "observed_at": "2026-12-27T07:50:00+09:00",
   "amedas_station_code": "33911",
   "field_sources": {
    "temp_c": "jma",
@@ -44,21 +42,11 @@
  },
  "warnings": {
   "area_code": "030010",
-  "area_name": "内陸",
-  "issued_at": "2026-12-26T21:32:00+09:00",
-  "office": "盛岡地方気象台",
-  "headline": "沿岸北部、沿岸南部では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。岩手県では、低温に注意してください。",
-  "items": [
-   {
-    "name": "低温注意報",
-    "code": "23",
-    "status": "継続",
-    "notes": [
-     "水道凍結",
-     "路面凍結"
-    ]
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

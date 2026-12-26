@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T07:00:52+09:00",
- "generated_at_epoch_ms": 1798322452000,
- "current_updated_at": "2026-12-27T07:50:35+09:00",
- "current_updated_at_epoch_ms": 1798325435000,
+ "generated_at": "2026-12-27T08:00:52+09:00",
+ "generated_at_epoch_ms": 1798326052000,
  "point": {
   "id": "takamatsu",
   "name": "高松",
@@ -24,12 +22,12 @@
   "temp_c": 1.8,
   "apparent_temp_c": null,
   "weather_code": 1,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 50,
-  "pressure_hpa": 1020.1,
+  "wind_speed_kmh": 15.5,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 52,
+  "pressure_hpa": 1020.5,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T07:40:00+09:00",
+  "observed_at": "2026-12-27T07:50:00+09:00",
   "amedas_station_code": "72086",
   "field_sources": {
    "temp_c": "jma",
@@ -84,11 +82,11 @@
   "date": "2026-12-27",
   "weather_code": 2,
   "temp_max_c": 5.0,
-  "temp_min_c": 0.5,
+  "temp_min_c": 0.8,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
-  "wind_speed_max_kmh": 38.9,
+  "wind_speed_max_kmh": 36.4,
   "humidity_avg_pct": 52,
   "jma_weather_code": "201",
   "sunrise": null,
@@ -128,7 +126,7 @@
    "precip_prob_max_pct": "jma"
   },
   "temp_max_prev_diff_c": 4.0,
-  "temp_min_prev_diff_c": -0.5
+  "temp_min_prev_diff_c": -0.8
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
@@ -159,11 +157,11 @@
    "date": "2026-12-27",
    "weather_code": 2,
    "temp_max_c": 5.0,
-   "temp_min_c": 0.5,
+   "temp_min_c": 0.8,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": null,
-   "wind_speed_max_kmh": 38.9,
+   "wind_speed_max_kmh": 36.4,
    "humidity_avg_pct": 52,
    "jma_weather_code": "201",
    "sunrise": null,
@@ -203,7 +201,7 @@
     "precip_prob_max_pct": "jma"
    },
    "temp_max_prev_diff_c": 4.0,
-   "temp_min_prev_diff_c": -0.5
+   "temp_min_prev_diff_c": -0.8
   },
   {
    "date": "2026-12-29",
@@ -351,19 +349,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-27T07:00:00+09:00",
-   "temp_c": 0.5,
-   "humidity_pct": 60.2,
-   "wind_speed_kmh": 38.9,
-   "wind_direction_deg": 278.8,
-   "dew_point_c": null,
-   "pressure_hpa": 1020.1,
-   "precip_prob_pct": null,
-   "precip_mm": 0.0,
-   "weather_code": 1,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-27T08:00:00+09:00",
    "temp_c": 1.0,
