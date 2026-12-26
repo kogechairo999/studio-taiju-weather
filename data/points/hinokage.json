@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T19:30:38+09:00",
- "generated_at_epoch_ms": 1798281038000,
+ "generated_at": "2026-12-26T19:37:59+09:00",
+ "generated_at_epoch_ms": 1798281479000,
  "point": {
   "id": "hinokage",
   "name": "日之影",
@@ -22,10 +22,10 @@
   "temp_c": -1.0,
   "apparent_temp_c": -6.5,
   "weather_code": 0,
-  "wind_speed_kmh": 11.9,
+  "wind_speed_kmh": 14.0,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 61,
-  "observed_at": "2026-12-26T19:20:00+09:00",
+  "humidity_pct": 62,
+  "observed_at": "2026-12-26T19:30:00+09:00",
   "amedas_station_code": "87041",
   "field_sources": {
    "temp_c": "jma",
