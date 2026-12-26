@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T22:00:52+09:00",
  "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:10:38+09:00",
- "current_updated_at_epoch_ms": 1798290638000,
+ "current_updated_at": "2026-12-26T22:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798291239000,
  "point": {
   "id": "nara",
   "name": "奈良",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.6,
+  "temp_c": 1.8,
   "apparent_temp_c": -2.2,
   "weather_code": 1,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 11.9,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 89,
+  "humidity_pct": 86,
   "pressure_hpa": 1017.2,
   "dew_point_c": -2.5,
-  "observed_at": "2026-12-26T22:00:00+09:00",
+  "observed_at": "2026-12-26T22:10:00+09:00",
   "amedas_station_code": "64036",
   "field_sources": {
    "temp_c": "jma",
