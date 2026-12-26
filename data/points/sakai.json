@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T17:00:51+09:00",
  "generated_at_epoch_ms": 1798272051000,
+ "current_updated_at": "2026-12-26T17:07:10+09:00",
+ "current_updated_at_epoch_ms": 1798272430000,
  "point": {
   "id": "sakai",
   "name": "堺",
