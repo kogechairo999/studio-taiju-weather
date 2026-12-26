@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T22:00:52+09:00",
  "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:30:54+09:00",
- "current_updated_at_epoch_ms": 1798291854000,
+ "current_updated_at": "2026-12-26T22:40:41+09:00",
+ "current_updated_at_epoch_ms": 1798292441000,
  "point": {
   "id": "hita",
   "name": "日田",
@@ -21,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 0.0,
+  "temp_c": -0.2,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 16.9,
+  "wind_speed_kmh": 15.1,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 81,
+  "humidity_pct": 86,
   "pressure_hpa": 1024.0,
   "dew_point_c": null,
-  "observed_at": "2026-12-26T22:20:00+09:00",
+  "observed_at": "2026-12-26T22:30:00+09:00",
   "amedas_station_code": "83137",
   "field_sources": {
    "temp_c": "jma",
