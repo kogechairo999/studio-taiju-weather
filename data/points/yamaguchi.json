@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T18:01:01+09:00",
- "generated_at_epoch_ms": 1798275661000,
- "current_updated_at": "2026-12-26T18:20:40+09:00",
- "current_updated_at_epoch_ms": 1798276840000,
+ "generated_at": "2026-12-26T18:28:57+09:00",
+ "generated_at_epoch_ms": 1798277337000,
  "point": {
   "id": "yamaguchi",
   "name": "山口",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 2.1,
-  "apparent_temp_c": -4.2,
+  "apparent_temp_c": -4.3,
   "weather_code": 1,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 11.5,
   "wind_direction_deg": 270.0,
   "humidity_pct": 51,
-  "observed_at": "2026-12-26T18:10:00+09:00",
+  "observed_at": "2026-12-26T18:20:00+09:00",
   "amedas_station_code": "81286",
   "field_sources": {
    "temp_c": "jma",
@@ -286,6 +284,32 @@
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:19",
    "sunset": "2027-01-01T17:14",
+   "field_sources": {
+    "weather_code": "open-meteo",
+    "temp_max_c": "open-meteo",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "open-meteo",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 71,
+   "temp_max_c": 3.4,
+   "temp_min_c": -0.8,
+   "precip_prob_max_pct": 67,
+   "precip_sum_mm": 0.8,
+   "uv_index_max": 3.0,
+   "wind_speed_max_kmh": 24.5,
+   "humidity_avg_pct": 64,
+   "jma_weather_code": null,
+   "sunrise": "2027-01-02T07:19",
+   "sunset": "2027-01-02T17:15",
    "field_sources": {
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",

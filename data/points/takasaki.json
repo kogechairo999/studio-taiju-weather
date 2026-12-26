@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T18:01:01+09:00",
- "generated_at_epoch_ms": 1798275661000,
- "current_updated_at": "2026-12-26T18:20:40+09:00",
- "current_updated_at_epoch_ms": 1798276840000,
+ "generated_at": "2026-12-26T18:28:57+09:00",
+ "generated_at_epoch_ms": 1798277337000,
  "point": {
   "id": "takasaki",
   "name": "高崎",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.6,
-  "apparent_temp_c": -2.3,
+  "temp_c": 1.5,
+  "apparent_temp_c": -2.7,
   "weather_code": 0,
-  "wind_speed_kmh": 14.8,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 42,
-  "observed_at": "2026-12-26T18:10:00+09:00",
+  "humidity_pct": 43,
+  "observed_at": "2026-12-26T18:20:00+09:00",
   "amedas_station_code": "42251",
   "field_sources": {
    "temp_c": "jma",
@@ -286,6 +284,32 @@
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:55",
    "sunset": "2027-01-01T16:39",
+   "field_sources": {
+    "weather_code": "open-meteo",
+    "temp_max_c": "open-meteo",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "open-meteo",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 2,
+   "temp_max_c": 9.1,
+   "temp_min_c": -1.4,
+   "precip_prob_max_pct": 12,
+   "precip_sum_mm": 0.0,
+   "uv_index_max": 2.9,
+   "wind_speed_max_kmh": 15.3,
+   "humidity_avg_pct": 47,
+   "jma_weather_code": null,
+   "sunrise": "2027-01-02T06:55",
+   "sunset": "2027-01-02T16:39",
    "field_sources": {
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T18:01:01+09:00",
- "generated_at_epoch_ms": 1798275661000,
- "current_updated_at": "2026-12-26T18:20:40+09:00",
- "current_updated_at_epoch_ms": 1798276840000,
+ "generated_at": "2026-12-26T18:28:57+09:00",
+ "generated_at_epoch_ms": 1798277337000,
  "point": {
   "id": "amami",
   "name": "奄美",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.2,
+  "temp_c": 12.6,
   "apparent_temp_c": 7.1,
   "weather_code": 3,
-  "wind_speed_kmh": 42.1,
+  "wind_speed_kmh": 33.1,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 63,
-  "observed_at": "2026-12-26T18:10:00+09:00",
+  "humidity_pct": 62,
+  "observed_at": "2026-12-26T18:20:00+09:00",
   "amedas_station_code": "88837",
   "field_sources": {
    "temp_c": "jma",
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-12-26",
-  "weather_code": 3,
+  "weather_code": 63,
   "temp_max_c": 15.6,
   "temp_min_c": 12.5,
-  "precip_prob_max_pct": 40,
+  "precip_prob_max_pct": 50,
   "precip_sum_mm": 0.0,
   "uv_index_max": 1.2,
   "wind_speed_max_kmh": 37.8,
   "humidity_avg_pct": 73,
-  "jma_weather_code": "200",
+  "jma_weather_code": "300",
   "sunrise": "2026-12-26T07:12",
   "sunset": "2026-12-26T17:32",
   "field_sources": {
@@ -119,15 +117,15 @@
  "days": [
   {
    "date": "2026-12-26",
-   "weather_code": 3,
+   "weather_code": 63,
    "temp_max_c": 15.6,
    "temp_min_c": 12.5,
-   "precip_prob_max_pct": 40,
+   "precip_prob_max_pct": 50,
    "precip_sum_mm": 0.0,
    "uv_index_max": 1.2,
    "wind_speed_max_kmh": 37.8,
    "humidity_avg_pct": 73,
-   "jma_weather_code": "200",
+   "jma_weather_code": "300",
    "sunrise": "2026-12-26T07:12",
    "sunset": "2026-12-26T17:32",
    "field_sources": {
@@ -286,6 +284,32 @@
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:14",
    "sunset": "2027-01-01T17:36",
+   "field_sources": {
+    "weather_code": "open-meteo",
+    "temp_max_c": "open-meteo",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "open-meteo",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 51,
+   "temp_max_c": 14.1,
+   "temp_min_c": 12.6,
+   "precip_prob_max_pct": 35,
+   "precip_sum_mm": 0.4,
+   "uv_index_max": 1.5,
+   "wind_speed_max_kmh": 28.7,
+   "humidity_avg_pct": 61,
+   "jma_weather_code": null,
+   "sunrise": "2027-01-02T07:14",
+   "sunset": "2027-01-02T17:37",
    "field_sources": {
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",

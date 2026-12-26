@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T18:01:01+09:00",
- "generated_at_epoch_ms": 1798275661000,
- "current_updated_at": "2026-12-26T18:20:40+09:00",
- "current_updated_at_epoch_ms": 1798276840000,
+ "generated_at": "2026-12-26T18:28:57+09:00",
+ "generated_at_epoch_ms": 1798277337000,
  "point": {
   "id": "ogaki",
   "name": "大垣",
@@ -21,13 +19,13 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.6,
-  "apparent_temp_c": -2.1,
+  "temp_c": 2.3,
+  "apparent_temp_c": -2.2,
   "weather_code": 0,
-  "wind_speed_kmh": 8.3,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 54,
-  "observed_at": "2026-12-26T18:10:00+09:00",
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 57,
+  "observed_at": "2026-12-26T18:20:00+09:00",
   "amedas_station_code": "52581",
   "field_sources": {
    "temp_c": "jma",
@@ -286,6 +284,32 @@
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:02",
    "sunset": "2027-01-01T16:51",
+   "field_sources": {
+    "weather_code": "open-meteo",
+    "temp_max_c": "open-meteo",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "open-meteo",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 73,
+   "temp_max_c": 6.1,
+   "temp_min_c": 0.8,
+   "precip_prob_max_pct": 27,
+   "precip_sum_mm": 2.8,
+   "uv_index_max": 2.9,
+   "wind_speed_max_kmh": 15.5,
+   "humidity_avg_pct": 59,
+   "jma_weather_code": null,
+   "sunrise": "2027-01-02T07:02",
+   "sunset": "2027-01-02T16:52",
    "field_sources": {
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
