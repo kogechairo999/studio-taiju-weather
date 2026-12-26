@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "miyoshi",
   "name": "三次",
@@ -24,12 +22,12 @@
   "temp_c": -1.5,
   "apparent_temp_c": -5.3,
   "weather_code": 71,
-  "wind_speed_kmh": 6.5,
+  "wind_speed_kmh": 10.1,
   "wind_direction_deg": 315.0,
   "humidity_pct": 94,
-  "pressure_hpa": 1020.3,
+  "pressure_hpa": 1020.6,
   "dew_point_c": -3.5,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "67106",
   "field_sources": {
    "temp_c": "jma",
@@ -45,10 +43,18 @@
  "warnings": {
   "area_code": "340020",
   "area_name": "北部",
-  "issued_at": "2026-12-26T20:14:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "広島地方気象台",
   "headline": "広島県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "継続",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "雷注意報",
     "code": "14",

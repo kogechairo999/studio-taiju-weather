@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "oshima-izu",
   "name": "大島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.6,
-  "apparent_temp_c": 1.2,
+  "apparent_temp_c": 1.6,
   "weather_code": 1,
-  "wind_speed_kmh": 12.2,
-  "wind_direction_deg": 67.5,
-  "humidity_pct": 77,
+  "wind_speed_kmh": 11.2,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 76,
   "pressure_hpa": 1013.2,
-  "dew_point_c": -0.7,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "dew_point_c": -1.6,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "44172",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "130020",
   "area_name": "伊豆諸島北部",
-  "issued_at": "2026-12-26T20:31:00+09:00",
+  "issued_at": "2026-12-26T22:57:00+09:00",
   "office": "気象庁",
   "headline": "伊豆諸島北部、伊豆諸島南部では、強風や落雷、霜に対する農作物の管理に注意してください。伊豆諸島北部、伊豆諸島南部、小笠原諸島では、高波に注意してください。",
   "items": [

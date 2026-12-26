@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "nobeoka",
   "name": "延岡",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.9,
-  "apparent_temp_c": -1.8,
+  "temp_c": 1.8,
+  "apparent_temp_c": -1.9,
   "weather_code": 0,
-  "wind_speed_kmh": 17.3,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 49,
-  "pressure_hpa": 1023.1,
-  "dew_point_c": -7.1,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "humidity_pct": 48,
+  "pressure_hpa": 1023.6,
+  "dew_point_c": -7.5,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "87141",
   "field_sources": {
    "temp_c": "jma",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "450020",
-  "area_name": "北部平野部",
-  "issued_at": "2026-12-26T16:58:00+09:00",
-  "office": "宮崎地方気象台",
-  "headline": "南部平野部、北部平野部では、強風に注意してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

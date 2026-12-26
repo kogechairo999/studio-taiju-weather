@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "yakushima",
   "name": "屋久島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.9,
+  "temp_c": 6.6,
   "apparent_temp_c": -10.2,
-  "weather_code": 73,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 135.0,
+  "weather_code": 75,
+  "wind_speed_kmh": 9.0,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 71,
-  "pressure_hpa": 1024.3,
-  "dew_point_c": -6.1,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "pressure_hpa": 1024.5,
+  "dew_point_c": -5.9,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "88706",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "460030",
   "area_name": "種子島・屋久島地方",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "鹿児島地方気象台",
-  "headline": "大隅、種子島・屋久島地方では、強風に注意してください。薩摩地方では、風雪や大雪に注意してください。薩摩、大隅、種子島・屋久島地方では、高波や落雷に注意してください。",
+  "headline": "薩摩、大隅地方では、強風に注意してください。薩摩地方では、大雪に注意してください。薩摩、大隅、種子島・屋久島地方では、高波や落雷に注意してください。",
   "items": [
    {
     "name": "雷注意報",
@@ -56,12 +54,6 @@
     "notes": [
      "突風"
     ]
-   },
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
    },
    {
     "name": "波浪注意報",

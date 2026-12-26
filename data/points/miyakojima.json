@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "miyakojima",
   "name": "宮古島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.8,
-  "apparent_temp_c": 9.7,
+  "temp_c": 14.7,
+  "apparent_temp_c": 9.5,
   "weather_code": 51,
-  "wind_speed_kmh": 29.5,
+  "wind_speed_kmh": 27.0,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 69,
-  "pressure_hpa": 1025.6,
-  "dew_point_c": 9.4,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "humidity_pct": 68,
+  "pressure_hpa": 1025.5,
+  "dew_point_c": 9.1,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "93042",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "473000",
   "area_name": "宮古島地方",
-  "issued_at": "2026-12-26T21:19:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "宮古島地方気象台",
   "headline": "宮古島地方では、強風や高波に注意してください。",
   "items": [
@@ -54,6 +52,14 @@
     "code": "15",
     "status": "継続",
     "notes": []
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "継続",
+    "notes": [
+     "うねり"
+    ]
    }
   ],
   "source": "jma-warning",

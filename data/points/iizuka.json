@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "iizuka",
   "name": "飯塚",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 1.9,
-  "apparent_temp_c": -3.2,
+  "apparent_temp_c": -3.6,
   "weather_code": 1,
   "wind_speed_kmh": 16.9,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 41,
-  "pressure_hpa": 1024.5,
-  "dew_point_c": -7.3,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "humidity_pct": 42,
+  "pressure_hpa": 1025.1,
+  "dew_point_c": -8.1,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "82136",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "400030",
   "area_name": "筑豊地方",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "福岡管区気象台",
-  "headline": "福岡、北九州、筑後地方では、風雪に注意してください。福岡県では、大雪や高波、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。",
+  "headline": "福岡、北九州、筑後地方では、風雪に注意してください。福岡県では、大雪や竜巻などの激しい突風、落雷、電線等への着雪に注意してください。福岡、北九州地方では、高波に注意してください。",
   "items": [
    {
     "name": "大雪注意報",

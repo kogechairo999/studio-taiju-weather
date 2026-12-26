@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "mutsu",
   "name": "むつ",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -9.2,
-  "apparent_temp_c": -11.9,
-  "weather_code": 1,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 82,
-  "pressure_hpa": 1012.5,
-  "dew_point_c": -12.6,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "temp_c": -9.0,
+  "apparent_temp_c": -11.6,
+  "weather_code": 0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 80,
+  "pressure_hpa": 1012.6,
+  "dew_point_c": -12.7,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "31111",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "020020",
   "area_name": "下北",
-  "issued_at": "2026-12-26T20:42:00+09:00",
+  "issued_at": "2026-12-26T22:57:00+09:00",
   "office": "青森地方気象台",
   "headline": "青森県では、大雪に注意してください。津軽では、高波に注意してください。津軽、三八上北では、なだれに注意してください。",
   "items": [

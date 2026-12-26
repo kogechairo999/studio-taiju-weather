@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "ichinomiya",
   "name": "一宮",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.7,
-  "apparent_temp_c": -3.1,
-  "weather_code": 0,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 90.0,
+  "apparent_temp_c": -3.2,
+  "weather_code": 1,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 64,
   "pressure_hpa": 1015.7,
-  "dew_point_c": -5.6,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "dew_point_c": -4.9,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "52586",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "230010",
   "area_name": "西部",
-  "issued_at": "2026-12-26T21:07:00+09:00",
+  "issued_at": "2026-12-26T22:57:00+09:00",
   "office": "名古屋地方気象台",
   "headline": "愛知県では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "toyooka",
   "name": "豊岡",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.2,
-  "apparent_temp_c": -3.6,
+  "apparent_temp_c": -4.6,
   "weather_code": 0,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1015.7,
-  "dew_point_c": -2.7,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 89,
+  "pressure_hpa": 1014.9,
+  "dew_point_c": -6.1,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "63051",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "280020",
   "area_name": "北部",
-  "issued_at": "2026-12-26T21:41:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "神戸地方気象台",
   "headline": "北部では、大雪や高波に警戒してください。",
   "items": [
@@ -82,7 +80,7 @@
    {
     "name": "なだれ注意報",
     "code": "22",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {

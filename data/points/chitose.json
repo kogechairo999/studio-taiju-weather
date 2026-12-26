@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "chitose",
   "name": "千歳",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -14.3,
-  "apparent_temp_c": -19.2,
-  "weather_code": 1,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 74,
-  "pressure_hpa": 1009.9,
-  "dew_point_c": -18.9,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "temp_c": -15.7,
+  "apparent_temp_c": -20.3,
+  "weather_code": 0,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 79,
+  "pressure_hpa": 1010.2,
+  "dew_point_c": -19.2,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "14296",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "016010",
   "area_name": "石狩地方",
-  "issued_at": "2026-12-26T20:31:00+09:00",
+  "issued_at": "2026-12-26T22:57:00+09:00",
   "office": "札幌管区気象台",
   "headline": "石狩、後志地方では、風雪に注意してください。石狩・空知・後志地方では、高波やなだれに注意してください。",
   "items": [

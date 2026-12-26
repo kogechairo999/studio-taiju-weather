@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "tsuruga",
   "name": "敦賀",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.5,
-  "apparent_temp_c": -2.6,
-  "weather_code": 2,
-  "wind_speed_kmh": 6.1,
+  "apparent_temp_c": -3.8,
+  "weather_code": 73,
+  "wind_speed_kmh": 8.6,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 91,
-  "pressure_hpa": 1015.9,
-  "dew_point_c": -3.1,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "humidity_pct": 92,
+  "pressure_hpa": 1015.8,
+  "dew_point_c": -2.4,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "57248",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "180020",
   "area_name": "嶺南",
-  "issued_at": "2026-12-26T21:06:00+09:00",
+  "issued_at": "2026-12-26T22:57:00+09:00",
   "office": "福井地方気象台",
   "headline": "福井県では、高波に警戒してください。",
   "items": [
    {
     "name": "波浪警報",
     "code": "07",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "うねり"
     ]

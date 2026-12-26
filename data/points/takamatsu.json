@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "takamatsu",
   "name": "高松",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.5,
-  "apparent_temp_c": -3.3,
+  "apparent_temp_c": -3.4,
   "weather_code": 0,
-  "wind_speed_kmh": 18.7,
+  "wind_speed_kmh": 21.6,
   "wind_direction_deg": 270.0,
   "humidity_pct": 53,
-  "pressure_hpa": 1018.8,
-  "dew_point_c": -2.5,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "pressure_hpa": 1019.1,
+  "dew_point_c": -2.2,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "72086",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "370000",
   "area_name": "香川県",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "高松地方気象台",
   "headline": "香川県では、風雪や大雪、高波、落雷に注意してください。",
   "items": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T22:00:52+09:00",
- "generated_at_epoch_ms": 1798290052000,
- "current_updated_at": "2026-12-26T22:50:35+09:00",
- "current_updated_at_epoch_ms": 1798293035000,
+ "generated_at": "2026-12-26T23:01:04+09:00",
+ "generated_at_epoch_ms": 1798293664000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.9,
-  "apparent_temp_c": -2.8,
+  "temp_c": 2.8,
+  "apparent_temp_c": -3.3,
   "weather_code": 1,
-  "wind_speed_kmh": 16.2,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 57,
-  "pressure_hpa": 1021.6,
-  "dew_point_c": -3.8,
-  "observed_at": "2026-12-26T22:40:00+09:00",
+  "wind_speed_kmh": 18.0,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 59,
+  "pressure_hpa": 1022.0,
+  "dew_point_c": -3.9,
+  "observed_at": "2026-12-26T22:50:00+09:00",
   "amedas_station_code": "73166",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "380010",
   "area_name": "中予",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T22:58:00+09:00",
   "office": "松山地方気象台",
   "headline": "愛媛県では、風雪や大雪、高波、落雷、電線等への着雪に注意してください。",
   "items": [
