@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T20:08:09+09:00",
- "generated_at_epoch_ms": 1798283289000,
- "current_updated_at": "2026-12-26T20:13:37+09:00",
- "current_updated_at_epoch_ms": 1798283617000,
+ "generated_at": "2026-12-26T20:32:37+09:00",
+ "generated_at_epoch_ms": 1798284757000,
  "point": {
   "id": "higashihiroshima",
   "name": "東広島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -0.9,
-  "apparent_temp_c": -6.0,
+  "apparent_temp_c": -6.1,
   "weather_code": 0,
-  "wind_speed_kmh": 16.2,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 76,
+  "humidity_pct": 77,
   "pressure_hpa": 1020.7,
   "dew_point_c": -5.6,
-  "observed_at": "2026-12-26T20:00:00+09:00",
+  "observed_at": "2026-12-26T20:20:00+09:00",
   "amedas_station_code": "67376",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "340010",
   "area_name": "南部",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T20:14:00+09:00",
   "office": "広島地方気象台",
-  "headline": "北部では、大雪に警戒してください。",
+  "headline": "広島県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -64,18 +62,6 @@
     "notes": [
      "突風"
     ]
-   },
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
    },
    {
     "name": "なだれ注意報",
@@ -129,7 +115,7 @@
   "temp_min_c": 0.0,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.4,
-  "uv_index_max": 2.8,
+  "uv_index_max": 2.6,
   "wind_speed_max_kmh": 13.0,
   "humidity_avg_pct": 71,
   "jma_weather_code": "200",
@@ -157,7 +143,7 @@
   "temp_min_c": -2.4,
   "precip_prob_max_pct": 20,
   "precip_sum_mm": 7.4,
-  "uv_index_max": 2.6,
+  "uv_index_max": 2.2,
   "wind_speed_max_kmh": 11.1,
   "humidity_avg_pct": 88,
   "jma_weather_code": "200",
@@ -214,7 +200,7 @@
    "temp_min_c": 0.0,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.4,
-   "uv_index_max": 2.8,
+   "uv_index_max": 2.6,
    "wind_speed_max_kmh": 13.0,
    "humidity_avg_pct": 71,
    "jma_weather_code": "200",
@@ -242,7 +228,7 @@
    "temp_min_c": -2.4,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 7.4,
-   "uv_index_max": 2.6,
+   "uv_index_max": 2.2,
    "wind_speed_max_kmh": 11.1,
    "humidity_avg_pct": 88,
    "jma_weather_code": "200",
@@ -270,7 +256,7 @@
    "temp_min_c": -1.8,
    "precip_prob_max_pct": 2,
    "precip_sum_mm": 0.7,
-   "uv_index_max": 2.6,
+   "uv_index_max": 2.9,
    "wind_speed_max_kmh": 16.3,
    "humidity_avg_pct": 79,
    "jma_weather_code": null,
@@ -326,7 +312,7 @@
    "temp_min_c": 0.5,
    "precip_prob_max_pct": 100,
    "precip_sum_mm": 9.8,
-   "uv_index_max": 0.5,
+   "uv_index_max": 2.2,
    "wind_speed_max_kmh": 17.1,
    "humidity_avg_pct": 93,
    "jma_weather_code": null,
@@ -354,7 +340,7 @@
    "temp_min_c": -2.0,
    "precip_prob_max_pct": 59,
    "precip_sum_mm": 0.1,
-   "uv_index_max": 3.0,
+   "uv_index_max": 3.2,
    "wind_speed_max_kmh": 31.7,
    "humidity_avg_pct": 74,
    "jma_weather_code": null,
@@ -382,7 +368,7 @@
    "temp_min_c": -3.0,
    "precip_prob_max_pct": 44,
    "precip_sum_mm": 0.2,
-   "uv_index_max": 3.0,
+   "uv_index_max": 2.4,
    "wind_speed_max_kmh": 23.2,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,

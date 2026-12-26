@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T20:08:09+09:00",
- "generated_at_epoch_ms": 1798283289000,
- "current_updated_at": "2026-12-26T20:13:37+09:00",
- "current_updated_at_epoch_ms": 1798283617000,
+ "generated_at": "2026-12-26T20:32:37+09:00",
+ "generated_at_epoch_ms": 1798284757000,
  "point": {
   "id": "minamata",
   "name": "水俣",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.7,
-  "apparent_temp_c": -3.0,
+  "temp_c": 3.9,
+  "apparent_temp_c": -2.9,
   "weather_code": 1,
-  "wind_speed_kmh": 18.0,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 60,
-  "pressure_hpa": 1024.4,
+  "wind_speed_kmh": 19.4,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 62,
+  "pressure_hpa": 1024.5,
   "dew_point_c": -1.5,
-  "observed_at": "2026-12-26T20:00:00+09:00",
+  "observed_at": "2026-12-26T20:20:00+09:00",
   "amedas_station_code": "86451",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "430030",
   "area_name": "天草・芦北地方",
-  "issued_at": "2026-12-26T16:58:00+09:00",
+  "issued_at": "2026-12-26T20:16:00+09:00",
   "office": "熊本地方気象台",
-  "headline": "熊本県では、強風や大雪、高波、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。熊本、阿蘇、球磨地方では、低温に注意してください。",
+  "headline": "熊本、天草・芦北地方では風雪に、熊本県では大雪や高波、竜巻などの激しい突風、落雷、電線等への着雪に、熊本、阿蘇、球磨地方では低温に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -58,18 +56,18 @@
     ]
    },
    {
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "発表",
+    "notes": []
+   },
+   {
     "name": "雷注意報",
     "code": "14",
     "status": "継続",
     "notes": [
      "竜巻"
     ]
-   },
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
    },
    {
     "name": "波浪注意報",
@@ -123,7 +121,7 @@
   "temp_min_c": -2.0,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 1.5,
-  "uv_index_max": 1.4,
+  "uv_index_max": 2.3,
   "wind_speed_max_kmh": 33.9,
   "humidity_avg_pct": 72,
   "jma_weather_code": "205",
@@ -151,7 +149,7 @@
   "temp_min_c": 6.1,
   "precip_prob_max_pct": 55,
   "precip_sum_mm": 1.2,
-  "uv_index_max": 3.0,
+  "uv_index_max": 2.0,
   "wind_speed_max_kmh": 26.0,
   "humidity_avg_pct": 69,
   "jma_weather_code": "202",
@@ -208,7 +206,7 @@
    "temp_min_c": -2.0,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 1.5,
-   "uv_index_max": 1.4,
+   "uv_index_max": 2.3,
    "wind_speed_max_kmh": 33.9,
    "humidity_avg_pct": 72,
    "jma_weather_code": "205",
@@ -236,7 +234,7 @@
    "temp_min_c": 6.1,
    "precip_prob_max_pct": 55,
    "precip_sum_mm": 1.2,
-   "uv_index_max": 3.0,
+   "uv_index_max": 2.0,
    "wind_speed_max_kmh": 26.0,
    "humidity_avg_pct": 69,
    "jma_weather_code": "202",
@@ -264,7 +262,7 @@
    "temp_min_c": 5.3,
    "precip_prob_max_pct": 14,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 3.7,
+   "uv_index_max": 3.5,
    "wind_speed_max_kmh": 27.9,
    "humidity_avg_pct": 60,
    "jma_weather_code": null,
@@ -320,7 +318,7 @@
    "temp_min_c": 9.5,
    "precip_prob_max_pct": 98,
    "precip_sum_mm": 7.2,
-   "uv_index_max": 0.7,
+   "uv_index_max": 0.9,
    "wind_speed_max_kmh": 36.8,
    "humidity_avg_pct": 78,
    "jma_weather_code": null,
@@ -348,7 +346,7 @@
    "temp_min_c": 3.8,
    "precip_prob_max_pct": 88,
    "precip_sum_mm": 2.1,
-   "uv_index_max": 1.4,
+   "uv_index_max": 1.9,
    "wind_speed_max_kmh": 29.9,
    "humidity_avg_pct": 72,
    "jma_weather_code": null,
@@ -376,7 +374,7 @@
    "temp_min_c": 3.5,
    "precip_prob_max_pct": 44,
    "precip_sum_mm": 0.4,
-   "uv_index_max": 2.1,
+   "uv_index_max": 2.6,
    "wind_speed_max_kmh": 28.7,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
