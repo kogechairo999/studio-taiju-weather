@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T00:11:35+09:00",
  "generated_at_epoch_ms": 1798297895000,
- "current_updated_at": "2026-12-27T00:40:38+09:00",
- "current_updated_at_epoch_ms": 1798299638000,
+ "current_updated_at": "2026-12-27T00:50:36+09:00",
+ "current_updated_at_epoch_ms": 1798300236000,
  "point": {
   "id": "kure",
   "name": "呉",
@@ -21,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 1.9,
+  "temp_c": 1.6,
   "apparent_temp_c": null,
   "weather_code": 1,
-  "wind_speed_kmh": 20.9,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 57,
+  "wind_speed_kmh": 22.0,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 53,
   "pressure_hpa": 1020.6,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T00:30:00+09:00",
+  "observed_at": "2026-12-27T00:40:00+09:00",
   "amedas_station_code": "67511",
   "field_sources": {
    "temp_c": "jma",
