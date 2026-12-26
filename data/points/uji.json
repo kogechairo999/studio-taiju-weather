@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T00:00:50+09:00",
- "generated_at_epoch_ms": 1798297250000,
- "current_updated_at": "2026-12-27T00:10:42+09:00",
- "current_updated_at_epoch_ms": 1798297842000,
+ "generated_at": "2026-12-27T00:11:35+09:00",
+ "generated_at_epoch_ms": 1798297895000,
  "point": {
   "id": "uji",
   "name": "宇治",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 0.9,
-  "apparent_temp_c": -3.3,
+  "apparent_temp_c": -3.5,
   "weather_code": 0,
   "wind_speed_kmh": 7.9,
   "wind_direction_deg": 247.5,
   "humidity_pct": 69,
   "pressure_hpa": 1016.9,
-  "dew_point_c": -5.8,
+  "dew_point_c": -6.1,
   "observed_at": "2026-12-27T00:00:00+09:00",
   "amedas_station_code": "61326",
   "field_sources": {

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T00:00:50+09:00",
- "generated_at_epoch_ms": 1798297250000,
- "current_updated_at": "2026-12-27T00:10:42+09:00",
- "current_updated_at_epoch_ms": 1798297842000,
+ "generated_at": "2026-12-27T00:11:35+09:00",
+ "generated_at_epoch_ms": 1798297895000,
  "point": {
   "id": "iida",
   "name": "飯田",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 3.2,
   "wind_direction_deg": 247.5,
   "humidity_pct": 71,
-  "pressure_hpa": 1015.9,
-  "dew_point_c": -11.7,
+  "pressure_hpa": 1016.0,
+  "dew_point_c": -12.0,
   "observed_at": "2026-12-27T00:00:00+09:00",
   "amedas_station_code": "48767",
   "field_sources": {

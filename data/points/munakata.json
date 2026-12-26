@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T00:00:50+09:00",
- "generated_at_epoch_ms": 1798297250000,
- "current_updated_at": "2026-12-27T00:10:42+09:00",
- "current_updated_at_epoch_ms": 1798297842000,
+ "generated_at": "2026-12-27T00:11:35+09:00",
+ "generated_at_epoch_ms": 1798297895000,
  "point": {
   "id": "munakata",
   "name": "宗像",
@@ -28,7 +26,7 @@
   "wind_direction_deg": 292.5,
   "humidity_pct": 39,
   "pressure_hpa": 1025.4,
-  "dew_point_c": -7.5,
+  "dew_point_c": -7.3,
   "observed_at": "2026-12-27T00:00:00+09:00",
   "amedas_station_code": "82046",
   "field_sources": {
