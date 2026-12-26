@@ -51,7 +51,7 @@ jobs:
         env:
           SORAIRA_API_KEY: ${{ secrets.SORAIRA_API_KEY }}
         run: python3 tools/report_summary.py
-                continue-on-error: true
+        continue-on-error: true
       
       - name: Commit and push
         run: |
