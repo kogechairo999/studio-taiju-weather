@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T05:45:03+09:00",
  "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:22:14+09:00",
- "current_updated_at_epoch_ms": 1798320134000,
+ "current_updated_at": "2026-12-27T06:30:45+09:00",
+ "current_updated_at_epoch_ms": 1798320645000,
  "point": {
   "id": "izumi-kagoshima",
   "name": "出水",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.3,
+  "temp_c": 2.4,
   "apparent_temp_c": -1.7,
   "weather_code": 1,
-  "wind_speed_kmh": 6.1,
+  "wind_speed_kmh": 7.6,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 59,
+  "humidity_pct": 60,
   "pressure_hpa": 1024.3,
   "dew_point_c": -3.0,
-  "observed_at": "2026-12-27T06:10:00+09:00",
+  "observed_at": "2026-12-27T06:20:00+09:00",
   "amedas_station_code": "86451",
   "field_sources": {
    "temp_c": "jma",

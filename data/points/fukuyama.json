@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T05:45:03+09:00",
  "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:22:14+09:00",
- "current_updated_at_epoch_ms": 1798320134000,
+ "current_updated_at": "2026-12-27T06:30:45+09:00",
+ "current_updated_at_epoch_ms": 1798320645000,
  "point": {
   "id": "fukuyama",
   "name": "福山",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.5,
+  "temp_c": -0.4,
   "apparent_temp_c": -5.1,
   "weather_code": 1,
-  "wind_speed_kmh": 10.4,
+  "wind_speed_kmh": 11.2,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 74,
+  "humidity_pct": 71,
   "pressure_hpa": 1021.5,
   "dew_point_c": -4.8,
-  "observed_at": "2026-12-27T06:10:00+09:00",
+  "observed_at": "2026-12-27T06:20:00+09:00",
   "amedas_station_code": "67401",
   "field_sources": {
    "temp_c": "jma",

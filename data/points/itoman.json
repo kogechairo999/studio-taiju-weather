@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T05:45:03+09:00",
  "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:22:14+09:00",
- "current_updated_at_epoch_ms": 1798320134000,
+ "current_updated_at": "2026-12-27T06:30:45+09:00",
+ "current_updated_at_epoch_ms": 1798320645000,
  "point": {
   "id": "itoman",
   "name": "糸満",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.4,
+  "temp_c": 13.2,
   "apparent_temp_c": 8.6,
   "weather_code": 1,
-  "wind_speed_kmh": 29.2,
+  "wind_speed_kmh": 32.8,
   "wind_direction_deg": 0.0,
   "humidity_pct": 68,
   "pressure_hpa": 1024.4,
   "dew_point_c": 7.1,
-  "observed_at": "2026-12-27T06:10:00+09:00",
+  "observed_at": "2026-12-27T06:20:00+09:00",
   "amedas_station_code": "91236",
   "field_sources": {
    "temp_c": "jma",

@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T05:45:03+09:00",
  "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:22:14+09:00",
- "current_updated_at_epoch_ms": 1798320134000,
+ "current_updated_at": "2026-12-27T06:30:45+09:00",
+ "current_updated_at_epoch_ms": 1798320645000,
  "point": {
   "id": "osaka",
   "name": "大阪",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.8,
+  "temp_c": 1.7,
   "apparent_temp_c": -3.4,
   "weather_code": 0,
-  "wind_speed_kmh": 15.1,
+  "wind_speed_kmh": 17.6,
   "wind_direction_deg": 247.5,
   "humidity_pct": 53,
   "pressure_hpa": 1019.3,
   "dew_point_c": -5.7,
-  "observed_at": "2026-12-27T06:10:00+09:00",
+  "observed_at": "2026-12-27T06:20:00+09:00",
   "amedas_station_code": "62078",
   "field_sources": {
    "temp_c": "jma",
