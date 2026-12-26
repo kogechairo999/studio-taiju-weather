@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "fukushima",
   "name": "福島",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 0.7,
-  "apparent_temp_c": -4.2,
+  "apparent_temp_c": -4.4,
   "weather_code": 2,
   "wind_speed_kmh": 14.0,
   "wind_direction_deg": 315.0,

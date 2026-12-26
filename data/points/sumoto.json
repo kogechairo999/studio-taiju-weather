@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "sumoto",
   "name": "洲本",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 4.2,
-  "apparent_temp_c": 0.6,
-  "weather_code": 2,
+  "apparent_temp_c": 0.7,
+  "weather_code": 1,
   "wind_speed_kmh": 26.6,
   "wind_direction_deg": 270.0,
   "humidity_pct": 73,
@@ -40,15 +38,15 @@
  },
  "today": {
   "date": "2026-12-26",
-  "weather_code": 71,
-  "temp_max_c": 7.0,
+  "weather_code": 75,
+  "temp_max_c": 9.0,
   "temp_min_c": 1.7,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 18.9,
   "uv_index_max": 2.8,
   "wind_speed_max_kmh": 23.5,
   "humidity_avg_pct": 71,
-  "jma_weather_code": "340",
+  "jma_weather_code": "406",
   "sunrise": "2026-12-26T07:04",
   "sunset": "2026-12-26T16:56",
   "field_sources": {

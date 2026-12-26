@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -22,11 +20,11 @@
  ],
  "current": {
   "temp_c": 3.6,
-  "apparent_temp_c": -4.3,
+  "apparent_temp_c": -4.4,
   "weather_code": 2,
   "wind_speed_kmh": 42.5,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 66,
+  "humidity_pct": 67,
   "observed_at": "2026-12-26T11:40:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
@@ -66,15 +64,15 @@
  },
  "tomorrow": {
   "date": "2026-12-27",
-  "weather_code": 3,
+  "weather_code": 71,
   "temp_max_c": 6.0,
   "temp_min_c": 1.0,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 40,
   "precip_sum_mm": 5.4,
   "uv_index_max": 2.5,
   "wind_speed_max_kmh": 27.7,
   "humidity_avg_pct": 76,
-  "jma_weather_code": "270",
+  "jma_weather_code": "413",
   "sunrise": "2026-12-27T07:21",
   "sunset": "2026-12-27T17:20",
   "field_sources": {

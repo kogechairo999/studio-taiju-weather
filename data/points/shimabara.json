@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 5.7,
-  "apparent_temp_c": -2.8,
+  "apparent_temp_c": -2.7,
   "weather_code": 1,
   "wind_speed_kmh": 16.2,
   "wind_direction_deg": 337.5,
@@ -66,15 +64,15 @@
  },
  "tomorrow": {
   "date": "2026-12-27",
-  "weather_code": 3,
+  "weather_code": 71,
   "temp_max_c": 6.0,
   "temp_min_c": 1.0,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 40,
   "precip_sum_mm": 2.9,
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 27.2,
   "humidity_avg_pct": 82,
-  "jma_weather_code": "270",
+  "jma_weather_code": "413",
   "sunrise": "2026-12-27T07:19",
   "sunset": "2026-12-27T17:19",
   "field_sources": {

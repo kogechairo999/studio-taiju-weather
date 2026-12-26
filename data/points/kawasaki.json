@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "kawasaki",
   "name": "川崎",
@@ -26,7 +24,7 @@
   "weather_code": 3,
   "wind_speed_kmh": 33.5,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 40,
+  "humidity_pct": 38,
   "observed_at": "2026-12-26T11:40:00+09:00",
   "amedas_station_code": "44166",
   "field_sources": {

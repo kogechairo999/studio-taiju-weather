@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T11:00:49+09:00",
- "generated_at_epoch_ms": 1798250449000,
- "current_updated_at": "2026-12-26T11:50:39+09:00",
- "current_updated_at_epoch_ms": 1798253439000,
+ "generated_at": "2026-12-26T11:52:40+09:00",
+ "generated_at_epoch_ms": 1798253560000,
  "point": {
   "id": "mishima",
   "name": "三島",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 6.2,
-  "apparent_temp_c": 6.8,
-  "weather_code": 0,
+  "apparent_temp_c": 7.1,
+  "weather_code": 1,
   "wind_speed_kmh": 11.2,
   "wind_direction_deg": 135.0,
   "humidity_pct": 83,
