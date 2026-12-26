@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T04:00:50+09:00",
- "generated_at_epoch_ms": 1798311650000,
- "current_updated_at": "2026-12-27T04:30:51+09:00",
- "current_updated_at_epoch_ms": 1798313451000,
+ "generated_at": "2026-12-27T04:38:56+09:00",
+ "generated_at_epoch_ms": 1798313936000,
  "point": {
   "id": "yao",
   "name": "八尾",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.6,
-  "apparent_temp_c": -2.5,
+  "apparent_temp_c": -2.6,
   "weather_code": 0,
-  "wind_speed_kmh": 28.1,
+  "wind_speed_kmh": 24.1,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 65,
-  "pressure_hpa": 1018.4,
-  "dew_point_c": -3.9,
-  "observed_at": "2026-12-27T04:20:00+09:00",
+  "humidity_pct": 64,
+  "pressure_hpa": 1018.6,
+  "dew_point_c": -4.2,
+  "observed_at": "2026-12-27T04:30:00+09:00",
   "amedas_station_code": "62096",
   "field_sources": {
    "temp_c": "jma",
@@ -45,31 +43,15 @@
  "warnings": {
   "area_code": "270000",
   "area_name": "大阪府",
-  "issued_at": "2026-12-26T22:58:00+09:00",
+  "issued_at": "2026-12-27T04:21:00+09:00",
   "office": "大阪管区気象台",
-  "headline": "大阪府では、風雪や大雪、高波、落雷に注意してください。",
+  "headline": "大阪府では、強風や高波に注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
    },
    {
     "name": "波浪注意報",

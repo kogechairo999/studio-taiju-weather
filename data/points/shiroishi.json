@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T04:00:50+09:00",
- "generated_at_epoch_ms": 1798311650000,
- "current_updated_at": "2026-12-27T04:30:51+09:00",
- "current_updated_at_epoch_ms": 1798313451000,
+ "generated_at": "2026-12-27T04:38:56+09:00",
+ "generated_at_epoch_ms": 1798313936000,
  "point": {
   "id": "shiroishi",
   "name": "白石",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -5.4,
-  "apparent_temp_c": -7.8,
+  "apparent_temp_c": -7.7,
   "weather_code": 0,
   "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 92,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 93,
   "pressure_hpa": 1013.8,
-  "dew_point_c": -6.9,
-  "observed_at": "2026-12-27T04:20:00+09:00",
+  "dew_point_c": -7.0,
+  "observed_at": "2026-12-27T04:30:00+09:00",
   "amedas_station_code": "34461",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,18 @@
  },
  "warnings": {
   "area_code": "040020",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "西部",
+  "issued_at": "2026-12-27T04:09:00+09:00",
+  "office": "仙台管区気象台",
+  "headline": "宮城県では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。",
+  "items": [
+   {
+    "name": "乾燥注意報",
+    "code": "21",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

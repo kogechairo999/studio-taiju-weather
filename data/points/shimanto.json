@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T04:00:50+09:00",
- "generated_at_epoch_ms": 1798311650000,
- "current_updated_at": "2026-12-27T04:30:51+09:00",
- "current_updated_at_epoch_ms": 1798313451000,
+ "generated_at": "2026-12-27T04:38:56+09:00",
+ "generated_at_epoch_ms": 1798313936000,
  "point": {
   "id": "shimanto",
   "name": "四万十",
@@ -24,12 +22,12 @@
   "temp_c": -0.7,
   "apparent_temp_c": -5.2,
   "weather_code": 1,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1022.8,
+  "humidity_pct": 86,
+  "pressure_hpa": 1022.7,
   "dew_point_c": -7.6,
-  "observed_at": "2026-12-27T04:20:00+09:00",
+  "observed_at": "2026-12-27T04:30:00+09:00",
   "amedas_station_code": "74381",
   "field_sources": {
    "temp_c": "jma",
