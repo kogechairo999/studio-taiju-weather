@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T01:13:40+09:00",
  "generated_at_epoch_ms": 1798301620000,
- "current_updated_at": "2026-12-27T01:15:00+09:00",
- "current_updated_at_epoch_ms": 1798301700000,
+ "current_updated_at": "2026-12-27T01:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798302039000,
  "point": {
   "id": "owase",
   "name": "尾鷲",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.5,
+  "temp_c": 3.4,
   "apparent_temp_c": -0.8,
   "weather_code": 0,
-  "wind_speed_kmh": 20.5,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 47,
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 48,
   "pressure_hpa": 1016.4,
   "dew_point_c": -5.3,
-  "observed_at": "2026-12-27T01:00:00+09:00",
+  "observed_at": "2026-12-27T01:10:00+09:00",
   "amedas_station_code": "53378",
   "field_sources": {
    "temp_c": "jma",
