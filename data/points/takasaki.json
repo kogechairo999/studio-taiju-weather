@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T12:01:01+09:00",
- "generated_at_epoch_ms": 1798254061000,
- "current_updated_at": "2026-12-26T12:50:36+09:00",
- "current_updated_at_epoch_ms": 1798257036000,
+ "generated_at": "2026-12-26T13:01:01+09:00",
+ "generated_at_epoch_ms": 1798257661000,
  "point": {
   "id": "takasaki",
   "name": "高崎",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 4.9,
-  "apparent_temp_c": 0.4,
+  "apparent_temp_c": -0.1,
   "weather_code": 0,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 22.3,
   "wind_direction_deg": 337.5,
   "humidity_pct": 35,
-  "observed_at": "2026-12-26T12:40:00+09:00",
+  "observed_at": "2026-12-26T12:50:00+09:00",
   "amedas_station_code": "42251",
   "field_sources": {
    "temp_c": "jma",
@@ -372,7 +370,7 @@
    "temp_c": -2.6,
    "humidity_pct": 61,
    "wind_speed_kmh": 5.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -382,7 +380,7 @@
    "temp_c": -2.9,
    "humidity_pct": 60,
    "wind_speed_kmh": 5.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -392,7 +390,7 @@
    "temp_c": -3.2,
    "humidity_pct": 61,
    "wind_speed_kmh": 5.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -402,7 +400,7 @@
    "temp_c": -3.4,
    "humidity_pct": 62,
    "wind_speed_kmh": 5.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -412,7 +410,7 @@
    "temp_c": -3.6,
    "humidity_pct": 63,
    "wind_speed_kmh": 4.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -422,7 +420,7 @@
    "temp_c": -3.8,
    "humidity_pct": 66,
    "wind_speed_kmh": 4.5,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -432,7 +430,7 @@
    "temp_c": -3.9,
    "humidity_pct": 65,
    "wind_speed_kmh": 3.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -442,7 +440,7 @@
    "temp_c": -3.4,
    "humidity_pct": 62,
    "wind_speed_kmh": 1.6,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
