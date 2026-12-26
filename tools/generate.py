@@ -389,7 +389,10 @@ def fetch_open_meteo(point):
         "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
         "precipitation_probability_max,precipitation_sum,uv_index_max,"
         "wind_speed_10m_max,sunrise,sunset"
-        "&timezone=Asia%2FTokyo&forecast_days=3"
+        # 日別は「今日から7日分」を出すため8日分取る（生成時刻が日付の
+        # 境目に寄っても7日分が欠けないように1日余らせる）。
+        # 時間別の出力は build_point で従来どおり3日分に絞る
+        "&timezone=Asia%2FTokyo&forecast_days=8"
     )
     raw = fetch_json(url)
     cur = raw.get("current") or {}
@@ -721,13 +724,21 @@ def build_point(point, jma, series, now):
             "source": series["source"],
         })
 
+    # 日別は今日から7日分を「days」配列で出す（アプリの「日ごとの予報」を
+    # 1週間分にするため）。従来の today／tomorrow／day_after_tomorrow の
+    # 3キーは、古い読み手のために同じ中身で残す
+    day_list = [
+        build_day((today + timedelta(days=i)).isoformat(),
+                  series_daily, series["source"], jma_days)
+        for i in range(7)
+    ]
     days = {
-        "today": build_day(today.isoformat(), series_daily, series["source"], jma_days),
-        "tomorrow": build_day(tomorrow.isoformat(), series_daily, series["source"], jma_days),
-        "day_after_tomorrow": build_day(day_after.isoformat(), series_daily, series["source"], jma_days),
+        "today": day_list[0],
+        "tomorrow": day_list[1],
+        "day_after_tomorrow": day_list[2],
     }
     used = set(cur_sources.values()) | {series["source"]}
-    for d in days.values():
+    for d in day_list:
         used |= set(d["field_sources"].values())
 
     return {
@@ -748,6 +759,7 @@ def build_point(point, jma, series, now):
         "today": days["today"],
         "tomorrow": days["tomorrow"],
         "day_after_tomorrow": days["day_after_tomorrow"],
+        "days": day_list,
         "hourly": hourly_out,
         "hourly_step_hours": series["hour_step"],
     }
