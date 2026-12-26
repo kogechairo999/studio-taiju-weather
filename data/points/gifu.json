@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T00:00:50+09:00",
  "generated_at_epoch_ms": 1798297250000,
- "current_updated_at": "2026-12-27T00:06:41+09:00",
- "current_updated_at_epoch_ms": 1798297601000,
+ "current_updated_at": "2026-12-27T00:10:42+09:00",
+ "current_updated_at_epoch_ms": 1798297842000,
  "point": {
   "id": "gifu",
   "name": "岐阜",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.8,
+  "temp_c": 0.9,
   "apparent_temp_c": -4.6,
   "weather_code": 1,
   "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 64,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 63,
   "pressure_hpa": 1015.8,
   "dew_point_c": -7.7,
-  "observed_at": "2026-12-26T23:50:00+09:00",
+  "observed_at": "2026-12-27T00:00:00+09:00",
   "amedas_station_code": "52586",
   "field_sources": {
    "temp_c": "jma",
