@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T00:11:35+09:00",
- "generated_at_epoch_ms": 1798297895000,
- "current_updated_at": "2026-12-27T00:50:36+09:00",
- "current_updated_at_epoch_ms": 1798300236000,
+ "generated_at": "2026-12-27T01:00:50+09:00",
+ "generated_at_epoch_ms": 1798300850000,
  "point": {
   "id": "yonaguni",
   "name": "与那国",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 14.1,
-  "apparent_temp_c": 8.6,
+  "apparent_temp_c": 8.4,
   "weather_code": 3,
-  "wind_speed_kmh": 38.2,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 63,
-  "pressure_hpa": 1027.4,
-  "dew_point_c": 10.5,
-  "observed_at": "2026-12-27T00:40:00+09:00",
+  "wind_speed_kmh": 38.9,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 64,
+  "pressure_hpa": 1027.5,
+  "dew_point_c": 10.6,
+  "observed_at": "2026-12-27T00:50:00+09:00",
   "amedas_station_code": "94017",
   "field_sources": {
    "temp_c": "jma",

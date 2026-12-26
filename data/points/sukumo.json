@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T00:11:35+09:00",
- "generated_at_epoch_ms": 1798297895000,
- "current_updated_at": "2026-12-27T00:50:36+09:00",
- "current_updated_at_epoch_ms": 1798300236000,
+ "generated_at": "2026-12-27T01:00:50+09:00",
+ "generated_at_epoch_ms": 1798300850000,
  "point": {
   "id": "sukumo",
   "name": "宿毛",
@@ -21,15 +19,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 3.3,
+  "temp_c": 3.2,
   "apparent_temp_c": null,
   "weather_code": 80,
-  "wind_speed_kmh": 8.6,
+  "wind_speed_kmh": 11.5,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 64,
+  "humidity_pct": 66,
   "pressure_hpa": 1021.0,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T00:40:00+09:00",
+  "observed_at": "2026-12-27T00:50:00+09:00",
   "amedas_station_code": "74447",
   "field_sources": {
    "temp_c": "jma",
@@ -84,10 +82,10 @@
   "temp_max_c": 8.0,
   "temp_min_c": 3.0,
   "precip_prob_max_pct": 20,
-  "precip_sum_mm": 1.1,
+  "precip_sum_mm": 0.9,
   "uv_index_max": null,
   "wind_speed_max_kmh": 53.6,
-  "humidity_avg_pct": 66,
+  "humidity_avg_pct": 65,
   "jma_weather_code": "210",
   "sunrise": null,
   "sunset": null,
@@ -158,10 +156,10 @@
    "temp_max_c": 8.0,
    "temp_min_c": 3.0,
    "precip_prob_max_pct": 20,
-   "precip_sum_mm": 1.1,
+   "precip_sum_mm": 0.9,
    "uv_index_max": null,
    "wind_speed_max_kmh": 53.6,
-   "humidity_avg_pct": 66,
+   "humidity_avg_pct": 65,
    "jma_weather_code": "210",
    "sunrise": null,
    "sunset": null,
@@ -347,19 +345,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-27T00:00:00+09:00",
-   "temp_c": 2.0,
-   "humidity_pct": 68.7,
-   "wind_speed_kmh": 53.3,
-   "wind_direction_deg": 310.2,
-   "dew_point_c": null,
-   "pressure_hpa": 1021.0,
-   "precip_prob_pct": null,
-   "precip_mm": 0.2,
-   "weather_code": 80,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-27T01:00:00+09:00",
    "temp_c": 1.8,
