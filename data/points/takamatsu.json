@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T16:44:49+09:00",
- "generated_at_epoch_ms": 1798271089000,
- "current_updated_at": "2026-12-26T16:46:04+09:00",
- "current_updated_at_epoch_ms": 1798271164000,
+ "generated_at": "2026-12-26T16:47:36+09:00",
+ "generated_at_epoch_ms": 1798271256000,
  "point": {
   "id": "takamatsu",
   "name": "高松",
