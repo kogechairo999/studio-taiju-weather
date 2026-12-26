@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T01:00:50+09:00",
- "generated_at_epoch_ms": 1798300850000,
- "current_updated_at": "2026-12-27T01:10:36+09:00",
- "current_updated_at_epoch_ms": 1798301436000,
+ "generated_at": "2026-12-27T01:13:40+09:00",
+ "generated_at_epoch_ms": 1798301620000,
  "point": {
   "id": "asahi",
   "name": "旭",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "120020",
-  "area_name": "北東部",
-  "issued_at": "2026-12-26T22:57:00+09:00",
-  "office": "銚子地方気象台",
-  "headline": "北東部、南部では、高波に注意してください。",
-  "items": [
-   {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

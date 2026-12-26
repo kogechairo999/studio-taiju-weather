@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T01:00:50+09:00",
- "generated_at_epoch_ms": 1798300850000,
- "current_updated_at": "2026-12-27T01:10:36+09:00",
- "current_updated_at_epoch_ms": 1798301436000,
+ "generated_at": "2026-12-27T01:13:40+09:00",
+ "generated_at_epoch_ms": 1798301620000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -45,15 +43,23 @@
  "warnings": {
   "area_code": "120030",
   "area_name": "南部",
-  "issued_at": "2026-12-26T22:57:00+09:00",
+  "issued_at": "2026-12-27T01:07:00+09:00",
   "office": "銚子地方気象台",
-  "headline": "北東部、南部では、高波に注意してください。",
+  "headline": "南部では、強風や高波に注意してください。",
   "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   },
    {
     "name": "波浪注意報",
     "code": "16",
     "status": "継続",
-    "notes": []
+    "notes": [
+     "うねり"
+    ]
    }
   ],
   "source": "jma-warning",
