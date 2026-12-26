@@ -21,7 +21,8 @@
 実行の形：
 - update-current ワークフロー（10分ごと）から呼ばれる。補助データの
   生成が現在値の更新を止めないよう、このスクリプトは失敗しても
-  終了コード 0 で終わり、理由を標準出力に残す。
+  終了コード 0 で終わり、理由を標準出力に残す。依存モジュールの
+  import の失敗も同じ扱いで、try の外では落とさない。
 - Firestore の API キーは環境変数 SORAIRA_API_KEY（Actions では
   Secrets から渡す）。地元では export_reports.api_key() が
   google-services.json から読む。キーが無い環境では
@@ -44,9 +45,16 @@ from datetime import datetime, timezone, timedelta
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import export_reports
-import report_trust
-from report_trust import report_rain
+try:
+    import export_reports
+    import report_trust
+    from report_trust import report_rain
+    _IMPORT_ERROR = None
+except Exception as e:  # 依存モジュール側の破損でも、このスクリプトの
+    # import で落ちて現在値の更新を止めないよう、失敗はここで受け止め、
+    # main() が理由を残して終了コード 0 で終わる（2026-12-26 の
+    # export_reports.py Base64 化事故の再発防止）。
+    _IMPORT_ERROR = e
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JST = timezone(timedelta(hours=9))
@@ -209,6 +217,11 @@ def api_key_available():
 
 
 def main():
+    if _IMPORT_ERROR is not None:
+        print(f"report_summary: failed (import: "
+              f"{type(_IMPORT_ERROR).__name__}: {_IMPORT_ERROR})")
+        return 0
+
     args = sys.argv[1:]
 
     def opt(name, default=None):
@@ -238,9 +251,13 @@ def main():
         print(f"report_summary: failed ({type(e).__name__}: {e})")
         return 0
 
-    os.makedirs(os.path.dirname(out_path), exist_ok=True)
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(doc, f, ensure_ascii=False, indent=1)
+    try:
+        os.makedirs(os.path.dirname(out_path), exist_ok=True)
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(doc, f, ensure_ascii=False, indent=1)
+    except Exception as e:  # 書き出しの失敗でも現在値の更新を止めない
+        print(f"report_summary: failed (write: {type(e).__name__}: {e})")
+        return 0
     print(f"report_summary: 報告 {len(reports)} 件 → サマリ {len(doc['points'])} 地点"
           f" → {out_path}")
     return 0

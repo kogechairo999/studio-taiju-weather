@@ -1,1 +1,128 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnqbroibLjgoLjgojjgYbjgIzjgYTjgb7jga7nqbrjgpLloLHlkYrjgI3jga4gRmlyZXN0b3JlIOKGkiBqc29ubCDmm7jjgY3lh7rjgZfvvIgyMDI2LTEyLTI2IOaWsOiore+8ieOAggoK5L+h6aC85bqm44OR44Kk44OX44Op44Kk44Oz77yIcmVwb3J0X3RydXN0LnB577yJ44Go57K+5bqm5qSc6Ki877yIdmVyaWZ5X2ZvcmVjYXN0LnB577yJ44Gu5p2Q5paZ44KS5L2c44KL44CCCgotIOiqreOBv+WPluOCiuOBryBGaXJlc3RvcmUgUkVTVCDjga7jgb/vvIjljL/lkI3oqo3oqLzjgafjgrXjgqTjg7PjgqTjg7PjgZfjgabkuIDopqflj5blvpfvvInjgIIKICBTcGFyayDnhKHmlpnmnqDjga7nr4Tlm7Ljgafli5XjgY3jgIHov73liqDjga7pjbXjgoTjgrXjg7zjg5PjgrnjgqLjgqvjgqbjg7Pjg4jjga/kvb/jgo/jgarjgYTjgIIKLSDlh7rlipvlhYjjga7ml6Llrprjga8gfi93b3Jrc3BhY2Uvc29yYWlyby1tb3lvL3VzZXJfcmVwb3J0cy/vvIjlhazplovjg6rjg53jgrjjg4jjg6rjga7lpJbvvInjgIIKICDnkIbnlLHvvJp3ZWF0aGVyLXJlcG8g44GuIGRhdGEvIOOBryBnZW5lcmF0ZS55bWwg44GMIGBnaXQgYWRkIGRhdGFgIOOBp+S4uOOBlOOBqAogIOWFrOmWi+OBl+OBpuOBl+OBvuOBhuOBn+OCgeOAgXVpZCDjgpLlkKvjgoDooYzjgpIgZGF0YS8g44Gr44Gv572u44GL44Gq44GE44CCCi0g5q+O5Zue44CB5YWo5Lu244KS5Y+W44KK55u044GX44Gm5pu444GN5o+b44GI44KL77yI6KiC5q2j44O75Y+W44KK5raI44GX44GM5Y+N5pig44GV44KM44KL5b2i77yJ44CCCiAg5ZCM44GYIGRvY19pZCDjga8x6KGM44Gg44GR44CCCi0g5pmC5Yi744GvIEpTVCDooajoqJjvvIgiMjAyNi0xMi0yNVQyMjoyNSLvvInjgavjgZ3jgo3jgYjjgovjgILjgqLjg7zjgqvjgqTjg5blgbTjga4KICDmmYLliLvjgq3jg7zvvIhKU1Qg44GuICJZWVlZLU1NLUREVEhIOjAwIu+8ieOBqOeqgeOBjeWQiOOCj+OBm+OCieOCjOOCi+W9ouOAggotIHZlcmlmeV9mb3JlY2FzdC5weSDjga7ml6LlrZjjga7oqq3jgb/lj5bjgorlvaLlvI/jgavlkIjjgo/jgZvjgIFjb25kaXRpb24g44GvCiAgInJhaW4iIC8gIm5vX3JhaW4i77yIcmFpbmluZyDjgYvjgonlsI7lh7rvvInjgavmraPopo/ljJbjgZfjgIHlhYPjga7jg5Hjgr/jg7zjg7Pjga8KICBza3lfY29uZGl0aW9uIOOBq+aui+OBmeOAggoK5L2/44GE5pa5OgogIHB5dGhvbjMgdG9vbHMvZXhwb3J0X3JlcG9ydHMucHkgWy0tb3V0IDxwYXRoPl0KIiIiCmltcG9ydCBqc29uLCBvcywgc3lzLCB1cmxsaWIucmVxdWVzdApmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZXpvbmUsIHRpbWVkZWx0YQoKSlNUID0gdGltZXpvbmUodGltZWRlbHRhKGhvdXJzPTkpKQpQUk9KRUNUX0lEID0gInNvcmFpcm8tbW95byIKREVGQVVMVF9PVVQgPSBvcy5wYXRoLmV4cGFuZHVzZXIoIn4vd29ya3NwYWNlL3NvcmFpcm8tbW95by91c2VyX3JlcG9ydHMvZmlyZXN0b3JlX3JlcG9ydHMuanNvbmwiKQpHT09HTEVfU0VSVklDRVMgPSBvcy5wYXRoLmV4cGFuZHVzZXIoIn4vd29ya3NwYWNlL3NvcmFpcm8tbW95by9nb29nbGUtc2VydmljZXMuanNvbiIpCgoKZGVmIGFwaV9rZXkoKToKICAgIGsgPSBvcy5lbnZpcm9uLmdldCgiU09SQUlSQV9BUElfS0VZIikKICAgIGlmIGs6CiAgICAgICAgcmV0dXJuIGsKICAgIGRvYyA9IGpzb24ubG9hZChvcGVuKEdPT0dMRV9TRVJWSUNFUywgZW5jb2Rpbmc9InV0Zi04IikpCiAgICBmb3IgYyBpbiBkb2MuZ2V0KCJjbGllbnQiLCBbXSk6CiAgICAgICAgcGtnID0gYy5nZXQoImNsaWVudF9pbmZvIiwge30pLmdldCgiYW5kcm9pZF9jbGllbnRfaW5mbyIsIHt9KS5nZXQoInBhY2thZ2VfbmFtZSIpCiAgICAgICAga2V5cyA9IGMuZ2V0KCJhcGlfa2V5Iikgb3IgW10KICAgICAgICBpZiBwa2cgPT0gImpwLnN0dWRpb3RhaWp1LnRlbmtpZG9yaSIgYW5kIGtleXM6CiAgICAgICAgICAgIHJldHVybiBrZXlzWzBdWyJjdXJyZW50X2tleSJdCiAgICByYWlzZSBTeXN0ZW1FeGl0KCJBUEnjgq3jg7zjgYzopovjgaTjgYvjgorjgb7jgZvjgpPvvIhTT1JBSVJBX0FQSV9LRVkg44Gn5oyH5a6a44KC5Y+v77yJIikKCgpkZWYgcG9zdF9qc29uKHVybCwgcGF5bG9hZCwgaGVhZGVycz1Ob25lKToKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoCiAgICAgICAgdXJsLCBkYXRhPWpzb24uZHVtcHMocGF5bG9hZCkuZW5jb2RlKCksCiAgICAgICAgaGVhZGVycz17IkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIiwgKiooaGVhZGVycyBvciB7fSl9KQogICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcSwgdGltZW91dD0zMCkgYXMgcjoKICAgICAgICByZXR1cm4ganNvbi5sb2FkKHIpCgoKZGVmIGdldF9qc29uKHVybCwgaGVhZGVycz1Ob25lKToKICAgIHJlcSA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBoZWFkZXJzPWhlYWRlcnMgb3Ige30pCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKSBhcyByOgogICAgICAgIHJldHVybiBqc29uLmxvYWQocikKCgpkZWYgZmllbGQoZmllbGRzLCBuYW1lKToKICAgIHYgPSAoZmllbGRzIG9yIHt9KS5nZXQobmFtZSkgb3Ige30KICAgIGZvciBraW5kIGluICgic3RyaW5nVmFsdWUiLCAiYm9vbGVhblZhbHVlIiwgInRpbWVzdGFtcFZhbHVlIiwgImludGVnZXJWYWx1ZSIpOgogICAgICAgIGlmIGtpbmQgaW4gdjoKICAgICAgICAgICAgcmV0dXJuIHZba2luZF0KICAgIHJldHVybiBOb25lCgoKZGVmIGZldGNoX3Jvd3Moa2V5KToKICAgICIiIkZpcmVzdG9yZSDjga4gL3JlcG9ydHMg44KS5YWo5Lu25Y+W5b6X44GX44CB5q2j6KaP5YyW44GX44Gf6KGM44Gu44Oq44K544OI44KS6L+U44GZ44CCCgogICAgbWFpbigpIOOBruabuOOBjeWHuuOBl+OBqOOAgXJlcG9ydF9zdW1tYXJ5LnB5IOOBrumbhuioiOOBp+WQjOOBmOWPluW+l+OCkuS9v+OBhuOBn+OCgeOBrgogICAg5YiH44KK5Ye644GX77yIMjAyNi0xMi0yNuOAgXYxLjIuMCDjga7oqq3jgb/lh7rjgZfntYzot6/jgafov73liqDvvInjgIIKICAgICIiIgogICAgdG9rID0gcG9zdF9qc29uKAogICAgICAgIGYiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vdjEvYWNjb3VudHM6c2lnblVwP2tleT17a2V5fSIsCiAgICAgICAgeyJyZXR1cm5TZWN1cmVUb2tlbiI6IFRydWV9KVsiaWRUb2tlbiJdCiAgICBoZWFkZXJzID0geyJBdXRob3JpemF0aW9uIjogZiJCZWFyZXIge3Rva30ifQoKICAgIGRvY3MsIHBhZ2VfdG9rZW4gPSBbXSwgTm9uZQogICAgYmFzZSA9IChmImh0dHBzOi8vZmlyZXN0b3JlLmdvb2dsZWFwaXMuY29tL3YxL3Byb2plY3RzL3tQUk9KRUNUX0lEfSIKICAgICAgICAgICAgZiIvZGF0YWJhc2VzLyhkZWZhdWx0KS9kb2N1bWVudHMvcmVwb3J0cz9wYWdlU2l6ZT0zMDAiKQogICAgd2hpbGUgVHJ1ZToKICAgICAgICB1cmwgPSBiYXNlICsgKGYiJnBhZ2VUb2tlbj17cGFnZV90b2tlbn0iIGlmIHBhZ2VfdG9rZW4gZWxzZSAiIikKICAgICAgICBib2R5ID0gZ2V0X2pzb24odXJsLCBoZWFkZXJzKQogICAgICAgIGRvY3MuZXh0ZW5kKGJvZHkuZ2V0KCJkb2N1bWVudHMiLCBbXSkpCiAgICAgICAgcGFnZV90b2tlbiA9IGJvZHkuZ2V0KCJuZXh0UGFnZVRva2VuIikKICAgICAgICBpZiBub3QgcGFnZV90b2tlbjoKICAgICAgICAgICAgYnJlYWsKCiAgICByb3dzID0gW10KICAgIGZvciBkIGluIGRvY3M6CiAgICAgICAgZiA9IGQuZ2V0KCJmaWVsZHMiLCB7fSkKICAgICAgICB0c191dGMgPSBmaWVsZChmLCAicmVwb3J0ZWRfYXQiKQogICAgICAgIGlmIG5vdCB0c191dGM6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZHQgPSBkYXRldGltZS5mcm9taXNvZm9ybWF0KHRzX3V0Yy5yZXBsYWNlKCJaIiwgIiswMDowMCIpKS5hc3RpbWV6b25lKEpTVCkKICAgICAgICByYWluaW5nID0gYm9vbChmaWVsZChmLCAicmFpbmluZyIpKQogICAgICAgIHJvd3MuYXBwZW5kKHsKICAgICAgICAgICAgImRvY19pZCI6IGRbIm5hbWUiXS5zcGxpdCgiLyIpWy0xXSwKICAgICAgICAgICAgInBvaW50X2lkIjogZmllbGQoZiwgInBvaW50X2lkIiksCiAgICAgICAgICAgICJwb2ludF9uYW1lIjogZmllbGQoZiwgInBvaW50X25hbWUiKSwKICAgICAgICAgICAgInByZWZlY3R1cmUiOiBmaWVsZChmLCAicHJlZmVjdHVyZSIpLAogICAgICAgICAgICAiY29uZGl0aW9uIjogInJhaW4iIGlmIHJhaW5pbmcgZWxzZSAibm9fcmFpbiIsCiAgICAgICAgICAgICJza3lfY29uZGl0aW9uIjogZmllbGQoZiwgImNvbmRpdGlvbiIpLAogICAgICAgICAgICAicmFpbmluZyI6IHJhaW5pbmcsCiAgICAgICAgICAgICJ1aWQiOiBmaWVsZChmLCAidWlkIikgb3IgIiIsCiAgICAgICAgICAgICJyZXBvcnRlZF9hdCI6IGR0LnN0cmZ0aW1lKCIlWS0lbS0lZFQlSDolTSIpLAogICAgICAgICAgICAicmVwb3J0ZWRfYXRfdXRjIjogdHNfdXRjLAogICAgICAgICAgICAiYXBwX3ZlcnNpb24iOiBmaWVsZChmLCAiYXBwX3ZlcnNpb24iKSwKICAgICAgICB9KQogICAgcm93cy5zb3J0KGtleT1sYW1iZGEgcjogclsicmVwb3J0ZWRfYXQiXSkKICAgIHJldHVybiByb3dzCgoKZGVmIG1haW4oKToKICAgIGFyZ3MgPSBzeXMuYXJndlsxOl0KICAgIG91dF9wYXRoID0gYXJnc1thcmdzLmluZGV4KCItLW91dCIpICsgMV0gaWYgIi0tb3V0IiBpbiBhcmdzIGVsc2UgREVGQVVMVF9PVVQKICAgIGtleSA9IGFwaV9rZXkoKQogICAgcm93cyA9IGZldGNoX3Jvd3Moa2V5KQoKICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguZGlybmFtZShvdXRfcGF0aCksIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4ob3V0X3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZmg6CiAgICAgICAgZm9yIHIgaW4gcm93czoKICAgICAgICAgICAgZmgud3JpdGUoanNvbi5kdW1wcyhyLCBlbnN1cmVfYXNjaWk9RmFsc2UpICsgIlxuIikKICAgIHdpdGhfdWlkID0gc3VtKDEgZm9yIHIgaW4gcm93cyBpZiByWyJ1aWQiXSkKICAgIHByaW50KGYi5pu444GN5Ye644GXOiB7bGVuKHJvd3MpfSDku7bvvIh1aWQg44GC44KKIHt3aXRoX3VpZH0g5Lu277yJ4oaSIHtvdXRfcGF0aH0iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""空色もよう「いまの空を報告」の Firestore → jsonl 書き出し（2026-12-26 新設）。
+
+信頼度パイプライン（report_trust.py）と精度検証（verify_forecast.py）の材料を作る。
+
+- 読み取りは Firestore REST のみ（匿名認証でサインインして一覧取得）。
+  Spark 無料枠の範囲で動き、追加の鍵やサービスアカウントは使わない。
+- 出力先の既定は ~/workspace/sorairo-moyo/user_reports/（公開リポジトリの外）。
+  理由：weather-repo の data/ は generate.yml が `git add data` で丸ごと
+  公開してしまうため、uid を含む行を data/ には置かない。
+- 毎回、全件を取り直して書き換える（訂正・取り消しが反映される形）。
+  同じ doc_id は1行だけ。
+- 時刻は JST 表記（"2026-12-25T22:25"）にそろえる。アーカイブ側の
+  時刻キー（JST の "YYYY-MM-DDTHH:00"）と突き合わせられる形。
+- verify_forecast.py の既存の読み取り形式に合わせ、condition は
+  "rain" / "no_rain"（raining から導出）に正規化し、元のパターンは
+  sky_condition に残す。
+
+使い方:
+  python3 tools/export_reports.py [--out <path>]
+"""
+import json, os, sys, urllib.request
+from datetime import datetime, timezone, timedelta
+
+JST = timezone(timedelta(hours=9))
+PROJECT_ID = "sorairo-moyo"
+DEFAULT_OUT = os.path.expanduser("~/workspace/sorairo-moyo/user_reports/firestore_reports.jsonl")
+GOOGLE_SERVICES = os.path.expanduser("~/workspace/sorairo-moyo/google-services.json")
+
+
+def api_key():
+    k = os.environ.get("SORAIRA_API_KEY")
+    if k:
+        return k
+    doc = json.load(open(GOOGLE_SERVICES, encoding="utf-8"))
+    for c in doc.get("client", []):
+        pkg = c.get("client_info", {}).get("android_client_info", {}).get("package_name")
+        keys = c.get("api_key") or []
+        if pkg == "jp.studiotaiju.tenkidori" and keys:
+            return keys[0]["current_key"]
+    raise SystemExit("APIキーが見つかりません（SORAIRA_API_KEY で指定も可）")
+
+
+def post_json(url, payload, headers=None):
+    req = urllib.request.Request(
+        url, data=json.dumps(payload).encode(),
+        headers={"Content-Type": "application/json", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def get_json(url, headers=None):
+    req = urllib.request.Request(url, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def field(fields, name):
+    v = (fields or {}).get(name) or {}
+    for kind in ("stringValue", "booleanValue", "timestampValue", "integerValue"):
+        if kind in v:
+            return v[kind]
+    return None
+
+
+def fetch_rows(key):
+    """Firestore の /reports を全件取得し、正規化した行のリストを返す。
+
+    main() の書き出しと、report_summary.py の集計で同じ取得を使うための
+    切り出し（2026-12-26、v1.2.0 の読み出し経路で追加）。
+    """
+    tok = post_json(
+        f"https://identitytoolkit.googleapis.com/v1/accounts:signUp?key={key}",
+        {"returnSecureToken": True})["idToken"]
+    headers = {"Authorization": f"Bearer {tok}"}
+
+    docs, page_token = [], None
+    base = (f"https://firestore.googleapis.com/v1/projects/{PROJECT_ID}"
+            f"/databases/(default)/documents/reports?pageSize=300")
+    while True:
+        url = base + (f"&pageToken={page_token}" if page_token else "")
+        body = get_json(url, headers)
+        docs.extend(body.get("documents", []))
+        page_token = body.get("nextPageToken")
+        if not page_token:
+            break
+
+    rows = []
+    for d in docs:
+        f = d.get("fields", {})
+        ts_utc = field(f, "reported_at")
+        if not ts_utc:
+            continue
+        dt = datetime.fromisoformat(ts_utc.replace("Z", "+00:00")).astimezone(JST)
+        raining = bool(field(f, "raining"))
+        rows.append({
+            "doc_id": d["name"].split("/")[-1],
+            "point_id": field(f, "point_id"),
+            "point_name": field(f, "point_name"),
+            "prefecture": field(f, "prefecture"),
+            "condition": "rain" if raining else "no_rain",
+            "sky_condition": field(f, "condition"),
+            "raining": raining,
+            "uid": field(f, "uid") or "",
+            "reported_at": dt.strftime("%Y-%m-%dT%H:%M"),
+            "reported_at_utc": ts_utc,
+            "app_version": field(f, "app_version"),
+        })
+    rows.sort(key=lambda r: r["reported_at"])
+    return rows
+
+
+def main():
+    args = sys.argv[1:]
+    out_path = args[args.index("--out") + 1] if "--out" in args else DEFAULT_OUT
+    key = api_key()
+    rows = fetch_rows(key)
+
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    with_uid = sum(1 for r in rows if r["uid"])
+    print(f"書き出し: {len(rows)} 件（uid あり {with_uid} 件）→ {out_path}")
+
+
+if __name__ == "__main__":
+    main()
