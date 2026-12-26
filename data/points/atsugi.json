@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-26T19:19:44+09:00",
- "generated_at_epoch_ms": 1798280384000,
+ "generated_at": "2026-12-26T19:30:38+09:00",
+ "generated_at_epoch_ms": 1798281038000,
  "point": {
   "id": "atsugi",
   "name": "厚木",
@@ -20,12 +20,12 @@
  ],
  "current": {
   "temp_c": 1.1,
-  "apparent_temp_c": -0.9,
+  "apparent_temp_c": -1.0,
   "weather_code": 2,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 337.5,
   "humidity_pct": 92,
-  "observed_at": "2026-12-26T19:10:00+09:00",
+  "observed_at": "2026-12-26T19:20:00+09:00",
   "amedas_station_code": "46091",
   "field_sources": {
    "temp_c": "jma",
