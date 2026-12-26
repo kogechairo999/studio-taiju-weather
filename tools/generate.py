@@ -9,7 +9,11 @@ Studio Taiju「天気の置き場」生成スクリプト。
 読むための裏側の仕組み。
 
 取得の保険の連なり（本人の確定順）:
-  気象庁 → Open-Meteo → OpenWeather → MET Norway → 7Timer!
+  気象庁 → Open-Meteo → MET Norway → OpenWeather → 7Timer!
+  （2026-12-26順序変更: MET Norway は1時間刻み、OpenWeather は
+  3時間刻みのため、予備段では MET Norway を先に試す。同日11時の回で
+  Open-Meteo が7地点失敗し OpenWeather に落ち、実機の時間別予報が
+  3時間刻みに見えた件を受けた変更）
 - 気象庁は日別の予報（天気・降水確率・最高/最低気温）と現在値
   （アメダス観測）を担う。足りない項目は次の段が補い、項目ごとに
   出どころ (field_sources) を明記する。数字の平均や作り替えはしない。
@@ -49,7 +53,7 @@ ATTRIBUTIONS = {
     "jma": "気象データ：気象庁（jma.go.jp）",
     "open-meteo": "天気データ：Open-Meteo（open-meteo.com）",
     "openweather": "Weather data provided by OpenWeather",
-    "met-norway": "気象データ：MET Norway（api.met.no）",
+    "met-norway": "気象データ：MET Norway（api.met.no、CC BY 4.0）",
     "7timer": "Powered by 7Timer!",
 }
 
@@ -776,13 +780,16 @@ def main():
     results = {}
     for point in points:
         pid = point["id"]
-        # 保険の連なり: Open-Meteo → OpenWeather → MET Norway → 7Timer!
+        # 保険の連なり: Open-Meteo → MET Norway → OpenWeather → 7Timer!
         # （気象庁は日別・現在値の正本として並行に使い、欠けを補う）
+        # MET Norway（1時間刻み）を OpenWeather（3時間刻み）より先に
+        # 試す。2026-12-26順序変更（同日11時の回で OpenWeather に落ちた
+        # 地点の時間別予報が3時間刻みになった件を受けた変更）。
         series = None
         attempts = [("open-meteo", lambda: fetch_open_meteo(point))]
+        attempts.append(("met-norway", lambda: fetch_met_norway(point)))
         if api_key:
             attempts.append(("openweather", lambda: fetch_openweather(point, api_key)))
-        attempts.append(("met-norway", lambda: fetch_met_norway(point)))
         attempts.append(("7timer", lambda: fetch_7timer(point)))
         for name, fn in attempts:
             source_stats[name]["attempted"] += 1

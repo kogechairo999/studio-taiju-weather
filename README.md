@@ -22,11 +22,18 @@ Studio Taiju のアプリが天気を読むための、裏側の仕組みです�
 
 ## 取得の順番（保険の連なり）
 
-気象庁 → Open-Meteo → OpenWeather → MET Norway → 7Timer!
+気象庁 → Open-Meteo → MET Norway → OpenWeather → 7Timer!
 
 - 気象庁は日別の予報と現在値（アメダス観測）の正本です。足りない
   項目は次の段が補い、項目ごとに `field_sources` で出どころが
   分かるようにしてあります。数字を平均したり作り替えたりはしません。
+- MET Norway は1時間刻みのため、3時間刻みの OpenWeather より先に
+  試します（2026-12-26順序変更。同日11時の回で Open-Meteo が7地点
+  失敗して OpenWeather に落ち、実機の時間別予報が3時間刻みに見えた
+  件を受けた変更）。MET Norway のデータは CC BY 4.0 で、出典表示が
+  必須です。生成ファイルの `attributions` に
+  「気象データ：MET Norway（api.met.no、CC BY 4.0）」として入れ、
+  読む側のアプリでもこの表示を出す必要があります。
 - OpenWeather の鍵は GitHub の Secrets（`OPENWEATHER_API_KEY`）に
   しまってあり、自動実行の中だけで使います。アプリには鍵を入れません。
 - 全部の段が失敗した地点は、空ファイルで上書きせず前回のファイルを
