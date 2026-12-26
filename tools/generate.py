@@ -34,6 +34,12 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from fetch_warnings import fetch_warnings
+except Exception:  # 警報モジュールが読めない環境では警報なしで続ける
+    fetch_warnings = None
+
 JST = timezone(timedelta(hours=9))
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE, "data")
@@ -383,16 +389,19 @@ def fetch_open_meteo(point):
         "https://api.open-meteo.com/v1/forecast"
         f"?latitude={lat}&longitude={lon}"
         "&current=temperature_2m,apparent_temperature,relative_humidity_2m,"
-        "weather_code,wind_speed_10m,wind_direction_10m"
+        "weather_code,wind_speed_10m,wind_direction_10m,pressure_msl,"
+        "dew_point_2m"
         "&hourly=temperature_2m,precipitation_probability,precipitation,"
-        "weather_code,relative_humidity_2m,wind_speed_10m"
+        "weather_code,relative_humidity_2m,wind_speed_10m,wind_direction_10m,"
+        "dew_point_2m"
         "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
         "precipitation_probability_max,precipitation_sum,uv_index_max,"
         "wind_speed_10m_max,sunrise,sunset"
         # 日別は「今日から8日分」を出すため9日分取る（生成時刻が日付の
         # 境目に寄っても8日分が欠けないように1日余らせる）。
-        # 時間別の出力は build_point で従来どおり3日分に絞る
-        "&timezone=Asia%2FTokyo&forecast_days=9"
+        # past_days=1 は前日の実績（前日差の材料）。時間別の出力は
+        # build_point で従来どおり3日分に絞る
+        "&timezone=Asia%2FTokyo&forecast_days=9&past_days=1"
     )
     raw = fetch_json(url)
     cur = raw.get("current") or {}
@@ -403,6 +412,8 @@ def fetch_open_meteo(point):
         "wind_speed_kmh": cur.get("wind_speed_10m"),
         "wind_direction_deg": cur.get("wind_direction_10m"),
         "humidity_pct": cur.get("relative_humidity_2m"),
+        "pressure_hpa": cur.get("pressure_msl"),
+        "dew_point_c": cur.get("dew_point_2m"),
     }
     hourly = raw.get("hourly") or {}
     times = hourly.get("time") or []
@@ -416,6 +427,8 @@ def fetch_open_meteo(point):
     codes = col("weather_code")
     hums = col("relative_humidity_2m")
     winds = col("wind_speed_10m")
+    wdirs = col("wind_direction_10m")
+    dews = col("dew_point_2m")
     hours = []
     for i, t in enumerate(times):
         hours.append({
@@ -423,18 +436,21 @@ def fetch_open_meteo(point):
             "temp_c": temps[i], "humidity_pct": hums[i],
             "wind_speed_kmh": winds[i], "precip_prob_pct": probs[i],
             "precip_mm": precs[i], "weather_code": codes[i],
+            "wind_direction_deg": wdirs[i], "dew_point_c": dews[i],
         })
     if not hours:
         raise ValueError("open-meteo: hourly is empty")
     daily = {}
+    prev_daily = {}
     d = raw.get("daily") or {}
     dtimes = d.get("time") or []
 
     def dcol(name):
         return d.get(name) or [None] * len(dtimes)
 
+    today_str = datetime.now(JST).date().isoformat()
     for i, date_str in enumerate(dtimes):
-        daily[date_str] = {
+        entry = {
             "weather_code": dcol("weather_code")[i],
             "temp_max_c": dcol("temperature_2m_max")[i],
             "temp_min_c": dcol("temperature_2m_min")[i],
@@ -446,8 +462,13 @@ def fetch_open_meteo(point):
             "sunset": dcol("sunset")[i],
             "humidity_avg_pct": None,  # 時間別から集計する
         }
+        if date_str < today_str:
+            # past_days で付いてくる前日分は、前日差の材料として分ける
+            prev_daily[date_str] = entry
+        else:
+            daily[date_str] = entry
     return {"source": "open-meteo", "hour_step": 1, "current": current,
-            "hours": hours, "daily": daily}
+            "hours": hours, "daily": daily, "prev_daily": prev_daily}
 
 
 def _ow_fetch_json(url):
@@ -484,6 +505,8 @@ def fetch_openweather(point, api_key):
         "wind_speed_kmh": r1(wind.get("speed", 0) * 3.6) if wind.get("speed") is not None else None,
         "wind_direction_deg": wind.get("deg"),
         "humidity_pct": main.get("humidity"),
+        "pressure_hpa": main.get("pressure"),
+        "dew_point_c": None,  # このAPIの現在値には露点が無い
     }
     hours = []
     for item in fc_raw.get("list") or []:
@@ -537,6 +560,8 @@ def fetch_met_norway(point):
             "precip_mm": ndetails.get("precipitation_amount"),
             "weather_code": met_to_wmo(symbol),
             "uv_index": instant.get("ultraviolet_index_clear_sky"),
+            "wind_direction_deg": instant.get("wind_from_direction"),
+            "dew_point_c": instant.get("dew_point_temperature"),
         }
         hours.append(item)
         if current is None:
@@ -547,6 +572,8 @@ def fetch_met_norway(point):
                 "wind_speed_kmh": item["wind_speed_kmh"],
                 "wind_direction_deg": instant.get("wind_from_direction"),
                 "humidity_pct": item["humidity_pct"],
+                "pressure_hpa": instant.get("air_pressure_at_sea_level"),
+                "dew_point_c": item["dew_point_c"],
             }
     if not hours or current is None:
         raise ValueError("met-norway: timeseries is empty")
@@ -664,7 +691,49 @@ def build_day(date_str, series_daily, series_source, jma_days):
     return day
 
 
-def build_point(point, jma, series, now):
+def build_warnings(point, warnings_map, carried):
+    """地点の警報・注意報ブロックを作る。
+
+    warnings_map: 一次細分区域コード → 発表状況（fetch_warnings の結果）。
+    carried: 取得失敗時に引き継ぐ前回の warnings ブロック（鮮度条件を
+    満たす場合のみ呼び出し側が渡す）。引き継いだ場合は carried_over を
+    立て、アプリ側が古さに気づけるようにする。
+    値（名前・状態・付加事項・見出し文）は電文の原文のまま。
+    """
+    note = ("気象庁が発表した警報・注意報を、一次細分区域ごとに"
+            "切り出して表示しています（編集：Studio Taiju）")
+    area_code = point.get("jma_area_code")
+    info = (warnings_map or {}).get(area_code)
+    if info is not None:
+        return {
+            "area_code": area_code,
+            "area_name": info["area_name"],
+            "issued_at": info["issued_at"],
+            "office": info["office"],
+            "headline": info["headline"],
+            "items": info["items"],
+            "source": "jma-warning",
+            "carried_over": False,
+            "note": note,
+        }
+    if carried is not None:
+        out = dict(carried)
+        out["carried_over"] = True
+        return out
+    return {
+        "area_code": area_code,
+        "area_name": None,
+        "issued_at": None,
+        "office": None,
+        "headline": None,
+        "items": [],
+        "source": "jma-warning",
+        "carried_over": False,
+        "note": note,
+    }
+
+
+def build_point(point, jma, series, now, warnings_map=None, carried_warnings=None):
     today = now.date()
     tomorrow = today + timedelta(days=1)
     day_after = today + timedelta(days=2)
@@ -693,6 +762,8 @@ def build_point(point, jma, series, now):
         "wind_speed_kmh": r1(cur.get("wind_speed_kmh")),
         "wind_direction_deg": cur.get("wind_direction_deg"),
         "humidity_pct": cur.get("humidity_pct"),
+        "pressure_hpa": r1(cur.get("pressure_hpa")),
+        "dew_point_c": r1(cur.get("dew_point_c")),
         "observed_at": None,
         "amedas_station_code": None,
     }
@@ -718,6 +789,8 @@ def build_point(point, jma, series, now):
             "temp_c": r1(h.get("temp_c")),
             "humidity_pct": h.get("humidity_pct"),
             "wind_speed_kmh": r1(h.get("wind_speed_kmh")),
+            "wind_direction_deg": h.get("wind_direction_deg"),
+            "dew_point_c": r1(h.get("dew_point_c")),
             "precip_prob_pct": h.get("precip_prob_pct"),
             "precip_mm": r1(h.get("precip_mm")),
             "weather_code": h.get("weather_code"),
@@ -733,6 +806,20 @@ def build_point(point, jma, series, now):
                   series_daily, series["source"], jma_days)
         for i in range(8)
     ]
+    # 前日との差（最高・最低）。最終値（気象庁の上書き後）同士で引く。
+    # 今日の前日は、取得元が前日分を持っている場合だけ付く
+    # （Open-Meteo の past_days。それ以外の段では今日分は None）。
+    prev_daily = series.get("prev_daily") or {}
+    yesterday_str = (today - timedelta(days=1)).isoformat()
+    prev_for_first = prev_daily.get(yesterday_str) or {}
+    for i, day in enumerate(day_list):
+        prev = day_list[i - 1] if i > 0 else prev_for_first
+        for f, diff_f in (("temp_max_c", "temp_max_prev_diff_c"),
+                          ("temp_min_c", "temp_min_prev_diff_c")):
+            if day.get(f) is not None and prev.get(f) is not None:
+                day[diff_f] = r1(day[f] - prev[f])
+            else:
+                day[diff_f] = None
     days = {
         "today": day_list[0],
         "tomorrow": day_list[1],
@@ -757,6 +844,7 @@ def build_point(point, jma, series, now):
                          ["jma", "open-meteo", "openweather", "met-norway", "7timer"]
                          if s in used],
         "current": current,
+        "warnings": build_warnings(point, warnings_map, carried_warnings),
         "today": days["today"],
         "tomorrow": days["tomorrow"],
         "day_after_tomorrow": days["day_after_tomorrow"],
@@ -790,7 +878,23 @@ def main():
         print(f"[warn] amedas load failed: {e}", file=sys.stderr)
         jma = JmaData()  # 予報だけでも使う
 
+    # 警報・注意報は全地点共通で1回だけ取得する。取得に失敗した
+    # 府県予報区の地点は、前回ファイルの警報を引き継ぐ（鮮度条件つき。
+    # build_point へ carried として渡す）。フィード全体の取得失敗時は
+    # 全地点が引き継ぎ対象になる。
+    warnings_map = None
+    warnings_failed_offices = set()
+    warnings_all_failed = False
+    if fetch_warnings is not None:
+        try:
+            warnings_map, failed_offices = fetch_warnings()
+            warnings_failed_offices = set(failed_offices)
+        except Exception as e:
+            print(f"[warn] warnings fetch failed: {e}", file=sys.stderr)
+            warnings_all_failed = True
+
     results = {}
+    warnings_stats = {"active": 0, "carried": 0}
     for point in points:
         pid = point["id"]
         # 保険の連なり: Open-Meteo → MET Norway → OpenWeather → 7Timer!
@@ -826,7 +930,28 @@ def main():
             print(f"[warn] {pid}: all sources failed -> {results[pid]}",
                   file=sys.stderr)
             continue
-        doc = build_point(point, jma, series, now)
+        carried_warnings = None
+        if warnings_all_failed or \
+                point["jma_office_code"] in warnings_failed_offices:
+            # 警報が取れなかった地点は、前回の警報を最大2時間まで
+            # 引き継ぐ（解除を取りこぼして古い警報を出し続けないため、
+            # 古いものは引き継がず「発表なし」側に倒す）。
+            if os.path.exists(out_path):
+                try:
+                    with open(out_path, encoding="utf-8") as f:
+                        prev_doc = json.load(f)
+                    prev_gen = prev_doc.get("generated_at_epoch_ms") or 0
+                    age_ms = int(now.timestamp() * 1000) - prev_gen
+                    if 0 <= age_ms <= 2 * 3600 * 1000:
+                        carried_warnings = prev_doc.get("warnings")
+                except Exception:
+                    carried_warnings = None
+        doc = build_point(point, jma, series, now,
+                          warnings_map, carried_warnings)
+        if doc["warnings"]["items"]:
+            warnings_stats["active"] += 1
+        if doc["warnings"].get("carried_over"):
+            warnings_stats["carried"] += 1
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
             f.write("\n")
@@ -875,6 +1000,12 @@ def main():
         "points_kept_previous": kept_count,
         "points_failed": len(points) - ok_count - kept_count,
         "points_detail": results,
+        "warnings": {
+            "points_active": warnings_stats["active"],
+            "points_carried_over": warnings_stats["carried"],
+            "fetch_failed": warnings_all_failed,
+            "failed_offices": sorted(warnings_failed_offices),
+        },
         "sources_status": {name: source_status(name) for name in source_stats},
         "sources_detail": source_stats,
     }
