@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-26T09:00:55+09:00",
  "generated_at_epoch_ms": 1798243255000,
+ "current_updated_at": "2026-12-26T09:04:26+09:00",
+ "current_updated_at_epoch_ms": 1798243466000,
  "point": {
   "id": "toyota",
   "name": "豊田",
