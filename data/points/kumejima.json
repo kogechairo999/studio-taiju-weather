@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T04:00:50+09:00",
  "generated_at_epoch_ms": 1798311650000,
- "current_updated_at": "2026-12-27T04:20:35+09:00",
- "current_updated_at_epoch_ms": 1798312835000,
+ "current_updated_at": "2026-12-27T04:30:51+09:00",
+ "current_updated_at_epoch_ms": 1798313451000,
  "point": {
   "id": "kumejima",
   "name": "久米島",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.0,
+  "temp_c": 12.7,
   "apparent_temp_c": 7.7,
   "weather_code": 3,
-  "wind_speed_kmh": 21.6,
+  "wind_speed_kmh": 29.5,
   "wind_direction_deg": 337.5,
   "humidity_pct": 67,
   "pressure_hpa": 1025.0,
   "dew_point_c": 7.8,
-  "observed_at": "2026-12-27T04:10:00+09:00",
+  "observed_at": "2026-12-27T04:20:00+09:00",
   "amedas_station_code": "91146",
   "field_sources": {
    "temp_c": "jma",
