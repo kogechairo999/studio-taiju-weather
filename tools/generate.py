@@ -379,7 +379,7 @@ def parse_jma_forecast(raw, area_code=None, temps_area_code=None):
 #   "current": {temp_c, apparent_temp_c, weather_code, wind_speed_kmh,
 #               wind_direction_deg, humidity_pct},
 #   "hours":   [{time(datetime), temp_c, humidity_pct, wind_speed_kmh,
-#                precip_prob_pct, precip_mm, weather_code}],
+#                precip_prob_pct, precip_mm, weather_code, pressure_hpa}],
 #   "daily":   {日付: {...}} または None（None のときは hours から集計する）
 # }
 
@@ -393,7 +393,7 @@ def fetch_open_meteo(point):
         "dew_point_2m"
         "&hourly=temperature_2m,precipitation_probability,precipitation,"
         "weather_code,relative_humidity_2m,wind_speed_10m,wind_direction_10m,"
-        "dew_point_2m"
+        "dew_point_2m,pressure_msl"
         "&daily=weather_code,temperature_2m_max,temperature_2m_min,"
         "precipitation_probability_max,precipitation_sum,uv_index_max,"
         "wind_speed_10m_max,sunrise,sunset"
@@ -429,6 +429,7 @@ def fetch_open_meteo(point):
     winds = col("wind_speed_10m")
     wdirs = col("wind_direction_10m")
     dews = col("dew_point_2m")
+    pressures = col("pressure_msl")
     hours = []
     for i, t in enumerate(times):
         hours.append({
@@ -437,6 +438,7 @@ def fetch_open_meteo(point):
             "wind_speed_kmh": winds[i], "precip_prob_pct": probs[i],
             "precip_mm": precs[i], "weather_code": codes[i],
             "wind_direction_deg": wdirs[i], "dew_point_c": dews[i],
+            "pressure_hpa": pressures[i],
         })
     if not hours:
         raise ValueError("open-meteo: hourly is empty")
@@ -525,6 +527,7 @@ def fetch_openweather(point, api_key):
             "precip_prob_pct": int(round(pop * 100)) if pop is not None else None,
             "precip_mm": rain + snow,
             "weather_code": openweather_to_wmo(wid),
+            "pressure_hpa": m.get("pressure"),
             "temp_max_c": m.get("temp_max"),
             "temp_min_c": m.get("temp_min"),
         })
@@ -562,6 +565,7 @@ def fetch_met_norway(point):
             "uv_index": instant.get("ultraviolet_index_clear_sky"),
             "wind_direction_deg": instant.get("wind_from_direction"),
             "dew_point_c": instant.get("dew_point_temperature"),
+            "pressure_hpa": instant.get("air_pressure_at_sea_level"),
         }
         hours.append(item)
         if current is None:
@@ -791,6 +795,7 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
             "wind_speed_kmh": r1(h.get("wind_speed_kmh")),
             "wind_direction_deg": h.get("wind_direction_deg"),
             "dew_point_c": r1(h.get("dew_point_c")),
+            "pressure_hpa": r1(h.get("pressure_hpa")),
             "precip_prob_pct": h.get("precip_prob_pct"),
             "precip_mm": r1(h.get("precip_mm")),
             "weather_code": h.get("weather_code"),
