@@ -1,1 +1,250 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnqbroibLjgoLjgojjgYbjgIzjgYTjgb7jga7nqbrjgI3jga7lrp/ms4HjgrXjg57jg6rphY3kv6HvvIgyMDI2LTEyLTI244CBdjEuMi4wIOOBp+aWsOiore+8ieOAggoK5b255Ymy77ya5Yip55So6ICF5aCx5ZGK44KS5L+h6aC85bqm44Gu6YeN44G/44Gk44GN44Gn6ZuG6KiI44GX44CB5Zyw54K544GU44Go44Gu44CM54++5Zyo44Gu5a6f5rOBCuOCteODnuODquOAjeOCkuWkqeawl+ODh+ODvOOCv+OBqOS4gOe3kuOBq+mFjeS/oeOBmeOCi++8iGRhdGEvcmVwb3J0X3N1bW1hcnkuanNvbu+8ieOAggrjgqLjg5fjg6rjga7jgIzjgYTjgb7jga7nqbrvvIjjgb/jgpPjgarjga7lrp/ms4HvvInjgI3ooajnpLrjgajjgIHpm6jjga7pgJrnn6Xjga7mlofpnaLoo5zliqnjgYwK44GT44Gu44OV44Kh44Kk44Or44Gg44GR44KS6Kqt44KA77yI5a6f5rOB44Gn55u044GZX+aknOioji5tZCDjga7moYhC77ya5Yik5a6a44Gu5q2j5pys44GvCuOBk+OBkzHjgYvmiYDjgavkv53jgaTvvInjgIIKCuioreioiO+8iOaknOiojuizh+aWmTLnr4Djga7nmbrli5XmnaHku7bjganjgYrjgorvvInvvJoKLSDlr77osaHjga/nm7Tov5EzMOWIhuS7peWGheOBruWgseWRiuOBoOOBkeOAguWgseWRiuiAheOBlOOBqOOBq+acgOaWsOOBrjHku7bjgaDjgZHjgpLmlbDjgYjjgosKICDvvIjlkIzjgZjkurrjga7pgKPmipXjgafph43jgb/jgpLnqLzjgZLjgarjgYTjgojjgYbjgavjgZnjgovvvInjgIIKLSDnq4vjgaTmnaHku7bjga/lhajpg6jjgZ3jgo3jgaPjgZ/jgajjgY3jgaDjgZHvvJrph43jgb/jga7lkIjoqIggMy4wIOS7peS4iu+8j+WgseWRiuiAhSAy6ICF5Lul5LiK77yPCiAg6Zuo5YG044Gu6YeN44G/5q+U546H44GMIDIvMyDku6XkuIrvvIjpm6jvvInjgb7jgZ/jga8gMS8zIOS7peS4i++8iOS5vuOBje+8ieOAggogIOWJsuOCjOOBpuOBhOOCi+WcsOeCueOBr+OCteODnuODquOCkuWHuuOBleOBquOBhOOAggotIOacrOS6uuWMuuWIhu+8iG93bmVy77yJ44Gu5aCx5ZGK44Gg44GR44Gn44Gv56uL44Gm44Gq44GE77yI5aCx5ZGK6ICFMuiAheS7peS4iuOBruadoeS7tuOBrwogIOacrOS6uuOBq+OCgumBqeeUqOOBmeOCi+OAgueyvuW6puaknOiovOWBtOOBruOAjOe1tuWvvueahOOBq+mHjeimluOAjeOBqOOBr+aJseOBhOOCkuWIhuOBkeOCi++8ieOAggotIOOCteODnuODquOBq+OBr+mbhuioiOe1kOaenOOBoOOBkeOCkuWFpeOCjOOAgXVpZCDjgoTjg4njgq3jg6Xjg6Hjg7Pjg4hJROOBr+S4gOWIh+WQq+OCgeOBquOBhAogIO+8iGRhdGEvIOOBr+WFrOmWi+OBleOCjOOCi+OBn+OCge+8ieOAggoK5a6f6KGM44Gu5b2i77yaCi0gdXBkYXRlLWN1cnJlbnQg44Ov44O844Kv44OV44Ot44O877yIMTDliIbjgZTjgajvvInjgYvjgonlkbzjgbDjgozjgovjgILoo5zliqnjg4fjg7zjgr/jga4KICDnlJ/miJDjgYznj77lnKjlgKTjga7mm7TmlrDjgpLmraLjgoHjgarjgYTjgojjgYbjgIHjgZPjga7jgrnjgq/jg6rjg5fjg4jjga/lpLHmlZfjgZfjgabjgoIKICDntYLkuobjgrPjg7zjg4kgMCDjgafntYLjgo/jgorjgIHnkIbnlLHjgpLmqJnmupblh7rlipvjgavmrovjgZnjgIIKLSBGaXJlc3RvcmUg44GuIEFQSSDjgq3jg7zjga/nkrDlooPlpInmlbAgU09SQUlSQV9BUElfS0VZ77yIQWN0aW9ucyDjgafjga8KICBTZWNyZXRzIOOBi+OCiea4oeOBme+8ieOAguWcsOWFg+OBp+OBryBleHBvcnRfcmVwb3J0cy5hcGlfa2V5KCkg44GMCiAgZ29vZ2xlLXNlcnZpY2VzLmpzb24g44GL44KJ6Kqt44KA44CC44Kt44O844GM54Sh44GE55Kw5aKD44Gn44GvCiAg44CMc2tpcHBlZF9ub19rZXnjgI3jgajjgZfjgabkvZXjgoLjgZvjgZrntYLjgo/jgovvvIhnZW5lcmF0ZS5weSDjga4KICBPcGVuV2VhdGhlciDjgajlkIzjgZjmibHjgYTvvInjgIIKLSDkv6HpoLzluqbjga7ph43jgb/jga8gcmVwb3J0X3RydXN0LmJ1aWxkX3RydXN0IOOBp+avjuWbnuioiOeul+OBmeOCiwogIO+8iOmHjeOBv+ihqOODleOCoeOCpOODq+OCkue1jOeUseOBl+OBquOBhOOBruOBp+OAgeWIpOWumuOBjOaknOiovOWBtOOBqOOBmuOCjOOBquOBhO+8ieOAggogIOacrOS6uuWMuuWIhuOBruioreWumuOBr+WcsOWFg+OBp+OBryB+L3dvcmtzcGFjZS9zb3JhaXJvLW1veW8vIOOBruioreWumuODleOCoeOCpOODq+OAgQogIEFjdGlvbnMg44Gn44Gv55Kw5aKD5aSJ5pWwIFNPUkFJUkFfT1dORVJfRU5BQkxFRD0xIOOBqAogIFNPUkFJUkFfT1dORVJfVUlEU++8iEpTT07phY3liJfvvInjgYvjgonoqq3jgoDjgILjganjgaHjgonjgoLnhKHjgZHjgozjgbDnhKHlirkKICDvvIjnj77ooYzjga7lrp/mhYvjganjgYrjgorvvInjgIIKCuS9v+OBhOaWue+8mgogIHB5dGhvbjMgdG9vbHMvcmVwb3J0X3N1bW1hcnkucHkgWy0tb3V0IGRhdGEvcmVwb3J0X3N1bW1hcnkuanNvbl0KICAgICAgWy0tbm93IElTT10gWy0tcmVwb3J0cyA8anNvbmw+Xe+8iC0tcmVwb3J0cyDjga/mpJzoqLznlKjvvJpGaXJlc3RvcmUg44KSCiAgICAgIOiqreOBvuOBmuOBq+OBneOBruODleOCoeOCpOODq+OBruWgseWRiuOBp+mbhuioiOOBmeOCi++8iQoiIiIKaW1wb3J0IGpzb24sIG9zLCBzeXMKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lLCB0aW1lZGVsdGEKZnJvbSBjb2xsZWN0aW9ucyBpbXBvcnQgZGVmYXVsdGRpY3QKCnN5cy5wYXRoLmluc2VydCgwLCBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCmltcG9ydCBleHBvcnRfcmVwb3J0cwppbXBvcnQgcmVwb3J0X3RydXN0CmZyb20gcmVwb3J0X3RydXN0IGltcG9ydCByZXBvcnRfcmFpbgoKUk9PVCA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCkpTVCA9IHRpbWV6b25lKHRpbWVkZWx0YShob3Vycz05KSkKCldJTkRPV19NUyA9IDMwICogNjAgKiAxMDAwICAgICAgIyDlrp/ms4HjgajjgZfjgabmibHjgYbmlrDjgZfjgZXvvIjmpJzoqI7os4fmlpnvvJozMOWIhu+8iQpNSU5fV0VJR0hUX1NVTSA9IDMuMCAgICAgICAgICAgICMg6YeN44G/44Gu5ZCI6KiI44Gu5LiL6ZmQ77yIdmVyaWZ5X2ZvcmVjYXN0IOOBqOWQjOOBmO+8iQpNSU5fUkVQT1JURVJTID0gMiAgICAgICAgICAgICAgICMg5aCx5ZGK6ICF44Gu5pWw44Gu5LiL6ZmQ77yI5pys5Lq644Gr44KC6YGp55So77yJClJBSU5fUkFUSU9fSEkgPSAyLjAgLyAzLjAgICAgICAgIyDpm6jlgbTjgajnq4vjgaTmr5TnjocKUkFJTl9SQVRJT19MTyA9IDEuMCAvIDMuMCAgICAgICAjIOS5vuOBjeWBtOOBqOeri+OBpOavlOeOhwpDTE9DS19TS0VXX01TID0gNSAqIDYwICogMTAwMCAgICMg5pyq5p2l5YG044Gu44KG44KL44G/77yI56uv5pyr5pmC6KiI44Gu44Ga44KM5a++562W77yJCgpERUZBVUxUX0NPTkZJR19ESVIgPSBvcy5wYXRoLmV4cGFuZHVzZXIoIn4vd29ya3NwYWNlL3NvcmFpcm8tbW95byIpCgoKZGVmIHBhcnNlX2pzdF9tcyh0cyk6CiAgICAiIiJleHBvcnQg5b2i5byP44GuIHJlcG9ydGVkX2F077yIIllZWVktTU0tRERUSEg6TU0i44CBSlNU77yJ4oaSIOOCqOODneODg+OCr21z44CCIiIiCiAgICBkdCA9IGRhdGV0aW1lLnN0cnB0aW1lKHRzWzoxNl0sICIlWS0lbS0lZFQlSDolTSIpLnJlcGxhY2UodHppbmZvPUpTVCkKICAgIHJldHVybiBpbnQoZHQudGltZXN0YW1wKCkgKiAxMDAwKQoKCmRlZiBzdW1tYXJpemUocmVwb3J0cywgdHJ1c3RfZG9jLCBub3dfbXMpOgogICAgIiIi5Zyw54K544GU44Go44Gu5a6f5rOB44K144Oe44Oq44KS5L2c44KL44CC5oi744KK5YCk44GvIHBvaW50cyDjga7ovp7mm7jjgIIKCiAgICByZXBvcnRzOiBleHBvcnRfcmVwb3J0cy5mZXRjaF9yb3dzIOW9ouW8j+OBruihjOOAggogICAgdHJ1c3RfZG9jOiByZXBvcnRfdHJ1c3QuYnVpbGRfdHJ1c3Qg44Gu5oi744KK5YCk77yIdXNlcnMg44GrIHVpZCDjgZTjgajjga4KICAgIHdlaWdodCDjgaggdGllciDjgYzlhaXjgaPjgabjgYTjgovvvInjgIIKICAgICIiIgogICAgdXNlcnMgPSAodHJ1c3RfZG9jIG9yIHt9KS5nZXQoInVzZXJzIiwge30pCgogICAgZGVmIHdlaWdodF9vZih1aWQpOgogICAgICAgIHJldHVybiB1c2Vycy5nZXQodWlkLCB7fSkuZ2V0KCJ3ZWlnaHQiLCAxLjApCgogICAgZGVmIHRpZXJfb2YodWlkKToKICAgICAgICByZXR1cm4gdXNlcnMuZ2V0KHVpZCwge30pLmdldCgidGllciIsICJ1bmV2YWx1YXRlZCIpCgogICAgIyDlnLDngrkgw5cg5aCx5ZGK6ICF44GU44Go44Gr44CB56qT44Gu5Lit44Gu5pyA5paw44Gu5aCx5ZGK44Gg44GR44KS5q6L44GZCiAgICBsYXRlc3QgPSB7fQogICAgZm9yIHJlcCBpbiByZXBvcnRzOgogICAgICAgIHBpZCA9IHJlcC5nZXQoInBvaW50X2lkIikKICAgICAgICB0cyA9IHJlcC5nZXQoInJlcG9ydGVkX2F0Iikgb3IgIiIKICAgICAgICByYWluID0gcmVwb3J0X3JhaW4ocmVwKQogICAgICAgIGlmIG5vdCBwaWQgb3IgbGVuKHRzKSA8IDE2IG9yIHJhaW4gaXMgTm9uZToKICAgICAgICAgICAgY29udGludWUKICAgICAgICB0cnk6CiAgICAgICAgICAgIGF0X21zID0gcGFyc2VfanN0X21zKHRzKQogICAgICAgIGV4Y2VwdCBWYWx1ZUVycm9yOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGlmIGF0X21zIDwgbm93X21zIC0gV0lORE9XX01TIG9yIGF0X21zID4gbm93X21zICsgQ0xPQ0tfU0tFV19NUzoKICAgICAgICAgICAgY29udGludWUKICAgICAgICBpZGVudGl0eSA9IHJlcC5nZXQoInVpZCIpIG9yIHJlcC5nZXQoImRvY19pZCIpIG9yICIiCiAgICAgICAgaWYgbm90IGlkZW50aXR5OgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGtleSA9IChwaWQsIGlkZW50aXR5KQogICAgICAgIGlmIGtleSBub3QgaW4gbGF0ZXN0IG9yIGF0X21zID4gbGF0ZXN0W2tleV1bImF0X21zIl06CiAgICAgICAgICAgIGNvbmQgPSByZXAuZ2V0KCJza3lfY29uZGl0aW9uIikKICAgICAgICAgICAgaWYgY29uZCBub3QgaW4gKCJTVU5OWSIsICJDTE9VRFkiLCAiUkFJTiIsICJTTk9XIiwgIlRIVU5ERVIiLCAiRk9HIik6CiAgICAgICAgICAgICAgICBjb25kID0gIlJBSU4iIGlmIHJhaW4gZWxzZSAiQ0xPVURZIgogICAgICAgICAgICBsYXRlc3Rba2V5XSA9IHsKICAgICAgICAgICAgICAgICJ1aWQiOiByZXAuZ2V0KCJ1aWQiKSBvciAiIiwKICAgICAgICAgICAgICAgICJyYWluIjogcmFpbiwKICAgICAgICAgICAgICAgICJjb25kaXRpb24iOiBjb25kLAogICAgICAgICAgICAgICAgImF0X21zIjogYXRfbXMsCiAgICAgICAgICAgIH0KCiAgICBjZWxscyA9IGRlZmF1bHRkaWN0KGxpc3QpCiAgICBmb3IgKHBpZCwgX2lkZW50aXR5KSwgcm93IGluIGxhdGVzdC5pdGVtcygpOgogICAgICAgIGNlbGxzW3BpZF0uYXBwZW5kKHJvdykKCiAgICBwb2ludHMgPSB7fQogICAgZm9yIHBpZCwgcm93cyBpbiBjZWxscy5pdGVtcygpOgogICAgICAgIGlmIGxlbihyb3dzKSA8IE1JTl9SRVBPUlRFUlM6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgdG90YWxfdyA9IHN1bSh3ZWlnaHRfb2YoclsidWlkIl0pIGZvciByIGluIHJvd3MpCiAgICAgICAgaWYgdG90YWxfdyA8IE1JTl9XRUlHSFRfU1VNOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIHJhaW5fdyA9IHN1bSh3ZWlnaHRfb2YoclsidWlkIl0pIGZvciByIGluIHJvd3MgaWYgclsicmFpbiJdKQogICAgICAgIHJhdGlvID0gcmFpbl93IC8gdG90YWxfdwogICAgICAgIGlmIHJhdGlvID49IFJBSU5fUkFUSU9fSEk6CiAgICAgICAgICAgIHNpZGUgPSAicmFpbiIKICAgICAgICBlbGlmIHJhdGlvIDw9IFJBSU5fUkFUSU9fTE86CiAgICAgICAgICAgIHNpZGUgPSAiZHJ5IgogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGNvbnRpbnVlICAjIOWJsuOCjOOBpuOBhOOCi+WcsOeCueOBr+WHuuOBleOBquOBhAogICAgICAgIGNvbmRfdyA9IGRlZmF1bHRkaWN0KGZsb2F0KQogICAgICAgIGZvciByIGluIHJvd3M6CiAgICAgICAgICAgIGNvbmRfd1tyWyJjb25kaXRpb24iXV0gKz0gd2VpZ2h0X29mKHJbInVpZCJdKQogICAgICAgIHRvcF9jb25kaXRpb24gPSBtYXgoY29uZF93Lml0ZW1zKCksIGtleT1sYW1iZGEga3Y6IGt2WzFdKVswXQogICAgICAgIHBvaW50c1twaWRdID0gewogICAgICAgICAgICAic2lkZSI6IHNpZGUsCiAgICAgICAgICAgICJ0b3BfY29uZGl0aW9uIjogdG9wX2NvbmRpdGlvbiwKICAgICAgICAgICAgInJlcG9ydGVyX2NvdW50IjogbGVuKHJvd3MpLAogICAgICAgICAgICAibGF0ZXN0X3JlcG9ydF9hdF9lcG9jaF9tcyI6IG1heChyWyJhdF9tcyJdIGZvciByIGluIHJvd3MpLAogICAgICAgICAgICAiaW5jbHVkZXNfdHJ1c3RlZCI6IGFueSgKICAgICAgICAgICAgICAgIHRpZXJfb2YoclsidWlkIl0pIGluICgidHJ1c3RlZCIsICJvd25lciIpIGZvciByIGluIHJvd3MpLAogICAgICAgIH0KICAgIHJldHVybiBwb2ludHMKCgpkZWYgYnVpbGRfZG9jdW1lbnQocmVwb3J0cywgdHJ1c3RfZG9jLCBub3cpOgogICAgbm93X21zID0gaW50KG5vdy50aW1lc3RhbXAoKSAqIDEwMDApCiAgICByZXR1cm4gewogICAgICAgICJmb3JtYXRfdmVyc2lvbiI6IDEsCiAgICAgICAgImdlbmVyYXRlZF9hdCI6IG5vdy5zdHJmdGltZSgiJVktJW0tJWRUJUg6JU06JVMrMDk6MDAiKSwKICAgICAgICAiZ2VuZXJhdGVkX2F0X2Vwb2NoX21zIjogbm93X21zLAogICAgICAgICJwb2ludHMiOiBzdW1tYXJpemUocmVwb3J0cywgdHJ1c3RfZG9jLCBub3dfbXMpLAogICAgfQoKCmRlZiBsb2FkX293bmVyX2NvbmZpZygpOgogICAgIiIi5pys5Lq65Yy65YiG44Gu6Kit5a6a77yI5Zyw5YWD44Gu6Kit5a6a44OV44Kh44Kk44OrIOKGkiDnkrDlooPlpInmlbDjga7poIbvvInjgIIiIiIKICAgIGVuYWJsZWQsIHVpZHMgPSBGYWxzZSwgc2V0KCkKICAgIGNmZ19wYXRoID0gb3MucGF0aC5qb2luKERFRkFVTFRfQ09ORklHX0RJUiwgInRydXN0X2NvbmZpZy5qc29uIikKICAgIGlmIG9zLnBhdGguZXhpc3RzKGNmZ19wYXRoKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGVuYWJsZWQgPSBib29sKGpzb24ubG9hZChvcGVuKGNmZ19wYXRoLCBlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgLmdldCgib3duZXJfZW5hYmxlZCIsIEZhbHNlKSkKICAgICAgICBleGNlcHQgKFZhbHVlRXJyb3IsIE9TRXJyb3IpOgogICAgICAgICAgICBwYXNzCiAgICBvd25fcGF0aCA9IG9zLnBhdGguam9pbihERUZBVUxUX0NPTkZJR19ESVIsICJvd25lcl91aWRzLmpzb24iKQogICAgaWYgb3MucGF0aC5leGlzdHMob3duX3BhdGgpOgogICAgICAgIHRyeToKICAgICAgICAgICAgdWlkcyA9IHNldChqc29uLmxvYWQob3Blbihvd25fcGF0aCwgZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgICAgICAgICAgICAgICAgLmdldCgidWlkcyIsIFtdKSkKICAgICAgICBleGNlcHQgKFZhbHVlRXJyb3IsIE9TRXJyb3IpOgogICAgICAgICAgICBwYXNzCiAgICBpZiBvcy5lbnZpcm9uLmdldCgiU09SQUlSQV9PV05FUl9FTkFCTEVEIikgaW4gKCIxIiwgInRydWUiKToKICAgICAgICBlbmFibGVkID0gVHJ1ZQogICAgZW52X3VpZHMgPSBvcy5lbnZpcm9uLmdldCgiU09SQUlSQV9PV05FUl9VSURTIikKICAgIGlmIGVudl91aWRzOgogICAgICAgIHRyeToKICAgICAgICAgICAgdWlkcyA9IHNldChqc29uLmxvYWRzKGVudl91aWRzKSkKICAgICAgICBleGNlcHQgVmFsdWVFcnJvcjoKICAgICAgICAgICAgcGFzcwogICAgcmV0dXJuIGVuYWJsZWQsIHVpZHMKCgpkZWYgbG9hZF9hY3R1YWxzKCk6CiAgICBwYXRoID0gb3MucGF0aC5qb2luKFJPT1QsICJhcmNoaXZlIiwgImFjdHVhbHNfYXJjaGl2ZS5qc29ubCIpCiAgICBhY3R1YWxzID0ge30KICAgIGZvciByIGluIHJlcG9ydF90cnVzdC5sb2FkX2pzb25sKHBhdGgpOgogICAgICAgIGlmIHIuZ2V0KCJwcmVjaXAxaF9tbSIpIGlzIG5vdCBOb25lOgogICAgICAgICAgICBhY3R1YWxzWyhyWyJzdGF0aW9uIl0sIHJbInRpbWUiXSldID0gclsicHJlY2lwMWhfbW0iXQogICAgcmV0dXJuIGFjdHVhbHMKCgpkZWYgbG9hZF9zdGF0aW9uX29mKCk6CiAgICBwb2ludHMgPSBqc29uLmxvYWQob3Blbihvcy5wYXRoLmpvaW4oUk9PVCwgInRvb2xzIiwgInBvaW50cy5qc29uIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmNvZGluZz0idXRmLTgiKSkKICAgIHBsaXN0ID0gcG9pbnRzIGlmIGlzaW5zdGFuY2UocG9pbnRzLCBsaXN0KSBlbHNlIHBvaW50cy5nZXQoInBvaW50cyIsIFtdKQogICAgcmV0dXJuIHtwWyJpZCJdOiBwLmdldCgiYW1lZGFzX3N0YXRpb25fY29kZSIpIGZvciBwIGluIHBsaXN0fQoKCmRlZiBhcGlfa2V5X2F2YWlsYWJsZSgpOgogICAgaWYgb3MuZW52aXJvbi5nZXQoIlNPUkFJUkFfQVBJX0tFWSIpOgogICAgICAgIHJldHVybiBUcnVlCiAgICByZXR1cm4gb3MucGF0aC5leGlzdHMoZXhwb3J0X3JlcG9ydHMuR09PR0xFX1NFUlZJQ0VTKQoKCmRlZiBtYWluKCk6CiAgICBhcmdzID0gc3lzLmFyZ3ZbMTpdCgogICAgZGVmIG9wdChuYW1lLCBkZWZhdWx0PU5vbmUpOgogICAgICAgIHJldHVybiBhcmdzW2FyZ3MuaW5kZXgobmFtZSkgKyAxXSBpZiBuYW1lIGluIGFyZ3MgZWxzZSBkZWZhdWx0CgogICAgb3V0X3BhdGggPSBvcHQoIi0tb3V0Iiwgb3MucGF0aC5qb2luKFJPT1QsICJkYXRhIiwgInJlcG9ydF9zdW1tYXJ5Lmpzb24iKSkKICAgIG5vdyA9IChkYXRldGltZS5mcm9taXNvZm9ybWF0KG9wdCgiLS1ub3ciKSkgaWYgIi0tbm93IiBpbiBhcmdzCiAgICAgICAgICAgZWxzZSBkYXRldGltZS5ub3coSlNUKSkKCiAgICB0cnk6CiAgICAgICAgcmVwb3J0c19wYXRoID0gb3B0KCItLXJlcG9ydHMiKQogICAgICAgIGlmIHJlcG9ydHNfcGF0aDoKICAgICAgICAgICAgcmVwb3J0cyA9IHJlcG9ydF90cnVzdC5sb2FkX2pzb25sKHJlcG9ydHNfcGF0aCkKICAgICAgICBlbHNlOgogICAgICAgICAgICBpZiBub3QgYXBpX2tleV9hdmFpbGFibGUoKToKICAgICAgICAgICAgICAgIHByaW50KCJyZXBvcnRfc3VtbWFyeTogc2tpcHBlZF9ub19rZXkiCiAgICAgICAgICAgICAgICAgICAgICAi77yIU09SQUlSQV9BUElfS0VZIOOBjOeEoeOBjyBnb29nbGUtc2VydmljZXMuanNvbiDjgoLnhKHjgYTvvIkiKQogICAgICAgICAgICAgICAgcmV0dXJuIDAKICAgICAgICAgICAgcmVwb3J0cyA9IGV4cG9ydF9yZXBvcnRzLmZldGNoX3Jvd3MoZXhwb3J0X3JlcG9ydHMuYXBpX2tleSgpKQoKICAgICAgICBvd25lcl9lbmFibGVkLCBvd25lcl91aWRzID0gbG9hZF9vd25lcl9jb25maWcoKQogICAgICAgIHRydXN0X2RvYyA9IHJlcG9ydF90cnVzdC5idWlsZF90cnVzdCgKICAgICAgICAgICAgcmVwb3J0cywgbG9hZF9hY3R1YWxzKCksIGxvYWRfc3RhdGlvbl9vZigpLAogICAgICAgICAgICBvd25lcl91aWRzLCBvd25lcl9lbmFibGVkLCBub3cpCiAgICAgICAgZG9jID0gYnVpbGRfZG9jdW1lbnQocmVwb3J0cywgdHJ1c3RfZG9jLCBub3cpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6ICAjIOijnOWKqeODh+ODvOOCv+OBruWkseaVl+OBp+ePvuWcqOWApOOBruabtOaWsOOCkuatouOCgeOBquOBhAogICAgICAgIHByaW50KGYicmVwb3J0X3N1bW1hcnk6IGZhaWxlZCAoe3R5cGUoZSkuX19uYW1lX199OiB7ZX0pIikKICAgICAgICByZXR1cm4gMAoKICAgIG9zLm1ha2VkaXJzKG9zLnBhdGguZGlybmFtZShvdXRfcGF0aCksIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4ob3V0X3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBqc29uLmR1bXAoZG9jLCBmLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0xKQogICAgcHJpbnQoZiJyZXBvcnRfc3VtbWFyeTog5aCx5ZGKIHtsZW4ocmVwb3J0cyl9IOS7tiDihpIg44K144Oe44OqIHtsZW4oZG9jWydwb2ludHMnXSl9IOWcsOeCuSIKICAgICAgICAgIGYiIOKGkiB7b3V0X3BhdGh9IikKICAgIHJldHVybiAwCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHN5cy5leGl0KG1haW4oKSkK
+#!/usr/bin/env python3
+"""空色もよう「いまの空」の実況サマリ配信（2026-12-26、v1.2.0 で新設）。
+
+役割：利用者報告を信頼度の重みつきで集計し、地点ごとの「現在の実況
+サマリ」を天気データと一緒に配信する（data/report_summary.json）。
+アプリの「いまの空（みんなの実況）」表示と、雨の通知の文面補助が
+このファイルだけを読む（実況で直す_検討.md の案B：判定の正本は
+ここ1か所に保つ）。
+
+設計（検討資料2節の発動条件どおり）：
+- 対象は直近30分以内の報告だけ。報告者ごとに最新の1件だけを数える
+  （同じ人の連投で重みを稼げないようにする）。
+- 立つ条件は全部そろったときだけ：重みの合計 3.0 以上／報告者 2者以上／
+  雨側の重み比率が 2/3 以上（雨）または 1/3 以下（乾き）。
+  割れている地点はサマリを出さない。
+- 本人区分（owner）の報告だけでは立てない（報告者2者以上の条件は
+  本人にも適用する。精度検証側の「絶対的に重視」とは扱いを分ける）。
+- サマリには集計結果だけを入れ、uid やドキュメントIDは一切含めない
+  （data/ は公開されるため）。
+
+実行の形：
+- update-current ワークフロー（10分ごと）から呼ばれる。補助データの
+  生成が現在値の更新を止めないよう、このスクリプトは失敗しても
+  終了コード 0 で終わり、理由を標準出力に残す。
+- Firestore の API キーは環境変数 SORAIRA_API_KEY（Actions では
+  Secrets から渡す）。地元では export_reports.api_key() が
+  google-services.json から読む。キーが無い環境では
+  「skipped_no_key」として何もせず終わる（generate.py の
+  OpenWeather と同じ扱い）。
+- 信頼度の重みは report_trust.build_trust で毎回計算する
+  （重み表ファイルを経由しないので、判定が検証側とずれない）。
+  本人区分の設定は地元では ~/workspace/sorairo-moyo/ の設定ファイル、
+  Actions では環境変数 SORAIRA_OWNER_ENABLED=1 と
+  SORAIRA_OWNER_UIDS（JSON配列）から読む。どちらも無ければ無効
+  （現行の実態どおり）。
+
+使い方：
+  python3 tools/report_summary.py [--out data/report_summary.json]
+      [--now ISO] [--reports <jsonl>]（--reports は検証用：Firestore を
+      読まずにそのファイルの報告で集計する）
+"""
+import json, os, sys
+from datetime import datetime, timezone, timedelta
+from collections import defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import export_reports
+import report_trust
+from report_trust import report_rain
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JST = timezone(timedelta(hours=9))
+
+WINDOW_MS = 30 * 60 * 1000      # 実況として扱う新しさ（検討資料：30分）
+MIN_WEIGHT_SUM = 3.0            # 重みの合計の下限（verify_forecast と同じ）
+MIN_REPORTERS = 2               # 報告者の数の下限（本人にも適用）
+RAIN_RATIO_HI = 2.0 / 3.0       # 雨側と立つ比率
+RAIN_RATIO_LO = 1.0 / 3.0       # 乾き側と立つ比率
+CLOCK_SKEW_MS = 5 * 60 * 1000   # 未来側のゆるみ（端末時計のずれ対策）
+
+DEFAULT_CONFIG_DIR = os.path.expanduser("~/workspace/sorairo-moyo")
+
+
+def parse_jst_ms(ts):
+    """export 形式の reported_at（"YYYY-MM-DDTHH:MM"、JST）→ エポックms。"""
+    dt = datetime.strptime(ts[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=JST)
+    return int(dt.timestamp() * 1000)
+
+
+def summarize(reports, trust_doc, now_ms):
+    """地点ごとの実況サマリを作る。戻り値は points の辞書。
+
+    reports: export_reports.fetch_rows 形式の行。
+    trust_doc: report_trust.build_trust の戻り値（users に uid ごとの
+    weight と tier が入っている）。
+    """
+    users = (trust_doc or {}).get("users", {})
+
+    def weight_of(uid):
+        return users.get(uid, {}).get("weight", 1.0)
+
+    def tier_of(uid):
+        return users.get(uid, {}).get("tier", "unevaluated")
+
+    # 地点 × 報告者ごとに、窓の中の最新の報告だけを残す
+    latest = {}
+    for rep in reports:
+        pid = rep.get("point_id")
+        ts = rep.get("reported_at") or ""
+        rain = report_rain(rep)
+        if not pid or len(ts) < 16 or rain is None:
+            continue
+        try:
+            at_ms = parse_jst_ms(ts)
+        except ValueError:
+            continue
+        if at_ms < now_ms - WINDOW_MS or at_ms > now_ms + CLOCK_SKEW_MS:
+            continue
+        identity = rep.get("uid") or rep.get("doc_id") or ""
+        if not identity:
+            continue
+        key = (pid, identity)
+        if key not in latest or at_ms > latest[key]["at_ms"]:
+            cond = rep.get("sky_condition")
+            if cond not in ("SUNNY", "CLOUDY_THIN", "CLOUDY",
+                            "RAIN_LIGHT", "RAIN", "RAIN_HEAVY",
+                            "SLEET", "SNOW_LIGHT", "SNOW_FLUFFY", "SNOW",
+                            "SNOW_HEAVY", "THUNDER", "FOG"):
+                cond = "RAIN" if rain else "CLOUDY"
+            latest[key] = {
+                "uid": rep.get("uid") or "",
+                "rain": rain,
+                "condition": cond,
+                "at_ms": at_ms,
+            }
+
+    cells = defaultdict(list)
+    for (pid, _identity), row in latest.items():
+        cells[pid].append(row)
+
+    points = {}
+    for pid, rows in cells.items():
+        if len(rows) < MIN_REPORTERS:
+            continue
+        total_w = sum(weight_of(r["uid"]) for r in rows)
+        if total_w < MIN_WEIGHT_SUM:
+            continue
+        rain_w = sum(weight_of(r["uid"]) for r in rows if r["rain"])
+        ratio = rain_w / total_w
+        if ratio >= RAIN_RATIO_HI:
+            side = "rain"
+        elif ratio <= RAIN_RATIO_LO:
+            side = "dry"
+        else:
+            continue  # 割れている地点は出さない
+        cond_w = defaultdict(float)
+        for r in rows:
+            cond_w[r["condition"]] += weight_of(r["uid"])
+        top_condition = max(cond_w.items(), key=lambda kv: kv[1])[0]
+        points[pid] = {
+            "side": side,
+            "top_condition": top_condition,
+            "reporter_count": len(rows),
+            "latest_report_at_epoch_ms": max(r["at_ms"] for r in rows),
+            "includes_trusted": any(
+                tier_of(r["uid"]) in ("trusted", "owner") for r in rows),
+        }
+    return points
+
+
+def build_document(reports, trust_doc, now):
+    now_ms = int(now.timestamp() * 1000)
+    return {
+        "format_version": 1,
+        "generated_at": now.strftime("%Y-%m-%dT%H:%M:%S+09:00"),
+        "generated_at_epoch_ms": now_ms,
+        "points": summarize(reports, trust_doc, now_ms),
+    }
+
+
+def load_owner_config():
+    """本人区分の設定（地元の設定ファイル → 環境変数の順）。"""
+    enabled, uids = False, set()
+    cfg_path = os.path.join(DEFAULT_CONFIG_DIR, "trust_config.json")
+    if os.path.exists(cfg_path):
+        try:
+            enabled = bool(json.load(open(cfg_path, encoding="utf-8"))
+                           .get("owner_enabled", False))
+        except (ValueError, OSError):
+            pass
+    own_path = os.path.join(DEFAULT_CONFIG_DIR, "owner_uids.json")
+    if os.path.exists(own_path):
+        try:
+            uids = set(json.load(open(own_path, encoding="utf-8"))
+                       .get("uids", []))
+        except (ValueError, OSError):
+            pass
+    if os.environ.get("SORAIRA_OWNER_ENABLED") in ("1", "true"):
+        enabled = True
+    env_uids = os.environ.get("SORAIRA_OWNER_UIDS")
+    if env_uids:
+        try:
+            uids = set(json.loads(env_uids))
+        except ValueError:
+            pass
+    return enabled, uids
+
+
+def load_actuals():
+    path = os.path.join(ROOT, "archive", "actuals_archive.jsonl")
+    actuals = {}
+    for r in report_trust.load_jsonl(path):
+        if r.get("precip1h_mm") is not None:
+            actuals[(r["station"], r["time"])] = r["precip1h_mm"]
+    return actuals
+
+
+def load_station_of():
+    points = json.load(open(os.path.join(ROOT, "tools", "points.json"),
+                            encoding="utf-8"))
+    plist = points if isinstance(points, list) else points.get("points", [])
+    return {p["id"]: p.get("amedas_station_code") for p in plist}
+
+
+def api_key_available():
+    if os.environ.get("SORAIRA_API_KEY"):
+        return True
+    return os.path.exists(export_reports.GOOGLE_SERVICES)
+
+
+def main():
+    args = sys.argv[1:]
+
+    def opt(name, default=None):
+        return args[args.index(name) + 1] if name in args else default
+
+    out_path = opt("--out", os.path.join(ROOT, "data", "report_summary.json"))
+    now = (datetime.fromisoformat(opt("--now")) if "--now" in args
+           else datetime.now(JST))
+
+    try:
+        reports_path = opt("--reports")
+        if reports_path:
+            reports = report_trust.load_jsonl(reports_path)
+        else:
+            if not api_key_available():
+                print("report_summary: skipped_no_key"
+                      "（SORAIRA_API_KEY が無く google-services.json も無い）")
+                return 0
+            reports = export_reports.fetch_rows(export_reports.api_key())
+
+        owner_enabled, owner_uids = load_owner_config()
+        trust_doc = report_trust.build_trust(
+            reports, load_actuals(), load_station_of(),
+            owner_uids, owner_enabled, now)
+        doc = build_document(reports, trust_doc, now)
+    except Exception as e:  # 補助データの失敗で現在値の更新を止めない
+        print(f"report_summary: failed ({type(e).__name__}: {e})")
+        return 0
+
+    os.makedirs(os.path.dirname(out_path), exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(doc, f, ensure_ascii=False, indent=1)
+    print(f"report_summary: 報告 {len(reports)} 件 → サマリ {len(doc['points'])} 地点"
+          f" → {out_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

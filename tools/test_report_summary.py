@@ -1,1 +1,169 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJyZXBvcnRfc3VtbWFyeS5weSDjga7mpJzoqLzvvIjjg4Djg5/jg7zjg4fjg7zjgr/jgILjg43jg4Pjg4jjg6/jg7zjgq/jga/kvb/jgo/jgarjgYTvvInjgIIKCueiuuOBi+OCgeOCi+OBk+OBqO+8iOWun+azgeOBp+ebtOOBmV/mpJzoqI4ubWQgMuevgOOBrueZuuWLleadoeS7tu+8ie+8mgotIOmHjeOBv+WQiOioiDMuMOS7peS4iuODu+WgseWRiuiAhTLogIXku6XkuIrjg7vmr5TnjocyLzPku6XkuIrvvIjpm6jvvInvvI8xLzPku6XkuIvvvIjkub7jgY3vvIkKICDjga7lhajpg6jjgpLmuoDjgZ/jgZfjgZ/jgajjgY3jgaDjgZHjgrXjg57jg6rjgYznq4vjgaQKLSDlibLjgozjgabjgYTjgovvvIjmr5TnjofjgYzkuK3plpPvvInlnLDngrnjga/nq4vjgZ/jgarjgYQKLSAzMOWIhuOCiOOCiuWPpOOBhOWgseWRiuOBr+aVsOOBiOOBquOBhO+8j+WQjOOBmOWgseWRiuiAheOBr+acgOaWsOOBrjHku7bjgaDjgZEKLSDmnKzkurrljLrliIbvvIjph43jgb8xMC4w77yJ44Gu5Y2Y54us44Gn44Gv56uL44Gf44Gq44GE77yIMuiAheS7peS4iuOBruadoeS7tuOBr+acrOS6uuOBq+OCgumBqeeUqO+8iQotIOS/oemgvOOBp+OBjeOCi+WgseWRiuiAheOCkuWQq+OCgOOBi+OBqeOBhuOBi+OBjOS8neOCj+OCi++8j+acgOOCgumHjeOBhOODkeOCv+ODvOODs+OBjOaui+OCiwotIHVpZCDjga7nhKHjgYTloLHlkYrjga8gZG9jX2lkIOOBp+WIpeS6uuOBqOOBl+OBpuaVsOOBiOOCiwoK5L2/44GE5pa5OiBweXRob24zIHRvb2xzL3Rlc3RfcmVwb3J0X3N1bW1hcnkucHkKIiIiCmltcG9ydCBvcywgc3lzCmZyb20gZGF0ZXRpbWUgaW1wb3J0IGRhdGV0aW1lLCB0aW1lem9uZSwgdGltZWRlbHRhCgpzeXMucGF0aC5pbnNlcnQoMCwgb3MucGF0aC5kaXJuYW1lKG9zLnBhdGguYWJzcGF0aChfX2ZpbGVfXykpKQppbXBvcnQgcmVwb3J0X3N1bW1hcnkgYXMgcnMKCkpTVCA9IHRpbWV6b25lKHRpbWVkZWx0YShob3Vycz05KSkKTk9XID0gZGF0ZXRpbWUoMjAyNiwgMTIsIDI2LCAxOSwgMCwgdHppbmZvPUpTVCkKTk9XX01TID0gaW50KE5PVy50aW1lc3RhbXAoKSAqIDEwMDApCgpGQUlMRUQgPSBbXQoKCmRlZiBjaGVjayhuYW1lLCBjb25kKToKICAgIHByaW50KCgiT0sgICIgaWYgY29uZCBlbHNlICJORyAgIikgKyBuYW1lKQogICAgaWYgbm90IGNvbmQ6CiAgICAgICAgRkFJTEVELmFwcGVuZChuYW1lKQoKCmRlZiByZXAocGlkLCB1aWQsIGRvYywgcmFpbiwgbWludXRlc19hZ28sIGNvbmQ9Tm9uZSk6CiAgICBhdCA9IE5PVyAtIHRpbWVkZWx0YShtaW51dGVzPW1pbnV0ZXNfYWdvKQogICAgcmV0dXJuIHsKICAgICAgICAicG9pbnRfaWQiOiBwaWQsICJ1aWQiOiB1aWQsICJkb2NfaWQiOiBkb2MsCiAgICAgICAgInJhaW5pbmciOiByYWluLAogICAgICAgICJjb25kaXRpb24iOiAicmFpbiIgaWYgcmFpbiBlbHNlICJub19yYWluIiwKICAgICAgICAic2t5X2NvbmRpdGlvbiI6IGNvbmQgb3IgKCJSQUlOIiBpZiByYWluIGVsc2UgIkNMT1VEWSIpLAogICAgICAgICJyZXBvcnRlZF9hdCI6IGF0LnN0cmZ0aW1lKCIlWS0lbS0lZFQlSDolTSIpLAogICAgfQoKCmRlZiB0cnVzdCh1c2Vycyk6CiAgICByZXR1cm4geyJ1c2VycyI6IHVzZXJzfQoKCmRlZiB3KHdlaWdodCwgdGllcj0idW5ldmFsdWF0ZWQiKToKICAgIHJldHVybiB7IndlaWdodCI6IHdlaWdodCwgInRpZXIiOiB0aWVyfQoKCiMgMS4g6Zuo5YG044Gn56uL44Gk77ya6YeN44G/MS4ww5cz5Lu244O7MuiAhe+8iOeJh+aWueOBjDLku7bjgafjgoLloLHlkYrogIXjga/mnIDmlrDjga4x5Lu244Gg44GR77yJCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgVHJ1ZSwgMTApLAogICAgIHJlcCgiYSIsICJ1MiIsICJkMyIsIFRydWUsIDMpLCByZXAoImEiLCAidTMiLCAiZDQiLCBUcnVlLCAyMCldLAogICAgdHJ1c3Qoe30pLCBOT1dfTVMpCmNoZWNrKCLpm6jlgbTjgafnq4vjgaTvvIgz6ICF44O76YeN44G/My4w77yJIiwgcHRzLmdldCgiYSIsIHt9KS5nZXQoInNpZGUiKSA9PSAicmFpbiIpCmNoZWNrKCLloLHlkYrogIXmlbDjga/liKXkurrjgafmlbDjgYjjgovvvIgz77yJIiwgcHRzWyJhIl1bInJlcG9ydGVyX2NvdW50Il0gPT0gMykKY2hlY2soIuacgOaWsOWgseWRiuOBruaZguWIu+OBjOaui+OCiyIsCiAgICAgIHB0c1siYSJdWyJsYXRlc3RfcmVwb3J0X2F0X2Vwb2NoX21zIl0gPT0KICAgICAgcnMucGFyc2VfanN0X21zKChOT1cgLSB0aW1lZGVsdGEobWludXRlcz0zKSkuc3RyZnRpbWUoIiVZLSVtLSVkVCVIOiVNIikpKQoKIyAyLiDph43jgb/kuI3otrPjgafjga/nq4vjgZ/jgarjgYTvvJoy5Lu244Gg44GR77yI6YeN44G/Mi4w77yJCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgVHJ1ZSwgMTApXSwKICAgIHRydXN0KHt9KSwgTk9XX01TKQpjaGVjaygi6YeN44G/Mi4w44Gn44Gv56uL44Gf44Gq44GEIiwgImEiIG5vdCBpbiBwdHMpCgojIDMuIDHogIXjgaDjgZHjgafjga/nq4vjgZ/jgarjgYTvvIjph43jgb/jgYzotrPjgorjgabjgoLvvIkKcHRzID0gcnMuc3VtbWFyaXplKAogICAgW3JlcCgiYSIsICJ1MSIsICJkMSIsIFRydWUsIDUpLCByZXAoImEiLCAidTEiLCAiZDIiLCBUcnVlLCAzKV0sCiAgICB0cnVzdCh7InUxIjogdygxMC4wLCAib3duZXIiKX0pLCBOT1dfTVMpCmNoZWNrKCLmnKzkurrljLrliIbjga7ljZjni6zjgafjga/nq4vjgZ/jgarjgYQiLCAiYSIgbm90IGluIHB0cykKCiMgNC4g5pys5Lq677yL44KC44GGMeS6uuOBjOWQjOOBmOWBtOOBquOCieeri+OBpApwdHMgPSBycy5zdW1tYXJpemUoCiAgICBbcmVwKCJhIiwgIm93bmVyIiwgImQxIiwgVHJ1ZSwgNSksIHJlcCgiYSIsICJ1MiIsICJkMiIsIFRydWUsIDEwKV0sCiAgICB0cnVzdCh7Im93bmVyIjogdygxMC4wLCAib3duZXIiKX0pLCBOT1dfTVMpCmNoZWNrKCLmnKzkurrvvIsx6ICF44Gn56uL44GkIiwgcHRzLmdldCgiYSIsIHt9KS5nZXQoInNpZGUiKSA9PSAicmFpbiIpCmNoZWNrKCLkv6HpoLzjgafjgY3jgovloLHlkYrogIXjgpLlkKvjgoDvvIhvd25lcu+8iSIsIHB0c1siYSJdWyJpbmNsdWRlc190cnVzdGVkIl0gaXMgVHJ1ZSkKCiMgNS4g5Lm+44GN5YG044Gn56uL44Gk77ya5q+U546H44Gh44KH44GG44GpMS8zCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgRmFsc2UsIDEwKSwKICAgICByZXAoImEiLCAidTMiLCAiZDMiLCBGYWxzZSwgMTUpXSwKICAgIHRydXN0KHt9KSwgTk9XX01TKQpjaGVjaygi5q+U546HMS8z44Gn5Lm+44GN5YG044Gr56uL44GkIiwgcHRzLmdldCgiYSIsIHt9KS5nZXQoInNpZGUiKSA9PSAiZHJ5IikKCiMgNi4g5Ymy44KM44Gm44GE44KL44Go56uL44Gf44Gq44GE77yIMuWvvjLvvIkKcHRzID0gcnMuc3VtbWFyaXplKAogICAgW3JlcCgiYSIsICJ1MSIsICJkMSIsIFRydWUsIDUpLCByZXAoImEiLCAidTIiLCAiZDIiLCBUcnVlLCAxMCksCiAgICAgcmVwKCJhIiwgInUzIiwgImQzIiwgRmFsc2UsIDUpLCByZXAoImEiLCAidTQiLCAiZDQiLCBGYWxzZSwgMTApXSwKICAgIHRydXN0KHt9KSwgTk9XX01TKQpjaGVjaygi5Ymy44KM44Gm44GE44KL44Go56uL44Gf44Gq44GEIiwgImEiIG5vdCBpbiBwdHMpCgojIDcuIOWPpOOBhOWgseWRiuOBr+aVsOOBiOOBquOBhO+8iDMx5YiG5YmN44Gv56qT44Gu5aSW77yJCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCAzMSksIHJlcCgiYSIsICJ1MiIsICJkMiIsIFRydWUsIDUpLAogICAgIHJlcCgiYSIsICJ1MyIsICJkMyIsIFRydWUsIDEwKV0sCiAgICB0cnVzdCh7fSksIE5PV19NUykKY2hlY2soIjMx5YiG5YmN44Gu5aCx5ZGK44Gv5pWw44GI44Gq44GE77yI5q6L44KKMuS7tuOBp+eri+OBn+OBquOBhO+8iSIsICJhIiBub3QgaW4gcHRzKQoKIyA4LiDlkIzjgZjloLHlkYrogIXjga7pgKPmipXjga/mnIDmlrDjga4x5Lu244Gg44GR77yI5Y+k44GE6Zuo4oaS5paw44GX44GE5Lm+44GN44Gq44KJ5Lm+44GN44Gn5pWw44GI44KL77yJCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCAyMCksIHJlcCgiYSIsICJ1MSIsICJkMiIsIEZhbHNlLCA1KSwKICAgICByZXAoImEiLCAidTIiLCAiZDMiLCBGYWxzZSwgMTApLCByZXAoImEiLCAidTMiLCAiZDQiLCBGYWxzZSwgMTUpXSwKICAgIHRydXN0KHt9KSwgTk9XX01TKQpjaGVjaygi6YCj5oqV44Gv5pyA5paw44GuMeS7tu+8iOS5vuOBjTPku7bjgafnq4vjgaTvvIkiLCBwdHMuZ2V0KCJhIiwge30pLmdldCgic2lkZSIpID09ICJkcnkiKQoKIyA5LiB0cnVzdGVkIOOBrumHjeOBv++8iDMuMO+8ie+8i3N0YW5kYXJkIDHku7bjgafnq4vjgaTvvI9sb3fvvIgwLjI177yJ44Gv5Yq544GN44GM5byx44GECnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgVHJ1ZSwgMTApXSwKICAgIHRydXN0KHsidTEiOiB3KDMuMCwgInRydXN0ZWQiKX0pLCBOT1dfTVMpCmNoZWNrKCJ0cnVzdGVkIDMuMO+8izEuMOOBp+eri+OBpCIsIHB0cy5nZXQoImEiLCB7fSkuZ2V0KCJzaWRlIikgPT0gInJhaW4iKQpjaGVjaygiaW5jbHVkZXNfdHJ1c3RlZCDjgYznq4vjgaQiLCBwdHNbImEiXVsiaW5jbHVkZXNfdHJ1c3RlZCJdIGlzIFRydWUpCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgVHJ1ZSwgMTApLAogICAgIHJlcCgiYSIsICJ1MyIsICJkMyIsIFRydWUsIDE1KV0sCiAgICB0cnVzdCh7InUxIjogdygwLjI1LCAibG93IiksICJ1MiI6IHcoMC4yNSwgImxvdyIpLAogICAgICAgICAgICJ1MyI6IHcoMC4yNSwgImxvdyIpfSksIE5PV19NUykKY2hlY2soImxvdyDjgbDjgYvjgorjgafjga/ph43jgb/kuI3otrPjgafnq4vjgZ/jgarjgYQiLCAiYSIgbm90IGluIHB0cykKCiMgMTAuIOODkeOCv+ODvOODs+OBr+mHjeOBv+OBp+S4gOeVquOBruOCguOBru+8iOmbquOBruWgseWRiuOBjOmHjeOBkeOCjOOBsCBTTk9X77yJCnB0cyA9IHJzLnN1bW1hcml6ZSgKICAgIFtyZXAoImEiLCAidTEiLCAiZDEiLCBGYWxzZSwgNSwgIlNOT1ciKSwKICAgICByZXAoImEiLCAidTIiLCAiZDIiLCBGYWxzZSwgMTAsICJTTk9XIiksCiAgICAgcmVwKCJhIiwgInUzIiwgImQzIiwgRmFsc2UsIDE1LCAiQ0xPVURZIildLAogICAgdHJ1c3QoeyJ1MSI6IHcoMy4wLCAidHJ1c3RlZCIpfSksIE5PV19NUykKY2hlY2soIuacgOmHjemHj+ODkeOCv+ODvOODs+OBjCBTTk9XIiwgcHRzLmdldCgiYSIsIHt9KS5nZXQoInRvcF9jb25kaXRpb24iKSA9PSAiU05PVyIpCgojIDExLiB1aWQg44Gu54Sh44GE5aCx5ZGK44GvIGRvY19pZCDjgafmlbDjgYjjgosKcHRzID0gcnMuc3VtbWFyaXplKAogICAgW3JlcCgiYSIsICIiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgIiIsICJkMiIsIFRydWUsIDEwKSwKICAgICByZXAoImEiLCAiIiwgImQzIiwgVHJ1ZSwgMTUpXSwKICAgIHRydXN0KHt9KSwgTk9XX01TKQpjaGVjaygidWlkIOeEoeOBl+OBryBkb2NfaWQg44GnM+iAheOBqOOBl+OBpueri+OBpCIsIHB0cy5nZXQoImEiLCB7fSkuZ2V0KCJzaWRlIikgPT0gInJhaW4iKQoKIyAxMi4g5paH5pu444Gu5b2i77ya55Sf5oiQ5pmC5Yi744GoIGZvcm1hdF92ZXJzaW9uIOOBjOWFpeOCi++8j3VpZCDjga/lkKvjgb7jgozjgarjgYQKZG9jID0gcnMuYnVpbGRfZG9jdW1lbnQoCiAgICBbcmVwKCJhIiwgInNlY3JldC11aWQiLCAiZDEiLCBUcnVlLCA1KSwgcmVwKCJhIiwgInUyIiwgImQyIiwgVHJ1ZSwgMTApLAogICAgIHJlcCgiYSIsICJ1MyIsICJkMyIsIFRydWUsIDE1KV0sCiAgICB0cnVzdCh7fSksIE5PVykKY2hlY2soIuaWh+abuOOBruW9ou+8iGZvcm1hdF92ZXJzaW9u44O755Sf5oiQ5pmC5Yi777yJIiwKICAgICAgZG9jWyJmb3JtYXRfdmVyc2lvbiJdID09IDEgYW5kIGRvY1siZ2VuZXJhdGVkX2F0X2Vwb2NoX21zIl0gPT0gTk9XX01TKQpjaGVjaygi44K144Oe44Oq44GrIHVpZCDjgpLlkKvjgoHjgarjgYQiLCAic2VjcmV0LXVpZCIgbm90IGluIHN0cihkb2MpKQoKcHJpbnQoKQppZiBGQUlMRUQ6CiAgICBwcmludChmIuWkseaVlyB7bGVuKEZBSUxFRCl9IOS7tjoge0ZBSUxFRH0iKQogICAgc3lzLmV4aXQoMSkKcHJpbnQoIuWFqOmgheebruWQiOagvCIpCg==
+#!/usr/bin/env python3
+"""report_summary.py の検証（ダミーデータ。ネットワークは使わない）。
+
+確かめること（実況で直す_検討.md 2節の発動条件）：
+- 重み合計3.0以上・報告者2者以上・比率2/3以上（雨）／1/3以下（乾き）
+  の全部を満たしたときだけサマリが立つ
+- 割れている（比率が中間）地点は立たない
+- 30分より古い報告は数えない／同じ報告者は最新の1件だけ
+- 本人区分（重み10.0）の単独では立たない（2者以上の条件は本人にも適用）
+- 信頼できる報告者を含むかどうかが伝わる／最も重いパターンが残る
+- uid の無い報告は doc_id で別人として数える
+
+使い方: python3 tools/test_report_summary.py
+"""
+import os, sys
+from datetime import datetime, timezone, timedelta
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import report_summary as rs
+
+JST = timezone(timedelta(hours=9))
+NOW = datetime(2026, 12, 26, 19, 0, tzinfo=JST)
+NOW_MS = int(NOW.timestamp() * 1000)
+
+FAILED = []
+
+
+def check(name, cond):
+    print(("OK  " if cond else "NG  ") + name)
+    if not cond:
+        FAILED.append(name)
+
+
+def rep(pid, uid, doc, rain, minutes_ago, cond=None):
+    at = NOW - timedelta(minutes=minutes_ago)
+    return {
+        "point_id": pid, "uid": uid, "doc_id": doc,
+        "raining": rain,
+        "condition": "rain" if rain else "no_rain",
+        "sky_condition": cond or ("RAIN" if rain else "CLOUDY"),
+        "reported_at": at.strftime("%Y-%m-%dT%H:%M"),
+    }
+
+
+def trust(users):
+    return {"users": users}
+
+
+def w(weight, tier="unevaluated"):
+    return {"weight": weight, "tier": tier}
+
+
+# 1. 雨側で立つ：重み1.0×3件・2者（片方が2件でも報告者は最新の1件だけ）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", True, 10),
+     rep("a", "u2", "d3", True, 3), rep("a", "u3", "d4", True, 20)],
+    trust({}), NOW_MS)
+check("雨側で立つ（3者・重み3.0）", pts.get("a", {}).get("side") == "rain")
+check("報告者数は別人で数える（3）", pts["a"]["reporter_count"] == 3)
+check("最新報告の時刻が残る",
+      pts["a"]["latest_report_at_epoch_ms"] ==
+      rs.parse_jst_ms((NOW - timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M")))
+
+# 2. 重み不足では立たない：2件だけ（重み2.0）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", True, 10)],
+    trust({}), NOW_MS)
+check("重み2.0では立たない", "a" not in pts)
+
+# 3. 1者だけでは立たない（重みが足りても）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u1", "d2", True, 3)],
+    trust({"u1": w(10.0, "owner")}), NOW_MS)
+check("本人区分の単独では立たない", "a" not in pts)
+
+# 4. 本人＋もう1人が同じ側なら立つ
+pts = rs.summarize(
+    [rep("a", "owner", "d1", True, 5), rep("a", "u2", "d2", True, 10)],
+    trust({"owner": w(10.0, "owner")}), NOW_MS)
+check("本人＋1者で立つ", pts.get("a", {}).get("side") == "rain")
+check("信頼できる報告者を含む（owner）", pts["a"]["includes_trusted"] is True)
+
+# 5. 乾き側で立つ：比率ちょうど1/3
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", False, 10),
+     rep("a", "u3", "d3", False, 15)],
+    trust({}), NOW_MS)
+check("比率1/3で乾き側に立つ", pts.get("a", {}).get("side") == "dry")
+
+# 6. 割れていると立たない（2対2）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", True, 10),
+     rep("a", "u3", "d3", False, 5), rep("a", "u4", "d4", False, 10)],
+    trust({}), NOW_MS)
+check("割れていると立たない", "a" not in pts)
+
+# 7. 古い報告は数えない（31分前は窓の外）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 31), rep("a", "u2", "d2", True, 5),
+     rep("a", "u3", "d3", True, 10)],
+    trust({}), NOW_MS)
+check("31分前の報告は数えない（残り2件で立たない）", "a" not in pts)
+
+# 8. 同じ報告者の連投は最新の1件だけ（古い雨→新しい乾きなら乾きで数える）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 20), rep("a", "u1", "d2", False, 5),
+     rep("a", "u2", "d3", False, 10), rep("a", "u3", "d4", False, 15)],
+    trust({}), NOW_MS)
+check("連投は最新の1件（乾き3件で立つ）", pts.get("a", {}).get("side") == "dry")
+
+# 9. trusted の重み（3.0）＋standard 1件で立つ／low（0.25）は効きが弱い
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", True, 10)],
+    trust({"u1": w(3.0, "trusted")}), NOW_MS)
+check("trusted 3.0＋1.0で立つ", pts.get("a", {}).get("side") == "rain")
+check("includes_trusted が立つ", pts["a"]["includes_trusted"] is True)
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5), rep("a", "u2", "d2", True, 10),
+     rep("a", "u3", "d3", True, 15)],
+    trust({"u1": w(0.25, "low"), "u2": w(0.25, "low"),
+           "u3": w(0.25, "low")}), NOW_MS)
+check("low ばかりでは重み不足で立たない", "a" not in pts)
+
+# 10. パターンは重みで一番のもの（雪の報告が重ければ SNOW）
+pts = rs.summarize(
+    [rep("a", "u1", "d1", False, 5, "SNOW"),
+     rep("a", "u2", "d2", False, 10, "SNOW"),
+     rep("a", "u3", "d3", False, 15, "CLOUDY")],
+    trust({"u1": w(3.0, "trusted")}), NOW_MS)
+check("最重量パターンが SNOW", pts.get("a", {}).get("top_condition") == "SNOW")
+
+# 10b. 細分化したパターン（v1.2.1）は粒度のまま top_condition に残る
+pts = rs.summarize(
+    [rep("a", "u1", "d1", True, 5, "RAIN_HEAVY"),
+     rep("a", "u2", "d2", True, 10, "RAIN_HEAVY"),
+     rep("a", "u3", "d3", True, 15, "RAIN")],
+    trust({}), NOW_MS)
+check("細分化パターンが top_condition に残る（RAIN_HEAVY）",
+      pts.get("a", {}).get("top_condition") == "RAIN_HEAVY")
+pts = rs.summarize(
+    [rep("a", "u1", "d1", False, 5, "SNOW_LIGHT"),
+     rep("a", "u2", "d2", False, 10, "SNOW_LIGHT"),
+     rep("a", "u3", "d3", False, 15, "SNOW_FLUFFY")],
+    trust({}), NOW_MS)
+check("雪の細分化も残る（SNOW_LIGHT）",
+      pts.get("a", {}).get("top_condition") == "SNOW_LIGHT")
+check("細分化でも乾き側に立つ", pts.get("a", {}).get("side") == "dry")
+
+# 11. uid の無い報告は doc_id で数える
+pts = rs.summarize(
+    [rep("a", "", "d1", True, 5), rep("a", "", "d2", True, 10),
+     rep("a", "", "d3", True, 15)],
+    trust({}), NOW_MS)
+check("uid 無しは doc_id で3者として立つ", pts.get("a", {}).get("side") == "rain")
+
+# 12. 文書の形：生成時刻と format_version が入る／uid は含まれない
+doc = rs.build_document(
+    [rep("a", "secret-uid", "d1", True, 5), rep("a", "u2", "d2", True, 10),
+     rep("a", "u3", "d3", True, 15)],
+    trust({}), NOW)
+check("文書の形（format_version・生成時刻）",
+      doc["format_version"] == 1 and doc["generated_at_epoch_ms"] == NOW_MS)
+check("サマリに uid を含めない", "secret-uid" not in str(doc))
+
+print()
+if FAILED:
+    print(f"失敗 {len(FAILED)} 件: {FAILED}")
+    sys.exit(1)
+print("全項目合格")
