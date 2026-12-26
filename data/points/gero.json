@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T05:45:03+09:00",
- "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:50:35+09:00",
- "current_updated_at_epoch_ms": 1798321835000,
+ "generated_at": "2026-12-27T07:00:52+09:00",
+ "generated_at_epoch_ms": 1798322452000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -24,12 +22,12 @@
   "temp_c": -2.7,
   "apparent_temp_c": -9.4,
   "weather_code": 73,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 91,
-  "pressure_hpa": 1016.5,
-  "dew_point_c": -6.8,
-  "observed_at": "2026-12-27T06:40:00+09:00",
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 92,
+  "pressure_hpa": 1017.1,
+  "dew_point_c": -6.9,
+  "observed_at": "2026-12-27T06:50:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "210020",
   "area_name": "飛騨地方",
-  "issued_at": "2026-12-27T04:58:00+09:00",
+  "issued_at": "2026-12-27T06:44:00+09:00",
   "office": "岐阜地方気象台",
-  "headline": "岐阜県では、大雪や落雷、電線等への着雪に注意してください。",
+  "headline": "岐阜県では、大雪に警戒してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
+    "name": "大雪警報",
+    "code": "06",
+    "status": "発表",
     "notes": [
      "降雪による交通障害"
     ]
@@ -65,6 +63,12 @@
      "突風",
      "ひょう"
     ]
+   },
+   {
+    "name": "なだれ注意報",
+    "code": "22",
+    "status": "発表",
+    "notes": []
    },
    {
     "name": "着雪注意報",

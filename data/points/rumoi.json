@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T05:45:03+09:00",
- "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:50:35+09:00",
- "current_updated_at_epoch_ms": 1798321835000,
+ "generated_at": "2026-12-27T07:00:52+09:00",
+ "generated_at_epoch_ms": 1798322452000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -6.8,
-  "apparent_temp_c": -14.7,
+  "apparent_temp_c": -15.3,
   "weather_code": 85,
-  "wind_speed_kmh": 35.3,
+  "wind_speed_kmh": 29.9,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 49,
-  "pressure_hpa": 1009.1,
-  "dew_point_c": -13.1,
-  "observed_at": "2026-12-27T06:40:00+09:00",
+  "humidity_pct": 60,
+  "pressure_hpa": 1009.7,
+  "dew_point_c": -13.7,
+  "observed_at": "2026-12-27T06:50:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
    "temp_c": "jma",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T05:45:03+09:00",
- "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:50:35+09:00",
- "current_updated_at_epoch_ms": 1798321835000,
+ "generated_at": "2026-12-27T07:00:52+09:00",
+ "generated_at_epoch_ms": 1798322452000,
  "point": {
   "id": "saku",
   "name": "佐久",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.8,
-  "apparent_temp_c": -12.9,
+  "temp_c": -9.1,
+  "apparent_temp_c": -12.1,
   "weather_code": 0,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 82,
-  "pressure_hpa": 1015.2,
-  "dew_point_c": -13.6,
-  "observed_at": "2026-12-27T06:40:00+09:00",
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 84,
+  "pressure_hpa": 1014.9,
+  "dew_point_c": -13.0,
+  "observed_at": "2026-12-27T06:50:00+09:00",
   "amedas_station_code": "48386",
   "field_sources": {
    "temp_c": "jma",
@@ -44,26 +42,11 @@
  },
  "warnings": {
   "area_code": "200020",
-  "area_name": "中部",
-  "issued_at": "2026-12-27T04:58:00+09:00",
-  "office": "長野地方気象台",
-  "headline": "長野県では、濃霧による視程障害に注意してください。北部、中部では、低温に注意してください。",
-  "items": [
-   {
-    "name": "濃霧注意報",
-    "code": "20",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "低温注意報",
-    "code": "23",
-    "status": "継続",
-    "notes": [
-     "水道凍結"
-    ]
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

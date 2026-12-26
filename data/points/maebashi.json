@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T05:45:03+09:00",
- "generated_at_epoch_ms": 1798317903000,
- "current_updated_at": "2026-12-27T06:50:35+09:00",
- "current_updated_at_epoch_ms": 1798321835000,
+ "generated_at": "2026-12-27T07:00:52+09:00",
+ "generated_at_epoch_ms": 1798322452000,
  "point": {
   "id": "maebashi",
   "name": "前橋",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.7,
-  "apparent_temp_c": -7.2,
+  "temp_c": -2.6,
+  "apparent_temp_c": -7.0,
   "weather_code": 0,
-  "wind_speed_kmh": 8.6,
+  "wind_speed_kmh": 9.4,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 64,
-  "pressure_hpa": 1014.6,
-  "dew_point_c": -8.8,
-  "observed_at": "2026-12-27T06:40:00+09:00",
+  "humidity_pct": 63,
+  "pressure_hpa": 1015.0,
+  "dew_point_c": -9.3,
+  "observed_at": "2026-12-27T06:50:00+09:00",
   "amedas_station_code": "42251",
   "field_sources": {
    "temp_c": "jma",
