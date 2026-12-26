@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T04:38:56+09:00",
- "generated_at_epoch_ms": 1798313936000,
- "current_updated_at": "2026-12-27T04:50:37+09:00",
- "current_updated_at_epoch_ms": 1798314637000,
+ "generated_at": "2026-12-27T05:01:07+09:00",
+ "generated_at_epoch_ms": 1798315267000,
  "point": {
   "id": "niigata",
   "name": "新潟",
@@ -24,12 +22,12 @@
   "temp_c": -1.8,
   "apparent_temp_c": null,
   "weather_code": 86,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 99,
   "pressure_hpa": 1013.8,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T04:40:00+09:00",
+  "observed_at": "2026-12-27T04:50:00+09:00",
   "amedas_station_code": "54232",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +41,7 @@
  "warnings": {
   "area_code": "150010",
   "area_name": "下越",
-  "issued_at": "2026-12-27T04:31:00+09:00",
+  "issued_at": "2026-12-27T04:58:00+09:00",
   "office": "新潟地方気象台",
   "headline": "下越、中越、上越では大雪や低温、電線等への着雪に、下越、上越、佐渡では高波に、新潟県では竜巻などの激しい突風や落雷に、中越、上越ではなだれに注意してください。",
   "items": [
@@ -94,13 +92,38 @@
  },
  "today": {
   "date": "2026-12-27",
-  "weather_code": 71,
-  "temp_max_c": 5.0,
-  "temp_min_c": -3.0,
+  "weather_code": 85,
+  "temp_max_c": 3.0,
+  "temp_min_c": -2.8,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 6.1,
   "uv_index_max": null,
   "wind_speed_max_kmh": 22.0,
+  "humidity_avg_pct": 76,
+  "jma_weather_code": "205",
+  "sunrise": null,
+  "sunset": null,
+  "field_sources": {
+   "weather_code": "jma",
+   "temp_max_c": "jma",
+   "temp_min_c": "met-norway",
+   "precip_sum_mm": "met-norway",
+   "wind_speed_max_kmh": "met-norway",
+   "humidity_avg_pct": "met-norway",
+   "precip_prob_max_pct": "jma"
+  },
+  "temp_max_prev_diff_c": null,
+  "temp_min_prev_diff_c": null
+ },
+ "tomorrow": {
+  "date": "2026-12-28",
+  "weather_code": 71,
+  "temp_max_c": 8.0,
+  "temp_min_c": -1.0,
+  "precip_prob_max_pct": 90,
+  "precip_sum_mm": 20.2,
+  "uv_index_max": null,
+  "wind_speed_max_kmh": 55.1,
   "humidity_avg_pct": 76,
   "jma_weather_code": "402",
   "sunrise": null,
@@ -114,32 +137,8 @@
    "humidity_avg_pct": "met-norway",
    "precip_prob_max_pct": "jma"
   },
-  "temp_max_prev_diff_c": null,
-  "temp_min_prev_diff_c": null
- },
- "tomorrow": {
-  "date": "2026-12-28",
-  "weather_code": 80,
-  "temp_max_c": 6.8,
-  "temp_min_c": 0.4,
-  "precip_prob_max_pct": null,
-  "precip_sum_mm": 20.2,
-  "uv_index_max": null,
-  "wind_speed_max_kmh": 55.1,
-  "humidity_avg_pct": 76,
-  "jma_weather_code": "207",
-  "sunrise": null,
-  "sunset": null,
-  "field_sources": {
-   "weather_code": "jma",
-   "temp_max_c": "met-norway",
-   "temp_min_c": "met-norway",
-   "precip_sum_mm": "met-norway",
-   "wind_speed_max_kmh": "met-norway",
-   "humidity_avg_pct": "met-norway"
-  },
-  "temp_max_prev_diff_c": 1.8,
-  "temp_min_prev_diff_c": 3.4
+  "temp_max_prev_diff_c": 5.0,
+  "temp_min_prev_diff_c": 1.8
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
@@ -162,19 +161,44 @@
    "wind_speed_max_kmh": "met-norway",
    "humidity_avg_pct": "met-norway"
   },
-  "temp_max_prev_diff_c": -2.5,
-  "temp_min_prev_diff_c": -0.7
+  "temp_max_prev_diff_c": -3.7,
+  "temp_min_prev_diff_c": 0.7
  },
  "days": [
   {
    "date": "2026-12-27",
-   "weather_code": 71,
-   "temp_max_c": 5.0,
-   "temp_min_c": -3.0,
+   "weather_code": 85,
+   "temp_max_c": 3.0,
+   "temp_min_c": -2.8,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 6.1,
    "uv_index_max": null,
    "wind_speed_max_kmh": 22.0,
+   "humidity_avg_pct": 76,
+   "jma_weather_code": "205",
+   "sunrise": null,
+   "sunset": null,
+   "field_sources": {
+    "weather_code": "jma",
+    "temp_max_c": "jma",
+    "temp_min_c": "met-norway",
+    "precip_sum_mm": "met-norway",
+    "wind_speed_max_kmh": "met-norway",
+    "humidity_avg_pct": "met-norway",
+    "precip_prob_max_pct": "jma"
+   },
+   "temp_max_prev_diff_c": null,
+   "temp_min_prev_diff_c": null
+  },
+  {
+   "date": "2026-12-28",
+   "weather_code": 71,
+   "temp_max_c": 8.0,
+   "temp_min_c": -1.0,
+   "precip_prob_max_pct": 90,
+   "precip_sum_mm": 20.2,
+   "uv_index_max": null,
+   "wind_speed_max_kmh": 55.1,
    "humidity_avg_pct": 76,
    "jma_weather_code": "402",
    "sunrise": null,
@@ -188,32 +212,8 @@
     "humidity_avg_pct": "met-norway",
     "precip_prob_max_pct": "jma"
    },
-   "temp_max_prev_diff_c": null,
-   "temp_min_prev_diff_c": null
-  },
-  {
-   "date": "2026-12-28",
-   "weather_code": 80,
-   "temp_max_c": 6.8,
-   "temp_min_c": 0.4,
-   "precip_prob_max_pct": null,
-   "precip_sum_mm": 20.2,
-   "uv_index_max": null,
-   "wind_speed_max_kmh": 55.1,
-   "humidity_avg_pct": 76,
-   "jma_weather_code": "207",
-   "sunrise": null,
-   "sunset": null,
-   "field_sources": {
-    "weather_code": "jma",
-    "temp_max_c": "met-norway",
-    "temp_min_c": "met-norway",
-    "precip_sum_mm": "met-norway",
-    "wind_speed_max_kmh": "met-norway",
-    "humidity_avg_pct": "met-norway"
-   },
-   "temp_max_prev_diff_c": 1.8,
-   "temp_min_prev_diff_c": 3.4
+   "temp_max_prev_diff_c": 5.0,
+   "temp_min_prev_diff_c": 1.8
   },
   {
    "date": "2026-12-29",
@@ -236,8 +236,8 @@
     "wind_speed_max_kmh": "met-norway",
     "humidity_avg_pct": "met-norway"
    },
-   "temp_max_prev_diff_c": -2.5,
-   "temp_min_prev_diff_c": -0.7
+   "temp_max_prev_diff_c": -3.7,
+   "temp_min_prev_diff_c": 0.7
   },
   {
    "date": "2026-12-30",
