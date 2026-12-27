@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:00:52+09:00",
- "generated_at_epoch_ms": 1798369252000,
+ "generated_at": "2026-12-27T20:27:57+09:00",
+ "generated_at_epoch_ms": 1798370877000,
  "points": [
   {
    "id": "sapporo",
@@ -2421,11 +2421,4179 @@
   },
   {
    "id": "nishitokyo",
-   "name": "西東京",
+   "name": "西東京市",
    "prefecture": "東京都",
-   "latitude": 35.725,
-   "longitude": 139.54,
+   "latitude": 35.723983,
+   "longitude": 139.541251,
    "file": "points/nishitokyo.json"
+  },
+  {
+   "id": "minamitorishima-island",
+   "name": "南鳥島",
+   "prefecture": "東京都",
+   "latitude": 24.288333,
+   "longitude": 153.983333,
+   "file": "points/minamitorishima-island.json"
+  },
+  {
+   "id": "okinoerabu",
+   "name": "沖永良部",
+   "prefecture": "沖縄県",
+   "latitude": 27.431667,
+   "longitude": 128.705,
+   "file": "points/okinoerabu.json"
+  },
+  {
+   "id": "isen",
+   "name": "伊仙",
+   "prefecture": "鹿児島県",
+   "latitude": 27.676667,
+   "longitude": 128.973333,
+   "file": "points/isen.json"
+  },
+  {
+   "id": "amagi",
+   "name": "天城",
+   "prefecture": "鹿児島県",
+   "latitude": 27.835,
+   "longitude": 128.88,
+   "file": "points/amagi.json"
+  },
+  {
+   "id": "nakanoshima-island",
+   "name": "中之島",
+   "prefecture": "鹿児島県",
+   "latitude": 29.84,
+   "longitude": 129.866667,
+   "file": "points/nakanoshima-island.json"
+  },
+  {
+   "id": "rausu",
+   "name": "羅臼",
+   "prefecture": "北海道",
+   "latitude": 44.023333,
+   "longitude": 145.186667,
+   "file": "points/rausu.json"
+  },
+  {
+   "id": "nakatonbetsu",
+   "name": "中頓別",
+   "prefecture": "北海道",
+   "latitude": 44.965,
+   "longitude": 142.28,
+   "file": "points/nakatonbetsu.json"
+  },
+  {
+   "id": "kami-shibetsu",
+   "name": "上標津",
+   "prefecture": "北海道",
+   "latitude": 43.52,
+   "longitude": 144.746667,
+   "file": "points/kami-shibetsu.json"
+  },
+  {
+   "id": "kitami-esashi",
+   "name": "北見枝幸",
+   "prefecture": "北海道",
+   "latitude": 44.94,
+   "longitude": 142.585,
+   "file": "points/kitami-esashi.json"
+  },
+  {
+   "id": "enbetsu",
+   "name": "遠別",
+   "prefecture": "北海道",
+   "latitude": 44.718333,
+   "longitude": 141.806667,
+   "file": "points/enbetsu.json"
+  },
+  {
+   "id": "matsumae",
+   "name": "松前",
+   "prefecture": "北海道",
+   "latitude": 41.423333,
+   "longitude": 140.086667,
+   "file": "points/matsumae.json"
+  },
+  {
+   "id": "yoronjima-island",
+   "name": "与論島",
+   "prefecture": "沖縄県",
+   "latitude": 27.043333,
+   "longitude": 128.401667,
+   "file": "points/yoronjima-island.json"
+  },
+  {
+   "id": "nakasuji",
+   "name": "仲筋",
+   "prefecture": "沖縄県",
+   "latitude": 24.653333,
+   "longitude": 124.675,
+   "file": "points/nakasuji.json"
+  },
+  {
+   "id": "hamatonbetsu",
+   "name": "浜頓別",
+   "prefecture": "北海道",
+   "latitude": 45.125,
+   "longitude": 142.35,
+   "file": "points/hamatonbetsu.json"
+  },
+  {
+   "id": "nakagawa",
+   "name": "中川",
+   "prefecture": "北海道",
+   "latitude": 44.828333,
+   "longitude": 142.076667,
+   "file": "points/nakagawa.json"
+  },
+  {
+   "id": "teshio",
+   "name": "天塩",
+   "prefecture": "北海道",
+   "latitude": 44.893333,
+   "longitude": 141.761667,
+   "file": "points/teshio.json"
+  },
+  {
+   "id": "shosanbetsu",
+   "name": "初山別",
+   "prefecture": "北海道",
+   "latitude": 44.523333,
+   "longitude": 141.77,
+   "file": "points/shosanbetsu.json"
+  },
+  {
+   "id": "yagishiri",
+   "name": "焼尻",
+   "prefecture": "北海道",
+   "latitude": 44.428333,
+   "longitude": 141.421667,
+   "file": "points/yagishiri.json"
+  },
+  {
+   "id": "nemuro-nakashibetsu",
+   "name": "根室中標津",
+   "prefecture": "北海道",
+   "latitude": 43.576667,
+   "longitude": 144.96,
+   "file": "points/nemuro-nakashibetsu.json"
+  },
+  {
+   "id": "awashima-island",
+   "name": "粟島",
+   "prefecture": "山形県",
+   "latitude": 38.465,
+   "longitude": 139.253333,
+   "file": "points/awashima-island.json"
+  },
+  {
+   "id": "utoro",
+   "name": "宇登呂",
+   "prefecture": "北海道",
+   "latitude": 44.051667,
+   "longitude": 144.981667,
+   "file": "points/utoro.json"
+  },
+  {
+   "id": "shinwa",
+   "name": "新和",
+   "prefecture": "北海道",
+   "latitude": 42.543333,
+   "longitude": 142.333333,
+   "file": "points/shinwa.json"
+  },
+  {
+   "id": "waniura",
+   "name": "鰐浦",
+   "prefecture": "長崎県",
+   "latitude": 34.698333,
+   "longitude": 129.445,
+   "file": "points/waniura.json"
+  },
+  {
+   "id": "shirataki",
+   "name": "白滝",
+   "prefecture": "北海道",
+   "latitude": 43.865,
+   "longitude": 143.153333,
+   "file": "points/shirataki.json"
+  },
+  {
+   "id": "teshikaga",
+   "name": "弟子屈",
+   "prefecture": "北海道",
+   "latitude": 43.51,
+   "longitude": 144.466667,
+   "file": "points/teshikaga.json"
+  },
+  {
+   "id": "utanobori",
+   "name": "歌登",
+   "prefecture": "北海道",
+   "latitude": 44.841667,
+   "longitude": 142.48,
+   "file": "points/utanobori.json"
+  },
+  {
+   "id": "yoneoka",
+   "name": "米岡",
+   "prefecture": "北海道",
+   "latitude": 42.071667,
+   "longitude": 139.431667,
+   "file": "points/yoneoka.json"
+  },
+  {
+   "id": "yuze",
+   "name": "湯瀬",
+   "prefecture": "岩手県",
+   "latitude": 40.12,
+   "longitude": 140.84,
+   "file": "points/yuze.json"
+  },
+  {
+   "id": "hidaka",
+   "name": "日高",
+   "prefecture": "北海道",
+   "latitude": 42.876667,
+   "longitude": 142.441667,
+   "file": "points/hidaka.json"
+  },
+  {
+   "id": "shibetsu",
+   "name": "標津",
+   "prefecture": "北海道",
+   "latitude": 43.661667,
+   "longitude": 145.131667,
+   "file": "points/shibetsu.json"
+  },
+  {
+   "id": "esashi",
+   "name": "江差",
+   "prefecture": "北海道",
+   "latitude": 41.866667,
+   "longitude": 140.123333,
+   "file": "points/esashi.json"
+  },
+  {
+   "id": "hateruma",
+   "name": "波照間",
+   "prefecture": "沖縄県",
+   "latitude": 24.055,
+   "longitude": 123.766667,
+   "file": "points/hateruma.json"
+  },
+  {
+   "id": "rebun",
+   "name": "礼文",
+   "prefecture": "北海道",
+   "latitude": 45.305,
+   "longitude": 141.045,
+   "file": "points/rebun.json"
+  },
+  {
+   "id": "hinoemata",
+   "name": "桧枝岐",
+   "prefecture": "群馬県",
+   "latitude": 37.01,
+   "longitude": 139.375,
+   "file": "points/hinoemata.json"
+  },
+  {
+   "id": "kazuno",
+   "name": "鹿角",
+   "prefecture": "青森県",
+   "latitude": 40.215,
+   "longitude": 140.786667,
+   "file": "points/kazuno.json"
+  },
+  {
+   "id": "kutsugata",
+   "name": "沓形",
+   "prefecture": "北海道",
+   "latitude": 45.178333,
+   "longitude": 141.138333,
+   "file": "points/kutsugata.json"
+  },
+  {
+   "id": "nukabiragensenkyo",
+   "name": "ぬかびら源泉郷",
+   "prefecture": "北海道",
+   "latitude": 43.366667,
+   "longitude": 143.191667,
+   "file": "points/nukabiragensenkyo.json"
+  },
+  {
+   "id": "haboro",
+   "name": "羽幌",
+   "prefecture": "北海道",
+   "latitude": 44.363333,
+   "longitude": 141.7,
+   "file": "points/haboro.json"
+  },
+  {
+   "id": "taiki",
+   "name": "大樹",
+   "prefecture": "北海道",
+   "latitude": 42.5,
+   "longitude": 143.273333,
+   "file": "points/taiki.json"
+  },
+  {
+   "id": "kawayu",
+   "name": "川湯",
+   "prefecture": "北海道",
+   "latitude": 43.616667,
+   "longitude": 144.456667,
+   "file": "points/kawayu.json"
+  },
+  {
+   "id": "hiroo",
+   "name": "広尾",
+   "prefecture": "北海道",
+   "latitude": 42.293333,
+   "longitude": 143.316667,
+   "file": "points/hiroo.json"
+  },
+  {
+   "id": "fukaura",
+   "name": "深浦",
+   "prefecture": "青森県",
+   "latitude": 40.645,
+   "longitude": 139.931667,
+   "file": "points/fukaura.json"
+  },
+  {
+   "id": "ashoro",
+   "name": "足寄",
+   "prefecture": "北海道",
+   "latitude": 43.243333,
+   "longitude": 143.553333,
+   "file": "points/ashoro.json"
+  },
+  {
+   "id": "cape-erimo",
+   "name": "えりも岬",
+   "prefecture": "北海道",
+   "latitude": 41.925,
+   "longitude": 143.243333,
+   "file": "points/cape-erimo.json"
+  },
+  {
+   "id": "hachimantai",
+   "name": "八幡平",
+   "prefecture": "岩手県",
+   "latitude": 40.013333,
+   "longitude": 140.801667,
+   "file": "points/hachimantai.json"
+  },
+  {
+   "id": "kuzumaki",
+   "name": "葛巻",
+   "prefecture": "岩手県",
+   "latitude": 40.04,
+   "longitude": 141.456667,
+   "file": "points/kuzumaki.json"
+  },
+  {
+   "id": "araya",
+   "name": "荒屋",
+   "prefecture": "岩手県",
+   "latitude": 40.103333,
+   "longitude": 141.05,
+   "file": "points/araya.json"
+  },
+  {
+   "id": "rokkasho",
+   "name": "六ケ所",
+   "prefecture": "青森県",
+   "latitude": 40.885,
+   "longitude": 141.271667,
+   "file": "points/rokkasho.json"
+  },
+  {
+   "id": "otsu-20631",
+   "name": "大津",
+   "prefecture": "北海道",
+   "latitude": 42.686667,
+   "longitude": 143.646667,
+   "file": "points/otsu-20631.json"
+  },
+  {
+   "id": "otoineppu",
+   "name": "音威子府",
+   "prefecture": "北海道",
+   "latitude": 44.726667,
+   "longitude": 142.265,
+   "file": "points/otoineppu.json"
+  },
+  {
+   "id": "hamamasu",
+   "name": "浜益",
+   "prefecture": "北海道",
+   "latitude": 43.581667,
+   "longitude": 141.386667,
+   "file": "points/hamamasu.json"
+  },
+  {
+   "id": "arikawa",
+   "name": "有川",
+   "prefecture": "長崎県",
+   "latitude": 32.981667,
+   "longitude": 129.118333,
+   "file": "points/arikawa.json"
+  },
+  {
+   "id": "nango",
+   "name": "南郷",
+   "prefecture": "福島県",
+   "latitude": 37.265,
+   "longitude": 139.536667,
+   "file": "points/nango.json"
+  },
+  {
+   "id": "kuromatsunai",
+   "name": "黒松内",
+   "prefecture": "北海道",
+   "latitude": 42.663333,
+   "longitude": 140.31,
+   "file": "points/kuromatsunai.json"
+  },
+  {
+   "id": "sakakimachi",
+   "name": "榊町",
+   "prefecture": "北海道",
+   "latitude": 43.12,
+   "longitude": 145.11,
+   "file": "points/sakakimachi.json"
+  },
+  {
+   "id": "suttsu",
+   "name": "寿都",
+   "prefecture": "北海道",
+   "latitude": 42.795,
+   "longitude": 140.223333,
+   "file": "points/suttsu.json"
+  },
+  {
+   "id": "lake-shore-akan",
+   "name": "阿寒湖畔",
+   "prefecture": "北海道",
+   "latitude": 43.436667,
+   "longitude": 144.083333,
+   "file": "points/lake-shore-akan.json"
+  },
+  {
+   "id": "oshamanbe",
+   "name": "長万部",
+   "prefecture": "北海道",
+   "latitude": 42.516667,
+   "longitude": 140.373333,
+   "file": "points/oshamanbe.json"
+  },
+  {
+   "id": "nakakoshiki",
+   "name": "中甑",
+   "prefecture": "鹿児島県",
+   "latitude": 31.835,
+   "longitude": 129.866667,
+   "file": "points/nakakoshiki.json"
+  },
+  {
+   "id": "katsuura",
+   "name": "勝浦",
+   "prefecture": "千葉県",
+   "latitude": 35.15,
+   "longitude": 140.311667,
+   "file": "points/katsuura.json"
+  },
+  {
+   "id": "tsunan",
+   "name": "津南",
+   "prefecture": "新潟県",
+   "latitude": 36.996667,
+   "longitude": 138.683333,
+   "file": "points/tsunan.json"
+  },
+  {
+   "id": "motodomari",
+   "name": "本泊",
+   "prefecture": "北海道",
+   "latitude": 45.241667,
+   "longitude": 141.186667,
+   "file": "points/motodomari.json"
+  },
+  {
+   "id": "kikaijima-island",
+   "name": "喜界島",
+   "prefecture": "鹿児島県",
+   "latitude": 28.32,
+   "longitude": 129.926667,
+   "file": "points/kikaijima-island.json"
+  },
+  {
+   "id": "tadami",
+   "name": "只見",
+   "prefecture": "新潟県",
+   "latitude": 37.343333,
+   "longitude": 139.313333,
+   "file": "points/tadami.json"
+  },
+  {
+   "id": "kuji",
+   "name": "久慈",
+   "prefecture": "青森県",
+   "latitude": 40.168333,
+   "longitude": 141.748333,
+   "file": "points/kuji.json"
+  },
+  {
+   "id": "imabetsu",
+   "name": "今別",
+   "prefecture": "青森県",
+   "latitude": 41.18,
+   "longitude": 140.481667,
+   "file": "points/imabetsu.json"
+  },
+  {
+   "id": "shimukappu",
+   "name": "占冠",
+   "prefecture": "北海道",
+   "latitude": 42.978333,
+   "longitude": 142.395,
+   "file": "points/shimukappu.json"
+  },
+  {
+   "id": "yakumo",
+   "name": "八雲",
+   "prefecture": "北海道",
+   "latitude": 42.251667,
+   "longitude": 140.271667,
+   "file": "points/yakumo.json"
+  },
+  {
+   "id": "takikawa",
+   "name": "滝川",
+   "prefecture": "北海道",
+   "latitude": 43.57,
+   "longitude": 141.938333,
+   "file": "points/takikawa.json"
+  },
+  {
+   "id": "iriomotejima-island",
+   "name": "西表島",
+   "prefecture": "沖縄県",
+   "latitude": 24.426667,
+   "longitude": 123.765,
+   "file": "points/iriomotejima-island.json"
+  },
+  {
+   "id": "hobetsu",
+   "name": "穂別",
+   "prefecture": "北海道",
+   "latitude": 42.761667,
+   "longitude": 142.143333,
+   "file": "points/hobetsu.json"
+  },
+  {
+   "id": "shizunai",
+   "name": "静内",
+   "prefecture": "北海道",
+   "latitude": 42.343333,
+   "longitude": 142.361667,
+   "file": "points/shizunai.json"
+  },
+  {
+   "id": "yasumiya",
+   "name": "休屋",
+   "prefecture": "青森県",
+   "latitude": 40.426667,
+   "longitude": 140.898333,
+   "file": "points/yasumiya.json"
+  },
+  {
+   "id": "yuzawa",
+   "name": "湯沢",
+   "prefecture": "群馬県",
+   "latitude": 36.941667,
+   "longitude": 138.81,
+   "file": "points/yuzawa.json"
+  },
+  {
+   "id": "mt-okunaka",
+   "name": "奥中山",
+   "prefecture": "岩手県",
+   "latitude": 40.06,
+   "longitude": 141.225,
+   "file": "points/mt-okunaka.json"
+  },
+  {
+   "id": "honbetsu",
+   "name": "本別",
+   "prefecture": "北海道",
+   "latitude": 43.131667,
+   "longitude": 143.6,
+   "file": "points/honbetsu.json"
+  },
+  {
+   "id": "tobishima-island",
+   "name": "飛島",
+   "prefecture": "山形県",
+   "latitude": 39.183333,
+   "longitude": 139.543333,
+   "file": "points/tobishima-island.json"
+  },
+  {
+   "id": "hidaka-monbetsu",
+   "name": "日高門別",
+   "prefecture": "北海道",
+   "latitude": 42.496667,
+   "longitude": 142.053333,
+   "file": "points/hidaka-monbetsu.json"
+  },
+  {
+   "id": "fudai",
+   "name": "普代",
+   "prefecture": "岩手県",
+   "latitude": 40.003333,
+   "longitude": 141.883333,
+   "file": "points/fudai.json"
+  },
+  {
+   "id": "omu",
+   "name": "雄武",
+   "prefecture": "北海道",
+   "latitude": 44.58,
+   "longitude": 142.963333,
+   "file": "points/omu.json"
+  },
+  {
+   "id": "aniai",
+   "name": "阿仁合",
+   "prefecture": "秋田県",
+   "latitude": 39.993333,
+   "longitude": 140.403333,
+   "file": "points/aniai.json"
+  },
+  {
+   "id": "oku-nikko",
+   "name": "奥日光",
+   "prefecture": "栃木県",
+   "latitude": 36.738333,
+   "longitude": 139.5,
+   "file": "points/oku-nikko.json"
+  },
+  {
+   "id": "sakuma",
+   "name": "佐久間",
+   "prefecture": "静岡県",
+   "latitude": 35.056667,
+   "longitude": 137.761667,
+   "file": "points/sakuma.json"
+  },
+  {
+   "id": "urahoro",
+   "name": "浦幌",
+   "prefecture": "北海道",
+   "latitude": 42.808333,
+   "longitude": 143.656667,
+   "file": "points/urahoro.json"
+  },
+  {
+   "id": "yamagata-33136",
+   "name": "山形",
+   "prefecture": "青森県",
+   "latitude": 40.148333,
+   "longitude": 141.571667,
+   "file": "points/yamagata-33136.json"
+  },
+  {
+   "id": "hamaoni-shibetsu",
+   "name": "浜鬼志別",
+   "prefecture": "北海道",
+   "latitude": 45.335,
+   "longitude": 142.17,
+   "file": "points/hamaoni-shibetsu.json"
+  },
+  {
+   "id": "dorobu",
+   "name": "土呂部",
+   "prefecture": "栃木県",
+   "latitude": 36.891667,
+   "longitude": 139.568333,
+   "file": "points/dorobu.json"
+  },
+  {
+   "id": "niijima-island",
+   "name": "新島",
+   "prefecture": "東京都",
+   "latitude": 34.368333,
+   "longitude": 139.268333,
+   "file": "points/niijima-island.json"
+  },
+  {
+   "id": "uzura",
+   "name": "鶉",
+   "prefecture": "北海道",
+   "latitude": 41.93,
+   "longitude": 140.311667,
+   "file": "points/uzura.json"
+  },
+  {
+   "id": "rikubetsu",
+   "name": "陸別",
+   "prefecture": "北海道",
+   "latitude": 43.471667,
+   "longitude": 143.753333,
+   "file": "points/rikubetsu.json"
+  },
+  {
+   "id": "sorachi-yoshino",
+   "name": "空知吉野",
+   "prefecture": "北海道",
+   "latitude": 43.595,
+   "longitude": 141.731667,
+   "file": "points/sorachi-yoshino.json"
+  },
+  {
+   "id": "kawamoto",
+   "name": "川本",
+   "prefecture": "広島県",
+   "latitude": 34.976667,
+   "longitude": 132.491667,
+   "file": "points/kawamoto.json"
+  },
+  {
+   "id": "odate",
+   "name": "大館",
+   "prefecture": "青森県",
+   "latitude": 40.251667,
+   "longitude": 140.505,
+   "file": "points/odate.json"
+  },
+  {
+   "id": "oguni",
+   "name": "小国",
+   "prefecture": "新潟県",
+   "latitude": 38.08,
+   "longitude": 139.735,
+   "file": "points/oguni.json"
+  },
+  {
+   "id": "shibecha",
+   "name": "標茶",
+   "prefecture": "北海道",
+   "latitude": 43.291667,
+   "longitude": 144.586667,
+   "file": "points/shibecha.json"
+  },
+  {
+   "id": "nishimera",
+   "name": "西米良",
+   "prefecture": "熊本県",
+   "latitude": 32.24,
+   "longitude": 131.151667,
+   "file": "points/nishimera.json"
+  },
+  {
+   "id": "cape-shiono",
+   "name": "潮岬",
+   "prefecture": "和歌山県",
+   "latitude": 33.45,
+   "longitude": 135.756667,
+   "file": "points/cape-shiono.json"
+  },
+  {
+   "id": "chiya",
+   "name": "千屋",
+   "prefecture": "鳥取県",
+   "latitude": 35.103333,
+   "longitude": 133.435,
+   "file": "points/chiya.json"
+  },
+  {
+   "id": "shari",
+   "name": "斜里",
+   "prefecture": "北海道",
+   "latitude": 43.885,
+   "longitude": 144.7,
+   "file": "points/shari.json"
+  },
+  {
+   "id": "tateyama",
+   "name": "館山",
+   "prefecture": "神奈川県",
+   "latitude": 34.986667,
+   "longitude": 139.865,
+   "file": "points/tateyama.json"
+  },
+  {
+   "id": "kiso-fukushima",
+   "name": "木曽福島",
+   "prefecture": "長野県",
+   "latitude": 35.84,
+   "longitude": 137.688333,
+   "file": "points/kiso-fukushima.json"
+  },
+  {
+   "id": "kumaishi",
+   "name": "熊石",
+   "prefecture": "北海道",
+   "latitude": 42.128333,
+   "longitude": 139.985,
+   "file": "points/kumaishi.json"
+  },
+  {
+   "id": "seto",
+   "name": "瀬戸",
+   "prefecture": "愛媛県",
+   "latitude": 33.446667,
+   "longitude": 132.256667,
+   "file": "points/seto.json"
+  },
+  {
+   "id": "kaminaka",
+   "name": "上中",
+   "prefecture": "鹿児島県",
+   "latitude": 30.406667,
+   "longitude": 130.901667,
+   "file": "points/kaminaka.json"
+  },
+  {
+   "id": "oku",
+   "name": "奥",
+   "prefecture": "沖縄県",
+   "latitude": 26.835,
+   "longitude": 128.271667,
+   "file": "points/oku.json"
+  },
+  {
+   "id": "kozushima-island",
+   "name": "神津島",
+   "prefecture": "東京都",
+   "latitude": 34.188333,
+   "longitude": 139.133333,
+   "file": "points/kozushima-island.json"
+  },
+  {
+   "id": "betsukai",
+   "name": "別海",
+   "prefecture": "北海道",
+   "latitude": 43.381667,
+   "longitude": 145.118333,
+   "file": "points/betsukai.json"
+  },
+  {
+   "id": "kamoenai",
+   "name": "神恵内",
+   "prefecture": "北海道",
+   "latitude": 43.145,
+   "longitude": 140.423333,
+   "file": "points/kamoenai.json"
+  },
+  {
+   "id": "izena",
+   "name": "伊是名",
+   "prefecture": "沖縄県",
+   "latitude": 26.948333,
+   "longitude": 127.94,
+   "file": "points/izena.json"
+  },
+  {
+   "id": "higashi-shirakawa",
+   "name": "東白川",
+   "prefecture": "栃木県",
+   "latitude": 36.938333,
+   "longitude": 140.41,
+   "file": "points/higashi-shirakawa.json"
+  },
+  {
+   "id": "kaneyama",
+   "name": "金山",
+   "prefecture": "福島県",
+   "latitude": 37.473333,
+   "longitude": 139.528333,
+   "file": "points/kaneyama.json"
+  },
+  {
+   "id": "kaiyo",
+   "name": "海陽",
+   "prefecture": "高知県",
+   "latitude": 33.611667,
+   "longitude": 134.355,
+   "file": "points/kaiyo.json"
+  },
+  {
+   "id": "bikuni",
+   "name": "美国",
+   "prefecture": "北海道",
+   "latitude": 43.271667,
+   "longitude": 140.563333,
+   "file": "points/bikuni.json"
+  },
+  {
+   "id": "niimi",
+   "name": "新見",
+   "prefecture": "岡山県",
+   "latitude": 34.943333,
+   "longitude": 133.518333,
+   "file": "points/niimi.json"
+  },
+  {
+   "id": "kaida-highlands",
+   "name": "開田高原",
+   "prefecture": "岐阜県",
+   "latitude": 35.938333,
+   "longitude": 137.601667,
+   "file": "points/kaida-highlands.json"
+  },
+  {
+   "id": "engaru",
+   "name": "遠軽",
+   "prefecture": "北海道",
+   "latitude": 44.053333,
+   "longitude": 143.54,
+   "file": "points/engaru.json"
+  },
+  {
+   "id": "hajikizaki",
+   "name": "弾崎",
+   "prefecture": "新潟県",
+   "latitude": 38.33,
+   "longitude": 138.511667,
+   "file": "points/hajikizaki.json"
+  },
+  {
+   "id": "rubeshibe",
+   "name": "留辺蘂",
+   "prefecture": "北海道",
+   "latitude": 43.741667,
+   "longitude": 143.45,
+   "file": "points/rubeshibe.json"
+  },
+  {
+   "id": "oisawa",
+   "name": "大井沢",
+   "prefecture": "山形県",
+   "latitude": 38.39,
+   "longitude": 139.993333,
+   "file": "points/oisawa.json"
+  },
+  {
+   "id": "wakinosawa",
+   "name": "脇野沢",
+   "prefecture": "青森県",
+   "latitude": 41.145,
+   "longitude": 140.821667,
+   "file": "points/wakinosawa.json"
+  },
+  {
+   "id": "kamishihoro",
+   "name": "上士幌",
+   "prefecture": "北海道",
+   "latitude": 43.241667,
+   "longitude": 143.295,
+   "file": "points/kamishihoro.json"
+  },
+  {
+   "id": "nagahama-73256",
+   "name": "長浜",
+   "prefecture": "愛媛県",
+   "latitude": 33.616667,
+   "longitude": 132.48,
+   "file": "points/nagahama-73256.json"
+  },
+  {
+   "id": "noheji",
+   "name": "野辺地",
+   "prefecture": "青森県",
+   "latitude": 40.885,
+   "longitude": 141.16,
+   "file": "points/noheji.json"
+  },
+  {
+   "id": "kito",
+   "name": "木頭",
+   "prefecture": "徳島県",
+   "latitude": 33.771667,
+   "longitude": 134.198333,
+   "file": "points/kito.json"
+  },
+  {
+   "id": "toyotomi",
+   "name": "豊富",
+   "prefecture": "北海道",
+   "latitude": 45.101667,
+   "longitude": 141.78,
+   "file": "points/toyotomi.json"
+  },
+  {
+   "id": "tokamachi",
+   "name": "十日町",
+   "prefecture": "新潟県",
+   "latitude": 37.143333,
+   "longitude": 138.726667,
+   "file": "points/tokamachi.json"
+  },
+  {
+   "id": "okishi",
+   "name": "大岸",
+   "prefecture": "北海道",
+   "latitude": 42.59,
+   "longitude": 140.643333,
+   "file": "points/okishi.json"
+  },
+  {
+   "id": "oasa",
+   "name": "大朝",
+   "prefecture": "広島県",
+   "latitude": 34.768333,
+   "longitude": 132.463333,
+   "file": "points/oasa.json"
+  },
+  {
+   "id": "takatsu",
+   "name": "高津",
+   "prefecture": "島根県",
+   "latitude": 34.675,
+   "longitude": 131.79,
+   "file": "points/takatsu.json"
+  },
+  {
+   "id": "lake-tazawa",
+   "name": "田沢湖",
+   "prefecture": "秋田県",
+   "latitude": 39.698333,
+   "longitude": 140.731667,
+   "file": "points/lake-tazawa.json"
+  },
+  {
+   "id": "shirakawa",
+   "name": "白川",
+   "prefecture": "岐阜県",
+   "latitude": 36.273333,
+   "longitude": 136.896667,
+   "file": "points/shirakawa.json"
+  },
+  {
+   "id": "yusuhara",
+   "name": "梼原",
+   "prefecture": "高知県",
+   "latitude": 33.39,
+   "longitude": 132.921667,
+   "file": "points/yusuhara.json"
+  },
+  {
+   "id": "yoshika",
+   "name": "吉賀",
+   "prefecture": "山口県",
+   "latitude": 34.391667,
+   "longitude": 131.893333,
+   "file": "points/yoshika.json"
+  },
+  {
+   "id": "mori",
+   "name": "森",
+   "prefecture": "北海道",
+   "latitude": 42.066667,
+   "longitude": 140.588333,
+   "file": "points/mori.json"
+  },
+  {
+   "id": "shimizu",
+   "name": "清水",
+   "prefecture": "高知県",
+   "latitude": 32.721667,
+   "longitude": 133.01,
+   "file": "points/shimizu.json"
+  },
+  {
+   "id": "suzu",
+   "name": "珠洲",
+   "prefecture": "石川県",
+   "latitude": 37.446667,
+   "longitude": 137.286667,
+   "file": "points/suzu.json"
+  },
+  {
+   "id": "kunimi",
+   "name": "国見",
+   "prefecture": "大分県",
+   "latitude": 33.678333,
+   "longitude": 131.575,
+   "file": "points/kunimi.json"
+  },
+  {
+   "id": "makurazaki",
+   "name": "枕崎",
+   "prefecture": "鹿児島県",
+   "latitude": 31.271667,
+   "longitude": 130.291667,
+   "file": "points/makurazaki.json"
+  },
+  {
+   "id": "ota-19376",
+   "name": "太田",
+   "prefecture": "北海道",
+   "latitude": 43.09,
+   "longitude": 144.778333,
+   "file": "points/ota-19376.json"
+  },
+  {
+   "id": "omachi",
+   "name": "大町",
+   "prefecture": "長野県",
+   "latitude": 36.523333,
+   "longitude": 137.833333,
+   "file": "points/omachi.json"
+  },
+  {
+   "id": "atsuta",
+   "name": "厚田",
+   "prefecture": "北海道",
+   "latitude": 43.396667,
+   "longitude": 141.436667,
+   "file": "points/atsuta.json"
+  },
+  {
+   "id": "kamogawa",
+   "name": "鴨川",
+   "prefecture": "千葉県",
+   "latitude": 35.111667,
+   "longitude": 140.1,
+   "file": "points/kamogawa.json"
+  },
+  {
+   "id": "daigo",
+   "name": "大子",
+   "prefecture": "茨城県",
+   "latitude": 36.778333,
+   "longitude": 140.345,
+   "file": "points/daigo.json"
+  },
+  {
+   "id": "shintoku",
+   "name": "新得",
+   "prefecture": "北海道",
+   "latitude": 43.076667,
+   "longitude": 142.84,
+   "file": "points/shintoku.json"
+  },
+  {
+   "id": "yokota",
+   "name": "横田",
+   "prefecture": "島根県",
+   "latitude": 35.173333,
+   "longitude": 133.103333,
+   "file": "points/yokota.json"
+  },
+  {
+   "id": "yuya",
+   "name": "油谷",
+   "prefecture": "山口県",
+   "latitude": 34.37,
+   "longitude": 131.055,
+   "file": "points/yuya.json"
+  },
+  {
+   "id": "nishi-okoppe",
+   "name": "西興部",
+   "prefecture": "北海道",
+   "latitude": 44.331667,
+   "longitude": 142.935,
+   "file": "points/nishi-okoppe.json"
+  },
+  {
+   "id": "murakami",
+   "name": "村上",
+   "prefecture": "新潟県",
+   "latitude": 38.226667,
+   "longitude": 139.478333,
+   "file": "points/murakami.json"
+  },
+  {
+   "id": "tono",
+   "name": "遠野",
+   "prefecture": "岩手県",
+   "latitude": 39.338333,
+   "longitude": 141.543333,
+   "file": "points/tono.json"
+  },
+  {
+   "id": "tsuwano",
+   "name": "津和野",
+   "prefecture": "山口県",
+   "latitude": 34.461667,
+   "longitude": 131.77,
+   "file": "points/tsuwano.json"
+  },
+  {
+   "id": "okushiri",
+   "name": "奥尻",
+   "prefecture": "北海道",
+   "latitude": 42.248333,
+   "longitude": 139.556667,
+   "file": "points/okushiri.json"
+  },
+  {
+   "id": "ushibuka",
+   "name": "牛深",
+   "prefecture": "熊本県",
+   "latitude": 32.196667,
+   "longitude": 130.026667,
+   "file": "points/ushibuka.json"
+  },
+  {
+   "id": "ikuno",
+   "name": "生野",
+   "prefecture": "京都府",
+   "latitude": 35.166667,
+   "longitude": 134.791667,
+   "file": "points/ikuno.json"
+  },
+  {
+   "id": "ichinomiya-63251",
+   "name": "一宮",
+   "prefecture": "兵庫県",
+   "latitude": 35.096667,
+   "longitude": 134.585,
+   "file": "points/ichinomiya-63251.json"
+  },
+  {
+   "id": "kawauchi",
+   "name": "川内",
+   "prefecture": "福島県",
+   "latitude": 37.336667,
+   "longitude": 140.808333,
+   "file": "points/kawauchi.json"
+  },
+  {
+   "id": "tsugawa",
+   "name": "津川",
+   "prefecture": "新潟県",
+   "latitude": 37.671667,
+   "longitude": 139.446667,
+   "file": "points/tsugawa.json"
+  },
+  {
+   "id": "taiza",
+   "name": "間人",
+   "prefecture": "兵庫県",
+   "latitude": 35.736667,
+   "longitude": 135.086667,
+   "file": "points/taiza.json"
+  },
+  {
+   "id": "kami-satsunai",
+   "name": "上札内",
+   "prefecture": "北海道",
+   "latitude": 42.641667,
+   "longitude": 143.096667,
+   "file": "points/kami-satsunai.json"
+  },
+  {
+   "id": "kamikawa",
+   "name": "上川",
+   "prefecture": "北海道",
+   "latitude": 43.846667,
+   "longitude": 142.753333,
+   "file": "points/kamikawa.json"
+  },
+  {
+   "id": "nikkohigashimachi",
+   "name": "日光東町",
+   "prefecture": "栃木県",
+   "latitude": 36.75,
+   "longitude": 139.615,
+   "file": "points/nikkohigashimachi.json"
+  },
+  {
+   "id": "yuki",
+   "name": "油木",
+   "prefecture": "広島県",
+   "latitude": 34.763333,
+   "longitude": 133.278333,
+   "file": "points/yuki.json"
+  },
+  {
+   "id": "nozawa-onsen",
+   "name": "野沢温泉",
+   "prefecture": "新潟県",
+   "latitude": 36.911667,
+   "longitude": 138.441667,
+   "file": "points/nozawa-onsen.json"
+  },
+  {
+   "id": "ozu",
+   "name": "大洲",
+   "prefecture": "愛媛県",
+   "latitude": 33.51,
+   "longitude": 132.535,
+   "file": "points/ozu.json"
+  },
+  {
+   "id": "tokashiki",
+   "name": "渡嘉敷",
+   "prefecture": "沖縄県",
+   "latitude": 26.21,
+   "longitude": 127.363333,
+   "file": "points/tokashiki.json"
+  },
+  {
+   "id": "ikutahara",
+   "name": "生田原",
+   "prefecture": "北海道",
+   "latitude": 43.916667,
+   "longitude": 143.531667,
+   "file": "points/ikutahara.json"
+  },
+  {
+   "id": "nagataki",
+   "name": "長滝",
+   "prefecture": "福井県",
+   "latitude": 35.923333,
+   "longitude": 136.831667,
+   "file": "points/nagataki.json"
+  },
+  {
+   "id": "kiso-yabuhara",
+   "name": "木祖薮原",
+   "prefecture": "長野県",
+   "latitude": 35.936667,
+   "longitude": 137.786667,
+   "file": "points/kiso-yabuhara.json"
+  },
+  {
+   "id": "oda",
+   "name": "大田",
+   "prefecture": "島根県",
+   "latitude": 35.19,
+   "longitude": 132.496667,
+   "file": "points/oda.json"
+  },
+  {
+   "id": "koniya",
+   "name": "古仁屋",
+   "prefecture": "鹿児島県",
+   "latitude": 28.143333,
+   "longitude": 129.315,
+   "file": "points/koniya.json"
+  },
+  {
+   "id": "horokanai",
+   "name": "幌加内",
+   "prefecture": "北海道",
+   "latitude": 44.01,
+   "longitude": 142.16,
+   "file": "points/horokanai.json"
+  },
+  {
+   "id": "chippubetsu",
+   "name": "秩父別",
+   "prefecture": "北海道",
+   "latitude": 43.78,
+   "longitude": 141.963333,
+   "file": "points/chippubetsu.json"
+  },
+  {
+   "id": "oma",
+   "name": "大間",
+   "prefecture": "北海道",
+   "latitude": 41.526667,
+   "longitude": 140.911667,
+   "file": "points/oma.json"
+  },
+  {
+   "id": "susaki",
+   "name": "須崎",
+   "prefecture": "高知県",
+   "latitude": 33.386667,
+   "longitude": 133.278333,
+   "file": "points/susaki.json"
+  },
+  {
+   "id": "tajima",
+   "name": "田島",
+   "prefecture": "栃木県",
+   "latitude": 37.206667,
+   "longitude": 139.795,
+   "file": "points/tajima.json"
+  },
+  {
+   "id": "kobayashi",
+   "name": "小林",
+   "prefecture": "熊本県",
+   "latitude": 32.0,
+   "longitude": 130.953333,
+   "file": "points/kobayashi.json"
+  },
+  {
+   "id": "nakateshibetsu",
+   "name": "中徹別",
+   "prefecture": "北海道",
+   "latitude": 43.198333,
+   "longitude": 144.141667,
+   "file": "points/nakateshibetsu.json"
+  },
+  {
+   "id": "masuda",
+   "name": "益田",
+   "prefecture": "島根県",
+   "latitude": 34.686667,
+   "longitude": 131.85,
+   "file": "points/masuda.json"
+  },
+  {
+   "id": "susa",
+   "name": "須佐",
+   "prefecture": "山口県",
+   "latitude": 34.615,
+   "longitude": 131.623333,
+   "file": "points/susa.json"
+  },
+  {
+   "id": "attoko",
+   "name": "厚床",
+   "prefecture": "北海道",
+   "latitude": 43.22,
+   "longitude": 145.226667,
+   "file": "points/attoko.json"
+  },
+  {
+   "id": "anabuki",
+   "name": "穴吹",
+   "prefecture": "徳島県",
+   "latitude": 34.04,
+   "longitude": 134.156667,
+   "file": "points/anabuki.json"
+  },
+  {
+   "id": "ikawa",
+   "name": "井川",
+   "prefecture": "静岡県",
+   "latitude": 35.216667,
+   "longitude": 138.221667,
+   "file": "points/ikawa.json"
+  },
+  {
+   "id": "takinoue",
+   "name": "滝上",
+   "prefecture": "北海道",
+   "latitude": 44.176667,
+   "longitude": 143.061667,
+   "file": "points/takinoue.json"
+  },
+  {
+   "id": "iiyama",
+   "name": "飯山",
+   "prefecture": "長野県",
+   "latitude": 36.875,
+   "longitude": 138.375,
+   "file": "points/iiyama.json"
+  },
+  {
+   "id": "sarabetsu",
+   "name": "更別",
+   "prefecture": "北海道",
+   "latitude": 42.651667,
+   "longitude": 143.195,
+   "file": "points/sarabetsu.json"
+  },
+  {
+   "id": "ohara",
+   "name": "大原",
+   "prefecture": "沖縄県",
+   "latitude": 24.265,
+   "longitude": 123.871667,
+   "file": "points/ohara.json"
+  },
+  {
+   "id": "inabu",
+   "name": "稲武",
+   "prefecture": "岐阜県",
+   "latitude": 35.211667,
+   "longitude": 137.506667,
+   "file": "points/inabu.json"
+  },
+  {
+   "id": "kamigori",
+   "name": "上郡",
+   "prefecture": "兵庫県",
+   "latitude": 34.858333,
+   "longitude": 134.373333,
+   "file": "points/kamigori.json"
+  },
+  {
+   "id": "imaoka",
+   "name": "今岡",
+   "prefecture": "岡山県",
+   "latitude": 35.098333,
+   "longitude": 134.325,
+   "file": "points/imaoka.json"
+  },
+  {
+   "id": "nagawa",
+   "name": "奈川",
+   "prefecture": "長野県",
+   "latitude": 36.09,
+   "longitude": 137.683333,
+   "file": "points/nagawa.json"
+  },
+  {
+   "id": "taketa",
+   "name": "竹田",
+   "prefecture": "熊本県",
+   "latitude": 32.973333,
+   "longitude": 131.398333,
+   "file": "points/taketa.json"
+  },
+  {
+   "id": "kusatsu-42121",
+   "name": "草津",
+   "prefecture": "長野県",
+   "latitude": 36.616667,
+   "longitude": 138.591667,
+   "file": "points/kusatsu-42121.json"
+  },
+  {
+   "id": "yunotai",
+   "name": "湯の岱",
+   "prefecture": "山形県",
+   "latitude": 38.96,
+   "longitude": 140.528333,
+   "file": "points/yunotai.json"
+  },
+  {
+   "id": "mizuho",
+   "name": "瑞穂",
+   "prefecture": "広島県",
+   "latitude": 34.853333,
+   "longitude": 132.53,
+   "file": "points/mizuho.json"
+  },
+  {
+   "id": "sawauchi",
+   "name": "沢内",
+   "prefecture": "岩手県",
+   "latitude": 39.548333,
+   "longitude": 140.843333,
+   "file": "points/sawauchi.json"
+  },
+  {
+   "id": "agenosho",
+   "name": "安下庄",
+   "prefecture": "山口県",
+   "latitude": 33.903333,
+   "longitude": 132.293333,
+   "file": "points/agenosho.json"
+  },
+  {
+   "id": "tarumi",
+   "name": "樽見",
+   "prefecture": "岐阜県",
+   "latitude": 35.638333,
+   "longitude": 136.601667,
+   "file": "points/tarumi.json"
+  },
+  {
+   "id": "kubokawa",
+   "name": "窪川",
+   "prefecture": "高知県",
+   "latitude": 33.206667,
+   "longitude": 133.128333,
+   "file": "points/kubokawa.json"
+  },
+  {
+   "id": "ryujin",
+   "name": "龍神",
+   "prefecture": "和歌山県",
+   "latitude": 33.945,
+   "longitude": 135.556667,
+   "file": "points/ryujin.json"
+  },
+  {
+   "id": "mikado",
+   "name": "神門",
+   "prefecture": "宮崎県",
+   "latitude": 32.385,
+   "longitude": 131.331667,
+   "file": "points/mikado.json"
+  },
+  {
+   "id": "takanosu",
+   "name": "鷹巣",
+   "prefecture": "秋田県",
+   "latitude": 40.226667,
+   "longitude": 140.371667,
+   "file": "points/takanosu.json"
+  },
+  {
+   "id": "chippomanai",
+   "name": "知方学",
+   "prefecture": "北海道",
+   "latitude": 42.938333,
+   "longitude": 144.735,
+   "file": "points/chippomanai.json"
+  },
+  {
+   "id": "shiura",
+   "name": "市浦",
+   "prefecture": "青森県",
+   "latitude": 41.056667,
+   "longitude": 140.346667,
+   "file": "points/shiura.json"
+  },
+  {
+   "id": "nezugaseki",
+   "name": "鼠ケ関",
+   "prefecture": "山形県",
+   "latitude": 38.566667,
+   "longitude": 139.551667,
+   "file": "points/nezugaseki.json"
+  },
+  {
+   "id": "musashi",
+   "name": "武蔵",
+   "prefecture": "大分県",
+   "latitude": 33.478333,
+   "longitude": 131.736667,
+   "file": "points/musashi.json"
+  },
+  {
+   "id": "hitachi-omiya",
+   "name": "常陸大宮",
+   "prefecture": "茨城県",
+   "latitude": 36.608333,
+   "longitude": 140.325,
+   "file": "points/hitachi-omiya.json"
+  },
+  {
+   "id": "chaya",
+   "name": "茶屋",
+   "prefecture": "鳥取県",
+   "latitude": 35.186667,
+   "longitude": 133.23,
+   "file": "points/chaya.json"
+  },
+  {
+   "id": "hakuba",
+   "name": "白馬",
+   "prefecture": "長野県",
+   "latitude": 36.698333,
+   "longitude": 137.861667,
+   "file": "points/hakuba.json"
+  },
+  {
+   "id": "ishikawa",
+   "name": "石川",
+   "prefecture": "福島県",
+   "latitude": 37.146667,
+   "longitude": 140.458333,
+   "file": "points/ishikawa.json"
+  },
+  {
+   "id": "wassamu",
+   "name": "和寒",
+   "prefecture": "北海道",
+   "latitude": 44.028333,
+   "longitude": 142.41,
+   "file": "points/wassamu.json"
+  },
+  {
+   "id": "toyota-81266",
+   "name": "豊田",
+   "prefecture": "山口県",
+   "latitude": 34.186667,
+   "longitude": 131.076667,
+   "file": "points/toyota-81266.json"
+  },
+  {
+   "id": "iwate-matsuo",
+   "name": "岩手松尾",
+   "prefecture": "岩手県",
+   "latitude": 39.951667,
+   "longitude": 141.065,
+   "file": "points/iwate-matsuo.json"
+  },
+  {
+   "id": "kashiwazaki",
+   "name": "柏崎",
+   "prefecture": "新潟県",
+   "latitude": 37.351667,
+   "longitude": 138.553333,
+   "file": "points/kashiwazaki.json"
+  },
+  {
+   "id": "wake",
+   "name": "和気",
+   "prefecture": "岡山県",
+   "latitude": 34.815,
+   "longitude": 134.183333,
+   "file": "points/wake.json"
+  },
+  {
+   "id": "shimizu-65121",
+   "name": "清水",
+   "prefecture": "和歌山県",
+   "latitude": 34.086667,
+   "longitude": 135.425,
+   "file": "points/shimizu-65121.json"
+  },
+  {
+   "id": "tokusa",
+   "name": "徳佐",
+   "prefecture": "山口県",
+   "latitude": 34.398333,
+   "longitude": 131.725,
+   "file": "points/tokusa.json"
+  },
+  {
+   "id": "ninohe",
+   "name": "二戸",
+   "prefecture": "青森県",
+   "latitude": 40.298333,
+   "longitude": 141.298333,
+   "file": "points/ninohe.json"
+  },
+  {
+   "id": "asahi-12266",
+   "name": "朝日",
+   "prefecture": "北海道",
+   "latitude": 44.118333,
+   "longitude": 142.595,
+   "file": "points/asahi-12266.json"
+  },
+  {
+   "id": "tsurui",
+   "name": "鶴居",
+   "prefecture": "北海道",
+   "latitude": 43.231667,
+   "longitude": 144.325,
+   "file": "points/tsurui.json"
+  },
+  {
+   "id": "miyama",
+   "name": "美山",
+   "prefecture": "京都府",
+   "latitude": 35.275,
+   "longitude": 135.551667,
+   "file": "points/miyama.json"
+  },
+  {
+   "id": "ueno",
+   "name": "上野",
+   "prefecture": "京都府",
+   "latitude": 34.761667,
+   "longitude": 136.141667,
+   "file": "points/ueno.json"
+  },
+  {
+   "id": "nishiaizu",
+   "name": "西会津",
+   "prefecture": "福島県",
+   "latitude": 37.588333,
+   "longitude": 139.656667,
+   "file": "points/nishiaizu.json"
+  },
+  {
+   "id": "ina",
+   "name": "伊那",
+   "prefecture": "長野県",
+   "latitude": 35.825,
+   "longitude": 137.955,
+   "file": "points/ina.json"
+  },
+  {
+   "id": "nishikawa",
+   "name": "西川",
+   "prefecture": "和歌山県",
+   "latitude": 33.636667,
+   "longitude": 135.708333,
+   "file": "points/nishikawa.json"
+  },
+  {
+   "id": "oga",
+   "name": "男鹿",
+   "prefecture": "秋田県",
+   "latitude": 39.911667,
+   "longitude": 139.9,
+   "file": "points/oga.json"
+  },
+  {
+   "id": "kashima",
+   "name": "鹿嶋",
+   "prefecture": "千葉県",
+   "latitude": 35.963333,
+   "longitude": 140.621667,
+   "file": "points/kashima.json"
+  },
+  {
+   "id": "mukawa",
+   "name": "鵡川",
+   "prefecture": "北海道",
+   "latitude": 42.59,
+   "longitude": 141.933333,
+   "file": "points/mukawa.json"
+  },
+  {
+   "id": "ikari",
+   "name": "五十里",
+   "prefecture": "栃木県",
+   "latitude": 36.921667,
+   "longitude": 139.695,
+   "file": "points/ikari.json"
+  },
+  {
+   "id": "kaseda",
+   "name": "加世田",
+   "prefecture": "鹿児島県",
+   "latitude": 31.415,
+   "longitude": 130.325,
+   "file": "points/kaseda.json"
+  },
+  {
+   "id": "kawane-honcho",
+   "name": "川根本町",
+   "prefecture": "静岡県",
+   "latitude": 35.101667,
+   "longitude": 138.128333,
+   "file": "points/kawane-honcho.json"
+  },
+  {
+   "id": "kake",
+   "name": "加計",
+   "prefecture": "広島県",
+   "latitude": 34.61,
+   "longitude": 132.32,
+   "file": "points/kake.json"
+  },
+  {
+   "id": "shizugawa",
+   "name": "志津川",
+   "prefecture": "宮城県",
+   "latitude": 38.681667,
+   "longitude": 141.448333,
+   "file": "points/shizugawa.json"
+  },
+  {
+   "id": "ama",
+   "name": "海士",
+   "prefecture": "島根県",
+   "latitude": 36.096667,
+   "longitude": 133.096667,
+   "file": "points/ama.json"
+  },
+  {
+   "id": "hirado",
+   "name": "平戸",
+   "prefecture": "長崎県",
+   "latitude": 33.36,
+   "longitude": 129.55,
+   "file": "points/hirado.json"
+  },
+  {
+   "id": "tsuchiyama",
+   "name": "土山",
+   "prefecture": "滋賀県",
+   "latitude": 34.938333,
+   "longitude": 136.278333,
+   "file": "points/tsuchiyama.json"
+  },
+  {
+   "id": "irako",
+   "name": "伊良湖",
+   "prefecture": "愛知県",
+   "latitude": 34.628333,
+   "longitude": 137.093333,
+   "file": "points/irako.json"
+  },
+  {
+   "id": "koide",
+   "name": "小出",
+   "prefecture": "新潟県",
+   "latitude": 37.226667,
+   "longitude": 138.963333,
+   "file": "points/koide.json"
+  },
+  {
+   "id": "chizu",
+   "name": "智頭",
+   "prefecture": "鳥取県",
+   "latitude": 35.263333,
+   "longitude": 134.24,
+   "file": "points/chizu.json"
+  },
+  {
+   "id": "komanoyu",
+   "name": "駒ノ湯",
+   "prefecture": "岩手県",
+   "latitude": 38.913333,
+   "longitude": 140.828333,
+   "file": "points/komanoyu.json"
+  },
+  {
+   "id": "koshimizu",
+   "name": "小清水",
+   "prefecture": "北海道",
+   "latitude": 43.841667,
+   "longitude": 144.485,
+   "file": "points/koshimizu.json"
+  },
+  {
+   "id": "takano",
+   "name": "高野",
+   "prefecture": "広島県",
+   "latitude": 35.033333,
+   "longitude": 132.901667,
+   "file": "points/takano.json"
+  },
+  {
+   "id": "yubetsu",
+   "name": "湧別",
+   "prefecture": "北海道",
+   "latitude": 44.213333,
+   "longitude": 143.618333,
+   "file": "points/yubetsu.json"
+  },
+  {
+   "id": "kikonai",
+   "name": "木古内",
+   "prefecture": "北海道",
+   "latitude": 41.68,
+   "longitude": 140.436667,
+   "file": "points/kikonai.json"
+  },
+  {
+   "id": "shiranuka",
+   "name": "白糠",
+   "prefecture": "北海道",
+   "latitude": 42.97,
+   "longitude": 144.061667,
+   "file": "points/shiranuka.json"
+  },
+  {
+   "id": "kanita",
+   "name": "蟹田",
+   "prefecture": "青森県",
+   "latitude": 41.045,
+   "longitude": 140.633333,
+   "file": "points/kanita.json"
+  },
+  {
+   "id": "saroma",
+   "name": "佐呂間",
+   "prefecture": "北海道",
+   "latitude": 44.018333,
+   "longitude": 143.76,
+   "file": "points/saroma.json"
+  },
+  {
+   "id": "tochio",
+   "name": "栃尾",
+   "prefecture": "岐阜県",
+   "latitude": 36.248333,
+   "longitude": 137.503333,
+   "file": "points/tochio.json"
+  },
+  {
+   "id": "kamaishi",
+   "name": "釜石",
+   "prefecture": "岩手県",
+   "latitude": 39.27,
+   "longitude": 141.878333,
+   "file": "points/kamaishi.json"
+  },
+  {
+   "id": "kitaibaraki",
+   "name": "北茨城",
+   "prefecture": "福島県",
+   "latitude": 36.833333,
+   "longitude": 140.771667,
+   "file": "points/kitaibaraki.json"
+  },
+  {
+   "id": "yumoto",
+   "name": "湯本",
+   "prefecture": "福島県",
+   "latitude": 37.276667,
+   "longitude": 140.063333,
+   "file": "points/yumoto.json"
+  },
+  {
+   "id": "aki",
+   "name": "安芸",
+   "prefecture": "高知県",
+   "latitude": 33.488333,
+   "longitude": 133.933333,
+   "file": "points/aki.json"
+  },
+  {
+   "id": "shirakawa-36667",
+   "name": "白河",
+   "prefecture": "栃木県",
+   "latitude": 37.131667,
+   "longitude": 140.215,
+   "file": "points/shirakawa-36667.json"
+  },
+  {
+   "id": "shikaoi",
+   "name": "鹿追",
+   "prefecture": "北海道",
+   "latitude": 43.103333,
+   "longitude": 142.995,
+   "file": "points/shikaoi.json"
+  },
+  {
+   "id": "akana",
+   "name": "赤名",
+   "prefecture": "広島県",
+   "latitude": 35.001667,
+   "longitude": 132.711667,
+   "file": "points/akana.json"
+  },
+  {
+   "id": "fujiwara",
+   "name": "藤原",
+   "prefecture": "群馬県",
+   "latitude": 36.863333,
+   "longitude": 139.058333,
+   "file": "points/fujiwara.json"
+  },
+  {
+   "id": "otaki",
+   "name": "大滝",
+   "prefecture": "北海道",
+   "latitude": 42.67,
+   "longitude": 141.078333,
+   "file": "points/otaki.json"
+  },
+  {
+   "id": "shimoseki",
+   "name": "下関",
+   "prefecture": "新潟県",
+   "latitude": 38.091667,
+   "longitude": 139.563333,
+   "file": "points/shimoseki.json"
+  },
+  {
+   "id": "omaezaki",
+   "name": "御前崎",
+   "prefecture": "静岡県",
+   "latitude": 34.603333,
+   "longitude": 138.213333,
+   "file": "points/omaezaki.json"
+  },
+  {
+   "id": "shibushi",
+   "name": "志布志",
+   "prefecture": "鹿児島県",
+   "latitude": 31.478333,
+   "longitude": 131.095,
+   "file": "points/shibushi.json"
+  },
+  {
+   "id": "nanbu",
+   "name": "南部",
+   "prefecture": "静岡県",
+   "latitude": 35.288333,
+   "longitude": 138.445,
+   "file": "points/nanbu.json"
+  },
+  {
+   "id": "iwaizumi",
+   "name": "岩泉",
+   "prefecture": "岩手県",
+   "latitude": 39.846667,
+   "longitude": 141.795,
+   "file": "points/iwaizumi.json"
+  },
+  {
+   "id": "towada",
+   "name": "十和田",
+   "prefecture": "青森県",
+   "latitude": 40.606667,
+   "longitude": 141.233333,
+   "file": "points/towada.json"
+  },
+  {
+   "id": "odochi",
+   "name": "大栃",
+   "prefecture": "徳島県",
+   "latitude": 33.698333,
+   "longitude": 133.875,
+   "file": "points/odochi.json"
+  },
+  {
+   "id": "kawatabi",
+   "name": "川渡",
+   "prefecture": "宮城県",
+   "latitude": 38.743333,
+   "longitude": 140.76,
+   "file": "points/kawatabi.json"
+  },
+  {
+   "id": "kakkumi",
+   "name": "川汲",
+   "prefecture": "北海道",
+   "latitude": 41.906667,
+   "longitude": 140.97,
+   "file": "points/kakkumi.json"
+  },
+  {
+   "id": "ikutora",
+   "name": "幾寅",
+   "prefecture": "北海道",
+   "latitude": 43.168333,
+   "longitude": 142.568333,
+   "file": "points/ikutora.json"
+  },
+  {
+   "id": "mino",
+   "name": "美濃",
+   "prefecture": "岐阜県",
+   "latitude": 35.555,
+   "longitude": 136.91,
+   "file": "points/mino.json"
+  },
+  {
+   "id": "higashi-ichiki",
+   "name": "東市来",
+   "prefecture": "鹿児島県",
+   "latitude": 31.668333,
+   "longitude": 130.328333,
+   "file": "points/higashi-ichiki.json"
+  },
+  {
+   "id": "ono-niimachi",
+   "name": "小野新町",
+   "prefecture": "福島県",
+   "latitude": 37.286667,
+   "longitude": 140.625,
+   "file": "points/ono-niimachi.json"
+  },
+  {
+   "id": "yanai",
+   "name": "柳井",
+   "prefecture": "山口県",
+   "latitude": 33.958333,
+   "longitude": 132.113333,
+   "file": "points/yanai.json"
+  },
+  {
+   "id": "kiriishi",
+   "name": "切石",
+   "prefecture": "山梨県",
+   "latitude": 35.466667,
+   "longitude": 138.441667,
+   "file": "points/kiriishi.json"
+  },
+  {
+   "id": "shumarinai",
+   "name": "朱鞠内",
+   "prefecture": "北海道",
+   "latitude": 44.281667,
+   "longitude": 142.161667,
+   "file": "points/shumarinai.json"
+  },
+  {
+   "id": "uwano-highlands",
+   "name": "兎和野高原",
+   "prefecture": "兵庫県",
+   "latitude": 35.431667,
+   "longitude": 134.583333,
+   "file": "points/uwano-highlands.json"
+  },
+  {
+   "id": "ashibetsu",
+   "name": "芦別",
+   "prefecture": "北海道",
+   "latitude": 43.52,
+   "longitude": 142.19,
+   "file": "points/ashibetsu.json"
+  },
+  {
+   "id": "gojome",
+   "name": "五城目",
+   "prefecture": "秋田県",
+   "latitude": 39.938333,
+   "longitude": 140.115,
+   "file": "points/gojome.json"
+  },
+  {
+   "id": "murayama",
+   "name": "村山",
+   "prefecture": "山形県",
+   "latitude": 38.46,
+   "longitude": 140.348333,
+   "file": "points/murayama.json"
+  },
+  {
+   "id": "sannohe",
+   "name": "三戸",
+   "prefecture": "青森県",
+   "latitude": 40.383333,
+   "longitude": 141.256667,
+   "file": "points/sannohe.json"
+  },
+  {
+   "id": "kahoku",
+   "name": "鹿北",
+   "prefecture": "福岡県",
+   "latitude": 33.115,
+   "longitude": 130.691667,
+   "file": "points/kahoku.json"
+  },
+  {
+   "id": "wadayama",
+   "name": "和田山",
+   "prefecture": "兵庫県",
+   "latitude": 35.323333,
+   "longitude": 134.848333,
+   "file": "points/wadayama.json"
+  },
+  {
+   "id": "mobara",
+   "name": "茂原",
+   "prefecture": "千葉県",
+   "latitude": 35.436667,
+   "longitude": 140.293333,
+   "file": "points/mobara.json"
+  },
+  {
+   "id": "minami-shinano",
+   "name": "南信濃",
+   "prefecture": "長野県",
+   "latitude": 35.321667,
+   "longitude": 137.931667,
+   "file": "points/minami-shinano.json"
+  },
+  {
+   "id": "takanabe",
+   "name": "高鍋",
+   "prefecture": "宮崎県",
+   "latitude": 32.123333,
+   "longitude": 131.475,
+   "file": "points/takanabe.json"
+  },
+  {
+   "id": "fukagawa",
+   "name": "深川",
+   "prefecture": "北海道",
+   "latitude": 43.718333,
+   "longitude": 142.073333,
+   "file": "points/fukagawa.json"
+  },
+  {
+   "id": "ogata",
+   "name": "大潟",
+   "prefecture": "秋田県",
+   "latitude": 40.0,
+   "longitude": 139.95,
+   "file": "points/ogata.json"
+  },
+  {
+   "id": "yubari",
+   "name": "夕張",
+   "prefecture": "北海道",
+   "latitude": 43.038333,
+   "longitude": 141.956667,
+   "file": "points/yubari.json"
+  },
+  {
+   "id": "ume",
+   "name": "宇目",
+   "prefecture": "大分県",
+   "latitude": 32.845,
+   "longitude": 131.675,
+   "file": "points/ume.json"
+  },
+  {
+   "id": "shika",
+   "name": "志賀",
+   "prefecture": "石川県",
+   "latitude": 37.143333,
+   "longitude": 136.725,
+   "file": "points/shika.json"
+  },
+  {
+   "id": "sekiyama",
+   "name": "関山",
+   "prefecture": "新潟県",
+   "latitude": 36.933333,
+   "longitude": 138.221667,
+   "file": "points/sekiyama.json"
+  },
+  {
+   "id": "hachimori",
+   "name": "八森",
+   "prefecture": "秋田県",
+   "latitude": 40.413333,
+   "longitude": 139.948333,
+   "file": "points/hachimori.json"
+  },
+  {
+   "id": "hachiman",
+   "name": "八幡",
+   "prefecture": "岐阜県",
+   "latitude": 35.756667,
+   "longitude": 136.978333,
+   "file": "points/hachiman.json"
+  },
+  {
+   "id": "nagai",
+   "name": "長井",
+   "prefecture": "山形県",
+   "latitude": 38.105,
+   "longitude": 140.013333,
+   "file": "points/nagai.json"
+  },
+  {
+   "id": "okoppe",
+   "name": "興部",
+   "prefecture": "北海道",
+   "latitude": 44.47,
+   "longitude": 143.108333,
+   "file": "points/okoppe.json"
+  },
+  {
+   "id": "shiotsu",
+   "name": "塩津",
+   "prefecture": "鳥取県",
+   "latitude": 35.523333,
+   "longitude": 133.566667,
+   "file": "points/shiotsu.json"
+  },
+  {
+   "id": "kawai",
+   "name": "河合",
+   "prefecture": "岐阜県",
+   "latitude": 36.305,
+   "longitude": 137.1,
+   "file": "points/kawai.json"
+  },
+  {
+   "id": "hirose",
+   "name": "広瀬",
+   "prefecture": "山口県",
+   "latitude": 34.261667,
+   "longitude": 131.951667,
+   "file": "points/hirose.json"
+  },
+  {
+   "id": "saga-74436",
+   "name": "佐賀",
+   "prefecture": "高知県",
+   "latitude": 33.078333,
+   "longitude": 133.101667,
+   "file": "points/saga-74436.json"
+  },
+  {
+   "id": "cape-soya",
+   "name": "宗谷岬",
+   "prefecture": "北海道",
+   "latitude": 45.52,
+   "longitude": 141.935,
+   "file": "points/cape-soya.json"
+  },
+  {
+   "id": "sera",
+   "name": "世羅",
+   "prefecture": "広島県",
+   "latitude": 34.583333,
+   "longitude": 133.05,
+   "file": "points/sera.json"
+  },
+  {
+   "id": "sanjo",
+   "name": "三条",
+   "prefecture": "新潟県",
+   "latitude": 37.64,
+   "longitude": 138.955,
+   "file": "points/sanjo.json"
+  },
+  {
+   "id": "numakawa",
+   "name": "沼川",
+   "prefecture": "北海道",
+   "latitude": 45.248333,
+   "longitude": 141.851667,
+   "file": "points/numakawa.json"
+  },
+  {
+   "id": "hiwasa",
+   "name": "日和佐",
+   "prefecture": "徳島県",
+   "latitude": 33.731667,
+   "longitude": 134.538333,
+   "file": "points/hiwasa.json"
+  },
+  {
+   "id": "nasu-karasuyama",
+   "name": "那須烏山",
+   "prefecture": "栃木県",
+   "latitude": 36.641667,
+   "longitude": 140.116667,
+   "file": "points/nasu-karasuyama.json"
+  },
+  {
+   "id": "sakaino",
+   "name": "境野",
+   "prefecture": "北海道",
+   "latitude": 43.706667,
+   "longitude": 143.643333,
+   "file": "points/sakaino.json"
+  },
+  {
+   "id": "kuma",
+   "name": "久万",
+   "prefecture": "愛媛県",
+   "latitude": 33.663333,
+   "longitude": 132.895,
+   "file": "points/kuma.json"
+  },
+  {
+   "id": "motoyama",
+   "name": "本山",
+   "prefecture": "高知県",
+   "latitude": 33.753333,
+   "longitude": 133.575,
+   "file": "points/motoyama.json"
+  },
+  {
+   "id": "hirono",
+   "name": "広野",
+   "prefecture": "福島県",
+   "latitude": 37.233333,
+   "longitude": 141.0,
+   "file": "points/hirono.json"
+  },
+  {
+   "id": "kawai-33526",
+   "name": "川井",
+   "prefecture": "岩手県",
+   "latitude": 39.598333,
+   "longitude": 141.681667,
+   "file": "points/kawai-33526.json"
+  },
+  {
+   "id": "uchinoura",
+   "name": "内之浦",
+   "prefecture": "鹿児島県",
+   "latitude": 31.276667,
+   "longitude": 131.055,
+   "file": "points/uchinoura.json"
+  },
+  {
+   "id": "kuraoka",
+   "name": "鞍岡",
+   "prefecture": "宮崎県",
+   "latitude": 32.643333,
+   "longitude": 131.156667,
+   "file": "points/kuraoka.json"
+  },
+  {
+   "id": "biei",
+   "name": "美瑛",
+   "prefecture": "北海道",
+   "latitude": 43.588333,
+   "longitude": 142.493333,
+   "file": "points/biei.json"
+  },
+  {
+   "id": "otsuki",
+   "name": "大月",
+   "prefecture": "山梨県",
+   "latitude": 35.608333,
+   "longitude": 138.938333,
+   "file": "points/otsuki.json"
+  },
+  {
+   "id": "nanto-takamiya",
+   "name": "南砺高宮",
+   "prefecture": "石川県",
+   "latitude": 36.545,
+   "longitude": 136.871667,
+   "file": "points/nanto-takamiya.json"
+  },
+  {
+   "id": "kuki",
+   "name": "久喜",
+   "prefecture": "埼玉県",
+   "latitude": 36.086667,
+   "longitude": 139.635,
+   "file": "points/kuki.json"
+  },
+  {
+   "id": "ieshima",
+   "name": "家島",
+   "prefecture": "兵庫県",
+   "latitude": 34.671667,
+   "longitude": 134.526667,
+   "file": "points/ieshima.json"
+  },
+  {
+   "id": "bihoro",
+   "name": "美幌",
+   "prefecture": "北海道",
+   "latitude": 43.77,
+   "longitude": 144.171667,
+   "file": "points/bihoro.json"
+  },
+  {
+   "id": "iitate",
+   "name": "飯舘",
+   "prefecture": "福島県",
+   "latitude": 37.665,
+   "longitude": 140.726667,
+   "file": "points/iitate.json"
+  },
+  {
+   "id": "kazeya",
+   "name": "風屋",
+   "prefecture": "奈良県",
+   "latitude": 34.045,
+   "longitude": 135.786667,
+   "file": "points/kazeya.json"
+  },
+  {
+   "id": "shibinai",
+   "name": "志比内",
+   "prefecture": "北海道",
+   "latitude": 43.643333,
+   "longitude": 142.581667,
+   "file": "points/shibinai.json"
+  },
+  {
+   "id": "kuse",
+   "name": "久世",
+   "prefecture": "岡山県",
+   "latitude": 35.068333,
+   "longitude": 133.753333,
+   "file": "points/kuse.json"
+  },
+  {
+   "id": "shioya",
+   "name": "塩谷",
+   "prefecture": "栃木県",
+   "latitude": 36.756667,
+   "longitude": 139.883333,
+   "file": "points/shioya.json"
+  },
+  {
+   "id": "fukuwatari",
+   "name": "福渡",
+   "prefecture": "岡山県",
+   "latitude": 34.866667,
+   "longitude": 133.903333,
+   "file": "points/fukuwatari.json"
+  },
+  {
+   "id": "teradomari",
+   "name": "寺泊",
+   "prefecture": "新潟県",
+   "latitude": 37.64,
+   "longitude": 138.766667,
+   "file": "points/teradomari.json"
+  },
+  {
+   "id": "tenryu",
+   "name": "天竜",
+   "prefecture": "静岡県",
+   "latitude": 34.89,
+   "longitude": 137.813333,
+   "file": "points/tenryu.json"
+  },
+  {
+   "id": "sakahata",
+   "name": "坂畑",
+   "prefecture": "千葉県",
+   "latitude": 35.235,
+   "longitude": 140.098333,
+   "file": "points/sakahata.json"
+  },
+  {
+   "id": "omoto",
+   "name": "小本",
+   "prefecture": "岩手県",
+   "latitude": 39.846667,
+   "longitude": 141.963333,
+   "file": "points/omoto.json"
+  },
+  {
+   "id": "takehara",
+   "name": "竹原",
+   "prefecture": "広島県",
+   "latitude": 34.33,
+   "longitude": 132.981667,
+   "file": "points/takehara.json"
+  },
+  {
+   "id": "okuchi",
+   "name": "大口",
+   "prefecture": "熊本県",
+   "latitude": 32.046667,
+   "longitude": 130.626667,
+   "file": "points/okuchi.json"
+  },
+  {
+   "id": "misawa",
+   "name": "三沢",
+   "prefecture": "青森県",
+   "latitude": 40.675,
+   "longitude": 141.375,
+   "file": "points/misawa.json"
+  },
+  {
+   "id": "kasari",
+   "name": "笠利",
+   "prefecture": "鹿児島県",
+   "latitude": 28.43,
+   "longitude": 129.711667,
+   "file": "points/kasari.json"
+  },
+  {
+   "id": "hongawa",
+   "name": "本川",
+   "prefecture": "愛媛県",
+   "latitude": 33.765,
+   "longitude": 133.338333,
+   "file": "points/hongawa.json"
+  },
+  {
+   "id": "yamada",
+   "name": "山田",
+   "prefecture": "岩手県",
+   "latitude": 39.45,
+   "longitude": 141.956667,
+   "file": "points/yamada.json"
+  },
+  {
+   "id": "sonobe",
+   "name": "園部",
+   "prefecture": "兵庫県",
+   "latitude": 35.108333,
+   "longitude": 135.455,
+   "file": "points/sonobe.json"
+  },
+  {
+   "id": "higashiyuri",
+   "name": "東由利",
+   "prefecture": "秋田県",
+   "latitude": 39.305,
+   "longitude": 140.288333,
+   "file": "points/higashiyuri.json"
+  },
+  {
+   "id": "ibaruma",
+   "name": "伊原間",
+   "prefecture": "沖縄県",
+   "latitude": 24.506667,
+   "longitude": 124.28,
+   "file": "points/ibaruma.json"
+  },
+  {
+   "id": "imazu",
+   "name": "今津",
+   "prefecture": "滋賀県",
+   "latitude": 35.411667,
+   "longitude": 136.028333,
+   "file": "points/imazu.json"
+  },
+  {
+   "id": "nishiwaki",
+   "name": "西脇",
+   "prefecture": "兵庫県",
+   "latitude": 34.998333,
+   "longitude": 134.996667,
+   "file": "points/nishiwaki.json"
+  },
+  {
+   "id": "atsuma",
+   "name": "厚真",
+   "prefecture": "北海道",
+   "latitude": 42.73,
+   "longitude": 141.888333,
+   "file": "points/atsuma.json"
+  },
+  {
+   "id": "koshino",
+   "name": "越廼",
+   "prefecture": "福井県",
+   "latitude": 36.011667,
+   "longitude": 135.99,
+   "file": "points/koshino.json"
+  },
+  {
+   "id": "ureshino",
+   "name": "嬉野",
+   "prefecture": "佐賀県",
+   "latitude": 33.116667,
+   "longitude": 129.995,
+   "file": "points/ureshino.json"
+  },
+  {
+   "id": "naganuma",
+   "name": "長沼",
+   "prefecture": "北海道",
+   "latitude": 43.011667,
+   "longitude": 141.693333,
+   "file": "points/naganuma.json"
+  },
+  {
+   "id": "sukayu",
+   "name": "酸ケ湯",
+   "prefecture": "青森県",
+   "latitude": 40.648333,
+   "longitude": 140.848333,
+   "file": "points/sukayu.json"
+  },
+  {
+   "id": "kamioka",
+   "name": "神岡",
+   "prefecture": "岐阜県",
+   "latitude": 36.321667,
+   "longitude": 137.308333,
+   "file": "points/kamioka.json"
+  },
+  {
+   "id": "hibara",
+   "name": "桧原",
+   "prefecture": "山形県",
+   "latitude": 37.721667,
+   "longitude": 140.058333,
+   "file": "points/hibara.json"
+  },
+  {
+   "id": "daisho-ji",
+   "name": "大正寺",
+   "prefecture": "秋田県",
+   "latitude": 39.526667,
+   "longitude": 140.233333,
+   "file": "points/daisho-ji.json"
+  },
+  {
+   "id": "tokoro",
+   "name": "常呂",
+   "prefecture": "北海道",
+   "latitude": 44.115,
+   "longitude": 144.036667,
+   "file": "points/tokoro.json"
+  },
+  {
+   "id": "ikeda",
+   "name": "池田",
+   "prefecture": "北海道",
+   "latitude": 42.92,
+   "longitude": 143.458333,
+   "file": "points/ikeda.json"
+  },
+  {
+   "id": "tappu",
+   "name": "達布",
+   "prefecture": "北海道",
+   "latitude": 44.048333,
+   "longitude": 141.856667,
+   "file": "points/tappu.json"
+  },
+  {
+   "id": "obihiroizumi",
+   "name": "帯広泉",
+   "prefecture": "北海道",
+   "latitude": 42.733333,
+   "longitude": 143.216667,
+   "file": "points/obihiroizumi.json"
+  },
+  {
+   "id": "watari",
+   "name": "亘理",
+   "prefecture": "宮城県",
+   "latitude": 38.025,
+   "longitude": 140.858333,
+   "file": "points/watari.json"
+  },
+  {
+   "id": "asahi-55022",
+   "name": "朝日",
+   "prefecture": "富山県",
+   "latitude": 36.936667,
+   "longitude": 137.563333,
+   "file": "points/asahi-55022.json"
+  },
+  {
+   "id": "mumaya",
+   "name": "六厩",
+   "prefecture": "岐阜県",
+   "latitude": 36.06,
+   "longitude": 137.035,
+   "file": "points/mumaya.json"
+  },
+  {
+   "id": "kurokawa",
+   "name": "黒川",
+   "prefecture": "岐阜県",
+   "latitude": 35.598333,
+   "longitude": 137.318333,
+   "file": "points/kurokawa.json"
+  },
+  {
+   "id": "kanna",
+   "name": "神流",
+   "prefecture": "埼玉県",
+   "latitude": 36.108333,
+   "longitude": 138.896667,
+   "file": "points/kanna.json"
+  },
+  {
+   "id": "hamochi",
+   "name": "羽茂",
+   "prefecture": "新潟県",
+   "latitude": 37.841667,
+   "longitude": 138.313333,
+   "file": "points/hamochi.json"
+  },
+  {
+   "id": "kimobetsu",
+   "name": "喜茂別",
+   "prefecture": "北海道",
+   "latitude": 42.793333,
+   "longitude": 140.948333,
+   "file": "points/kimobetsu.json"
+  },
+  {
+   "id": "lake-shore-shikotsu",
+   "name": "支笏湖畔",
+   "prefecture": "北海道",
+   "latitude": 42.771667,
+   "longitude": 141.406667,
+   "file": "points/lake-shore-shikotsu.json"
+  },
+  {
+   "id": "nikkawa",
+   "name": "新川",
+   "prefecture": "宮城県",
+   "latitude": 38.303333,
+   "longitude": 140.636667,
+   "file": "points/nikkawa.json"
+  },
+  {
+   "id": "aterazawa",
+   "name": "左沢",
+   "prefecture": "山形県",
+   "latitude": 38.37,
+   "longitude": 140.193333,
+   "file": "points/aterazawa.json"
+  },
+  {
+   "id": "sumon",
+   "name": "守門",
+   "prefecture": "新潟県",
+   "latitude": 37.346667,
+   "longitude": 139.043333,
+   "file": "points/sumon.json"
+  },
+  {
+   "id": "hokota",
+   "name": "鉾田",
+   "prefecture": "茨城県",
+   "latitude": 36.168333,
+   "longitude": 140.526667,
+   "file": "points/hokota.json"
+  },
+  {
+   "id": "date",
+   "name": "伊達",
+   "prefecture": "北海道",
+   "latitude": 42.475,
+   "longitude": 140.848333,
+   "file": "points/date.json"
+  },
+  {
+   "id": "hijiori",
+   "name": "肘折",
+   "prefecture": "山形県",
+   "latitude": 38.608333,
+   "longitude": 140.163333,
+   "file": "points/hijiori.json"
+  },
+  {
+   "id": "morino",
+   "name": "森野",
+   "prefecture": "北海道",
+   "latitude": 42.63,
+   "longitude": 141.246667,
+   "file": "points/morino.json"
+  },
+  {
+   "id": "kushima",
+   "name": "串間",
+   "prefecture": "宮崎県",
+   "latitude": 31.465,
+   "longitude": 131.22,
+   "file": "points/kushima.json"
+  },
+  {
+   "id": "centrair",
+   "name": "セントレア",
+   "prefecture": "三重県",
+   "latitude": 34.858333,
+   "longitude": 136.805,
+   "file": "points/centrair.json"
+  },
+  {
+   "id": "washikura",
+   "name": "鷲倉",
+   "prefecture": "福島県",
+   "latitude": 37.668333,
+   "longitude": 140.26,
+   "file": "points/washikura.json"
+  },
+  {
+   "id": "wakimisaki",
+   "name": "脇岬",
+   "prefecture": "長崎県",
+   "latitude": 32.581667,
+   "longitude": 129.776667,
+   "file": "points/wakimisaki.json"
+  },
+  {
+   "id": "furue",
+   "name": "古江",
+   "prefecture": "宮崎県",
+   "latitude": 32.711667,
+   "longitude": 131.82,
+   "file": "points/furue.json"
+  },
+  {
+   "id": "kusu",
+   "name": "玖珠",
+   "prefecture": "大分県",
+   "latitude": 33.291667,
+   "longitude": 131.155,
+   "file": "points/kusu.json"
+  },
+  {
+   "id": "ajigasawa",
+   "name": "鰺ケ沢",
+   "prefecture": "青森県",
+   "latitude": 40.776667,
+   "longitude": 140.205,
+   "file": "points/ajigasawa.json"
+  },
+  {
+   "id": "mushiage",
+   "name": "虫明",
+   "prefecture": "香川県",
+   "latitude": 34.681667,
+   "longitude": 134.206667,
+   "file": "points/mushiage.json"
+  },
+  {
+   "id": "yasuzuka",
+   "name": "安塚",
+   "prefecture": "新潟県",
+   "latitude": 37.106667,
+   "longitude": 138.456667,
+   "file": "points/yasuzuka.json"
+  },
+  {
+   "id": "taneichi",
+   "name": "種市",
+   "prefecture": "青森県",
+   "latitude": 40.403333,
+   "longitude": 141.7,
+   "file": "points/taneichi.json"
+  },
+  {
+   "id": "shinshu-shinmachi",
+   "name": "信州新町",
+   "prefecture": "長野県",
+   "latitude": 36.548333,
+   "longitude": 137.996667,
+   "file": "points/shinshu-shinmachi.json"
+  },
+  {
+   "id": "omishima",
+   "name": "大三島",
+   "prefecture": "愛媛県",
+   "latitude": 34.25,
+   "longitude": 133.006667,
+   "file": "points/omishima.json"
+  },
+  {
+   "id": "namiai",
+   "name": "浪合",
+   "prefecture": "長野県",
+   "latitude": 35.373333,
+   "longitude": 137.693333,
+   "file": "points/namiai.json"
+  },
+  {
+   "id": "kitakata",
+   "name": "喜多方",
+   "prefecture": "福島県",
+   "latitude": 37.658333,
+   "longitude": 139.863333,
+   "file": "points/kitakata.json"
+  },
+  {
+   "id": "kasumi",
+   "name": "香住",
+   "prefecture": "兵庫県",
+   "latitude": 35.625,
+   "longitude": 134.626667,
+   "file": "points/kasumi.json"
+  },
+  {
+   "id": "shinshiro",
+   "name": "新城",
+   "prefecture": "愛知県",
+   "latitude": 34.906667,
+   "longitude": 137.518333,
+   "file": "points/shinshiro.json"
+  },
+  {
+   "id": "kayumi",
+   "name": "粥見",
+   "prefecture": "三重県",
+   "latitude": 34.448333,
+   "longitude": 136.39,
+   "file": "points/kayumi.json"
+  },
+  {
+   "id": "sasunabe",
+   "name": "差首鍋",
+   "prefecture": "山形県",
+   "latitude": 38.918333,
+   "longitude": 140.2,
+   "file": "points/sasunabe.json"
+  },
+  {
+   "id": "yoichi",
+   "name": "余市",
+   "prefecture": "北海道",
+   "latitude": 43.181667,
+   "longitude": 140.758333,
+   "file": "points/yoichi.json"
+  },
+  {
+   "id": "kakuto",
+   "name": "加久藤",
+   "prefecture": "熊本県",
+   "latitude": 32.046667,
+   "longitude": 130.81,
+   "file": "points/kakuto.json"
+  },
+  {
+   "id": "karumai",
+   "name": "軽米",
+   "prefecture": "青森県",
+   "latitude": 40.325,
+   "longitude": 141.466667,
+   "file": "points/karumai.json"
+  },
+  {
+   "id": "tamakawa",
+   "name": "玉川",
+   "prefecture": "福島県",
+   "latitude": 37.226667,
+   "longitude": 140.426667,
+   "file": "points/tamakawa.json"
+  },
+  {
+   "id": "ushiku",
+   "name": "牛久",
+   "prefecture": "千葉県",
+   "latitude": 35.396667,
+   "longitude": 140.148333,
+   "file": "points/ushiku.json"
+  },
+  {
+   "id": "kii-nagashima",
+   "name": "紀伊長島",
+   "prefecture": "三重県",
+   "latitude": 34.208333,
+   "longitude": 136.326667,
+   "file": "points/kii-nagashima.json"
+  },
+  {
+   "id": "yuda",
+   "name": "湯田",
+   "prefecture": "秋田県",
+   "latitude": 39.31,
+   "longitude": 140.776667,
+   "file": "points/yuda.json"
+  },
+  {
+   "id": "nikaho",
+   "name": "にかほ",
+   "prefecture": "秋田県",
+   "latitude": 39.255,
+   "longitude": 139.913333,
+   "file": "points/nikaho.json"
+  },
+  {
+   "id": "kasama",
+   "name": "笠間",
+   "prefecture": "茨城県",
+   "latitude": 36.395,
+   "longitude": 140.24,
+   "file": "points/kasama.json"
+  },
+  {
+   "id": "kakeya",
+   "name": "掛合",
+   "prefecture": "島根県",
+   "latitude": 35.196667,
+   "longitude": 132.815,
+   "file": "points/kakeya.json"
+  },
+  {
+   "id": "kiire",
+   "name": "喜入",
+   "prefecture": "鹿児島県",
+   "latitude": 31.386667,
+   "longitude": 130.54,
+   "file": "points/kiire.json"
+  },
+  {
+   "id": "inukai",
+   "name": "犬飼",
+   "prefecture": "大分県",
+   "latitude": 33.065,
+   "longitude": 131.631667,
+   "file": "points/inukai.json"
+  },
+  {
+   "id": "obanazawa",
+   "name": "尾花沢",
+   "prefecture": "山形県",
+   "latitude": 38.608333,
+   "longitude": 140.411667,
+   "file": "points/obanazawa.json"
+  },
+  {
+   "id": "yukuhashi",
+   "name": "行橋",
+   "prefecture": "福岡県",
+   "latitude": 33.713333,
+   "longitude": 130.975,
+   "file": "points/yukuhashi.json"
+  },
+  {
+   "id": "hakui",
+   "name": "羽咋",
+   "prefecture": "富山県",
+   "latitude": 36.893333,
+   "longitude": 136.776667,
+   "file": "points/hakui.json"
+  },
+  {
+   "id": "rankoshi",
+   "name": "蘭越",
+   "prefecture": "北海道",
+   "latitude": 42.81,
+   "longitude": 140.541667,
+   "file": "points/rankoshi.json"
+  },
+  {
+   "id": "kihoku",
+   "name": "輝北",
+   "prefecture": "鹿児島県",
+   "latitude": 31.588333,
+   "longitude": 130.855,
+   "file": "points/kihoku.json"
+  },
+  {
+   "id": "higashine",
+   "name": "東根",
+   "prefecture": "山形県",
+   "latitude": 38.411667,
+   "longitude": 140.37,
+   "file": "points/higashine.json"
+  },
+  {
+   "id": "yoneyama",
+   "name": "米山",
+   "prefecture": "宮城県",
+   "latitude": 38.625,
+   "longitude": 141.186667,
+   "file": "points/yoneyama.json"
+  },
+  {
+   "id": "aoya",
+   "name": "青谷",
+   "prefecture": "鳥取県",
+   "latitude": 35.52,
+   "longitude": 133.996667,
+   "file": "points/aoya.json"
+  },
+  {
+   "id": "kakunodate",
+   "name": "角館",
+   "prefecture": "秋田県",
+   "latitude": 39.603333,
+   "longitude": 140.556667,
+   "file": "points/kakunodate.json"
+  },
+  {
+   "id": "bibai",
+   "name": "美唄",
+   "prefecture": "北海道",
+   "latitude": 43.363333,
+   "longitude": 141.826667,
+   "file": "points/bibai.json"
+  },
+  {
+   "id": "nihonmatsu",
+   "name": "二本松",
+   "prefecture": "福島県",
+   "latitude": 37.583333,
+   "longitude": 140.43,
+   "file": "points/nihonmatsu.json"
+  },
+  {
+   "id": "choshi",
+   "name": "銚子",
+   "prefecture": "千葉県",
+   "latitude": 35.738333,
+   "longitude": 140.856667,
+   "file": "points/choshi.json"
+  },
+  {
+   "id": "tashiro",
+   "name": "田代",
+   "prefecture": "鹿児島県",
+   "latitude": 31.198333,
+   "longitude": 130.843333,
+   "file": "points/tashiro.json"
+  },
+  {
+   "id": "mukaimachi",
+   "name": "向町",
+   "prefecture": "山形県",
+   "latitude": 38.758333,
+   "longitude": 140.516667,
+   "file": "points/mukaimachi.json"
+  },
+  {
+   "id": "hiketa",
+   "name": "引田",
+   "prefecture": "徳島県",
+   "latitude": 34.213333,
+   "longitude": 134.406667,
+   "file": "points/hiketa.json"
+  },
+  {
+   "id": "katori",
+   "name": "香取",
+   "prefecture": "千葉県",
+   "latitude": 35.858333,
+   "longitude": 140.501667,
+   "file": "points/katori.json"
+  },
+  {
+   "id": "nukanai",
+   "name": "糠内",
+   "prefecture": "北海道",
+   "latitude": 42.786667,
+   "longitude": 143.328333,
+   "file": "points/nukanai.json"
+  },
+  {
+   "id": "yamada-36836",
+   "name": "山田",
+   "prefecture": "福島県",
+   "latitude": 36.933333,
+   "longitude": 140.733333,
+   "file": "points/yamada-36836.json"
+  },
+  {
+   "id": "nakanojo",
+   "name": "中之条",
+   "prefecture": "群馬県",
+   "latitude": 36.586667,
+   "longitude": 138.85,
+   "file": "points/nakanojo.json"
+  },
+  {
+   "id": "saikai",
+   "name": "西海",
+   "prefecture": "長崎県",
+   "latitude": 33.013333,
+   "longitude": 129.651667,
+   "file": "points/saikai.json"
+  },
+  {
+   "id": "shibetsu-12261",
+   "name": "士別",
+   "prefecture": "北海道",
+   "latitude": 44.186667,
+   "longitude": 142.416667,
+   "file": "points/shibetsu-12261.json"
+  },
+  {
+   "id": "minami-oguni",
+   "name": "南小国",
+   "prefecture": "熊本県",
+   "latitude": 33.103333,
+   "longitude": 131.066667,
+   "file": "points/minami-oguni.json"
+  },
+  {
+   "id": "tsukigata",
+   "name": "月形",
+   "prefecture": "北海道",
+   "latitude": 43.33,
+   "longitude": 141.616667,
+   "file": "points/tsukigata.json"
+  },
+  {
+   "id": "nose",
+   "name": "能勢",
+   "prefecture": "大阪府",
+   "latitude": 34.948333,
+   "longitude": 135.455,
+   "file": "points/nose.json"
+  },
+  {
+   "id": "yashima",
+   "name": "矢島",
+   "prefecture": "秋田県",
+   "latitude": 39.235,
+   "longitude": 140.136667,
+   "file": "points/yashima.json"
+  },
+  {
+   "id": "tamano",
+   "name": "玉野",
+   "prefecture": "香川県",
+   "latitude": 34.486667,
+   "longitude": 133.95,
+   "file": "points/tamano.json"
+  },
+  {
+   "id": "minokamo",
+   "name": "美濃加茂",
+   "prefecture": "岐阜県",
+   "latitude": 35.445,
+   "longitude": 137.005,
+   "file": "points/minokamo.json"
+  },
+  {
+   "id": "koma",
+   "name": "好摩",
+   "prefecture": "岩手県",
+   "latitude": 39.868333,
+   "longitude": 141.166667,
+   "file": "points/koma.json"
+  },
+  {
+   "id": "kamagari-kure-city",
+   "name": "呉市蒲刈",
+   "prefecture": "広島県",
+   "latitude": 34.165,
+   "longitude": 132.748333,
+   "file": "points/kamagari-kure-city.json"
+  },
+  {
+   "id": "takahashi",
+   "name": "高梁",
+   "prefecture": "岡山県",
+   "latitude": 34.791667,
+   "longitude": 133.61,
+   "file": "points/takahashi.json"
+  },
+  {
+   "id": "kuzakai",
+   "name": "区界",
+   "prefecture": "岩手県",
+   "latitude": 39.65,
+   "longitude": 141.353333,
+   "file": "points/kuzakai.json"
+  },
+  {
+   "id": "miyanomae",
+   "name": "宮之前",
+   "prefecture": "岐阜県",
+   "latitude": 36.015,
+   "longitude": 137.388333,
+   "file": "points/miyanomae.json"
+  },
+  {
+   "id": "shimotsuma",
+   "name": "下妻",
+   "prefecture": "茨城県",
+   "latitude": 36.168333,
+   "longitude": 139.945,
+   "file": "points/shimotsuma.json"
+  },
+  {
+   "id": "makkari",
+   "name": "真狩",
+   "prefecture": "北海道",
+   "latitude": 42.775,
+   "longitude": 140.88,
+   "file": "points/makkari.json"
+  },
+  {
+   "id": "memanbetsu",
+   "name": "女満別",
+   "prefecture": "北海道",
+   "latitude": 43.88,
+   "longitude": 144.163333,
+   "file": "points/memanbetsu.json"
+  },
+  {
+   "id": "soeda",
+   "name": "添田",
+   "prefecture": "福岡県",
+   "latitude": 33.558333,
+   "longitude": 130.855,
+   "file": "points/soeda.json"
+  },
+  {
+   "id": "kitsuki",
+   "name": "杵築",
+   "prefecture": "大分県",
+   "latitude": 33.416667,
+   "longitude": 131.596667,
+   "file": "points/kitsuki.json"
+  },
+  {
+   "id": "soma",
+   "name": "相馬",
+   "prefecture": "福島県",
+   "latitude": 37.783333,
+   "longitude": 140.925,
+   "file": "points/soma.json"
+  },
+  {
+   "id": "nagiso",
+   "name": "南木曽",
+   "prefecture": "岐阜県",
+   "latitude": 35.61,
+   "longitude": 137.62,
+   "file": "points/nagiso.json"
+  },
+  {
+   "id": "maki",
+   "name": "巻",
+   "prefecture": "新潟県",
+   "latitude": 37.768333,
+   "longitude": 138.913333,
+   "file": "points/maki.json"
+  },
+  {
+   "id": "miiri",
+   "name": "三入",
+   "prefecture": "広島県",
+   "latitude": 34.545,
+   "longitude": 132.53,
+   "file": "points/miiri.json"
+  },
+  {
+   "id": "imajo",
+   "name": "今庄",
+   "prefecture": "福井県",
+   "latitude": 35.766667,
+   "longitude": 136.2,
+   "file": "points/imajo.json"
+  },
+  {
+   "id": "kikuchi",
+   "name": "菊池",
+   "prefecture": "熊本県",
+   "latitude": 32.945,
+   "longitude": 130.781667,
+   "file": "points/kikuchi.json"
+  },
+  {
+   "id": "kashimadai",
+   "name": "鹿島台",
+   "prefecture": "宮城県",
+   "latitude": 38.46,
+   "longitude": 141.091667,
+   "file": "points/kashimadai.json"
+  },
+  {
+   "id": "tashiro-42221",
+   "name": "田代",
+   "prefecture": "長野県",
+   "latitude": 36.463333,
+   "longitude": 138.463333,
+   "file": "points/tashiro-42221.json"
+  },
+  {
+   "id": "shiwa",
+   "name": "紫波",
+   "prefecture": "岩手県",
+   "latitude": 39.546667,
+   "longitude": 141.126667,
+   "file": "points/shiwa.json"
+  },
+  {
+   "id": "ikarigaseki",
+   "name": "碇ケ関",
+   "prefecture": "青森県",
+   "latitude": 40.481667,
+   "longitude": 140.62,
+   "file": "points/ikarigaseki.json"
+  },
+  {
+   "id": "funehiki",
+   "name": "船引",
+   "prefecture": "福島県",
+   "latitude": 37.436667,
+   "longitude": 140.576667,
+   "file": "points/funehiki.json"
+  },
+  {
+   "id": "matsuura",
+   "name": "松浦",
+   "prefecture": "佐賀県",
+   "latitude": 33.341667,
+   "longitude": 129.711667,
+   "file": "points/matsuura.json"
+  },
+  {
+   "id": "shinano-machi",
+   "name": "信濃町",
+   "prefecture": "長野県",
+   "latitude": 36.808333,
+   "longitude": 138.196667,
+   "file": "points/shinano-machi.json"
+  },
+  {
+   "id": "koyasan",
+   "name": "高野山",
+   "prefecture": "奈良県",
+   "latitude": 34.221667,
+   "longitude": 135.59,
+   "file": "points/koyasan.json"
+  },
+  {
+   "id": "ogochi",
+   "name": "小河内",
+   "prefecture": "東京都",
+   "latitude": 35.791667,
+   "longitude": 139.05,
+   "file": "points/ogochi.json"
+  },
+  {
+   "id": "yabukawa",
+   "name": "薮川",
+   "prefecture": "岩手県",
+   "latitude": 39.783333,
+   "longitude": 141.328333,
+   "file": "points/yabukawa.json"
+  },
+  {
+   "id": "minami-komatsu",
+   "name": "南小松",
+   "prefecture": "滋賀県",
+   "latitude": 35.235,
+   "longitude": 135.956667,
+   "file": "points/minami-komatsu.json"
+  },
+  {
+   "id": "shimojishima-island",
+   "name": "下地島",
+   "prefecture": "沖縄県",
+   "latitude": 24.826667,
+   "longitude": 125.143333,
+   "file": "points/shimojishima-island.json"
+  },
+  {
+   "id": "shiraoi",
+   "name": "白老",
+   "prefecture": "北海道",
+   "latitude": 42.543333,
+   "longitude": 141.351667,
+   "file": "points/shiraoi.json"
+  },
+  {
+   "id": "minamichita",
+   "name": "南知多",
+   "prefecture": "愛知県",
+   "latitude": 34.74,
+   "longitude": 136.938333,
+   "file": "points/minamichita.json"
+  },
+  {
+   "id": "kamae",
+   "name": "蒲江",
+   "prefecture": "大分県",
+   "latitude": 32.795,
+   "longitude": 131.923333,
+   "file": "points/kamae.json"
+  },
+  {
+   "id": "kaminagata",
+   "name": "上長田",
+   "prefecture": "鳥取県",
+   "latitude": 35.296667,
+   "longitude": 133.725,
+   "file": "points/kaminagata.json"
+  },
+  {
+   "id": "minakami",
+   "name": "みなかみ",
+   "prefecture": "群馬県",
+   "latitude": 36.773333,
+   "longitude": 138.965,
+   "file": "points/minakami.json"
+  },
+  {
+   "id": "hofu",
+   "name": "防府",
+   "prefecture": "山口県",
+   "latitude": 34.04,
+   "longitude": 131.533333,
+   "file": "points/hofu.json"
+  },
+  {
+   "id": "miyagijima-island",
+   "name": "宮城島",
+   "prefecture": "沖縄県",
+   "latitude": 26.363333,
+   "longitude": 127.971667,
+   "file": "points/miyagijima-island.json"
+  },
+  {
+   "id": "shobara",
+   "name": "庄原",
+   "prefecture": "広島県",
+   "latitude": 34.86,
+   "longitude": 133.023333,
+   "file": "points/shobara.json"
+  },
+  {
+   "id": "asakura",
+   "name": "朝倉",
+   "prefecture": "佐賀県",
+   "latitude": 33.406667,
+   "longitude": 130.695,
+   "file": "points/asakura.json"
+  },
+  {
+   "id": "matsuzaki",
+   "name": "松崎",
+   "prefecture": "静岡県",
+   "latitude": 34.755,
+   "longitude": 138.783333,
+   "file": "points/matsuzaki.json"
+  },
+  {
+   "id": "bifuka",
+   "name": "美深",
+   "prefecture": "北海道",
+   "latitude": 44.48,
+   "longitude": 142.341667,
+   "file": "points/bifuka.json"
+  },
+  {
+   "id": "bungo-takada",
+   "name": "豊後高田",
+   "prefecture": "大分県",
+   "latitude": 33.57,
+   "longitude": 131.433333,
+   "file": "points/bungo-takada.json"
+  },
+  {
+   "id": "senmaya",
+   "name": "千厩",
+   "prefecture": "岩手県",
+   "latitude": 38.921667,
+   "longitude": 141.33,
+   "file": "points/senmaya.json"
+  },
+  {
+   "id": "kuchinotsu",
+   "name": "口之津",
+   "prefecture": "熊本県",
+   "latitude": 32.611667,
+   "longitude": 130.193333,
+   "file": "points/kuchinotsu.json"
+  },
+  {
+   "id": "shimodate",
+   "name": "下館",
+   "prefecture": "栃木県",
+   "latitude": 36.281667,
+   "longitude": 139.988333,
+   "file": "points/shimodate.json"
+  },
+  {
+   "id": "sanda",
+   "name": "三田",
+   "prefecture": "兵庫県",
+   "latitude": 34.895,
+   "longitude": 135.211667,
+   "file": "points/sanda.json"
+  },
+  {
+   "id": "saito",
+   "name": "西都",
+   "prefecture": "宮崎県",
+   "latitude": 32.063333,
+   "longitude": 131.413333,
+   "file": "points/saito.json"
+  },
+  {
+   "id": "nagi",
+   "name": "奈義",
+   "prefecture": "岡山県",
+   "latitude": 35.111667,
+   "longitude": 134.17,
+   "file": "points/nagi.json"
+  },
+  {
+   "id": "ikuchijima-island",
+   "name": "生口島",
+   "prefecture": "広島県",
+   "latitude": 34.278333,
+   "longitude": 133.123333,
+   "file": "points/ikuchijima-island.json"
+  },
+  {
+   "id": "hongo",
+   "name": "本郷",
+   "prefecture": "広島県",
+   "latitude": 34.435,
+   "longitude": 132.918333,
+   "file": "points/hongo.json"
+  },
+  {
+   "id": "ohasama",
+   "name": "大迫",
+   "prefecture": "岩手県",
+   "latitude": 39.47,
+   "longitude": 141.278333,
+   "file": "points/ohasama.json"
+  },
+  {
+   "id": "takamine",
+   "name": "高峰",
+   "prefecture": "山形県",
+   "latitude": 37.99,
+   "longitude": 139.953333,
+   "file": "points/takamine.json"
+  },
+  {
+   "id": "shiroishi-85166",
+   "name": "白石",
+   "prefecture": "佐賀県",
+   "latitude": 33.183333,
+   "longitude": 130.148333,
+   "file": "points/shiroishi-85166.json"
+  },
+  {
+   "id": "uwa",
+   "name": "宇和",
+   "prefecture": "愛媛県",
+   "latitude": 33.366667,
+   "longitude": 132.503333,
+   "file": "points/uwa.json"
+  },
+  {
+   "id": "nosappu",
+   "name": "納沙布",
+   "prefecture": "北海道",
+   "latitude": 43.393333,
+   "longitude": 145.758333,
+   "file": "points/nosappu.json"
+  },
+  {
+   "id": "tsukidate",
+   "name": "築館",
+   "prefecture": "宮城県",
+   "latitude": 38.736667,
+   "longitude": 141.006667,
+   "file": "points/tsukidate.json"
+  },
+  {
+   "id": "tsuruoka-19347",
+   "name": "鶴丘",
+   "prefecture": "北海道",
+   "latitude": 43.04,
+   "longitude": 144.191667,
+   "file": "points/tsuruoka-19347.json"
+  },
+  {
+   "id": "kanayama",
+   "name": "金山",
+   "prefecture": "岐阜県",
+   "latitude": 35.663333,
+   "longitude": 137.16,
+   "file": "points/kanayama.json"
+  },
+  {
+   "id": "tonami",
+   "name": "砺波",
+   "prefecture": "富山県",
+   "latitude": 36.61,
+   "longitude": 136.955,
+   "file": "points/tonami.json"
+  },
+  {
+   "id": "misumi",
+   "name": "三角",
+   "prefecture": "熊本県",
+   "latitude": 32.611667,
+   "longitude": 130.478333,
+   "file": "points/misumi.json"
+  },
+  {
+   "id": "iijima",
+   "name": "飯島",
+   "prefecture": "長野県",
+   "latitude": 35.653333,
+   "longitude": 137.898333,
+   "file": "points/iijima.json"
+  },
+  {
+   "id": "nasu-highlands",
+   "name": "那須高原",
+   "prefecture": "栃木県",
+   "latitude": 37.123333,
+   "longitude": 140.035,
+   "file": "points/nasu-highlands.json"
+  },
+  {
+   "id": "nou",
+   "name": "能生",
+   "prefecture": "新潟県",
+   "latitude": 37.083333,
+   "longitude": 138.023333,
+   "file": "points/nou.json"
+  },
+  {
+   "id": "katsuragi",
+   "name": "かつらぎ",
+   "prefecture": "奈良県",
+   "latitude": 34.311667,
+   "longitude": 135.528333,
+   "file": "points/katsuragi.json"
+  },
+  {
+   "id": "yuzawa-32691",
+   "name": "湯沢",
+   "prefecture": "秋田県",
+   "latitude": 39.186667,
+   "longitude": 140.463333,
+   "file": "points/yuzawa-32691.json"
+  },
+  {
+   "id": "ebetsu",
+   "name": "江別",
+   "prefecture": "北海道",
+   "latitude": 43.11,
+   "longitude": 141.601667,
+   "file": "points/ebetsu.json"
+  },
+  {
+   "id": "yakushima-island",
+   "name": "屋久島",
+   "prefecture": "鹿児島県",
+   "latitude": 30.385,
+   "longitude": 130.658333,
+   "file": "points/yakushima-island.json"
+  },
+  {
+   "id": "odanosawa",
+   "name": "小田野沢",
+   "prefecture": "青森県",
+   "latitude": 41.235,
+   "longitude": 141.396667,
+   "file": "points/odanosawa.json"
+  },
+  {
+   "id": "marumori",
+   "name": "丸森",
+   "prefecture": "宮城県",
+   "latitude": 37.931667,
+   "longitude": 140.778333,
+   "file": "points/marumori.json"
+  },
+  {
+   "id": "hari",
+   "name": "針",
+   "prefecture": "奈良県",
+   "latitude": 34.605,
+   "longitude": 135.951667,
+   "file": "points/hari.json"
+  },
+  {
+   "id": "akiyoshidai",
+   "name": "秋吉台",
+   "prefecture": "山口県",
+   "latitude": 34.235,
+   "longitude": 131.306667,
+   "file": "points/akiyoshidai.json"
+  },
+  {
+   "id": "shizuoka-airport",
+   "name": "静岡空港",
+   "prefecture": "静岡県",
+   "latitude": 34.795,
+   "longitude": 138.188333,
+   "file": "points/shizuoka-airport.json"
+  },
+  {
+   "id": "hatoyama",
+   "name": "鳩山",
+   "prefecture": "埼玉県",
+   "latitude": 35.985,
+   "longitude": 139.335,
+   "file": "points/hatoyama.json"
+  },
+  {
+   "id": "tsubetsu",
+   "name": "津別",
+   "prefecture": "北海道",
+   "latitude": 43.701667,
+   "longitude": 144.033333,
+   "file": "points/tsubetsu.json"
+  },
+  {
+   "id": "yorii",
+   "name": "寄居",
+   "prefecture": "埼玉県",
+   "latitude": 36.105,
+   "longitude": 139.183333,
+   "file": "points/yorii.json"
+  },
+  {
+   "id": "moniwa",
+   "name": "茂庭",
+   "prefecture": "福島県",
+   "latitude": 37.891667,
+   "longitude": 140.436667,
+   "file": "points/moniwa.json"
+  },
+  {
+   "id": "otawara",
+   "name": "大田原",
+   "prefecture": "栃木県",
+   "latitude": 36.84,
+   "longitude": 140.035,
+   "file": "points/otawara.json"
+  },
+  {
+   "id": "inawashiro",
+   "name": "猪苗代",
+   "prefecture": "福島県",
+   "latitude": 37.551667,
+   "longitude": 140.108333,
+   "file": "points/inawashiro.json"
+  },
+  {
+   "id": "iwami-sannai",
+   "name": "岩見三内",
+   "prefecture": "秋田県",
+   "latitude": 39.705,
+   "longitude": 140.286667,
+   "file": "points/iwami-sannai.json"
+  },
+  {
+   "id": "karikawa",
+   "name": "狩川",
+   "prefecture": "山形県",
+   "latitude": 38.8,
+   "longitude": 139.973333,
+   "file": "points/karikawa.json"
+  },
+  {
+   "id": "kurogi",
+   "name": "黒木",
+   "prefecture": "福岡県",
+   "latitude": 33.225,
+   "longitude": 130.645,
+   "file": "points/kurogi.json"
+  },
+  {
+   "id": "ibigawa",
+   "name": "揖斐川",
+   "prefecture": "岐阜県",
+   "latitude": 35.485,
+   "longitude": 136.566667,
+   "file": "points/ibigawa.json"
+  },
+  {
+   "id": "mikuni",
+   "name": "三国",
+   "prefecture": "石川県",
+   "latitude": 36.243333,
+   "longitude": 136.173333,
+   "file": "points/mikuni.json"
+  },
+  {
+   "id": "misho",
+   "name": "御荘",
+   "prefecture": "高知県",
+   "latitude": 32.963333,
+   "longitude": 132.57,
+   "file": "points/misho.json"
+  },
+  {
+   "id": "kaibara",
+   "name": "柏原",
+   "prefecture": "兵庫県",
+   "latitude": 35.136667,
+   "longitude": 135.065,
+   "file": "points/kaibara.json"
+  },
+  {
+   "id": "nakakineusu",
+   "name": "中杵臼",
+   "prefecture": "北海道",
+   "latitude": 42.223333,
+   "longitude": 142.948333,
+   "file": "points/nakakineusu.json"
+  },
+  {
+   "id": "shimokawa",
+   "name": "下川",
+   "prefecture": "北海道",
+   "latitude": 44.295,
+   "longitude": 142.636667,
+   "file": "points/shimokawa.json"
+  },
+  {
+   "id": "yanagawa-36066",
+   "name": "梁川",
+   "prefecture": "福島県",
+   "latitude": 37.851667,
+   "longitude": 140.588333,
+   "file": "points/yanagawa-36066.json"
+  },
+  {
+   "id": "minami-ise",
+   "name": "南伊勢",
+   "prefecture": "三重県",
+   "latitude": 34.345,
+   "longitude": 136.681667,
+   "file": "points/minami-ise.json"
+  },
+  {
+   "id": "fukusaki",
+   "name": "福崎",
+   "prefecture": "兵庫県",
+   "latitude": 34.95,
+   "longitude": 134.748333,
+   "file": "points/fukusaki.json"
+  },
+  {
+   "id": "shigaraki",
+   "name": "信楽",
+   "prefecture": "滋賀県",
+   "latitude": 34.913333,
+   "longitude": 136.08,
+   "file": "points/shigaraki.json"
+  },
+  {
+   "id": "kuga",
+   "name": "玖珂",
+   "prefecture": "山口県",
+   "latitude": 34.095,
+   "longitude": 132.075,
+   "file": "points/kuga.json"
+  },
+  {
+   "id": "namie",
+   "name": "浪江",
+   "prefecture": "福島県",
+   "latitude": 37.491667,
+   "longitude": 140.965,
+   "file": "points/namie.json"
+  },
+  {
+   "id": "kukokitamachi",
+   "name": "空港北町",
+   "prefecture": "山口県",
+   "latitude": 33.845,
+   "longitude": 131.035,
+   "file": "points/kukokitamachi.json"
+  },
+  {
+   "id": "minami-daito",
+   "name": "南大東",
+   "prefecture": "沖縄県",
+   "latitude": 25.828333,
+   "longitude": 131.228333,
+   "file": "points/minami-daito.json"
+  },
+  {
+   "id": "shizukuishi",
+   "name": "雫石",
+   "prefecture": "岩手県",
+   "latitude": 39.696667,
+   "longitude": 140.975,
+   "file": "points/shizukuishi.json"
+  },
+  {
+   "id": "shimizu-50261",
+   "name": "清水",
+   "prefecture": "静岡県",
+   "latitude": 35.053333,
+   "longitude": 138.521667,
+   "file": "points/shimizu-50261.json"
+  },
+  {
+   "id": "yuwa",
+   "name": "雄和",
+   "prefecture": "秋田県",
+   "latitude": 39.615,
+   "longitude": 140.218333,
+   "file": "points/yuwa.json"
+  },
+  {
+   "id": "ryugasaki",
+   "name": "龍ケ崎",
+   "prefecture": "千葉県",
+   "latitude": 35.89,
+   "longitude": 140.211667,
+   "file": "points/ryugasaki.json"
+  },
+  {
+   "id": "hakusan-kawachi",
+   "name": "白山河内",
+   "prefecture": "石川県",
+   "latitude": 36.396667,
+   "longitude": 136.62,
+   "file": "points/hakusan-kawachi.json"
+  },
+  {
+   "id": "fuchu",
+   "name": "府中",
+   "prefecture": "広島県",
+   "latitude": 34.561667,
+   "longitude": 133.231667,
+   "file": "points/fuchu.json"
+  },
+  {
+   "id": "inatori",
+   "name": "稲取",
+   "prefecture": "静岡県",
+   "latitude": 34.781667,
+   "longitude": 139.048333,
+   "file": "points/inatori.json"
+  },
+  {
+   "id": "kurisugawa",
+   "name": "栗栖川",
+   "prefecture": "和歌山県",
+   "latitude": 33.791667,
+   "longitude": 135.513333,
+   "file": "points/kurisugawa.json"
+  },
+  {
+   "id": "natori",
+   "name": "名取",
+   "prefecture": "宮城県",
+   "latitude": 38.138333,
+   "longitude": 140.916667,
+   "file": "points/natori.json"
   }
  ]
 }
