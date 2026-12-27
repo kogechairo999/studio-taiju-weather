@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T16:08:54+09:00",
  "generated_at_epoch_ms": 1798355334000,
- "current_updated_at": "2026-12-27T16:40:46+09:00",
- "current_updated_at_epoch_ms": 1798357246000,
+ "current_updated_at": "2026-12-27T16:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798357837000,
  "point": {
   "id": "kawaguchi",
   "name": "川口",
@@ -29,7 +29,7 @@
   "humidity_pct": 47,
   "pressure_hpa": 1015.1,
   "dew_point_c": -4.8,
-  "observed_at": "2026-12-27T16:30:00+09:00",
+  "observed_at": "2026-12-27T16:40:00+09:00",
   "amedas_station_code": "43256",
   "field_sources": {
    "temp_c": "jma",
