@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-27T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798379440000,
+ "current_updated_at": "2026-12-27T23:21:39+09:00",
+ "current_updated_at_epoch_ms": 1798381299000,
  "point": {
   "id": "nishi-okoppe",
   "name": "西興部",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.6,
+  "temp_c": -8.5,
   "apparent_temp_c": -15.4,
   "weather_code": 71,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 76,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 74,
   "pressure_hpa": 1011.8,
   "dew_point_c": -13.3,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "observed_at": "2026-12-27T23:10:00+09:00",
   "amedas_station_code": "17091",
   "field_sources": {
    "temp_c": "jma",
