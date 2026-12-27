@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T02:20:41+09:00",
- "current_updated_at_epoch_ms": 1798392041000,
+ "current_updated_at": "2026-12-28T02:31:08+09:00",
+ "current_updated_at_epoch_ms": 1798392668000,
  "point": {
   "id": "kaida-highlands",
   "name": "開田高原",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1023.0,
   "dew_point_c": -9.2,
-  "observed_at": "2026-12-28T02:10:00+09:00",
+  "observed_at": "2026-12-28T02:20:00+09:00",
   "amedas_station_code": "48531",
   "field_sources": {
    "temp_c": "jma",
