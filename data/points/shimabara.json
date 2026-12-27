@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T08:00:52+09:00",
- "generated_at_epoch_ms": 1798326052000,
- "current_updated_at": "2026-12-27T08:50:49+09:00",
- "current_updated_at_epoch_ms": 1798329049000,
+ "generated_at": "2026-12-27T08:57:36+09:00",
+ "generated_at_epoch_ms": 1798329456000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 2.6,
-  "apparent_temp_c": -0.4,
+  "apparent_temp_c": 0.3,
   "weather_code": 53,
   "wind_speed_kmh": 3.6,
   "wind_direction_deg": 315.0,
   "humidity_pct": 68,
-  "pressure_hpa": 1024.9,
-  "dew_point_c": 0.8,
+  "pressure_hpa": 1025.2,
+  "dew_point_c": 0.3,
   "observed_at": "2026-12-27T08:40:00+09:00",
   "amedas_station_code": "84523",
   "field_sources": {
@@ -45,41 +43,19 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-27T04:58:00+09:00",
+  "issued_at": "2026-12-27T08:14:00+09:00",
   "office": "長崎地方気象台",
-  "headline": "壱岐・対馬では、強風に注意してください。南部、北部、五島では、風雪や大雪、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。長崎県では、高波に注意してください。",
+  "headline": "長崎県では、強風や高波に注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "竜巻"
-    ]
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
     "status": "継続",
     "notes": []
    }
@@ -95,7 +71,7 @@
   "temp_min_c": 2.3,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 1.7,
-  "uv_index_max": 2.3,
+  "uv_index_max": 3.2,
   "wind_speed_max_kmh": 29.3,
   "humidity_avg_pct": 70,
   "jma_weather_code": "413",
@@ -123,7 +99,7 @@
   "temp_min_c": 3.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 0.3,
-  "uv_index_max": 3.5,
+  "uv_index_max": 3.4,
   "wind_speed_max_kmh": 16.7,
   "humidity_avg_pct": 69,
   "jma_weather_code": "202",
@@ -180,7 +156,7 @@
    "temp_min_c": 2.3,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 1.7,
-   "uv_index_max": 2.3,
+   "uv_index_max": 3.2,
    "wind_speed_max_kmh": 29.3,
    "humidity_avg_pct": 70,
    "jma_weather_code": "413",
@@ -208,7 +184,7 @@
    "temp_min_c": 3.0,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 0.3,
-   "uv_index_max": 3.5,
+   "uv_index_max": 3.4,
    "wind_speed_max_kmh": 16.7,
    "humidity_avg_pct": 69,
    "jma_weather_code": "202",
@@ -264,7 +240,7 @@
    "temp_min_c": 6.6,
    "precip_prob_max_pct": 1,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 3.8,
+   "uv_index_max": 3.9,
    "wind_speed_max_kmh": 15.2,
    "humidity_avg_pct": 62,
    "jma_weather_code": null,
@@ -292,7 +268,7 @@
    "temp_min_c": 9.8,
    "precip_prob_max_pct": 99,
    "precip_sum_mm": 6.6,
-   "uv_index_max": 0.7,
+   "uv_index_max": 0.5,
    "wind_speed_max_kmh": 37.9,
    "humidity_avg_pct": 76,
    "jma_weather_code": null,
@@ -320,7 +296,7 @@
    "temp_min_c": 4.5,
    "precip_prob_max_pct": 49,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 2.7,
+   "uv_index_max": 3.2,
    "wind_speed_max_kmh": 37.0,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
@@ -348,7 +324,7 @@
    "temp_min_c": 4.4,
    "precip_prob_max_pct": 39,
    "precip_sum_mm": 1.2,
-   "uv_index_max": 2.4,
+   "uv_index_max": 2.5,
    "wind_speed_max_kmh": 25.7,
    "humidity_avg_pct": 70,
    "jma_weather_code": null,
@@ -376,7 +352,7 @@
    "temp_min_c": 4.3,
    "precip_prob_max_pct": 32,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 1.7,
+   "uv_index_max": 1.5,
    "wind_speed_max_kmh": 30.3,
    "humidity_avg_pct": 67,
    "jma_weather_code": null,

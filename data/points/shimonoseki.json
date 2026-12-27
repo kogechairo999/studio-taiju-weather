@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T08:00:52+09:00",
- "generated_at_epoch_ms": 1798326052000,
- "current_updated_at": "2026-12-27T08:50:49+09:00",
- "current_updated_at_epoch_ms": 1798329049000,
+ "generated_at": "2026-12-27T08:57:36+09:00",
+ "generated_at_epoch_ms": 1798329456000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -226,60 +224,12 @@
   {
    "date": "2026-12-30",
    "weather_code": 3,
-   "temp_max_c": 8.3,
-   "temp_min_c": 4.4,
+   "temp_max_c": 7.9,
+   "temp_min_c": 3.8,
    "precip_prob_max_pct": null,
    "precip_sum_mm": 0.0,
    "uv_index_max": null,
-   "wind_speed_max_kmh": 7.9,
-   "humidity_avg_pct": 65,
-   "jma_weather_code": null,
-   "sunrise": null,
-   "sunset": null,
-   "field_sources": {
-    "weather_code": "met-norway",
-    "temp_max_c": "met-norway",
-    "temp_min_c": "met-norway",
-    "precip_sum_mm": "met-norway",
-    "wind_speed_max_kmh": "met-norway",
-    "humidity_avg_pct": "met-norway"
-   },
-   "temp_max_prev_diff_c": -0.5,
-   "temp_min_prev_diff_c": -1.3
-  },
-  {
-   "date": "2026-12-31",
-   "weather_code": 65,
-   "temp_max_c": 14.0,
-   "temp_min_c": 7.3,
-   "precip_prob_max_pct": null,
-   "precip_sum_mm": 12.6,
-   "uv_index_max": null,
-   "wind_speed_max_kmh": 33.5,
-   "humidity_avg_pct": 89,
-   "jma_weather_code": null,
-   "sunrise": null,
-   "sunset": null,
-   "field_sources": {
-    "weather_code": "met-norway",
-    "temp_max_c": "met-norway",
-    "temp_min_c": "met-norway",
-    "precip_sum_mm": "met-norway",
-    "wind_speed_max_kmh": "met-norway",
-    "humidity_avg_pct": "met-norway"
-   },
-   "temp_max_prev_diff_c": 5.7,
-   "temp_min_prev_diff_c": 2.9
-  },
-  {
-   "date": "2027-01-01",
-   "weather_code": 61,
-   "temp_max_c": 10.8,
-   "temp_min_c": 2.0,
-   "precip_prob_max_pct": null,
-   "precip_sum_mm": 0.6,
-   "uv_index_max": null,
-   "wind_speed_max_kmh": 35.3,
+   "wind_speed_max_kmh": 9.7,
    "humidity_avg_pct": 67,
    "jma_weather_code": null,
    "sunrise": null,
@@ -292,18 +242,66 @@
     "wind_speed_max_kmh": "met-norway",
     "humidity_avg_pct": "met-norway"
    },
-   "temp_max_prev_diff_c": -3.2,
-   "temp_min_prev_diff_c": -5.3
+   "temp_max_prev_diff_c": -0.9,
+   "temp_min_prev_diff_c": -1.9
+  },
+  {
+   "date": "2026-12-31",
+   "weather_code": 63,
+   "temp_max_c": 14.3,
+   "temp_min_c": 7.9,
+   "precip_prob_max_pct": null,
+   "precip_sum_mm": 8.8,
+   "uv_index_max": null,
+   "wind_speed_max_kmh": 31.3,
+   "humidity_avg_pct": 83,
+   "jma_weather_code": null,
+   "sunrise": null,
+   "sunset": null,
+   "field_sources": {
+    "weather_code": "met-norway",
+    "temp_max_c": "met-norway",
+    "temp_min_c": "met-norway",
+    "precip_sum_mm": "met-norway",
+    "wind_speed_max_kmh": "met-norway",
+    "humidity_avg_pct": "met-norway"
+   },
+   "temp_max_prev_diff_c": 6.4,
+   "temp_min_prev_diff_c": 4.1
+  },
+  {
+   "date": "2027-01-01",
+   "weather_code": 61,
+   "temp_max_c": 10.2,
+   "temp_min_c": 2.5,
+   "precip_prob_max_pct": null,
+   "precip_sum_mm": 0.9,
+   "uv_index_max": null,
+   "wind_speed_max_kmh": 41.4,
+   "humidity_avg_pct": 63,
+   "jma_weather_code": null,
+   "sunrise": null,
+   "sunset": null,
+   "field_sources": {
+    "weather_code": "met-norway",
+    "temp_max_c": "met-norway",
+    "temp_min_c": "met-norway",
+    "precip_sum_mm": "met-norway",
+    "wind_speed_max_kmh": "met-norway",
+    "humidity_avg_pct": "met-norway"
+   },
+   "temp_max_prev_diff_c": -4.1,
+   "temp_min_prev_diff_c": -5.4
   },
   {
    "date": "2027-01-02",
-   "weather_code": 80,
-   "temp_max_c": 3.6,
-   "temp_min_c": 1.0,
+   "weather_code": 61,
+   "temp_max_c": 4.6,
+   "temp_min_c": 2.2,
    "precip_prob_max_pct": null,
-   "precip_sum_mm": 5.2,
+   "precip_sum_mm": 5.0,
    "uv_index_max": null,
-   "wind_speed_max_kmh": 31.0,
+   "wind_speed_max_kmh": 29.9,
    "humidity_avg_pct": 70,
    "jma_weather_code": null,
    "sunrise": null,
@@ -316,19 +314,19 @@
     "wind_speed_max_kmh": "met-norway",
     "humidity_avg_pct": "met-norway"
    },
-   "temp_max_prev_diff_c": -7.2,
-   "temp_min_prev_diff_c": -1.0
+   "temp_max_prev_diff_c": -5.6,
+   "temp_min_prev_diff_c": -0.3
   },
   {
    "date": "2027-01-03",
    "weather_code": 80,
    "temp_max_c": 3.3,
-   "temp_min_c": 2.3,
+   "temp_min_c": 0.7,
    "precip_prob_max_pct": null,
-   "precip_sum_mm": 2.0,
+   "precip_sum_mm": 1.8,
    "uv_index_max": null,
-   "wind_speed_max_kmh": 29.5,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 34.2,
+   "humidity_avg_pct": 63,
    "jma_weather_code": null,
    "sunrise": null,
    "sunset": null,
@@ -340,8 +338,8 @@
     "wind_speed_max_kmh": "met-norway",
     "humidity_avg_pct": "met-norway"
    },
-   "temp_max_prev_diff_c": -0.3,
-   "temp_min_prev_diff_c": 1.3
+   "temp_max_prev_diff_c": -1.3,
+   "temp_min_prev_diff_c": -1.5
   }
  ],
  "hourly": [

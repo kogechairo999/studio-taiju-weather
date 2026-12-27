@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T08:00:52+09:00",
- "generated_at_epoch_ms": 1798326052000,
- "current_updated_at": "2026-12-27T08:50:49+09:00",
- "current_updated_at_epoch_ms": 1798329049000,
+ "generated_at": "2026-12-27T08:57:36+09:00",
+ "generated_at_epoch_ms": 1798329456000,
  "point": {
   "id": "isahaya",
   "name": "諫早",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 4.9,
-  "apparent_temp_c": -1.1,
-  "weather_code": 51,
+  "apparent_temp_c": 0.1,
+  "weather_code": 1,
   "wind_speed_kmh": 22.3,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 72,
-  "pressure_hpa": 1024.9,
-  "dew_point_c": -2.5,
+  "humidity_pct": 60,
+  "pressure_hpa": 1025.1,
+  "dew_point_c": -3.8,
   "observed_at": "2026-12-27T08:40:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
@@ -45,41 +43,19 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-27T04:58:00+09:00",
+  "issued_at": "2026-12-27T08:14:00+09:00",
   "office": "長崎地方気象台",
-  "headline": "壱岐・対馬では、強風に注意してください。南部、北部、五島では、風雪や大雪、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。長崎県では、高波に注意してください。",
+  "headline": "長崎県では、強風や高波に注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "竜巻"
-    ]
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
     "status": "継続",
     "notes": []
    }
@@ -95,7 +71,7 @@
   "temp_min_c": 1.5,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 0.2,
-  "uv_index_max": 3.0,
+  "uv_index_max": 2.9,
   "wind_speed_max_kmh": 14.0,
   "humidity_avg_pct": 65,
   "jma_weather_code": "413",
@@ -123,7 +99,7 @@
   "temp_min_c": 3.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 1.1,
-  "uv_index_max": 3.3,
+  "uv_index_max": 3.1,
   "wind_speed_max_kmh": 12.7,
   "humidity_avg_pct": 76,
   "jma_weather_code": "202",
@@ -151,7 +127,7 @@
   "temp_min_c": 3.5,
   "precip_prob_max_pct": 12,
   "precip_sum_mm": 0.0,
-  "uv_index_max": 3.4,
+  "uv_index_max": 3.5,
   "wind_speed_max_kmh": 13.5,
   "humidity_avg_pct": 63,
   "jma_weather_code": null,
@@ -180,7 +156,7 @@
    "temp_min_c": 1.5,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 0.2,
-   "uv_index_max": 3.0,
+   "uv_index_max": 2.9,
    "wind_speed_max_kmh": 14.0,
    "humidity_avg_pct": 65,
    "jma_weather_code": "413",
@@ -208,7 +184,7 @@
    "temp_min_c": 3.0,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 1.1,
-   "uv_index_max": 3.3,
+   "uv_index_max": 3.1,
    "wind_speed_max_kmh": 12.7,
    "humidity_avg_pct": 76,
    "jma_weather_code": "202",
@@ -236,7 +212,7 @@
    "temp_min_c": 3.5,
    "precip_prob_max_pct": 12,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 3.4,
+   "uv_index_max": 3.5,
    "wind_speed_max_kmh": 13.5,
    "humidity_avg_pct": 63,
    "jma_weather_code": null,
@@ -264,7 +240,7 @@
    "temp_min_c": 2.9,
    "precip_prob_max_pct": 1,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 3.6,
+   "uv_index_max": 3.8,
    "wind_speed_max_kmh": 10.3,
    "humidity_avg_pct": 65,
    "jma_weather_code": null,
@@ -292,7 +268,7 @@
    "temp_min_c": 8.0,
    "precip_prob_max_pct": 98,
    "precip_sum_mm": 8.3,
-   "uv_index_max": 0.8,
+   "uv_index_max": 0.7,
    "wind_speed_max_kmh": 30.5,
    "humidity_avg_pct": 83,
    "jma_weather_code": null,
@@ -320,7 +296,7 @@
    "temp_min_c": 2.9,
    "precip_prob_max_pct": 53,
    "precip_sum_mm": 0.1,
-   "uv_index_max": 3.0,
+   "uv_index_max": 3.1,
    "wind_speed_max_kmh": 34.8,
    "humidity_avg_pct": 63,
    "jma_weather_code": null,
@@ -348,7 +324,7 @@
    "temp_min_c": 2.9,
    "precip_prob_max_pct": 65,
    "precip_sum_mm": 1.4,
-   "uv_index_max": 2.9,
+   "uv_index_max": 3.0,
    "wind_speed_max_kmh": 21.3,
    "humidity_avg_pct": 69,
    "jma_weather_code": null,
@@ -376,7 +352,7 @@
    "temp_min_c": 1.8,
    "precip_prob_max_pct": 52,
    "precip_sum_mm": 0.4,
-   "uv_index_max": 1.4,
+   "uv_index_max": 1.9,
    "wind_speed_max_kmh": 21.9,
    "humidity_avg_pct": 63,
    "jma_weather_code": null,
