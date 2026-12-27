@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:52:43+09:00",
- "generated_at_epoch_ms": 1798379563000,
+ "generated_at": "2026-12-27T23:11:39+09:00",
+ "generated_at_epoch_ms": 1798380699000,
  "point": {
   "id": "komatsu",
   "name": "小松",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.2,
-  "apparent_temp_c": -4.1,
-  "weather_code": 55,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 90,
-  "pressure_hpa": 1020.4,
-  "dew_point_c": 0.2,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "temp_c": 0.9,
+  "apparent_temp_c": -4.2,
+  "weather_code": 61,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 92,
+  "pressure_hpa": 1020.5,
+  "dew_point_c": 0.1,
+  "observed_at": "2026-12-27T23:00:00+09:00",
   "amedas_station_code": "56276",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "170010",
   "area_name": "加賀",
-  "issued_at": "2026-12-27T20:54:00+09:00",
+  "issued_at": "2026-12-27T22:57:00+09:00",
   "office": "金沢地方気象台",
   "headline": "石川県では、風雪や高波、落雷に注意してください。加賀では、大雪やなだれ、電線等への着雪に注意してください。",
   "items": [

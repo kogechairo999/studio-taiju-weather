@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:52:43+09:00",
- "generated_at_epoch_ms": 1798379563000,
+ "generated_at": "2026-12-27T23:11:39+09:00",
+ "generated_at_epoch_ms": 1798380699000,
  "point": {
   "id": "yamagata",
   "name": "山形",
@@ -22,12 +22,12 @@
   "temp_c": -5.1,
   "apparent_temp_c": -7.7,
   "weather_code": 0,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 91,
-  "pressure_hpa": 1019.4,
-  "dew_point_c": -7.9,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 92,
+  "pressure_hpa": 1019.3,
+  "dew_point_c": -8.0,
+  "observed_at": "2026-12-27T23:00:00+09:00",
   "amedas_station_code": "35426",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "060010",
   "area_name": "村山",
-  "issued_at": "2026-12-27T17:17:00+09:00",
+  "issued_at": "2026-12-27T22:57:00+09:00",
   "office": "山形地方気象台",
   "headline": "庄内では風雪や大雪、電線等への着雪に、山形県では高波に、庄内、最上では竜巻などの激しい突風や落雷に、村山、置賜、最上では低温に注意してください。",
   "items": [

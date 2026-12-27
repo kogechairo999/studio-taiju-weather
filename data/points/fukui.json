@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:52:43+09:00",
- "generated_at_epoch_ms": 1798379563000,
+ "generated_at": "2026-12-27T23:11:39+09:00",
+ "generated_at_epoch_ms": 1798380699000,
  "point": {
   "id": "fukui",
   "name": "福井",
@@ -21,13 +21,13 @@
  "current": {
   "temp_c": 1.8,
   "apparent_temp_c": -2.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 14.0,
+  "weather_code": 1,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 79,
+  "humidity_pct": 77,
   "pressure_hpa": 1021.6,
   "dew_point_c": -3.6,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "observed_at": "2026-12-27T23:00:00+09:00",
   "amedas_station_code": "57066",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "180010",
   "area_name": "嶺北",
-  "issued_at": "2026-12-27T20:43:00+09:00",
+  "issued_at": "2026-12-27T22:57:00+09:00",
   "office": "福井地方気象台",
   "headline": "嶺北では、大雪や電線等への着雪に注意してください。福井県では、高波や落雷に注意してください。",
   "items": [

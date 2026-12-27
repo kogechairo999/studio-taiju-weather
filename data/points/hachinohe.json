@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:52:43+09:00",
- "generated_at_epoch_ms": 1798379563000,
+ "generated_at": "2026-12-27T23:11:39+09:00",
+ "generated_at_epoch_ms": 1798380699000,
  "point": {
   "id": "hachinohe",
   "name": "八戸",
@@ -21,13 +21,13 @@
  "current": {
   "temp_c": -3.1,
   "apparent_temp_c": -8.8,
-  "weather_code": 1,
-  "wind_speed_kmh": 21.6,
+  "weather_code": 0,
+  "wind_speed_kmh": 24.8,
   "wind_direction_deg": 202.5,
   "humidity_pct": 72,
-  "pressure_hpa": 1018.8,
+  "pressure_hpa": 1018.7,
   "dew_point_c": -8.2,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "observed_at": "2026-12-27T23:00:00+09:00",
   "amedas_station_code": "31602",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "020030",
   "area_name": "三八上北",
-  "issued_at": "2026-12-27T21:11:00+09:00",
+  "issued_at": "2026-12-27T22:57:00+09:00",
   "office": "青森地方気象台",
   "headline": "下北では、大雪に注意してください。青森県では、低温に注意してください。",
   "items": [

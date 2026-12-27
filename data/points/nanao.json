@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:52:43+09:00",
- "generated_at_epoch_ms": 1798379563000,
+ "generated_at": "2026-12-27T23:11:39+09:00",
+ "generated_at_epoch_ms": 1798380699000,
  "point": {
   "id": "nanao",
   "name": "七尾",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.8,
+  "temp_c": 1.6,
   "apparent_temp_c": 0.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 6.8,
+  "weather_code": 61,
+  "wind_speed_kmh": 9.0,
   "wind_direction_deg": 202.5,
   "humidity_pct": 100,
-  "pressure_hpa": 1017.9,
-  "dew_point_c": 1.9,
-  "observed_at": "2026-12-27T22:40:00+09:00",
+  "pressure_hpa": 1018.0,
+  "dew_point_c": 2.1,
+  "observed_at": "2026-12-27T23:00:00+09:00",
   "amedas_station_code": "56146",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "170020",
   "area_name": "能登",
-  "issued_at": "2026-12-27T20:54:00+09:00",
+  "issued_at": "2026-12-27T22:57:00+09:00",
   "office": "金沢地方気象台",
   "headline": "石川県では、風雪や高波、落雷に注意してください。加賀では、大雪やなだれ、電線等への着雪に注意してください。",
   "items": [
