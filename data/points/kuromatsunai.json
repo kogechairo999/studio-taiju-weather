@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:27:57+09:00",
- "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T21:08:48+09:00",
- "current_updated_at_epoch_ms": 1798373328000,
+ "generated_at": "2026-12-27T20:54:58+09:00",
+ "generated_at_epoch_ms": 1798372498000,
  "point": {
   "id": "kuromatsunai",
   "name": "黒松内",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -9.3,
-  "apparent_temp_c": -22.4,
+  "temp_c": -9.6,
+  "apparent_temp_c": -22.8,
   "weather_code": 45,
-  "wind_speed_kmh": 3.6,
+  "wind_speed_kmh": 5.8,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 89,
+  "humidity_pct": 88,
   "pressure_hpa": 1014.5,
-  "dew_point_c": -19.8,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "dew_point_c": -20.5,
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "16321",
   "field_sources": {
    "temp_c": "jma",
@@ -45,19 +43,13 @@
  "warnings": {
   "area_code": "016030",
   "area_name": "後志地方",
-  "issued_at": "2026-12-27T16:57:00+09:00",
+  "issued_at": "2026-12-27T20:29:00+09:00",
   "office": "札幌管区気象台",
-  "headline": "石狩、後志地方では、風雪に注意してください。石狩・空知・後志地方では、高波に注意してください。石狩、空知地方では、なだれに注意してください。",
+  "headline": "石狩、後志地方では、風雪に注意してください。石狩、空知地方では、なだれに注意してください。",
   "items": [
    {
     "name": "風雪注意報",
     "code": "13",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
     "status": "継続",
     "notes": []
    }

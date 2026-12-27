@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:27:57+09:00",
- "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T21:08:48+09:00",
- "current_updated_at_epoch_ms": 1798373328000,
+ "generated_at": "2026-12-27T20:54:58+09:00",
+ "generated_at_epoch_ms": 1798372498000,
  "point": {
   "id": "kakeya",
   "name": "掛合",
@@ -24,12 +22,12 @@
   "temp_c": -1.2,
   "apparent_temp_c": -4.3,
   "weather_code": 2,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1023.5,
+  "humidity_pct": 84,
+  "pressure_hpa": 1023.4,
   "dew_point_c": -4.5,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "68261",
   "field_sources": {
    "temp_c": "jma",

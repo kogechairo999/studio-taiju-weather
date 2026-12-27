@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:27:57+09:00",
- "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T21:08:48+09:00",
- "current_updated_at_epoch_ms": 1798373328000,
+ "generated_at": "2026-12-27T20:54:58+09:00",
+ "generated_at_epoch_ms": 1798372498000,
  "point": {
   "id": "omoto",
   "name": "小本",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -3.4,
-  "apparent_temp_c": -8.1,
+  "apparent_temp_c": -8.2,
   "weather_code": 0,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 225.0,
   "humidity_pct": 59,
-  "pressure_hpa": 1018.9,
-  "dew_point_c": -10.3,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "pressure_hpa": 1019.1,
+  "dew_point_c": -10.2,
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "33336",
   "field_sources": {
    "temp_c": "jma",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:27:57+09:00",
- "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T21:08:48+09:00",
- "current_updated_at_epoch_ms": 1798373328000,
+ "generated_at": "2026-12-27T20:54:58+09:00",
+ "generated_at_epoch_ms": 1798372498000,
  "point": {
   "id": "waniura",
   "name": "鰐浦",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.7,
-  "apparent_temp_c": -1.4,
+  "apparent_temp_c": -1.5,
   "weather_code": 2,
-  "wind_speed_kmh": 34.6,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 56,
-  "pressure_hpa": 1023.5,
-  "dew_point_c": -1.8,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 57,
+  "pressure_hpa": 1023.4,
+  "dew_point_c": -1.9,
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "84012",
   "field_sources": {
    "temp_c": "jma",

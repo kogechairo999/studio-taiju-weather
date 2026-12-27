@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:27:57+09:00",
- "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T21:08:48+09:00",
- "current_updated_at_epoch_ms": 1798373328000,
+ "generated_at": "2026-12-27T20:54:58+09:00",
+ "generated_at_epoch_ms": 1798372498000,
  "point": {
   "id": "ureshino",
   "name": "嬉野",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 1.8,
-  "apparent_temp_c": 0.5,
+  "apparent_temp_c": 0.6,
   "weather_code": 3,
-  "wind_speed_kmh": 2.2,
+  "wind_speed_kmh": 1.8,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 87,
-  "pressure_hpa": 1024.7,
-  "dew_point_c": -1.2,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "humidity_pct": 86,
+  "pressure_hpa": 1024.5,
+  "dew_point_c": -0.9,
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "85161",
   "field_sources": {
    "temp_c": "jma",
