@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-27T23:50:43+09:00",
- "current_updated_at_epoch_ms": 1798383043000,
+ "current_updated_at": "2026-12-28T00:10:00+09:00",
+ "current_updated_at_epoch_ms": 1798384200000,
  "point": {
   "id": "mushiage",
   "name": "虫明",
@@ -21,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -2.1,
+  "temp_c": -2.2,
   "apparent_temp_c": null,
   "weather_code": 0,
-  "wind_speed_kmh": 4.7,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 84,
+  "humidity_pct": 85,
   "pressure_hpa": 1023.2,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T23:40:00+09:00",
+  "observed_at": "2026-12-28T00:00:00+09:00",
   "amedas_station_code": "66421",
   "field_sources": {
    "temp_c": "jma",
