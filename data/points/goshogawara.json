@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:00:56+09:00",
- "generated_at_epoch_ms": 1798398056000,
- "current_updated_at": "2026-12-28T04:13:10+09:00",
- "current_updated_at_epoch_ms": 1798398790000,
+ "generated_at": "2026-12-28T04:19:55+09:00",
+ "generated_at_epoch_ms": 1798399195000,
  "point": {
   "id": "goshogawara",
   "name": "五所川原",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.7,
-  "apparent_temp_c": -7.4,
-  "weather_code": 73,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 80,
+  "temp_c": -3.9,
+  "apparent_temp_c": -7.0,
+  "weather_code": 75,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 81,
   "pressure_hpa": 1014.3,
-  "dew_point_c": -5.2,
-  "observed_at": "2026-12-28T04:00:00+09:00",
+  "dew_point_c": -5.0,
+  "observed_at": "2026-12-28T04:10:00+09:00",
   "amedas_station_code": "31296",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,22 @@
  "warnings": {
   "area_code": "020010",
   "area_name": "津軽",
-  "issued_at": "2026-12-28T03:17:00+09:00",
+  "issued_at": "2026-12-28T04:04:00+09:00",
   "office": "青森地方気象台",
-  "headline": "下北では、大雪に注意してください。津軽では、落雷に注意してください。青森県では、低温に注意してください。",
+  "headline": "津軽、下北では、大雪に注意してください。津軽では、落雷に注意してください。青森県では、低温に注意してください。",
   "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風",
      "ひょう"

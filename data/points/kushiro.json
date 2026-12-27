@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:00:56+09:00",
- "generated_at_epoch_ms": 1798398056000,
- "current_updated_at": "2026-12-28T04:13:10+09:00",
- "current_updated_at_epoch_ms": 1798398790000,
+ "generated_at": "2026-12-28T04:19:55+09:00",
+ "generated_at_epoch_ms": 1798399195000,
  "point": {
   "id": "kushiro",
   "name": "釧路",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -17.2,
-  "apparent_temp_c": -12.5,
+  "temp_c": -17.4,
+  "apparent_temp_c": -12.6,
   "weather_code": 45,
-  "wind_speed_kmh": 19.1,
+  "wind_speed_kmh": 22.3,
   "wind_direction_deg": 22.5,
   "humidity_pct": 77,
   "pressure_hpa": 1014.1,
-  "dew_point_c": -10.7,
-  "observed_at": "2026-12-28T04:00:00+09:00",
+  "dew_point_c": -10.9,
+  "observed_at": "2026-12-28T04:10:00+09:00",
   "amedas_station_code": "19432",
   "field_sources": {
    "temp_c": "jma",
@@ -44,20 +42,11 @@
  },
  "warnings": {
   "area_code": "014020",
-  "area_name": "釧路地方",
-  "issued_at": "2026-12-27T22:57:00+09:00",
-  "office": "釧路地方気象台",
-  "headline": "根室地方では、高波や着氷に注意してください。釧路・根室地方では、低温に注意してください。",
-  "items": [
-   {
-    "name": "低温注意報",
-    "code": "23",
-    "status": "継続",
-    "notes": [
-     "水道凍結"
-    ]
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
