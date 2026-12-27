@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "oita",
   "name": "大分",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.1,
-  "apparent_temp_c": -1.2,
-  "weather_code": 1,
-  "wind_speed_kmh": 15.1,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 52,
-  "pressure_hpa": 1025.2,
+  "apparent_temp_c": -1.1,
+  "weather_code": 0,
+  "wind_speed_kmh": 16.2,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 53,
+  "pressure_hpa": 1024.7,
   "dew_point_c": -1.7,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "83216",
   "field_sources": {
    "temp_c": "jma",
@@ -45,26 +43,10 @@
  "warnings": {
   "area_code": "440010",
   "area_name": "中部",
-  "issued_at": "2026-12-27T04:58:00+09:00",
+  "issued_at": "2026-12-27T10:58:00+09:00",
   "office": "大分地方気象台",
-  "headline": "中部、南部では、強風に注意してください。北部では、風雪に注意してください。大分県では、大雪や高波、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。",
+  "headline": "中部、北部、南部では、強風に注意してください。大分県では、高波に注意してください。",
   "items": [
-   {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "竜巻"
-    ]
-   },
    {
     "name": "強風注意報",
     "code": "15",
@@ -76,12 +58,6 @@
     "code": "16",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
-    "status": "継続",
-    "notes": []
    }
   ],
   "source": "jma-warning",
@@ -90,15 +66,15 @@
  },
  "today": {
   "date": "2026-12-27",
-  "weather_code": 2,
+  "weather_code": 1,
   "temp_max_c": 7.0,
   "temp_min_c": 1.6,
-  "precip_prob_max_pct": 30,
+  "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": 2.9,
   "wind_speed_max_kmh": 26.4,
   "humidity_avg_pct": 60,
-  "jma_weather_code": "201",
+  "jma_weather_code": "101",
   "sunrise": "2026-12-27T07:15",
   "sunset": "2026-12-27T17:13",
   "field_sources": {
@@ -154,11 +130,11 @@
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 26.6,
   "humidity_avg_pct": 66,
-  "jma_weather_code": null,
+  "jma_weather_code": "201",
   "sunrise": "2026-12-29T07:16",
   "sunset": "2026-12-29T17:14",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -175,15 +151,15 @@
  "days": [
   {
    "date": "2026-12-27",
-   "weather_code": 2,
+   "weather_code": 1,
    "temp_max_c": 7.0,
    "temp_min_c": 1.6,
-   "precip_prob_max_pct": 30,
+   "precip_prob_max_pct": 10,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.9,
    "wind_speed_max_kmh": 26.4,
    "humidity_avg_pct": 60,
-   "jma_weather_code": "201",
+   "jma_weather_code": "101",
    "sunrise": "2026-12-27T07:15",
    "sunset": "2026-12-27T17:13",
    "field_sources": {
@@ -239,11 +215,11 @@
    "uv_index_max": 3.5,
    "wind_speed_max_kmh": 26.6,
    "humidity_avg_pct": 66,
-   "jma_weather_code": null,
+   "jma_weather_code": "201",
    "sunrise": "2026-12-29T07:16",
    "sunset": "2026-12-29T17:14",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",

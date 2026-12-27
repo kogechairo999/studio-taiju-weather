@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "hatsukaichi",
   "name": "廿日市",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.7,
-  "apparent_temp_c": -2.3,
+  "temp_c": 2.0,
+  "apparent_temp_c": -2.0,
   "weather_code": 1,
-  "wind_speed_kmh": 7.2,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 64,
-  "pressure_hpa": 1024.1,
-  "dew_point_c": -5.4,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "wind_speed_kmh": 6.1,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 63,
+  "pressure_hpa": 1023.8,
+  "dew_point_c": -5.7,
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "67437",
   "field_sources": {
    "temp_c": "jma",
@@ -45,27 +43,13 @@
  "warnings": {
   "area_code": "340010",
   "area_name": "南部",
-  "issued_at": "2026-12-27T07:05:00+09:00",
+  "issued_at": "2026-12-27T10:58:00+09:00",
   "office": "広島地方気象台",
-  "headline": "広島県では、大雪やなだれ、電線等への着雪に注意してください。",
+  "headline": "南部では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。北部では、なだれに注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "なだれ注意報",
-    "code": "22",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
+    "name": "乾燥注意報",
+    "code": "21",
     "status": "継続",
     "notes": []
    }
@@ -76,15 +60,15 @@
  },
  "today": {
   "date": "2026-12-27",
-  "weather_code": 71,
+  "weather_code": 2,
   "temp_max_c": 5.0,
   "temp_min_c": -0.2,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.1,
   "uv_index_max": 3.0,
   "wind_speed_max_kmh": 13.7,
   "humidity_avg_pct": 62,
-  "jma_weather_code": "413",
+  "jma_weather_code": "201",
   "sunrise": "2026-12-27T07:15",
   "sunset": "2026-12-27T17:07",
   "field_sources": {
@@ -132,7 +116,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
-  "weather_code": 1,
+  "weather_code": 2,
   "temp_max_c": 9.2,
   "temp_min_c": 3.4,
   "precip_prob_max_pct": 0,
@@ -140,11 +124,11 @@
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 12.2,
   "humidity_avg_pct": 66,
-  "jma_weather_code": null,
+  "jma_weather_code": "201",
   "sunrise": "2026-12-29T07:16",
   "sunset": "2026-12-29T17:09",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -161,15 +145,15 @@
  "days": [
   {
    "date": "2026-12-27",
-   "weather_code": 71,
+   "weather_code": 2,
    "temp_max_c": 5.0,
    "temp_min_c": -0.2,
-   "precip_prob_max_pct": 50,
+   "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.1,
    "uv_index_max": 3.0,
    "wind_speed_max_kmh": 13.7,
    "humidity_avg_pct": 62,
-   "jma_weather_code": "413",
+   "jma_weather_code": "201",
    "sunrise": "2026-12-27T07:15",
    "sunset": "2026-12-27T17:07",
    "field_sources": {
@@ -217,7 +201,7 @@
   },
   {
    "date": "2026-12-29",
-   "weather_code": 1,
+   "weather_code": 2,
    "temp_max_c": 9.2,
    "temp_min_c": 3.4,
    "precip_prob_max_pct": 0,
@@ -225,11 +209,11 @@
    "uv_index_max": 3.4,
    "wind_speed_max_kmh": 12.2,
    "humidity_avg_pct": 66,
-   "jma_weather_code": null,
+   "jma_weather_code": "201",
    "sunrise": "2026-12-29T07:16",
    "sunset": "2026-12-29T17:09",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",

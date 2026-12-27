@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "amakusa",
   "name": "天草",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.1,
-  "apparent_temp_c": -0.1,
+  "apparent_temp_c": 1.0,
   "weather_code": 51,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 202.5,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 73,
-  "pressure_hpa": 1026.0,
-  "dew_point_c": 0.9,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "pressure_hpa": 1025.5,
+  "dew_point_c": 0.8,
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "86316",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "430030",
   "area_name": "天草・芦北地方",
-  "issued_at": "2026-12-27T09:55:00+09:00",
+  "issued_at": "2026-12-27T10:58:00+09:00",
   "office": "熊本地方気象台",
   "headline": "天草・芦北地方では、風雪や大雪、高波、電線等への着雪に注意してください。",
   "items": [
@@ -111,7 +109,7 @@
  "tomorrow": {
   "date": "2026-12-28",
   "weather_code": 80,
-  "temp_max_c": 12.0,
+  "temp_max_c": 13.0,
   "temp_min_c": 6.0,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 4.9,
@@ -133,7 +131,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 4.0,
+  "temp_max_prev_diff_c": 5.0,
   "temp_min_prev_diff_c": 4.7
  },
  "day_after_tomorrow": {
@@ -146,11 +144,11 @@
   "uv_index_max": 2.4,
   "wind_speed_max_kmh": 12.1,
   "humidity_avg_pct": 60,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "sunrise": "2026-12-29T07:19",
   "sunset": "2026-12-29T17:22",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -161,7 +159,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 0.7,
+  "temp_max_prev_diff_c": -0.3,
   "temp_min_prev_diff_c": 1.4
  },
  "days": [
@@ -196,7 +194,7 @@
   {
    "date": "2026-12-28",
    "weather_code": 80,
-   "temp_max_c": 12.0,
+   "temp_max_c": 13.0,
    "temp_min_c": 6.0,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 4.9,
@@ -218,7 +216,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 4.0,
+   "temp_max_prev_diff_c": 5.0,
    "temp_min_prev_diff_c": 4.7
   },
   {
@@ -231,11 +229,11 @@
    "uv_index_max": 2.4,
    "wind_speed_max_kmh": 12.1,
    "humidity_avg_pct": 60,
-   "jma_weather_code": null,
+   "jma_weather_code": "200",
    "sunrise": "2026-12-29T07:19",
    "sunset": "2026-12-29T17:22",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",
@@ -246,7 +244,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.7,
+   "temp_max_prev_diff_c": -0.3,
    "temp_min_prev_diff_c": 1.4
   },
   {

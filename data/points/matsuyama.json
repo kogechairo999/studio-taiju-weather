@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.8,
-  "apparent_temp_c": -1.4,
+  "apparent_temp_c": -1.2,
   "weather_code": 1,
-  "wind_speed_kmh": 18.4,
+  "wind_speed_kmh": 18.7,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 49,
-  "pressure_hpa": 1024.5,
-  "dew_point_c": -3.1,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "humidity_pct": 48,
+  "pressure_hpa": 1024.0,
+  "dew_point_c": -3.4,
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "73166",
   "field_sources": {
    "temp_c": "jma",
@@ -45,18 +43,10 @@
  "warnings": {
   "area_code": "380010",
   "area_name": "中予",
-  "issued_at": "2026-12-27T04:58:00+09:00",
+  "issued_at": "2026-12-27T10:58:00+09:00",
   "office": "松山地方気象台",
-  "headline": "愛媛県では、風雪や大雪、高波、落雷、電線等への着雪に注意してください。",
+  "headline": "愛媛県では、風雪や高波に注意してください。南予では、大雪や電線等への着雪に注意してください。",
   "items": [
-   {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
    {
     "name": "風雪注意報",
     "code": "13",
@@ -64,22 +54,8 @@
     "notes": []
    },
    {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
-   },
-   {
     "name": "波浪注意報",
     "code": "16",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
     "status": "継続",
     "notes": []
    }
@@ -146,7 +122,7 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
-  "weather_code": 55,
+  "weather_code": 2,
   "temp_max_c": 10.4,
   "temp_min_c": 4.7,
   "precip_prob_max_pct": 78,
@@ -154,11 +130,11 @@
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 14.4,
   "humidity_avg_pct": 63,
-  "jma_weather_code": null,
+  "jma_weather_code": "201",
   "sunrise": "2026-12-29T07:13",
   "sunset": "2026-12-29T17:08",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -231,7 +207,7 @@
   },
   {
    "date": "2026-12-29",
-   "weather_code": 55,
+   "weather_code": 2,
    "temp_max_c": 10.4,
    "temp_min_c": 4.7,
    "precip_prob_max_pct": 78,
@@ -239,11 +215,11 @@
    "uv_index_max": 3.4,
    "wind_speed_max_kmh": 14.4,
    "humidity_avg_pct": 63,
-   "jma_weather_code": null,
+   "jma_weather_code": "201",
    "sunrise": "2026-12-29T07:13",
    "sunset": "2026-12-29T17:08",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",

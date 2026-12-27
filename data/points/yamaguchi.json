@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "yamaguchi",
   "name": "山口",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.2,
-  "apparent_temp_c": -2.4,
+  "temp_c": 2.9,
+  "apparent_temp_c": -2.1,
   "weather_code": 1,
-  "wind_speed_kmh": 16.6,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 50,
-  "pressure_hpa": 1024.9,
-  "dew_point_c": -5.8,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 53,
+  "pressure_hpa": 1024.6,
+  "dew_point_c": -6.0,
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "81286",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "350020",
   "area_name": "中部",
-  "issued_at": "2026-12-27T07:07:00+09:00",
+  "issued_at": "2026-12-27T10:58:00+09:00",
   "office": "下関地方気象台",
-  "headline": "山口県では、風雪や高波、竜巻などの激しい突風、落雷に注意してください。中部、東部、北部では、大雪や電線等への着雪に注意してください。",
+  "headline": "山口県では、風雪や高波に注意してください。中部、東部、北部では、大雪や電線等への着雪に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -62,14 +60,6 @@
     "code": "13",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "竜巻"
-    ]
    },
    {
     "name": "波浪注意報",
@@ -120,7 +110,7 @@
   "date": "2026-12-28",
   "weather_code": 61,
   "temp_max_c": 7.0,
-  "temp_min_c": 1.0,
+  "temp_min_c": 0.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 24.2,
   "uv_index_max": 0.7,
@@ -142,7 +132,7 @@
    "sunset": "open-meteo"
   },
   "temp_max_prev_diff_c": 3.0,
-  "temp_min_prev_diff_c": 1.2
+  "temp_min_prev_diff_c": 0.2
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
@@ -154,11 +144,11 @@
   "uv_index_max": 3.3,
   "wind_speed_max_kmh": 9.9,
   "humidity_avg_pct": 72,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "sunrise": "2026-12-29T07:19",
   "sunset": "2026-12-29T17:12",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -170,7 +160,7 @@
    "sunset": "open-meteo"
   },
   "temp_max_prev_diff_c": 1.1,
-  "temp_min_prev_diff_c": 0.9
+  "temp_min_prev_diff_c": 1.9
  },
  "days": [
   {
@@ -205,7 +195,7 @@
    "date": "2026-12-28",
    "weather_code": 61,
    "temp_max_c": 7.0,
-   "temp_min_c": 1.0,
+   "temp_min_c": 0.0,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 24.2,
    "uv_index_max": 0.7,
@@ -227,7 +217,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 3.0,
-   "temp_min_prev_diff_c": 1.2
+   "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2026-12-29",
@@ -239,11 +229,11 @@
    "uv_index_max": 3.3,
    "wind_speed_max_kmh": 9.9,
    "humidity_avg_pct": 72,
-   "jma_weather_code": null,
+   "jma_weather_code": "200",
    "sunrise": "2026-12-29T07:19",
    "sunset": "2026-12-29T17:12",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",
@@ -255,7 +245,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 1.1,
-   "temp_min_prev_diff_c": 0.9
+   "temp_min_prev_diff_c": 1.9
   },
   {
    "date": "2026-12-30",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T10:00:53+09:00",
- "generated_at_epoch_ms": 1798333253000,
- "current_updated_at": "2026-12-27T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798336243000,
+ "generated_at": "2026-12-27T11:00:51+09:00",
+ "generated_at_epoch_ms": 1798336851000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -0.4,
-  "apparent_temp_c": -3.5,
-  "weather_code": 2,
-  "wind_speed_kmh": 8.6,
+  "apparent_temp_c": -2.6,
+  "weather_code": 1,
+  "wind_speed_kmh": 10.1,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 84,
-  "pressure_hpa": 1016.4,
-  "dew_point_c": -3.4,
-  "observed_at": "2026-12-27T10:40:00+09:00",
+  "humidity_pct": 83,
+  "pressure_hpa": 1015.9,
+  "dew_point_c": -3.1,
+  "observed_at": "2026-12-27T10:50:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "150010",
   "area_name": "下越",
-  "issued_at": "2026-12-27T08:04:00+09:00",
+  "issued_at": "2026-12-27T10:57:00+09:00",
   "office": "新潟地方気象台",
   "headline": "下越、上越、佐渡では、高波に注意してください。新潟県では、竜巻などの激しい突風や落雷に注意してください。中越、上越では、なだれに注意してください。",
   "items": [
@@ -74,14 +72,14 @@
  "today": {
   "date": "2026-12-27",
   "weather_code": 85,
-  "temp_max_c": 3.0,
+  "temp_max_c": 4.0,
   "temp_min_c": -2.3,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 5.7,
   "uv_index_max": 1.4,
   "wind_speed_max_kmh": 13.2,
   "humidity_avg_pct": 80,
-  "jma_weather_code": "205",
+  "jma_weather_code": "215",
   "sunrise": "2026-12-27T06:57",
   "sunset": "2026-12-27T16:29",
   "field_sources": {
@@ -96,7 +94,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -5.2,
+  "temp_max_prev_diff_c": -4.2,
   "temp_min_prev_diff_c": -1.2
  },
  "tomorrow": {
@@ -124,12 +122,12 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 5.0,
+  "temp_max_prev_diff_c": 4.0,
   "temp_min_prev_diff_c": 1.3
  },
  "day_after_tomorrow": {
   "date": "2026-12-29",
-  "weather_code": 63,
+  "weather_code": 71,
   "temp_max_c": 3.8,
   "temp_min_c": 0.8,
   "precip_prob_max_pct": 100,
@@ -137,11 +135,11 @@
   "uv_index_max": 1.2,
   "wind_speed_max_kmh": 11.2,
   "humidity_avg_pct": 94,
-  "jma_weather_code": null,
+  "jma_weather_code": "340",
   "sunrise": "2026-12-29T06:57",
   "sunset": "2026-12-29T16:31",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "open-meteo",
@@ -159,14 +157,14 @@
   {
    "date": "2026-12-27",
    "weather_code": 85,
-   "temp_max_c": 3.0,
+   "temp_max_c": 4.0,
    "temp_min_c": -2.3,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 5.7,
    "uv_index_max": 1.4,
    "wind_speed_max_kmh": 13.2,
    "humidity_avg_pct": 80,
-   "jma_weather_code": "205",
+   "jma_weather_code": "215",
    "sunrise": "2026-12-27T06:57",
    "sunset": "2026-12-27T16:29",
    "field_sources": {
@@ -181,7 +179,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -5.2,
+   "temp_max_prev_diff_c": -4.2,
    "temp_min_prev_diff_c": -1.2
   },
   {
@@ -209,12 +207,12 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 5.0,
+   "temp_max_prev_diff_c": 4.0,
    "temp_min_prev_diff_c": 1.3
   },
   {
    "date": "2026-12-29",
-   "weather_code": 63,
+   "weather_code": 71,
    "temp_max_c": 3.8,
    "temp_min_c": 0.8,
    "precip_prob_max_pct": 100,
@@ -222,11 +220,11 @@
    "uv_index_max": 1.2,
    "wind_speed_max_kmh": 11.2,
    "humidity_avg_pct": 94,
-   "jma_weather_code": null,
+   "jma_weather_code": "340",
    "sunrise": "2026-12-29T06:57",
    "sunset": "2026-12-29T16:31",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "open-meteo",
