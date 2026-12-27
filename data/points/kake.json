@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T08:42:30+09:00",
- "current_updated_at_epoch_ms": 1798414950000,
+ "current_updated_at": "2026-12-28T08:50:38+09:00",
+ "current_updated_at_epoch_ms": 1798415438000,
  "point": {
   "id": "kake",
   "name": "加計",
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1022.9,
   "dew_point_c": -1.8,
-  "observed_at": "2026-12-28T08:30:00+09:00",
+  "observed_at": "2026-12-28T08:40:00+09:00",
   "amedas_station_code": "67212",
   "field_sources": {
    "temp_c": "jma",
