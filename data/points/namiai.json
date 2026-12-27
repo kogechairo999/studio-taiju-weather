@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T03:20:39+09:00",
- "current_updated_at_epoch_ms": 1798395639000,
+ "current_updated_at": "2026-12-28T03:30:48+09:00",
+ "current_updated_at_epoch_ms": 1798396248000,
  "point": {
   "id": "namiai",
   "name": "浪合",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.0,
+  "temp_c": -7.3,
   "apparent_temp_c": -10.0,
   "weather_code": 0,
   "wind_speed_kmh": 1.1,
@@ -29,7 +29,7 @@
   "humidity_pct": 94,
   "pressure_hpa": 1023.4,
   "dew_point_c": -8.7,
-  "observed_at": "2026-12-28T03:10:00+09:00",
+  "observed_at": "2026-12-28T03:20:00+09:00",
   "amedas_station_code": "48826",
   "field_sources": {
    "temp_c": "jma",
