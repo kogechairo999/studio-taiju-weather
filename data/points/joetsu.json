@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:27:57+09:00",
  "generated_at_epoch_ms": 1798370877000,
+ "current_updated_at": "2026-12-27T20:47:15+09:00",
+ "current_updated_at_epoch_ms": 1798372035000,
  "point": {
   "id": "joetsu",
   "name": "上越",
@@ -27,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1018.2,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T20:20:00+09:00",
+  "observed_at": "2026-12-27T20:30:00+09:00",
   "amedas_station_code": "54651",
   "field_sources": {
    "temp_c": "jma",
