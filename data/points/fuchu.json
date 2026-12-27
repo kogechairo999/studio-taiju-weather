@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T04:26:33+09:00",
- "current_updated_at_epoch_ms": 1798399593000,
+ "current_updated_at": "2026-12-28T04:27:13+09:00",
+ "current_updated_at_epoch_ms": 1798399633000,
  "point": {
   "id": "fuchu",
   "name": "府中",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.7,
+  "temp_c": -2.5,
   "apparent_temp_c": -4.6,
   "weather_code": 1,
   "wind_speed_kmh": 0.7,
@@ -29,7 +29,7 @@
   "humidity_pct": 92,
   "pressure_hpa": 1022.9,
   "dew_point_c": -5.0,
-  "observed_at": "2026-12-28T04:10:00+09:00",
+  "observed_at": "2026-12-28T04:20:00+09:00",
   "amedas_station_code": "67326",
   "field_sources": {
    "temp_c": "jma",
