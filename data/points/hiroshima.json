@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T06:00:52+09:00",
- "generated_at_epoch_ms": 1798405252000,
- "current_updated_at": "2026-12-28T06:50:53+09:00",
- "current_updated_at_epoch_ms": 1798408253000,
+ "generated_at": "2026-12-28T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798408851000,
  "point": {
   "id": "hiroshima",
   "name": "広島",
@@ -14,8 +12,8 @@
  },
  "sources_used": [
   "jma",
-  "open-meteo",
-  "met-norway"
+  "met-norway",
+  "open-meteo"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -26,12 +24,12 @@
   "temp_c": 1.0,
   "apparent_temp_c": null,
   "weather_code": 1,
-  "wind_speed_kmh": 11.9,
+  "wind_speed_kmh": 15.8,
   "wind_direction_deg": 0.0,
   "humidity_pct": 85,
-  "pressure_hpa": 1021.6,
+  "pressure_hpa": 1022.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-28T06:40:00+09:00",
+  "observed_at": "2026-12-28T06:50:00+09:00",
   "amedas_station_code": "67437",
   "field_sources": {
    "temp_c": "jma",
@@ -71,7 +69,7 @@
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
   "wind_speed_max_kmh": 19.8,
-  "humidity_avg_pct": 76,
+  "humidity_avg_pct": 75,
   "jma_weather_code": "200",
   "sunrise": null,
   "sunset": null,
@@ -147,7 +145,7 @@
    "precip_sum_mm": 0.0,
    "uv_index_max": null,
    "wind_speed_max_kmh": 19.8,
-   "humidity_avg_pct": 76,
+   "humidity_avg_pct": 75,
    "jma_weather_code": "200",
    "sunrise": null,
    "sunset": null,
@@ -340,19 +338,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-28T06:00:00+09:00",
-   "temp_c": 3.0,
-   "humidity_pct": 87.5,
-   "wind_speed_kmh": 11.5,
-   "wind_direction_deg": 231.4,
-   "dew_point_c": null,
-   "pressure_hpa": 1021.6,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 1,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-28T07:00:00+09:00",
    "temp_c": 2.1,
