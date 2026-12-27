@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T02:40:40+09:00",
- "current_updated_at_epoch_ms": 1798393240000,
+ "current_updated_at": "2026-12-28T02:50:39+09:00",
+ "current_updated_at_epoch_ms": 1798393839000,
  "point": {
   "id": "fukaura",
   "name": "深浦",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.8,
+  "temp_c": -2.9,
   "apparent_temp_c": -5.9,
   "weather_code": 71,
   "wind_speed_kmh": 9.0,
@@ -29,7 +29,7 @@
   "humidity_pct": 95,
   "pressure_hpa": 1015.4,
   "dew_point_c": -3.6,
-  "observed_at": "2026-12-28T02:30:00+09:00",
+  "observed_at": "2026-12-28T02:40:00+09:00",
   "amedas_station_code": "31436",
   "field_sources": {
    "temp_c": "jma",

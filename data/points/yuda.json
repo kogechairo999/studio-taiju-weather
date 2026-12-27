@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T02:40:40+09:00",
- "current_updated_at_epoch_ms": 1798393240000,
+ "current_updated_at": "2026-12-28T02:50:39+09:00",
+ "current_updated_at_epoch_ms": 1798393839000,
  "point": {
   "id": "yuda",
   "name": "湯田",
@@ -29,7 +29,7 @@
   "humidity_pct": 98,
   "pressure_hpa": 1018.0,
   "dew_point_c": -9.9,
-  "observed_at": "2026-12-28T02:30:00+09:00",
+  "observed_at": "2026-12-28T02:40:00+09:00",
   "amedas_station_code": "33631",
   "field_sources": {
    "temp_c": "jma",
