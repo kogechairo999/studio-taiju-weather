@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T02:31:08+09:00",
- "current_updated_at_epoch_ms": 1798392668000,
+ "current_updated_at": "2026-12-28T02:40:40+09:00",
+ "current_updated_at_epoch_ms": 1798393240000,
  "point": {
   "id": "susaki",
   "name": "須崎",
@@ -26,10 +26,10 @@
   "weather_code": 0,
   "wind_speed_kmh": 9.7,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 85,
+  "humidity_pct": 84,
   "pressure_hpa": 1023.6,
   "dew_point_c": -3.9,
-  "observed_at": "2026-12-28T02:20:00+09:00",
+  "observed_at": "2026-12-28T02:30:00+09:00",
   "amedas_station_code": "74311",
   "field_sources": {
    "temp_c": "jma",

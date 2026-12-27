@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T02:31:08+09:00",
- "current_updated_at_epoch_ms": 1798392668000,
+ "current_updated_at": "2026-12-28T02:40:40+09:00",
+ "current_updated_at_epoch_ms": 1798393240000,
  "point": {
   "id": "nezugaseki",
   "name": "鼠ケ関",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 2.6,
+  "temp_c": 2.8,
   "apparent_temp_c": null,
   "weather_code": 45,
-  "wind_speed_kmh": 12.2,
+  "wind_speed_kmh": 14.0,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 87,
+  "humidity_pct": 88,
   "pressure_hpa": 1016.2,
   "dew_point_c": null,
-  "observed_at": "2026-12-28T02:20:00+09:00",
+  "observed_at": "2026-12-28T02:30:00+09:00",
   "amedas_station_code": "35246",
   "field_sources": {
    "temp_c": "jma",
