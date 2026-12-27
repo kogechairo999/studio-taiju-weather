@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T01:50:39+09:00",
- "current_updated_at_epoch_ms": 1798390239000,
+ "current_updated_at": "2026-12-28T02:09:55+09:00",
+ "current_updated_at_epoch_ms": 1798391395000,
  "point": {
   "id": "hachimori",
   "name": "八森",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -2.3,
+  "temp_c": -2.1,
   "apparent_temp_c": null,
   "weather_code": 75,
-  "wind_speed_kmh": 9.4,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 85,
+  "wind_speed_kmh": 13.3,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 80,
   "pressure_hpa": 1015.9,
   "dew_point_c": null,
-  "observed_at": "2026-12-28T01:40:00+09:00",
+  "observed_at": "2026-12-28T02:00:00+09:00",
   "amedas_station_code": "32056",
   "field_sources": {
    "temp_c": "jma",

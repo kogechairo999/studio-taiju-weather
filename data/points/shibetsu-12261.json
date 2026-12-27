@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T01:05:57+09:00",
  "generated_at_epoch_ms": 1798387557000,
- "current_updated_at": "2026-12-28T01:50:39+09:00",
- "current_updated_at_epoch_ms": 1798390239000,
+ "current_updated_at": "2026-12-28T02:09:55+09:00",
+ "current_updated_at_epoch_ms": 1798391395000,
  "point": {
   "id": "shibetsu-12261",
   "name": "士別",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.7,
+  "temp_c": -8.6,
   "apparent_temp_c": -15.5,
   "weather_code": 71,
-  "wind_speed_kmh": 11.2,
-  "wind_direction_deg": 180.0,
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 202.5,
   "humidity_pct": 87,
   "pressure_hpa": 1012.5,
   "dew_point_c": -12.9,
-  "observed_at": "2026-12-28T01:40:00+09:00",
+  "observed_at": "2026-12-28T02:00:00+09:00",
   "amedas_station_code": "12261",
   "field_sources": {
    "temp_c": "jma",
