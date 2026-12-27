@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T17:00:51+09:00",
- "generated_at_epoch_ms": 1798358451000,
- "current_updated_at": "2026-12-27T17:50:39+09:00",
- "current_updated_at_epoch_ms": 1798361439000,
+ "generated_at": "2026-12-27T18:00:50+09:00",
+ "generated_at_epoch_ms": 1798362050000,
  "point": {
   "id": "nishio",
   "name": "西尾",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.9,
-  "apparent_temp_c": -0.4,
+  "temp_c": 3.6,
+  "apparent_temp_c": -0.9,
   "weather_code": 0,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 48,
-  "pressure_hpa": 1020.3,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 50,
+  "pressure_hpa": 1021.3,
   "dew_point_c": -5.7,
-  "observed_at": "2026-12-27T17:40:00+09:00",
+  "observed_at": "2026-12-27T17:50:00+09:00",
   "amedas_station_code": "51226",
   "field_sources": {
    "temp_c": "jma",
