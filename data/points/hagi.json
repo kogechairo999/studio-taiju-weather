@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:59:57+09:00",
- "generated_at_epoch_ms": 1798354797000,
+ "generated_at": "2026-12-27T16:08:54+09:00",
+ "generated_at_epoch_ms": 1798355334000,
  "point": {
   "id": "hagi",
   "name": "萩",
@@ -22,12 +22,12 @@
   "temp_c": 3.9,
   "apparent_temp_c": -2.1,
   "weather_code": 2,
-  "wind_speed_kmh": 11.2,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 50,
+  "wind_speed_kmh": 9.0,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 48,
   "pressure_hpa": 1023.8,
   "dew_point_c": -4.0,
-  "observed_at": "2026-12-27T15:50:00+09:00",
+  "observed_at": "2026-12-27T16:00:00+09:00",
   "amedas_station_code": "81071",
   "field_sources": {
    "temp_c": "jma",
@@ -43,9 +43,9 @@
  "warnings": {
   "area_code": "350040",
   "area_name": "北部",
-  "issued_at": "2026-12-27T10:58:00+09:00",
+  "issued_at": "2026-12-27T16:02:00+09:00",
   "office": "下関地方気象台",
-  "headline": "山口県では、風雪や高波に注意してください。中部、東部、北部では、大雪や電線等への着雪に注意してください。",
+  "headline": "西部、北部では、風雪や大雪、電線等への着雪に注意してください。北部では、高波に注意してください。山口県では、落雷に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -60,6 +60,14 @@
     "code": "13",
     "status": "継続",
     "notes": []
+   },
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "突風"
+    ]
    },
    {
     "name": "波浪注意報",

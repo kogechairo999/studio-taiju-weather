@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:59:57+09:00",
- "generated_at_epoch_ms": 1798354797000,
+ "generated_at": "2026-12-27T16:08:54+09:00",
+ "generated_at_epoch_ms": 1798355334000,
  "point": {
   "id": "sukumo",
   "name": "宿毛",
@@ -22,12 +22,12 @@
   "temp_c": 5.6,
   "apparent_temp_c": 1.4,
   "weather_code": 1,
-  "wind_speed_kmh": 16.2,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 58,
+  "humidity_pct": 57,
   "pressure_hpa": 1022.8,
   "dew_point_c": -3.6,
-  "observed_at": "2026-12-27T15:50:00+09:00",
+  "observed_at": "2026-12-27T16:00:00+09:00",
   "amedas_station_code": "74447",
   "field_sources": {
    "temp_c": "jma",
@@ -42,18 +42,11 @@
  },
  "warnings": {
   "area_code": "390030",
-  "area_name": "西部",
-  "issued_at": "2026-12-27T10:58:00+09:00",
-  "office": "高知地方気象台",
-  "headline": "西部では、強風に注意してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

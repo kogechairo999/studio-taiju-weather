@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:59:57+09:00",
- "generated_at_epoch_ms": 1798354797000,
+ "generated_at": "2026-12-27T16:08:54+09:00",
+ "generated_at_epoch_ms": 1798355334000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -23,11 +23,11 @@
   "apparent_temp_c": -1.5,
   "weather_code": 1,
   "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 45.0,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 68,
   "pressure_hpa": 1016.7,
   "dew_point_c": -3.8,
-  "observed_at": "2026-12-27T15:50:00+09:00",
+  "observed_at": "2026-12-27T16:00:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
    "temp_c": "jma",

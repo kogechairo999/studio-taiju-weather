@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:59:57+09:00",
- "generated_at_epoch_ms": 1798354797000,
+ "generated_at": "2026-12-27T16:08:54+09:00",
+ "generated_at_epoch_ms": 1798355334000,
  "point": {
   "id": "isahaya",
   "name": "諫早",
@@ -22,12 +22,12 @@
   "temp_c": 5.5,
   "apparent_temp_c": 1.4,
   "weather_code": 1,
-  "wind_speed_kmh": 20.5,
+  "wind_speed_kmh": 19.1,
   "wind_direction_deg": 337.5,
   "humidity_pct": 58,
   "pressure_hpa": 1023.9,
   "dew_point_c": -2.3,
-  "observed_at": "2026-12-27T15:50:00+09:00",
+  "observed_at": "2026-12-27T16:00:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
@@ -43,15 +43,17 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-27T10:58:00+09:00",
+  "issued_at": "2026-12-27T16:06:00+09:00",
   "office": "長崎地方気象台",
-  "headline": "北部、壱岐・対馬、五島では、強風に注意してください。長崎県では、高波に注意してください。",
+  "headline": "北部、壱岐・対馬、五島では、強風や高波に注意してください。長崎県では、落雷に注意してください。",
   "items": [
    {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "突風"
+    ]
    }
   ],
   "source": "jma-warning",
