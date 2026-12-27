@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T03:00:54+09:00",
  "generated_at_epoch_ms": 1798394454000,
+ "current_updated_at": "2026-12-28T03:07:32+09:00",
+ "current_updated_at_epoch_ms": 1798394852000,
  "point": {
   "id": "asahikawa",
   "name": "旭川",
@@ -19,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.2,
+  "temp_c": -8.1,
   "apparent_temp_c": -18.8,
   "weather_code": 2,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 79,
+  "humidity_pct": 80,
   "pressure_hpa": 1013.2,
   "dew_point_c": -17.5,
-  "observed_at": "2026-12-28T02:50:00+09:00",
+  "observed_at": "2026-12-28T03:00:00+09:00",
   "amedas_station_code": "12442",
   "field_sources": {
    "temp_c": "jma",
