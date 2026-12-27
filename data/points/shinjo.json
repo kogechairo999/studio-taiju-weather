@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:01:07+09:00",
- "generated_at_epoch_ms": 1798376467000,
- "current_updated_at": "2026-12-27T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798379440000,
+ "generated_at": "2026-12-27T22:52:43+09:00",
+ "generated_at_epoch_ms": 1798379563000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -7.9,
-  "apparent_temp_c": -9.6,
+  "apparent_temp_c": -9.8,
   "weather_code": 0,
   "wind_speed_kmh": 0.4,
-  "wind_direction_deg": 112.5,
+  "wind_direction_deg": 117,
   "humidity_pct": 94,
-  "pressure_hpa": 1019.7,
-  "dew_point_c": -8.4,
+  "pressure_hpa": 1019.3,
+  "dew_point_c": -8.8,
   "observed_at": "2026-12-27T22:40:00+09:00",
   "amedas_station_code": "35162",
   "field_sources": {
@@ -36,7 +34,7 @@
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma",
    "pressure_hpa": "open-meteo",
    "dew_point_c": "open-meteo"
@@ -245,12 +243,12 @@
    "date": "2026-12-30",
    "weather_code": 73,
    "temp_max_c": 3.4,
-   "temp_min_c": -4.9,
+   "temp_min_c": -5.6,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 2.6,
+   "precip_sum_mm": 2.8,
    "uv_index_max": 2.3,
-   "wind_speed_max_kmh": 17.9,
-   "humidity_avg_pct": 78,
+   "wind_speed_max_kmh": 18.7,
+   "humidity_avg_pct": 79,
    "jma_weather_code": null,
    "sunrise": "2026-12-30T06:56",
    "sunset": "2026-12-30T16:25",
@@ -267,18 +265,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 1.8,
-   "temp_min_prev_diff_c": -2.7
+   "temp_min_prev_diff_c": -3.4
   },
   {
    "date": "2026-12-31",
-   "weather_code": 61,
-   "temp_max_c": 3.0,
-   "temp_min_c": -9.4,
+   "weather_code": 53,
+   "temp_max_c": 3.3,
+   "temp_min_c": -9.9,
    "precip_prob_max_pct": 86,
-   "precip_sum_mm": 3.1,
+   "precip_sum_mm": 1.0,
    "uv_index_max": 3.1,
-   "wind_speed_max_kmh": 20.0,
-   "humidity_avg_pct": 76,
+   "wind_speed_max_kmh": 19.1,
+   "humidity_avg_pct": 77,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T06:56",
    "sunset": "2026-12-31T16:26",
@@ -294,19 +292,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.4,
-   "temp_min_prev_diff_c": -4.5
+   "temp_max_prev_diff_c": -0.1,
+   "temp_min_prev_diff_c": -4.3
   },
   {
    "date": "2027-01-01",
    "weather_code": 86,
-   "temp_max_c": 7.0,
-   "temp_min_c": -2.9,
+   "temp_max_c": 6.5,
+   "temp_min_c": -3.1,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 18.8,
+   "precip_sum_mm": 24.8,
    "uv_index_max": 0.8,
-   "wind_speed_max_kmh": 34.9,
-   "humidity_avg_pct": 80,
+   "wind_speed_max_kmh": 34.0,
+   "humidity_avg_pct": 84,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:56",
    "sunset": "2027-01-01T16:27",
@@ -322,19 +320,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 4.0,
-   "temp_min_prev_diff_c": 6.5
+   "temp_max_prev_diff_c": 3.2,
+   "temp_min_prev_diff_c": 6.8
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": -0.7,
-   "temp_min_c": -2.7,
+   "temp_max_c": -0.6,
+   "temp_min_c": -3.2,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 5.7,
+   "precip_sum_mm": 6.9,
    "uv_index_max": 1.6,
-   "wind_speed_max_kmh": 26.8,
-   "humidity_avg_pct": 72,
+   "wind_speed_max_kmh": 23.9,
+   "humidity_avg_pct": 73,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:56",
    "sunset": "2027-01-02T16:28",
@@ -350,8 +348,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -7.7,
-   "temp_min_prev_diff_c": 0.2
+   "temp_max_prev_diff_c": -7.1,
+   "temp_min_prev_diff_c": -0.1
   },
   {
    "date": "2027-01-03",
@@ -378,8 +376,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": 0.1
+   "temp_max_prev_diff_c": 0.3,
+   "temp_min_prev_diff_c": 0.6
   }
  ],
  "hourly": [

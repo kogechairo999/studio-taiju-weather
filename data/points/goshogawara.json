@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T22:01:07+09:00",
- "generated_at_epoch_ms": 1798376467000,
- "current_updated_at": "2026-12-27T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798379440000,
+ "generated_at": "2026-12-27T22:52:43+09:00",
+ "generated_at_epoch_ms": 1798379563000,
  "point": {
   "id": "goshogawara",
   "name": "五所川原",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": -2.4,
-  "apparent_temp_c": -7.0,
+  "apparent_temp_c": -7.9,
   "weather_code": 2,
   "wind_speed_kmh": 10.1,
   "wind_direction_deg": 202.5,
@@ -234,13 +232,13 @@
   },
   {
    "date": "2026-12-30",
-   "weather_code": 85,
+   "weather_code": 73,
    "temp_max_c": 0.7,
-   "temp_min_c": -7.0,
+   "temp_min_c": -7.5,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 5.7,
+   "precip_sum_mm": 5.4,
    "uv_index_max": 2.1,
-   "wind_speed_max_kmh": 23.8,
+   "wind_speed_max_kmh": 24.1,
    "humidity_avg_pct": 74,
    "jma_weather_code": null,
    "sunrise": "2026-12-30T07:02",
@@ -258,18 +256,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 0.0,
-   "temp_min_prev_diff_c": -5.8
+   "temp_min_prev_diff_c": -6.3
   },
   {
    "date": "2026-12-31",
-   "weather_code": 71,
-   "temp_max_c": 2.2,
-   "temp_min_c": -6.5,
+   "weather_code": 51,
+   "temp_max_c": 2.1,
+   "temp_min_c": -8.4,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 0.5,
+   "precip_sum_mm": 0.2,
    "uv_index_max": 2.3,
-   "wind_speed_max_kmh": 13.8,
-   "humidity_avg_pct": 76,
+   "wind_speed_max_kmh": 14.3,
+   "humidity_avg_pct": 75,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:02",
    "sunset": "2026-12-31T16:19",
@@ -285,18 +283,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.5,
-   "temp_min_prev_diff_c": 0.5
+   "temp_max_prev_diff_c": 1.4,
+   "temp_min_prev_diff_c": -0.9
   },
   {
    "date": "2027-01-01",
    "weather_code": 85,
-   "temp_max_c": 4.7,
-   "temp_min_c": -5.3,
+   "temp_max_c": 4.3,
+   "temp_min_c": -5.1,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 16.0,
+   "precip_sum_mm": 13.7,
    "uv_index_max": 1.1,
-   "wind_speed_max_kmh": 43.4,
+   "wind_speed_max_kmh": 45.7,
    "humidity_avg_pct": 84,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:02",
@@ -313,18 +311,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.5,
-   "temp_min_prev_diff_c": 1.2
+   "temp_max_prev_diff_c": 2.2,
+   "temp_min_prev_diff_c": 3.3
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": -4.0,
-   "temp_min_c": -5.3,
+   "temp_max_c": -3.8,
+   "temp_min_c": -5.4,
    "precip_prob_max_pct": 98,
-   "precip_sum_mm": 7.8,
+   "precip_sum_mm": 8.3,
    "uv_index_max": 1.6,
-   "wind_speed_max_kmh": 42.5,
+   "wind_speed_max_kmh": 40.0,
    "humidity_avg_pct": 73,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:02",
@@ -341,8 +339,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -8.7,
-   "temp_min_prev_diff_c": 0.0
+   "temp_max_prev_diff_c": -8.1,
+   "temp_min_prev_diff_c": -0.3
   },
   {
    "date": "2027-01-03",
@@ -369,8 +367,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.6,
-   "temp_min_prev_diff_c": -0.2
+   "temp_max_prev_diff_c": 1.4,
+   "temp_min_prev_diff_c": -0.1
   }
  ],
  "hourly": [
