@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-27T21:10:59+09:00",
- "current_updated_at_epoch_ms": 1798373459000,
+ "current_updated_at": "2026-12-27T21:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798374039000,
  "point": {
   "id": "aniai",
   "name": "阿仁合",
@@ -29,7 +29,7 @@
   "humidity_pct": 92,
   "pressure_hpa": 1018.6,
   "dew_point_c": -6.1,
-  "observed_at": "2026-12-27T21:00:00+09:00",
+  "observed_at": "2026-12-27T21:10:00+09:00",
   "amedas_station_code": "32311",
   "field_sources": {
    "temp_c": "jma",
