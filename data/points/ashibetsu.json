@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
+ "current_updated_at": "2026-12-27T21:09:29+09:00",
+ "current_updated_at_epoch_ms": 1798373369000,
  "point": {
   "id": "ashibetsu",
   "name": "芦別",
@@ -19,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -9.3,
+  "temp_c": -9.0,
   "apparent_temp_c": -14.2,
   "weather_code": 2,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 67,
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 66,
   "pressure_hpa": 1013.9,
   "dew_point_c": -13.4,
-  "observed_at": "2026-12-27T20:40:00+09:00",
+  "observed_at": "2026-12-27T21:00:00+09:00",
   "amedas_station_code": "15251",
   "field_sources": {
    "temp_c": "jma",
