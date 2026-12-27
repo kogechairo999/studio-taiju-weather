@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T20:54:56+09:00",
- "generated_at_epoch_ms": 1798372496000,
+ "generated_at": "2026-12-27T21:07:04+09:00",
+ "generated_at_epoch_ms": 1798373224000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -20,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.4,
-  "apparent_temp_c": 1.1,
+  "apparent_temp_c": 1.2,
   "weather_code": 0,
-  "wind_speed_kmh": 7.9,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 58,
-  "pressure_hpa": 1018.3,
-  "dew_point_c": -2.4,
-  "observed_at": "2026-12-27T20:40:00+09:00",
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 59,
+  "pressure_hpa": 1018.5,
+  "dew_point_c": -2.0,
+  "observed_at": "2026-12-27T21:00:00+09:00",
   "amedas_station_code": "45282",
   "field_sources": {
    "temp_c": "jma",
