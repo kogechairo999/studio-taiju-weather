@@ -220,6 +220,9 @@ class JmaData:
     def __init__(self):
         self.forecast_cache = {}
         self.forecast_failed = set()
+        self.raw_cache = {}
+        self.raw_failed = set()
+        self.blocks_cache = {}
         self.amedas_stations = None
         self.amedas_map = None
         self.amedas_time = None
@@ -247,22 +250,49 @@ class JmaData:
         self.amedas_time = moment.isoformat()
         self.ok = True
 
+    def _raw_forecast(self, office_code):
+        """予報JSONの生データを府県予報区ごとに1回だけ取る。"""
+        if office_code in self.raw_cache:
+            return self.raw_cache[office_code]
+        if office_code in self.raw_failed:
+            return None
+        try:
+            raw = fetch_json(
+                "https://www.jma.go.jp/bosai/forecast/data/forecast/"
+                + office_code + ".json")
+        except Exception:
+            self.raw_failed.add(office_code)
+            return None
+        self.raw_cache[office_code] = raw
+        return raw
+
     def forecast(self, office_code, area_code=None, temps_area_code=None):
         cache_key = (office_code, area_code, temps_area_code)
         if cache_key in self.forecast_cache:
             return self.forecast_cache[cache_key]
         if cache_key in self.forecast_failed:
             return None
+        raw = self._raw_forecast(office_code)
+        if raw is None:
+            self.forecast_failed.add(cache_key)
+            return None
         try:
-            raw = fetch_json(
-                "https://www.jma.go.jp/bosai/forecast/data/forecast/"
-                + office_code + ".json")
             parsed = parse_jma_forecast(raw, area_code, temps_area_code)
-            self.forecast_cache[cache_key] = parsed
-            return parsed
         except Exception:
             self.forecast_failed.add(cache_key)
             return None
+        self.forecast_cache[cache_key] = parsed
+        return parsed
+
+    def pops_blocks(self, office_code, area_code=None):
+        """短期予報の降水確率（6時間区間）。時間別の補完用。"""
+        cache_key = (office_code, area_code)
+        if cache_key in self.blocks_cache:
+            return self.blocks_cache[cache_key]
+        raw = self._raw_forecast(office_code)
+        blocks = parse_jma_pops_blocks(raw, area_code) if raw else []
+        self.blocks_cache[cache_key] = blocks
+        return blocks
 
     def observation(self, lat, lon):
         """最寄りのアメダス観測点の現在値。60km以内に無ければ None。"""
@@ -379,7 +409,57 @@ def parse_jma_forecast(raw, area_code=None, temps_area_code=None):
                 # 発表日と同日の0時要素は、その日の最低気温ではない
                 # （アプリ側 forecastTempsFor と同じ扱い）。
                 entry["temp_min_c"] = value
+
+    # 週間予報（raw[1]）の降水確率で、短期分が届かない日を補う。
+    # 短期の pops は発表時点で今日・明日ぶんまでしか無く、明後日
+    # 以降は週間予報だけが日別の降水確率を持っている（2026-12-28、
+    # 西東京市で12/29以降の降水確率が全て欠けた件の対策）。
+    # 週間分の天気コード・気温はエリア代表の性格が強いので取り
+    # 込まず、降水確率だけを、短期分が無い日に限って使う。
+    if len(raw) > 1 and isinstance(raw[1], dict):
+        weekly_ts = raw[1].get("timeSeries") or []
+        wpops_series = _series_with(weekly_ts, "pops")
+        if wpops_series:
+            wpops = _pick_area(wpops_series, "pops", area_code).get("pops") or []
+            for i, define in enumerate(wpops_series.get("timeDefines") or []):
+                if i >= len(wpops):
+                    break
+                try:
+                    value = int(str(wpops[i]).strip())
+                except (TypeError, ValueError):
+                    continue
+                date_str = datetime.fromisoformat(define).date().isoformat()
+                entry = day_entry(date_str)
+                if entry["precip_prob_max_pct"] is None:
+                    entry["precip_prob_max_pct"] = value
     return days
+
+
+def parse_jma_pops_blocks(raw, area_code=None):
+    """短期予報の降水確率を6時間区間の列で返す（時間別の補完用）。
+
+    戻り値は [(開始時刻, 終了時刻, 確率%)]。timeDefines は区間の
+    開始時刻で、1区間は6時間。系列段に時間別の降水確率が無い
+    地点で、気象庁の区間確率をそのまま時間別に写すために使う。
+    """
+    if not raw or not isinstance(raw[0], dict):
+        return []
+    time_series = raw[0].get("timeSeries") or []
+    pops_series = _series_with(time_series, "pops")
+    if not pops_series:
+        return []
+    pops = _pick_area(pops_series, "pops", area_code).get("pops") or []
+    blocks = []
+    for i, define in enumerate(pops_series.get("timeDefines") or []):
+        if i >= len(pops):
+            break
+        try:
+            value = int(str(pops[i]).strip())
+        except (TypeError, ValueError):
+            continue
+        start = datetime.fromisoformat(define)
+        blocks.append((start, start + timedelta(hours=6), value))
+    return blocks
 
 # ---------------------------------------------------------------- 時間別系列の取得元
 # どの取得元も同じ形にそろえて返す:
@@ -480,6 +560,45 @@ def fetch_open_meteo(point):
             daily[date_str] = entry
     return {"source": "open-meteo", "hour_step": 1, "current": current,
             "hours": hours, "daily": daily, "prev_daily": prev_daily}
+
+
+def fetch_open_meteo_precip(point):
+    """降水確率だけの補完取得（系列段に確率が無い地点用）。
+
+    MET Norway と 7Timer! は降水確率を出さないため、その2段が
+    系列段になった地点では確率が丸ごと欠ける（2026-12-28、西東京市
+    で時間別・週間とも全欠けになった件の対策）。確率だけを
+    Open-Meteo から取り直し、欠けている項目に限って埋める。
+    戻り値: {"hourly": {epoch_ms: 確率%}, "daily": {日付: 最大確率%}}
+    """
+    lat, lon = point["latitude"], point["longitude"]
+    url = (
+        "https://api.open-meteo.com/v1/forecast"
+        f"?latitude={lat}&longitude={lon}"
+        "&hourly=precipitation_probability"
+        "&daily=precipitation_probability_max"
+        "&timezone=Asia%2FTokyo&forecast_days=9"
+    )
+    raw = fetch_json(url)
+    hourly = {}
+    h = raw.get("hourly") or {}
+    times = h.get("time") or []
+    probs = h.get("precipitation_probability") or [None] * len(times)
+    for i, t in enumerate(times):
+        if i < len(probs) and probs[i] is not None:
+            ms = int(datetime.fromisoformat(t)
+                     .replace(tzinfo=JST).timestamp() * 1000)
+            hourly[ms] = probs[i]
+    daily = {}
+    d = raw.get("daily") or {}
+    dtimes = d.get("time") or []
+    dprobs = d.get("precipitation_probability_max") or [None] * len(dtimes)
+    for i, date_str in enumerate(dtimes):
+        if i < len(dprobs) and dprobs[i] is not None:
+            daily[date_str] = dprobs[i]
+    if not hourly and not daily:
+        raise ValueError("open-meteo precip: empty")
+    return {"hourly": hourly, "daily": daily}
 
 
 def _ow_fetch_json(url):
@@ -746,7 +865,8 @@ def build_warnings(point, warnings_map, carried):
     }
 
 
-def build_point(point, jma, series, now, warnings_map=None, carried_warnings=None):
+def build_point(point, jma, series, now, warnings_map=None,
+                carried_warnings=None, precip_fill=None):
     today = now.date()
     tomorrow = today + timedelta(days=1)
     day_after = today + timedelta(days=2)
@@ -793,10 +913,32 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
 
     start = datetime(today.year, today.month, today.day, tzinfo=JST)
     end = start + timedelta(days=3)
+    # 降水確率の補完材料。系列段に確率が無い地点では、時間別は
+    # Open-Meteo の補完取得（precip_fill）を優先し、それも無い
+    # 時間は気象庁の6時間区間の確率で埋める（どちらも実在する
+    # 予報値で、無い時間を「0%」と偽ることはしない）。
+    extra_used = set()
+    jma_blocks = []
+    if any(h.get("precip_prob_pct") is None for h in series["hours"]):
+        if jma is not None:
+            jma_blocks = jma.pops_blocks(point["jma_office_code"],
+                                         point.get("jma_area_code"))
     hourly_out = []
     for h in series["hours"]:
         if not (start <= h["time"] < end):
             continue
+        prob = h.get("precip_prob_pct")
+        if prob is None and precip_fill:
+            prob = precip_fill["hourly"].get(
+                int(h["time"].timestamp() * 1000))
+            if prob is not None:
+                extra_used.add("open-meteo")
+        if prob is None:
+            for b_start, b_end, b_value in jma_blocks:
+                if b_start <= h["time"] < b_end:
+                    prob = b_value
+                    extra_used.add("jma")
+                    break
         hourly_out.append({
             "time": h["time"].isoformat(),
             "temp_c": r1(h.get("temp_c")),
@@ -805,7 +947,7 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
             "wind_direction_deg": h.get("wind_direction_deg"),
             "dew_point_c": r1(h.get("dew_point_c")),
             "pressure_hpa": r1(h.get("pressure_hpa")),
-            "precip_prob_pct": h.get("precip_prob_pct"),
+            "precip_prob_pct": prob,
             "precip_mm": r1(h.get("precip_mm")),
             "weather_code": h.get("weather_code"),
             "source": series["source"],
@@ -820,6 +962,18 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
                   series_daily, series["source"], jma_days)
         for i in range(8)
     ]
+    # 日別の降水確率が系列段にも気象庁（短期＋週間）にも無い日は、
+    # Open-Meteo の補完取得で埋める（+7日目など、週間予報の
+    # 末尾より先の日が残るため）。
+    if precip_fill:
+        for day in day_list:
+            if day.get("precip_prob_max_pct") is None:
+                fill = precip_fill["daily"].get(day["date"])
+                if fill is not None:
+                    day["precip_prob_max_pct"] = fill
+                    day["field_sources"]["precip_prob_max_pct"] = \
+                        "open-meteo"
+                    extra_used.add("open-meteo")
     # 前日との差（最高・最低）。最終値（気象庁の上書き後）同士で引く。
     # 今日の前日は、取得元が前日分を持っている場合だけ付く
     # （Open-Meteo の past_days。それ以外の段では今日分は None）。
@@ -839,7 +993,7 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
         "tomorrow": day_list[1],
         "day_after_tomorrow": day_list[2],
     }
-    used = set(cur_sources.values()) | {series["source"]}
+    used = set(cur_sources.values()) | {series["source"]} | extra_used
     for d in day_list:
         used |= set(d["field_sources"].values())
 
@@ -999,8 +1153,20 @@ def main(argv=None):
                         carried_warnings = prev_doc.get("warnings")
                 except Exception:
                     carried_warnings = None
+        # 系列段に降水確率が無い段（MET Norway・7Timer!）では、
+        # 確率だけ Open-Meteo から補完取得する。失敗しても生成は
+        # 続け、埋められなかった項目は欠けたまま出す（0% とは
+        # 偽らない）。
+        precip_fill = None
+        if series["source"] in ("met-norway", "7timer"):
+            try:
+                precip_fill = fetch_open_meteo_precip(point)
+            except Exception as e:
+                print(f"[warn] {pid}: open-meteo precip fill failed: {e}",
+                      file=sys.stderr)
         doc = build_point(point, jma, series, now,
-                          warnings_map, carried_warnings)
+                          warnings_map, carried_warnings,
+                          precip_fill=precip_fill)
         if doc["warnings"]["items"]:
             warnings_stats["active"] += 1
         if doc["warnings"].get("carried_over"):
