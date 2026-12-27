@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:19:55+09:00",
- "generated_at_epoch_ms": 1798399195000,
- "current_updated_at": "2026-12-28T04:30:56+09:00",
- "current_updated_at_epoch_ms": 1798399856000,
+ "generated_at": "2026-12-28T04:36:09+09:00",
+ "generated_at_epoch_ms": 1798400169000,
  "point": {
   "id": "ibusuki",
   "name": "指宿",
@@ -22,8 +20,8 @@
  ],
  "current": {
   "temp_c": 5.9,
-  "apparent_temp_c": 6.3,
-  "weather_code": 1,
+  "apparent_temp_c": 6.2,
+  "weather_code": 2,
   "wind_speed_kmh": 1.4,
   "wind_direction_deg": 315.0,
   "humidity_pct": 94,
@@ -44,26 +42,11 @@
  },
  "warnings": {
   "area_code": "460010",
-  "area_name": "薩摩地方",
-  "issued_at": "2026-12-27T22:58:00+09:00",
-  "office": "鹿児島地方気象台",
-  "headline": "薩摩、種子島・屋久島地方では、高波に注意してください。薩摩、大隅、種子島・屋久島地方では、落雷に注意してください。",
-  "items": [
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

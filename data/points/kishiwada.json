@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:19:55+09:00",
- "generated_at_epoch_ms": 1798399195000,
- "current_updated_at": "2026-12-28T04:30:56+09:00",
- "current_updated_at_epoch_ms": 1798399856000,
+ "generated_at": "2026-12-28T04:36:09+09:00",
+ "generated_at_epoch_ms": 1798400169000,
  "point": {
   "id": "kishiwada",
   "name": "岸和田",
@@ -27,7 +25,7 @@
   "wind_speed_kmh": 7.6,
   "wind_direction_deg": 157.5,
   "humidity_pct": 71,
-  "pressure_hpa": 1022.5,
+  "pressure_hpa": 1022.4,
   "dew_point_c": -1.2,
   "observed_at": "2026-12-28T04:20:00+09:00",
   "amedas_station_code": "62131",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:19:55+09:00",
- "generated_at_epoch_ms": 1798399195000,
- "current_updated_at": "2026-12-28T04:30:56+09:00",
- "current_updated_at_epoch_ms": 1798399856000,
+ "generated_at": "2026-12-28T04:36:09+09:00",
+ "generated_at_epoch_ms": 1798400169000,
  "point": {
   "id": "yakushima",
   "name": "屋久島",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 13.0,
   "wind_direction_deg": 270.0,
   "humidity_pct": 55,
-  "pressure_hpa": 1024.4,
-  "dew_point_c": -3.3,
+  "pressure_hpa": 1024.5,
+  "dew_point_c": -3.5,
   "observed_at": "2026-12-28T04:20:00+09:00",
   "amedas_station_code": "88706",
   "field_sources": {
@@ -45,18 +43,10 @@
  "warnings": {
   "area_code": "460030",
   "area_name": "種子島・屋久島地方",
-  "issued_at": "2026-12-27T22:58:00+09:00",
+  "issued_at": "2026-12-28T04:19:00+09:00",
   "office": "鹿児島地方気象台",
-  "headline": "薩摩、種子島・屋久島地方では、高波に注意してください。薩摩、大隅、種子島・屋久島地方では、落雷に注意してください。",
+  "headline": "種子島・屋久島地方では、高波に注意してください。",
   "items": [
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
-   },
    {
     "name": "波浪注意報",
     "code": "16",
