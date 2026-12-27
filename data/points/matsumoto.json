@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T22:01:07+09:00",
  "generated_at_epoch_ms": 1798376467000,
- "current_updated_at": "2026-12-27T22:03:40+09:00",
- "current_updated_at_epoch_ms": 1798376620000,
+ "current_updated_at": "2026-12-27T22:10:39+09:00",
+ "current_updated_at_epoch_ms": 1798377039000,
  "point": {
   "id": "matsumoto",
   "name": "松本",
@@ -29,7 +29,7 @@
   "humidity_pct": 52,
   "pressure_hpa": 1019.7,
   "dew_point_c": -7.6,
-  "observed_at": "2026-12-27T21:50:00+09:00",
+  "observed_at": "2026-12-27T22:00:00+09:00",
   "amedas_station_code": "48361",
   "field_sources": {
    "temp_c": "jma",
