@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T13:00:50+09:00",
- "generated_at_epoch_ms": 1798344050000,
- "current_updated_at": "2026-12-27T13:50:37+09:00",
- "current_updated_at_epoch_ms": 1798347037000,
+ "generated_at": "2026-12-27T14:00:52+09:00",
+ "generated_at_epoch_ms": 1798347652000,
  "point": {
   "id": "shizuoka",
   "name": "静岡",
@@ -24,12 +22,12 @@
   "temp_c": 8.4,
   "apparent_temp_c": 2.1,
   "weather_code": 0,
-  "wind_speed_kmh": 19.4,
+  "wind_speed_kmh": 19.1,
   "wind_direction_deg": 270.0,
   "humidity_pct": 26,
-  "pressure_hpa": 1014.2,
-  "dew_point_c": -6.9,
-  "observed_at": "2026-12-27T13:40:00+09:00",
+  "pressure_hpa": 1014.4,
+  "dew_point_c": -6.6,
+  "observed_at": "2026-12-27T13:50:00+09:00",
   "amedas_station_code": "50331",
   "field_sources": {
    "temp_c": "jma",
