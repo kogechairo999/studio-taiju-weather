@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T11:00:51+09:00",
  "generated_at_epoch_ms": 1798336851000,
- "current_updated_at": "2026-12-27T11:20:39+09:00",
- "current_updated_at_epoch_ms": 1798338039000,
+ "current_updated_at": "2026-12-27T11:30:48+09:00",
+ "current_updated_at_epoch_ms": 1798338648000,
  "point": {
   "id": "toyohashi",
   "name": "豊橋",
@@ -29,7 +29,7 @@
   "humidity_pct": 45,
   "pressure_hpa": 1018.9,
   "dew_point_c": -5.4,
-  "observed_at": "2026-12-27T11:10:00+09:00",
+  "observed_at": "2026-12-27T11:20:00+09:00",
   "amedas_station_code": "51331",
   "field_sources": {
    "temp_c": "jma",
