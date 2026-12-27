@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T00:00:53+09:00",
  "generated_at_epoch_ms": 1798383653000,
- "current_updated_at": "2026-12-28T00:30:50+09:00",
- "current_updated_at_epoch_ms": 1798385450000,
+ "current_updated_at": "2026-12-28T00:40:39+09:00",
+ "current_updated_at_epoch_ms": 1798386039000,
  "point": {
   "id": "yokohama",
   "name": "横浜",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.1,
+  "temp_c": 3.2,
   "apparent_temp_c": -0.4,
   "weather_code": 0,
   "wind_speed_kmh": 5.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 58,
   "pressure_hpa": 1019.0,
   "dew_point_c": -6.2,
-  "observed_at": "2026-12-28T00:20:00+09:00",
+  "observed_at": "2026-12-28T00:30:00+09:00",
   "amedas_station_code": "46106",
   "field_sources": {
    "temp_c": "jma",
