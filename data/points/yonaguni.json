@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T09:32:48+09:00",
- "generated_at_epoch_ms": 1798331568000,
- "current_updated_at": "2026-12-27T09:50:36+09:00",
- "current_updated_at_epoch_ms": 1798332636000,
+ "generated_at": "2026-12-27T10:00:53+09:00",
+ "generated_at_epoch_ms": 1798333253000,
  "point": {
   "id": "yonaguni",
   "name": "与那国",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 13.5,
-  "apparent_temp_c": 8.9,
+  "apparent_temp_c": 9.0,
   "weather_code": 51,
-  "wind_speed_kmh": 38.2,
+  "wind_speed_kmh": 36.4,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 65,
-  "pressure_hpa": 1028.3,
-  "dew_point_c": 10.2,
-  "observed_at": "2026-12-27T09:40:00+09:00",
+  "humidity_pct": 66,
+  "pressure_hpa": 1028.5,
+  "dew_point_c": 10.4,
+  "observed_at": "2026-12-27T09:50:00+09:00",
   "amedas_station_code": "94017",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "474020",
   "area_name": "与那国島地方",
-  "issued_at": "2026-12-27T04:59:00+09:00",
+  "issued_at": "2026-12-27T09:56:00+09:00",
   "office": "石垣島地方気象台",
-  "headline": "石垣島地方では、強風に注意してください。八重山地方では、高波に注意してください。",
+  "headline": "八重山地方では、高波に注意してください。",
   "items": [
    {
     "name": "波浪注意報",

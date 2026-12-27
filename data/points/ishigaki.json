@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T09:32:48+09:00",
- "generated_at_epoch_ms": 1798331568000,
- "current_updated_at": "2026-12-27T09:50:36+09:00",
- "current_updated_at_epoch_ms": 1798332636000,
+ "generated_at": "2026-12-27T10:00:53+09:00",
+ "generated_at_epoch_ms": 1798333253000,
  "point": {
   "id": "ishigaki",
   "name": "石垣",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.8,
+  "temp_c": 14.9,
   "apparent_temp_c": 9.3,
   "weather_code": 3,
-  "wind_speed_kmh": 19.8,
+  "wind_speed_kmh": 24.8,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 59,
-  "pressure_hpa": 1027.4,
+  "humidity_pct": 58,
+  "pressure_hpa": 1027.6,
   "dew_point_c": 7.5,
-  "observed_at": "2026-12-27T09:40:00+09:00",
+  "observed_at": "2026-12-27T09:50:00+09:00",
   "amedas_station_code": "94081",
   "field_sources": {
    "temp_c": "jma",
@@ -45,16 +43,10 @@
  "warnings": {
   "area_code": "474010",
   "area_name": "石垣島地方",
-  "issued_at": "2026-12-27T04:59:00+09:00",
+  "issued_at": "2026-12-27T09:56:00+09:00",
   "office": "石垣島地方気象台",
-  "headline": "石垣島地方では、強風に注意してください。八重山地方では、高波に注意してください。",
+  "headline": "八重山地方では、高波に注意してください。",
   "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   },
    {
     "name": "波浪注意報",
     "code": "16",

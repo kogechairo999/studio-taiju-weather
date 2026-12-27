@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T09:32:48+09:00",
- "generated_at_epoch_ms": 1798331568000,
- "current_updated_at": "2026-12-27T09:50:36+09:00",
- "current_updated_at_epoch_ms": 1798332636000,
+ "generated_at": "2026-12-27T10:00:53+09:00",
+ "generated_at_epoch_ms": 1798333253000,
  "point": {
   "id": "otaru",
   "name": "小樽",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -7.9,
-  "apparent_temp_c": -13.1,
+  "apparent_temp_c": -12.5,
   "weather_code": 71,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 202.5,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 225.0,
   "humidity_pct": 85,
   "pressure_hpa": 1011.3,
-  "dew_point_c": -14.2,
-  "observed_at": "2026-12-27T09:40:00+09:00",
+  "dew_point_c": -13.6,
+  "observed_at": "2026-12-27T09:50:00+09:00",
   "amedas_station_code": "16091",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "016030",
   "area_name": "後志地方",
-  "issued_at": "2026-12-27T04:57:00+09:00",
+  "issued_at": "2026-12-27T09:54:00+09:00",
   "office": "札幌管区気象台",
   "headline": "石狩、後志地方では、風雪に注意してください。石狩・空知・後志地方では、高波やなだれに注意してください。",
   "items": [
