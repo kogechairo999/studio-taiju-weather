@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T18:00:50+09:00",
  "generated_at_epoch_ms": 1798362050000,
- "current_updated_at": "2026-12-27T18:30:50+09:00",
- "current_updated_at_epoch_ms": 1798363850000,
+ "current_updated_at": "2026-12-27T18:40:50+09:00",
+ "current_updated_at_epoch_ms": 1798364450000,
  "point": {
   "id": "hita",
   "name": "日田",
@@ -29,7 +29,7 @@
   "humidity_pct": 81,
   "pressure_hpa": 1025.0,
   "dew_point_c": -2.7,
-  "observed_at": "2026-12-27T18:20:00+09:00",
+  "observed_at": "2026-12-27T18:30:00+09:00",
   "amedas_station_code": "83137",
   "field_sources": {
    "temp_c": "jma",
