@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T15:00:49+09:00",
  "generated_at_epoch_ms": 1798351249000,
- "current_updated_at": "2026-12-27T15:06:10+09:00",
- "current_updated_at_epoch_ms": 1798351570000,
+ "current_updated_at": "2026-12-27T15:10:49+09:00",
+ "current_updated_at_epoch_ms": 1798351849000,
  "point": {
   "id": "abashiri",
   "name": "網走",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -6.4,
+  "temp_c": -6.5,
   "apparent_temp_c": -13.8,
   "weather_code": 1,
   "wind_speed_kmh": 13.7,
@@ -29,7 +29,7 @@
   "humidity_pct": 49,
   "pressure_hpa": 1010.0,
   "dew_point_c": -15.0,
-  "observed_at": "2026-12-27T14:50:00+09:00",
+  "observed_at": "2026-12-27T15:00:00+09:00",
   "amedas_station_code": "17341",
   "field_sources": {
    "temp_c": "jma",
