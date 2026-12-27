@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T22:01:07+09:00",
  "generated_at_epoch_ms": 1798376467000,
- "current_updated_at": "2026-12-27T22:10:39+09:00",
- "current_updated_at_epoch_ms": 1798377039000,
+ "current_updated_at": "2026-12-27T22:20:37+09:00",
+ "current_updated_at_epoch_ms": 1798377637000,
  "point": {
   "id": "anan",
   "name": "阿南",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.8,
+  "temp_c": 4.0,
   "apparent_temp_c": -2.0,
   "weather_code": 0,
   "wind_speed_kmh": 14.0,
@@ -29,7 +29,7 @@
   "humidity_pct": 57,
   "pressure_hpa": 1024.4,
   "dew_point_c": -4.0,
-  "observed_at": "2026-12-27T22:00:00+09:00",
+  "observed_at": "2026-12-27T22:10:00+09:00",
   "amedas_station_code": "71231",
   "field_sources": {
    "temp_c": "jma",
