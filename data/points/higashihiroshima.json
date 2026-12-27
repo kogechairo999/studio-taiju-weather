@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T04:36:09+09:00",
- "generated_at_epoch_ms": 1798400169000,
- "current_updated_at": "2026-12-28T04:50:39+09:00",
- "current_updated_at_epoch_ms": 1798401039000,
+ "generated_at": "2026-12-28T05:00:54+09:00",
+ "generated_at_epoch_ms": 1798401654000,
  "point": {
   "id": "higashihiroshima",
   "name": "東広島",
@@ -24,12 +22,12 @@
   "temp_c": -1.6,
   "apparent_temp_c": -2.8,
   "weather_code": 2,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 67.5,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 95,
-  "pressure_hpa": 1022.4,
-  "dew_point_c": -0.9,
-  "observed_at": "2026-12-28T04:40:00+09:00",
+  "pressure_hpa": 1022.3,
+  "dew_point_c": -0.6,
+  "observed_at": "2026-12-28T04:50:00+09:00",
   "amedas_station_code": "67376",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "340010",
   "area_name": "南部",
-  "issued_at": "2026-12-28T04:31:00+09:00",
+  "issued_at": "2026-12-28T04:58:00+09:00",
   "office": "広島地方気象台",
   "headline": "広島県では、落雷に注意してください。北部では、なだれに注意してください。",
   "items": [
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風"
     ]
