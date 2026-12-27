@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:27:57+09:00",
  "generated_at_epoch_ms": 1798370877000,
- "current_updated_at": "2026-12-27T20:47:15+09:00",
- "current_updated_at_epoch_ms": 1798372035000,
+ "current_updated_at": "2026-12-27T20:47:52+09:00",
+ "current_updated_at_epoch_ms": 1798372072000,
  "point": {
   "id": "tadami",
   "name": "只見",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.0,
+  "temp_c": -2.9,
   "apparent_temp_c": -8.5,
   "weather_code": 1,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 202.5,
   "humidity_pct": 100,
   "pressure_hpa": 1019.6,
   "dew_point_c": -6.1,
-  "observed_at": "2026-12-27T20:30:00+09:00",
+  "observed_at": "2026-12-27T20:40:00+09:00",
   "amedas_station_code": "36426",
   "field_sources": {
    "temp_c": "jma",
