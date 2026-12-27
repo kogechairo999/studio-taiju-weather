@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T18:00:50+09:00",
  "generated_at_epoch_ms": 1798362050000,
- "current_updated_at": "2026-12-27T18:20:40+09:00",
- "current_updated_at_epoch_ms": 1798363240000,
+ "current_updated_at": "2026-12-27T18:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798363850000,
  "point": {
   "id": "matsue",
   "name": "松江",
@@ -21,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 0.6,
+  "temp_c": 0.8,
   "apparent_temp_c": null,
   "weather_code": 81,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 12.6,
   "wind_direction_deg": 202.5,
-  "humidity_pct": 87,
+  "humidity_pct": 86,
   "pressure_hpa": 1021.4,
   "dew_point_c": null,
-  "observed_at": "2026-12-27T18:10:00+09:00",
+  "observed_at": "2026-12-27T18:20:00+09:00",
   "amedas_station_code": "68132",
   "field_sources": {
    "temp_c": "jma",
