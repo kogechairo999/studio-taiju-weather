@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-28T00:20:54+09:00",
- "current_updated_at_epoch_ms": 1798384854000,
+ "current_updated_at": "2026-12-28T00:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798385450000,
  "point": {
   "id": "tadami",
   "name": "只見",
@@ -21,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -3.9,
+  "temp_c": -4.1,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 90.0,
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 135.0,
   "humidity_pct": 100,
   "pressure_hpa": 1018.8,
   "dew_point_c": null,
-  "observed_at": "2026-12-28T00:10:00+09:00",
+  "observed_at": "2026-12-28T00:20:00+09:00",
   "amedas_station_code": "36426",
   "field_sources": {
    "temp_c": "jma",
