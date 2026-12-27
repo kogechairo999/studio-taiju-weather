@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-28T00:40:39+09:00",
- "current_updated_at_epoch_ms": 1798386039000,
+ "current_updated_at": "2026-12-28T00:50:40+09:00",
+ "current_updated_at_epoch_ms": 1798386640000,
  "point": {
   "id": "mukaimachi",
   "name": "向町",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.5,
+  "temp_c": -8.8,
   "apparent_temp_c": -10.5,
   "weather_code": 0,
   "wind_speed_kmh": 2.2,
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1019.7,
   "dew_point_c": -8.7,
-  "observed_at": "2026-12-28T00:30:00+09:00",
+  "observed_at": "2026-12-28T00:40:00+09:00",
   "amedas_station_code": "35176",
   "field_sources": {
    "temp_c": "jma",
