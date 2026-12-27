@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T17:00:51+09:00",
  "generated_at_epoch_ms": 1798358451000,
- "current_updated_at": "2026-12-27T17:20:36+09:00",
- "current_updated_at_epoch_ms": 1798359636000,
+ "current_updated_at": "2026-12-27T17:30:47+09:00",
+ "current_updated_at_epoch_ms": 1798360247000,
  "point": {
   "id": "kyoto",
   "name": "京都",
@@ -29,7 +29,7 @@
   "humidity_pct": 47,
   "pressure_hpa": 1021.6,
   "dew_point_c": -7.5,
-  "observed_at": "2026-12-27T17:10:00+09:00",
+  "observed_at": "2026-12-27T17:20:00+09:00",
   "amedas_station_code": "61286",
   "field_sources": {
    "temp_c": "jma",
