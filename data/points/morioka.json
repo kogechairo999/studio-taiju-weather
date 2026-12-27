@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T09:00:56+09:00",
- "generated_at_epoch_ms": 1798329656000,
- "current_updated_at": "2026-12-27T09:31:02+09:00",
- "current_updated_at_epoch_ms": 1798331462000,
+ "generated_at": "2026-12-27T09:32:48+09:00",
+ "generated_at_epoch_ms": 1798331568000,
  "point": {
   "id": "morioka",
   "name": "盛岡",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.0,
-  "apparent_temp_c": -9.4,
+  "apparent_temp_c": -8.3,
   "weather_code": 0,
   "wind_speed_kmh": 7.6,
   "wind_direction_deg": 0.0,
   "humidity_pct": 72,
-  "pressure_hpa": 1015.7,
-  "dew_point_c": -9.8,
+  "pressure_hpa": 1015.8,
+  "dew_point_c": -9.3,
   "observed_at": "2026-12-27T09:20:00+09:00",
   "amedas_station_code": "33431",
   "field_sources": {
@@ -226,12 +224,12 @@
    "date": "2026-12-30",
    "weather_code": 85,
    "temp_max_c": -0.1,
-   "temp_min_c": -6.1,
+   "temp_min_c": -7.4,
    "precip_prob_max_pct": 68,
-   "precip_sum_mm": 1.7,
+   "precip_sum_mm": 1.8,
    "uv_index_max": 2.7,
    "wind_speed_max_kmh": 13.8,
-   "humidity_avg_pct": 67,
+   "humidity_avg_pct": 66,
    "jma_weather_code": null,
    "sunrise": "2026-12-30T06:55",
    "sunset": "2026-12-30T16:19",
@@ -248,18 +246,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -1.3,
-   "temp_min_prev_diff_c": -0.5
+   "temp_min_prev_diff_c": -1.8
   },
   {
    "date": "2026-12-31",
-   "weather_code": 73,
-   "temp_max_c": 1.5,
-   "temp_min_c": -9.5,
+   "weather_code": 71,
+   "temp_max_c": 2.0,
+   "temp_min_c": -11.7,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 2.1,
+   "precip_sum_mm": 0.9,
    "uv_index_max": 2.8,
-   "wind_speed_max_kmh": 8.5,
-   "humidity_avg_pct": 70,
+   "wind_speed_max_kmh": 7.4,
+   "humidity_avg_pct": 74,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T06:56",
    "sunset": "2026-12-31T16:20",
@@ -275,19 +273,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.6,
-   "temp_min_prev_diff_c": -3.4
+   "temp_max_prev_diff_c": 2.1,
+   "temp_min_prev_diff_c": -4.3
   },
   {
    "date": "2027-01-01",
    "weather_code": 85,
-   "temp_max_c": 7.5,
-   "temp_min_c": -2.5,
+   "temp_max_c": 6.2,
+   "temp_min_c": -3.6,
    "precip_prob_max_pct": 100,
-   "precip_sum_mm": 14.8,
+   "precip_sum_mm": 10.7,
    "uv_index_max": 2.0,
-   "wind_speed_max_kmh": 22.6,
-   "humidity_avg_pct": 79,
+   "wind_speed_max_kmh": 18.9,
+   "humidity_avg_pct": 74,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:56",
    "sunset": "2027-01-01T16:21",
@@ -303,19 +301,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 6.0,
-   "temp_min_prev_diff_c": 7.0
+   "temp_max_prev_diff_c": 4.2,
+   "temp_min_prev_diff_c": 8.1
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
    "temp_max_c": 0.2,
-   "temp_min_c": -2.8,
+   "temp_min_c": -3.8,
    "precip_prob_max_pct": 69,
-   "precip_sum_mm": 3.0,
+   "precip_sum_mm": 2.6,
    "uv_index_max": 2.1,
    "wind_speed_max_kmh": 14.8,
-   "humidity_avg_pct": 52,
+   "humidity_avg_pct": 53,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:56",
    "sunset": "2027-01-02T16:22",
@@ -331,8 +329,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -7.3,
-   "temp_min_prev_diff_c": -0.3
+   "temp_max_prev_diff_c": -6.0,
+   "temp_min_prev_diff_c": -0.2
   },
   {
    "date": "2027-01-03",
@@ -360,7 +358,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -1.9,
-   "temp_min_prev_diff_c": -8.9
+   "temp_min_prev_diff_c": -7.9
   }
  ],
  "hourly": [
@@ -660,7 +658,7 @@
    "pressure_hpa": 1020.0,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 0,
    "source": "open-meteo"
   },
   {
@@ -764,7 +762,7 @@
    "pressure_hpa": 1017.6,
    "precip_prob_pct": 67,
    "precip_mm": 0.0,
-   "weather_code": 0,
+   "weather_code": 1,
    "source": "open-meteo"
   },
   {
@@ -790,7 +788,7 @@
    "pressure_hpa": 1017.7,
    "precip_prob_pct": 91,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
@@ -803,7 +801,7 @@
    "pressure_hpa": 1017.5,
    "precip_prob_pct": 98,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 3,
    "source": "open-meteo"
   },
   {
@@ -816,7 +814,7 @@
    "pressure_hpa": 1016.7,
    "precip_prob_pct": 100,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 2,
    "source": "open-meteo"
   },
   {
