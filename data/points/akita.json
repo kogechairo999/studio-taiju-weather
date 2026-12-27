@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T23:11:39+09:00",
  "generated_at_epoch_ms": 1798380699000,
- "current_updated_at": "2026-12-27T23:46:35+09:00",
- "current_updated_at_epoch_ms": 1798382795000,
+ "current_updated_at": "2026-12-27T23:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798383043000,
  "point": {
   "id": "akita",
   "name": "秋田",
@@ -29,7 +29,7 @@
   "humidity_pct": 91,
   "pressure_hpa": 1018.6,
   "dew_point_c": -5.1,
-  "observed_at": "2026-12-27T23:30:00+09:00",
+  "observed_at": "2026-12-27T23:40:00+09:00",
   "amedas_station_code": "32402",
   "field_sources": {
    "temp_c": "jma",
