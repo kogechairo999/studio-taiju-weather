@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:24:16+09:00",
- "generated_at_epoch_ms": 1798352656000,
- "current_updated_at": "2026-12-27T15:50:35+09:00",
- "current_updated_at_epoch_ms": 1798354235000,
+ "generated_at": "2026-12-27T15:59:57+09:00",
+ "generated_at_epoch_ms": 1798354797000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -6.5,
-  "apparent_temp_c": -19.7,
+  "apparent_temp_c": -21.1,
   "weather_code": 0,
-  "wind_speed_kmh": 8.3,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 45,
-  "pressure_hpa": 1011.5,
-  "dew_point_c": -21.8,
-  "observed_at": "2026-12-27T15:40:00+09:00",
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 44,
+  "pressure_hpa": 1012.0,
+  "dew_point_c": -22.4,
+  "observed_at": "2026-12-27T15:50:00+09:00",
   "amedas_station_code": "20432",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,20 @@
  },
  "warnings": {
   "area_code": "014030",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "十勝地方",
+  "issued_at": "2026-12-27T15:33:00+09:00",
+  "office": "帯広測候所",
+  "headline": "十勝地方では、低温に注意してください。",
+  "items": [
+   {
+    "name": "低温注意報",
+    "code": "23",
+    "status": "発表",
+    "notes": [
+     "水道凍結"
+    ]
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
