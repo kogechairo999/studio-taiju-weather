@@ -3,10 +3,19 @@
 """
 Studio Taiju「天気の置き場」生成スクリプト。
 
-1時間ごとに GitHub Actions から実行され、全国302地点ぶんの天気ファイル
+GitHub Actions から実行され、全国の地点ぶんの天気ファイル
 (data/points/<id>.json) と一覧 (data/points.json)、状態 (data/status.json)
 を生成する。公開サイトではなく、アプリ（そら支度・洗濯の乾き色）が
 読むための裏側の仕組み。
+
+地点は2段に分かれている（2026-12-27 の地点拡張で導入）:
+- tier=1（従来の303地点）: 1時間ごとに生成する（--tier 1）。
+- tier=2（アメダス観測地点ベースの追加地点）: 3時間ごとに別の実行で
+  生成する（--tier 2）。この実行は一覧 (data/points.json) と
+  data/status.json には触らず、状態は data/status_tier2.json に書く
+  （一覧と status.json は tier=1 の実行が毎時作り直す）。
+- 引数なし（--tier all）: 全地点を生成し、一覧と status.json も書く
+  （従来どおりの動き。手元の検証用）。
 
 取得の保険の連なり（本人の確定順）:
   気象庁 → Open-Meteo → MET Norway → OpenWeather → 7Timer!
@@ -861,10 +870,32 @@ def build_point(point, jma, series, now, warnings_map=None, carried_warnings=Non
 
 # ---------------------------------------------------------------- 実行
 
-def main():
+def parse_tier(argv):
+    """--tier {1,2,all} を読む（既定は all = 全地点）。"""
+    tier = "all"
+    args = list(argv)
+    while args:
+        arg = args.pop(0)
+        if arg == "--tier" and args:
+            tier = args.pop(0)
+        elif arg.startswith("--tier="):
+            tier = arg.split("=", 1)[1]
+    if tier not in ("1", "2", "all"):
+        raise SystemExit(f"invalid --tier: {tier}")
+    return tier
+
+
+def main(argv=None):
+    tier = parse_tier(sys.argv[1:] if argv is None else argv)
     now = datetime.now(JST).replace(microsecond=0)
     with open(POINTS_DEF, encoding="utf-8") as f:
-        points = json.load(f)
+        points_all = json.load(f)
+    if tier == "all":
+        points = points_all
+    else:
+        points = [p for p in points_all if p.get("tier", 1) == int(tier)]
+    print(f"tier={tier}: processing {len(points)} of "
+          f"{len(points_all)} points")
     os.makedirs(POINTS_DIR, exist_ok=True)
     api_key = os.environ.get("OPENWEATHER_API_KEY", "").strip()
 
@@ -921,6 +952,23 @@ def main():
                 break
             except Exception as e:
                 print(f"[warn] {pid}: {name} failed: {e}", file=sys.stderr)
+                # Open-Meteo の 429（短時間の絞り）は、少し待てば通る
+                # ことが多い。第2段の追加で1回の実行が長くなり、途中で
+                # 絞りに当たる可能性が上がったため、保険段へ落ちる前に
+                # 1回だけ待って取り直す（2026-12-27 の手元検証で、
+                # 絞りが集中すると後段の保険まで連鎖的に失敗し、地点が
+                # 丸ごと落ちることを確認したための対策）。
+                if name == "open-meteo" and "429" in str(e):
+                    print(f"[warn] {pid}: open-meteo 429 -> wait 30s"
+                          " and retry once", file=sys.stderr)
+                    time.sleep(30)
+                    try:
+                        series = fn()
+                        source_stats[name]["ok"] += 1
+                        break
+                    except Exception as e2:
+                        print(f"[warn] {pid}: open-meteo retry failed:"
+                              f" {e2}", file=sys.stderr)
         jma_days = jma.forecast(point["jma_office_code"],
                                 point.get("jma_area_code"),
                                 point.get("jma_temps_area_code"))
@@ -962,24 +1010,31 @@ def main():
             f.write("\n")
         results[pid] = "ok"
 
-    index_points = []
-    for point in points:
-        if os.path.exists(os.path.join(POINTS_DIR, point["id"] + ".json")):
-            index_points.append({
-                "id": point["id"], "name": point["name"],
-                "prefecture": point["prefecture"],
-                "latitude": point["latitude"], "longitude": point["longitude"],
-                "file": f"points/{point['id']}.json",
-            })
-    index = {
-        "format_version": 1,
-        "generated_at": now.isoformat(),
-        "generated_at_epoch_ms": int(now.timestamp() * 1000),
-        "points": index_points,
-    }
-    with open(os.path.join(DATA_DIR, "points.json"), "w", encoding="utf-8") as f:
-        json.dump(index, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+    # 一覧は全地点ぶんを作る（今回の実行で生成しなかった地点も、
+    # ファイルが残っていれば載せる）。tier=2 の実行では一覧には触らない
+    # （tier=1 の毎時実行が作り直す。2つの実行が同じファイルを書き合って
+    # 保存が競合するのを避けるため）。
+    if tier != "2":
+        index_points = []
+        for point in points_all:
+            if os.path.exists(os.path.join(POINTS_DIR, point["id"] + ".json")):
+                index_points.append({
+                    "id": point["id"], "name": point["name"],
+                    "prefecture": point["prefecture"],
+                    "latitude": point["latitude"],
+                    "longitude": point["longitude"],
+                    "file": f"points/{point['id']}.json",
+                })
+        index = {
+            "format_version": 1,
+            "generated_at": now.isoformat(),
+            "generated_at_epoch_ms": int(now.timestamp() * 1000),
+            "points": index_points,
+        }
+        with open(os.path.join(DATA_DIR, "points.json"), "w",
+                  encoding="utf-8") as f:
+            json.dump(index, f, ensure_ascii=False, indent=1)
+            f.write("\n")
 
     def source_status(name):
         s = source_stats[name]
@@ -997,6 +1052,7 @@ def main():
     kept_count = sum(1 for v in results.values() if v == "kept_previous")
     status = {
         "format_version": 1,
+        "tier": tier,
         "generated_at": now.isoformat(),
         "generated_at_epoch_ms": int(now.timestamp() * 1000),
         "run_result": "ok" if ok_count > 0 else "failed",
@@ -1014,7 +1070,11 @@ def main():
         "sources_status": {name: source_status(name) for name in source_stats},
         "sources_detail": source_stats,
     }
-    with open(os.path.join(DATA_DIR, "status.json"), "w", encoding="utf-8") as f:
+    # tier=2 の実行は status.json に触らず、専用の状態ファイルに書く
+    # （見張りは status.json の鮮度で全体生成の生存を見るため）。
+    status_name = "status_tier2.json" if tier == "2" else "status.json"
+    with open(os.path.join(DATA_DIR, status_name), "w",
+              encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
         f.write("\n")
     print(f"done: ok={ok_count} kept={kept_count} "
