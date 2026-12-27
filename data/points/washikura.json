@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-27T20:54:58+09:00",
  "generated_at_epoch_ms": 1798372498000,
- "current_updated_at": "2026-12-27T21:40:46+09:00",
- "current_updated_at_epoch_ms": 1798375246000,
+ "current_updated_at": "2026-12-27T21:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798375837000,
  "point": {
   "id": "washikura",
   "name": "鷲倉",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.8,
+  "temp_c": -7.7,
   "apparent_temp_c": -12.6,
   "weather_code": 0,
-  "wind_speed_kmh": 10.1,
-  "wind_direction_deg": 315.0,
+  "wind_speed_kmh": 8.3,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 94,
   "pressure_hpa": 1019.9,
   "dew_point_c": -10.7,
-  "observed_at": "2026-12-27T21:30:00+09:00",
+  "observed_at": "2026-12-27T21:40:00+09:00",
   "amedas_station_code": "36196",
   "field_sources": {
    "temp_c": "jma",
