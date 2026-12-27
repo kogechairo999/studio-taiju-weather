@@ -8,6 +8,8 @@ name: watchdog
 # 2時間を超えて古ければ、同じく失敗として通知に残す（GitHub の定期
 # 実行の遅れ・間引きで、実行自体は全て成功していても更新間隔が
 # 83分まで空いた実測があるため。2026-11-29）。
+# 第2段の生成（data/status_tier2.json、3時間ごと）も、6時間を超えて
+# 古ければ同じく失敗として通知に残す（2026-12-27 の地点拡張で追加）。
 
 on:
   schedule:
@@ -72,5 +74,34 @@ jobs:
               sys.exit(1)
           if status.get("run_result") != "ok":
               print("LAST CURRENT UPDATE FAILED")
+              sys.exit(1)
+          PY
+
+      - name: Check freshness of status_tier2.json
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, time
+          path = "data/status_tier2.json"
+          if not os.path.exists(path):
+              # 第2段の生成がまだ導入されていない状態では失敗にしない。
+              print("status_tier2.json does not exist yet (skipped)")
+              sys.exit(0)
+          try:
+              with open(path, encoding="utf-8") as f:
+                  status = json.load(f)
+          except Exception as e:
+              print(f"status_tier2.json is unreadable: {e}")
+              sys.exit(1)
+          age_hours = (time.time() * 1000 - status["generated_at_epoch_ms"]) / 3600000
+          print(f"last tier2 generated: {status['generated_at']} ({age_hours:.1f}h ago), "
+                f"run_result={status.get('run_result')}, "
+                f"points_ok={status.get('points_ok')}/{status.get('points_total')}")
+          # 3時間ごとの生成のため、2回分を超えて古ければ止まっていると
+          # 判断する。
+          if age_hours > 6:
+              print("STALE: tier2 generation seems stopped")
+              sys.exit(1)
+          if status.get("run_result") != "ok":
+              print("LAST TIER2 RUN FAILED")
               sys.exit(1)
           PY

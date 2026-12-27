@@ -1,6 +1,9 @@
 name: generate-weather
 
-# 1時間ごとに全国303地点の天気ファイルを生成する。
+# 1時間ごとに第1段（tier=1、従来の303地点）の天気ファイルを生成する。
+# 第2段（tier=2、アメダス観測地点ベースの追加地点）は別のワークフロー
+# （generate-tier2）が3時間ごとに生成する。一覧（data/points.json）と
+# data/status.json はこのワークフローだけが作る。
 # 失敗した実行は GitHub の通知で気づけるよう、生成自体の失敗は
 # ワークフローの失敗として残す。
 # あわせて、失敗したときはリポジトリの Issue にも自動で記録を残す
@@ -44,7 +47,7 @@ jobs:
       - name: Generate weather files
         env:
           OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
-        run: python3 tools/generate.py
+        run: python3 tools/generate.py --tier 1
 
       - name: Commit and push
         env:
@@ -70,7 +73,7 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git fetch origin main
             git reset --hard origin/main
-            python3 tools/generate.py
+            python3 tools/generate.py --tier 1
             sleep 15
           done
 

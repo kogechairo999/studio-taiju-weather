@@ -1,0 +1,116 @@
+name: generate-tier2
+
+# 第2段（tier=2、アメダス観測地点ベースの追加地点・521地点）の天気
+# ファイルを3時間ごとに生成する（2026-12-27 の地点拡張で新設）。
+# 第1段（generate-weather、1時間ごと）とは別のワークフローで、
+# concurrency のグループも分けてある。第2段の生成（約10分）が
+# 現在値の10分更新（update-current）を待たせないため。
+# 一覧（data/points.json）と data/status.json は第1段の実行が毎時
+# 作り直すため、このワークフローは触らない。状態は
+# data/status_tier2.json に書く（見張り watchdog が鮮度を確認する）。
+# 実行時刻は毎時生成（7分開始）と重ならないよう 40 分に置いてある。
+# 失敗した実行は GitHub の通知で気づけるよう、生成自体の失敗は
+# ワークフローの失敗として残し、あわせて末尾のステップで Issue にも
+# 記録を残す（update-current と同じ仕組み）。
+
+on:
+  schedule:
+    - cron: "40 */3 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/generate.py"
+      - "tools/points.json"
+      - ".github/workflows/generate-tier2.yml"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: generate-tier2
+  cancel-in-progress: false
+  queue: max
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate tier2 weather files
+        env:
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+        run: |
+          python3 tools/generate.py --tier 2
+          # 生成結果を退避しておく。保存時に競合したら、最新の main の
+          # 上へこの結果を載せ直して保存し直すため（update-current の
+          # 「作り直す」保険を、再生成ではなく退避した実物の載せ直しで
+          # 行う形。第2段の生成は約10分かかるため再生成は避ける）。
+          mkdir -p /tmp/tier2out/points
+          cp data/status_tier2.json /tmp/tier2out/
+          python3 - <<'PY'
+          import json, os, shutil
+          with open("tools/points.json", encoding="utf-8") as f:
+              points = json.load(f)
+          for p in points:
+              if p.get("tier", 1) == 2:
+                  src = os.path.join("data/points", p["id"] + ".json")
+                  if os.path.exists(src):
+                      shutil.copy(src, os.path.join(
+                          "/tmp/tier2out/points", p["id"] + ".json"))
+          PY
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            cp /tmp/tier2out/status_tier2.json data/status_tier2.json
+            cp /tmp/tier2out/points/*.json data/points/
+            git add data/points data/status_tier2.json
+            if git diff --cached --quiet; then
+              echo "no changes"
+              break
+            fi
+            git commit -m "weather data update tier2 $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git pull --rebase origin main && git push; then
+              break
+            fi
+            if [ "$attempt" = "3" ]; then
+              exit 1
+            fi
+            # 競合で止まった rebase は捨て、最新の main の上で
+            # 退避した生成結果を載せ直して保存し直す。
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            sleep 15
+          done
+
+      - name: 失敗を Issue に残す
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # 失敗した実行は GitHub の通知だけでは埋もれるため、リポジトリの
+          # Issue にも痕跡を残す。同じワークフローの未解決の自動 Issue が
+          # 既にあれば、新規作成せず再発としてコメントを足す。
+          title="【自動記録】${{ github.workflow }} の実行が失敗しました"
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          cat > /tmp/failure-issue-body.md <<EOF
+          ワークフロー ${{ github.workflow }} の実行が失敗しました。
+
+          - 実行: ${run_url}
+          - きっかけ: ${{ github.event_name }}
+          - ブランチ: ${{ github.ref_name }}
+
+          この Issue は、ワークフローの失敗時に自動で作成されます。原因を確認し、復旧したら閉じてください。
+          EOF
+          existing=$(gh issue list --state open --limit 100 --json number,title --jq '[.[] | select(.title | startswith("【自動記録】")) | select(.title | contains("${{ github.workflow }}"))][0].number // empty' || true)
+          if [ -n "${existing}" ]; then
+            gh issue comment "${existing}" --body "再発しました: ${run_url}（きっかけ: ${{ github.event_name }}）"
+          else
+            gh issue create --title "${title}" --body-file /tmp/failure-issue-body.md
+          fi
