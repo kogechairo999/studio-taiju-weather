@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:00:49+09:00",
- "generated_at_epoch_ms": 1798351249000,
- "current_updated_at": "2026-12-27T15:20:38+09:00",
- "current_updated_at_epoch_ms": 1798352438000,
+ "generated_at": "2026-12-27T15:24:16+09:00",
+ "generated_at_epoch_ms": 1798352656000,
  "point": {
   "id": "hachijojima",
   "name": "八丈島",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 29.9,
   "wind_direction_deg": 270.0,
   "humidity_pct": 62,
-  "pressure_hpa": 1017.0,
-  "dew_point_c": 3.6,
+  "pressure_hpa": 1017.2,
+  "dew_point_c": 3.5,
   "observed_at": "2026-12-27T15:10:00+09:00",
   "amedas_station_code": "44262",
   "field_sources": {

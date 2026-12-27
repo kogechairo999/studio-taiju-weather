@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-27T15:00:49+09:00",
- "generated_at_epoch_ms": 1798351249000,
- "current_updated_at": "2026-12-27T15:20:38+09:00",
- "current_updated_at_epoch_ms": 1798352438000,
+ "generated_at": "2026-12-27T15:24:16+09:00",
+ "generated_at_epoch_ms": 1798352656000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 0.8,
-  "apparent_temp_c": -1.7,
+  "apparent_temp_c": -1.8,
   "weather_code": 1,
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 45.0,
   "humidity_pct": 70,
-  "pressure_hpa": 1016.2,
-  "dew_point_c": -3.0,
+  "pressure_hpa": 1016.3,
+  "dew_point_c": -3.1,
   "observed_at": "2026-12-27T15:10:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "150010",
   "area_name": "下越",
-  "issued_at": "2026-12-27T10:57:00+09:00",
+  "issued_at": "2026-12-27T15:01:00+09:00",
   "office": "新潟地方気象台",
-  "headline": "下越、上越、佐渡では、高波に注意してください。新潟県では、竜巻などの激しい突風や落雷に注意してください。中越、上越では、なだれに注意してください。",
+  "headline": "上越では、大雪に注意してください。下越、上越、佐渡では、高波に注意してください。新潟県では、竜巻などの激しい突風や落雷に注意してください。中越、上越では、なだれに注意してください。",
   "items": [
    {
     "name": "雷注意報",
