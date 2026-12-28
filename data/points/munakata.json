@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T07:00:56+09:00",
  "generated_at_epoch_ms": 1798495256000,
- "current_updated_at": "2026-12-29T07:10:57+09:00",
- "current_updated_at_epoch_ms": 1798495857000,
+ "current_updated_at": "2026-12-29T07:20:41+09:00",
+ "current_updated_at_epoch_ms": 1798496441000,
  "point": {
   "id": "munakata",
   "name": "宗像",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.6,
+  "temp_c": 7.7,
   "apparent_temp_c": 4.6,
   "weather_code": 1,
-  "wind_speed_kmh": 11.5,
+  "wind_speed_kmh": 9.0,
   "wind_direction_deg": 292.5,
   "humidity_pct": 48,
   "pressure_hpa": 1025.1,
   "dew_point_c": 0.6,
-  "observed_at": "2026-12-29T07:00:00+09:00",
+  "observed_at": "2026-12-29T07:10:00+09:00",
   "amedas_station_code": "82046",
   "field_sources": {
    "temp_c": "jma",
