@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T14:40:53+09:00",
- "current_updated_at_epoch_ms": 1798436453000,
+ "current_updated_at": "2026-12-28T14:50:38+09:00",
+ "current_updated_at_epoch_ms": 1798437038000,
  "point": {
   "id": "kuki",
   "name": "久喜",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.4,
+  "temp_c": 9.7,
   "apparent_temp_c": -6.4,
   "weather_code": 0,
   "wind_speed_kmh": 7.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 30,
   "pressure_hpa": 1019.3,
   "dew_point_c": -5.7,
-  "observed_at": "2026-12-28T14:30:00+09:00",
+  "observed_at": "2026-12-28T14:40:00+09:00",
   "amedas_station_code": "43126",
   "field_sources": {
    "temp_c": "jma",
