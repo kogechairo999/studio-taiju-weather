@@ -2,14 +2,20 @@ name: update-current
 
 # 現在値だけを10分ごとにアメダスで更新する（予報は全体生成の担当）。
 # 全体生成（generate-weather）とは別のワークフローだが、concurrency の
-# グループ名をそろえてある。GitHub の公式ドキュメントでは、同じ
-# concurrency グループを使う実行はリポジトリ内で同時に走らず、
-# 実行中があれば後から来た実行は待ち状態（pending）になる。
+# グループ名をそろえてある。同じ concurrency グループを使う実行は
+# リポジトリ内で同時に走らず、実行中があれば後から来た実行は待ち状態
+# （pending）になる想定。
 # queue: max は、待ち状態の実行が新しい実行に取り消されて消える
 # （既定の single の動き）事故を防ぐため。全体生成も同じ設定に
 # そろえてある（generate.yml 側にも queue: max を明記）。
-# さらに保険として、保存は全体生成と同じ「最新を取り込んでから
-# 保存し、最大3回やり直す」形にしてある。
+# ただし 2026-12-29 の実行 #1567 では、この想定に反して別の実行と
+# 重なり、保存の取り込みで競合して3回のやり直しを使い切り失敗した
+# （実測）。そのため保存ステップは、concurrency に頼り切らず、それ
+# 自体で競合に勝てる形にしてある：毎回、最新の main の上で現在値を
+# 生成し直してから保存し（自分のコミットが常に最新の main の子に
+# なるため、取り込みの競合そのものが起きない）、保存の瞬間に別の
+# 実行が先に保存した場合は、待ち時間をずらしながら最大6回まで
+# やり直す。
 # 失敗した実行は GitHub の通知で気づけるよう、更新自体の失敗は
 # ワークフローの失敗として残す。
 # あわせて、失敗したときはリポジトリの Issue にも自動で記録を残す
@@ -41,7 +47,7 @@ jobs:
     # 全体生成が失敗したときは、その直後の現在値更新は行わない。
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -52,31 +58,48 @@ jobs:
           SORAIRA_API_KEY: ${{ secrets.SORAIRA_API_KEY }}
         run: python3 tools/report_summary.py
         continue-on-error: true
-      
+
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3; do
+          # 実況サマリ（data/report_summary.json）は生成し直しの対象では
+          # ないため、退避しておき、最新の main の上へ戻して一緒に保存する。
+          if [ -f data/report_summary.json ]; then
+            cp data/report_summary.json /tmp/report_summary.json
+          fi
+          for attempt in 1 2 3 4 5 6; do
+            # 毎回、最新の main の上で現在値を生成し直す。自分のコミットが
+            # 常に最新の main の子になるため、取り込み（rebase）の競合は
+            # 起きない。残る競合は「生成中に別の実行が保存する」場合だけ
+            # で、そのときは保存が弾かれるので、待ち時間をずらして
+            # 最新の main の上で作り直す。
+            git fetch origin main
+            git reset --hard origin/main
+            if ! python3 tools/update_current.py; then
+              echo "update_current failed (attempt $attempt)"
+              if [ "$attempt" = "6" ]; then
+                exit 1
+              fi
+              sleep $((10 + RANDOM % 20))
+              continue
+            fi
+            if [ -f /tmp/report_summary.json ]; then
+              cp /tmp/report_summary.json data/report_summary.json
+            fi
             git add data
             if git diff --cached --quiet; then
               echo "no changes"
               break
             fi
             git commit -m "current values update $(date -u +%Y-%m-%dT%H:%MZ)"
-            if git pull --rebase origin main && git push; then
+            if git push; then
               break
             fi
-            if [ "$attempt" = "3" ]; then
+            if [ "$attempt" = "6" ]; then
               exit 1
             fi
-            # 競合で止まった rebase は、そのまま pull --rebase を繰り返しても直らない。
-            # 止まった rebase を捨て、最新の main の上で更新をやり直して作り直す。
-            git rebase --abort 2>/dev/null || true
-            git fetch origin main
-            git reset --hard origin/main
-            python3 tools/update_current.py
-            sleep 15
+            sleep $((10 + RANDOM % 20))
           done
 
       - name: 失敗を Issue に残す
