@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T12:50:38+09:00",
- "current_updated_at_epoch_ms": 1798429838000,
+ "current_updated_at": "2026-12-28T13:06:13+09:00",
+ "current_updated_at_epoch_ms": 1798430773000,
  "point": {
   "id": "minamitorishima-island",
   "name": "南鳥島",
@@ -29,7 +29,7 @@
   "humidity_pct": 70,
   "pressure_hpa": 1021.4,
   "dew_point_c": 21.2,
-  "observed_at": "2026-12-28T12:40:00+09:00",
+  "observed_at": "2026-12-28T12:50:00+09:00",
   "amedas_station_code": "44356",
   "field_sources": {
    "temp_c": "jma",
