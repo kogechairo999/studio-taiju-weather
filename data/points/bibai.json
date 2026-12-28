@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T00:50:41+09:00",
- "current_updated_at_epoch_ms": 1798473041000,
+ "current_updated_at": "2026-12-29T01:02:31+09:00",
+ "current_updated_at_epoch_ms": 1798473751000,
  "point": {
   "id": "bibai",
   "name": "美唄",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.7,
+  "temp_c": -7.6,
   "apparent_temp_c": -9.6,
   "weather_code": 71,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 90,
   "pressure_hpa": 1014.4,
   "dew_point_c": -9.4,
-  "observed_at": "2026-12-29T00:40:00+09:00",
+  "observed_at": "2026-12-29T00:50:00+09:00",
   "amedas_station_code": "15321",
   "field_sources": {
    "temp_c": "jma",
