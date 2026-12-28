@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T02:50:43+09:00",
- "current_updated_at_epoch_ms": 1798480243000,
+ "current_updated_at": "2026-12-29T03:06:08+09:00",
+ "current_updated_at_epoch_ms": 1798481168000,
  "point": {
   "id": "hitachi-omiya",
   "name": "常陸大宮",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.0,
+  "temp_c": -2.3,
   "apparent_temp_c": 3.4,
   "weather_code": 0,
-  "wind_speed_kmh": 4.0,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 88,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 90,
   "pressure_hpa": 1015.5,
   "dew_point_c": -3.2,
-  "observed_at": "2026-12-29T02:40:00+09:00",
+  "observed_at": "2026-12-29T02:50:00+09:00",
   "amedas_station_code": "40091",
   "field_sources": {
    "temp_c": "jma",
