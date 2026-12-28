@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T21:00:56+09:00",
- "generated_at_epoch_ms": 1798459256000,
- "current_updated_at": "2026-12-28T21:10:39+09:00",
- "current_updated_at_epoch_ms": 1798459839000,
+ "generated_at": "2026-12-28T21:18:36+09:00",
+ "generated_at_epoch_ms": 1798460316000,
  "point": {
   "id": "takayama",
   "name": "高山",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -0.3,
-  "apparent_temp_c": -4.8,
+  "apparent_temp_c": -4.7,
   "weather_code": 1,
-  "wind_speed_kmh": 4.0,
-  "wind_direction_deg": 180.0,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 95,
-  "pressure_hpa": 1022.7,
-  "dew_point_c": -3.6,
-  "observed_at": "2026-12-28T21:00:00+09:00",
+  "pressure_hpa": 1022.6,
+  "dew_point_c": -3.5,
+  "observed_at": "2026-12-28T21:10:00+09:00",
   "amedas_station_code": "52146",
   "field_sources": {
    "temp_c": "jma",
