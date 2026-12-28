@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T01:40:41+09:00",
- "current_updated_at_epoch_ms": 1798476041000,
+ "current_updated_at": "2026-12-29T01:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798476646000,
  "point": {
   "id": "kamae",
   "name": "蒲江",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.9,
+  "temp_c": 6.8,
   "apparent_temp_c": 9.0,
   "weather_code": 0,
-  "wind_speed_kmh": 6.8,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 78,
+  "humidity_pct": 79,
   "pressure_hpa": 1022.6,
   "dew_point_c": 3.2,
-  "observed_at": "2026-12-29T01:30:00+09:00",
+  "observed_at": "2026-12-29T01:40:00+09:00",
   "amedas_station_code": "83476",
   "field_sources": {
    "temp_c": "jma",

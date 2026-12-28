@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T01:40:41+09:00",
- "current_updated_at_epoch_ms": 1798476041000,
+ "current_updated_at": "2026-12-29T01:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798476646000,
  "point": {
   "id": "daigo",
   "name": "大子",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.2,
+  "temp_c": -3.3,
   "apparent_temp_c": 3.2,
   "weather_code": 0,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 45.0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 100,
   "pressure_hpa": 1015.5,
   "dew_point_c": -3.6,
-  "observed_at": "2026-12-29T01:30:00+09:00",
+  "observed_at": "2026-12-29T01:40:00+09:00",
   "amedas_station_code": "40061",
   "field_sources": {
    "temp_c": "jma",
