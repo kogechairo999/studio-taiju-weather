@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T05:50:40+09:00",
- "current_updated_at_epoch_ms": 1798491040000,
+ "current_updated_at": "2026-12-29T06:06:18+09:00",
+ "current_updated_at_epoch_ms": 1798491978000,
  "point": {
   "id": "hiroo",
   "name": "広尾",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -8.2,
+  "temp_c": -9.0,
   "apparent_temp_c": null,
   "weather_code": 45,
-  "wind_speed_kmh": 10.8,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 85,
+  "humidity_pct": 78,
   "pressure_hpa": 1015.3,
   "dew_point_c": null,
-  "observed_at": "2026-12-29T05:40:00+09:00",
+  "observed_at": "2026-12-29T05:50:00+09:00",
   "amedas_station_code": "20751",
   "field_sources": {
    "temp_c": "jma",
