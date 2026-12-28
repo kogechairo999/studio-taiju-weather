@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "isahaya",
   "name": "諫早",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 9.0,
-  "apparent_temp_c": 7.0,
+  "apparent_temp_c": 6.6,
   "weather_code": 2,
-  "wind_speed_kmh": 10.4,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 9.7,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 75,
-  "pressure_hpa": 1024.3,
-  "dew_point_c": 4.7,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "pressure_hpa": 1024.2,
+  "dew_point_c": 4.4,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-28T21:58:00+09:00",
+  "issued_at": "2026-12-28T22:58:00+09:00",
   "office": "長崎地方気象台",
   "headline": "南部、北部、壱岐・対馬では、強風に注意してください。",
   "items": [
@@ -231,13 +229,13 @@
   },
   {
    "date": "2026-12-31",
-   "weather_code": 63,
-   "temp_max_c": 13.5,
+   "weather_code": 81,
+   "temp_max_c": 12.1,
    "temp_min_c": 8.3,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 14.7,
+   "precip_sum_mm": 29.8,
    "uv_index_max": 1.2,
-   "wind_speed_max_kmh": 25.9,
+   "wind_speed_max_kmh": 26.1,
    "humidity_avg_pct": 88,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:21",
@@ -254,18 +252,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.2,
+   "temp_max_prev_diff_c": 1.8,
    "temp_min_prev_diff_c": 6.0
   },
   {
    "date": "2027-01-01",
    "weather_code": 51,
-   "temp_max_c": 10.7,
-   "temp_min_c": 2.8,
+   "temp_max_c": 10.9,
+   "temp_min_c": 2.9,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 0.8,
    "uv_index_max": 3.8,
-   "wind_speed_max_kmh": 33.4,
+   "wind_speed_max_kmh": 33.5,
    "humidity_avg_pct": 61,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:22",
@@ -282,19 +280,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.8,
-   "temp_min_prev_diff_c": -5.5
+   "temp_max_prev_diff_c": -1.2,
+   "temp_min_prev_diff_c": -5.4
   },
   {
    "date": "2027-01-02",
    "weather_code": 3,
    "temp_max_c": 7.6,
-   "temp_min_c": 2.9,
+   "temp_min_c": 3.1,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 22.5,
-   "humidity_avg_pct": 65,
+   "wind_speed_max_kmh": 22.3,
+   "humidity_avg_pct": 62,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:22",
    "sunset": "2027-01-02T17:24",
@@ -310,19 +308,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.1,
-   "temp_min_prev_diff_c": 0.1
+   "temp_max_prev_diff_c": -3.3,
+   "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2027-01-03",
    "weather_code": 51,
-   "temp_max_c": 7.1,
-   "temp_min_c": 4.4,
+   "temp_max_c": 8.2,
+   "temp_min_c": 4.3,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 0.3,
+   "precip_sum_mm": 0.6,
    "uv_index_max": 3.0,
-   "wind_speed_max_kmh": 19.7,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 17.2,
+   "humidity_avg_pct": 70,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:22",
    "sunset": "2027-01-03T17:25",
@@ -338,8 +336,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.5,
-   "temp_min_prev_diff_c": 1.5
+   "temp_max_prev_diff_c": 0.6,
+   "temp_min_prev_diff_c": 1.2
   },
   {
    "date": "2027-01-04",
@@ -366,8 +364,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.8,
-   "temp_min_prev_diff_c": 0.4
+   "temp_max_prev_diff_c": 2.7,
+   "temp_min_prev_diff_c": 0.5
   }
  ],
  "hourly": [

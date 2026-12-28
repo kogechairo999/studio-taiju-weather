@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "miyakejima",
   "name": "三宅島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.4,
-  "apparent_temp_c": 0.9,
-  "weather_code": 2,
-  "wind_speed_kmh": 11.2,
+  "temp_c": 11.5,
+  "apparent_temp_c": 1.2,
+  "weather_code": 1,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 64,
-  "pressure_hpa": 1020.9,
-  "dew_point_c": 1.8,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "humidity_pct": 65,
+  "pressure_hpa": 1020.4,
+  "dew_point_c": 2.0,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "44228",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "130030",
   "area_name": "伊豆諸島南部",
-  "issued_at": "2026-12-28T17:06:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "気象庁",
   "headline": "伊豆諸島北部、伊豆諸島南部では、強風や高波に注意してください。伊豆諸島南部では、落雷に注意してください。",
   "items": [
@@ -246,14 +244,14 @@
   },
   {
    "date": "2026-12-31",
-   "weather_code": 80,
-   "temp_max_c": 14.4,
+   "weather_code": 81,
+   "temp_max_c": 15.2,
    "temp_min_c": 7.2,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 9.5,
+   "precip_sum_mm": 17.7,
    "uv_index_max": 3.5,
-   "wind_speed_max_kmh": 56.7,
-   "humidity_avg_pct": 63,
+   "wind_speed_max_kmh": 47.2,
+   "humidity_avg_pct": 64,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T06:47",
    "sunset": "2026-12-31T16:42",
@@ -269,19 +267,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 6.3,
+   "temp_max_prev_diff_c": 7.1,
    "temp_min_prev_diff_c": 0.9
   },
   {
    "date": "2027-01-01",
-   "weather_code": 96,
-   "temp_max_c": 17.2,
-   "temp_min_c": 5.8,
+   "weather_code": 95,
+   "temp_max_c": 17.5,
+   "temp_min_c": 5.9,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 20.1,
+   "precip_sum_mm": 8.1,
    "uv_index_max": 3.6,
-   "wind_speed_max_kmh": 96.1,
-   "humidity_avg_pct": 70,
+   "wind_speed_max_kmh": 85.2,
+   "humidity_avg_pct": 71,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:47",
    "sunset": "2027-01-01T16:42",
@@ -297,18 +295,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.8,
-   "temp_min_prev_diff_c": -1.4
+   "temp_max_prev_diff_c": 2.3,
+   "temp_min_prev_diff_c": -1.3
   },
   {
    "date": "2027-01-02",
    "weather_code": 51,
-   "temp_max_c": 7.9,
-   "temp_min_c": 5.5,
+   "temp_max_c": 8.0,
+   "temp_min_c": 5.4,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 1.1,
    "uv_index_max": 3.5,
-   "wind_speed_max_kmh": 64.8,
+   "wind_speed_max_kmh": 65.2,
    "humidity_avg_pct": 67,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:47",
@@ -325,19 +323,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -9.3,
-   "temp_min_prev_diff_c": -0.3
+   "temp_max_prev_diff_c": -9.5,
+   "temp_min_prev_diff_c": -0.5
   },
   {
    "date": "2027-01-03",
    "weather_code": 51,
    "temp_max_c": 7.9,
-   "temp_min_c": 6.6,
+   "temp_min_c": 6.7,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 2.2,
+   "precip_sum_mm": 1.3,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 64.1,
-   "humidity_avg_pct": 65,
+   "wind_speed_max_kmh": 64.7,
+   "humidity_avg_pct": 67,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T06:47",
    "sunset": "2027-01-03T16:44",
@@ -353,8 +351,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.0,
-   "temp_min_prev_diff_c": 1.1
+   "temp_max_prev_diff_c": -0.1,
+   "temp_min_prev_diff_c": 1.3
   },
   {
    "date": "2027-01-04",
@@ -382,7 +380,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 1.9,
-   "temp_min_prev_diff_c": 0.5
+   "temp_min_prev_diff_c": 0.4
   }
  ],
  "hourly": [

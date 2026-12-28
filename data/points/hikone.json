@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "hikone",
   "name": "彦根",
@@ -24,12 +22,12 @@
   "temp_c": 4.8,
   "apparent_temp_c": 1.1,
   "weather_code": 1,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 70,
-  "pressure_hpa": 1022.5,
-  "dew_point_c": 1.4,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "humidity_pct": 71,
+  "pressure_hpa": 1022.3,
+  "dew_point_c": 1.6,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "60131",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "250020",
   "area_name": "北部",
-  "issued_at": "2026-12-28T16:58:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "彦根地方気象台",
   "headline": "北部では、落雷に注意してください。",
   "items": [
@@ -233,14 +231,14 @@
   },
   {
    "date": "2026-12-31",
-   "weather_code": 80,
-   "temp_max_c": 9.9,
+   "weather_code": 81,
+   "temp_max_c": 10.1,
    "temp_min_c": 3.2,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 9.1,
+   "precip_sum_mm": 15.0,
    "uv_index_max": 2.7,
-   "wind_speed_max_kmh": 17.6,
-   "humidity_avg_pct": 72,
+   "wind_speed_max_kmh": 20.2,
+   "humidity_avg_pct": 73,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:03",
    "sunset": "2026-12-31T16:52",
@@ -256,19 +254,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.8,
+   "temp_max_prev_diff_c": 3.0,
    "temp_min_prev_diff_c": -0.8
   },
   {
    "date": "2027-01-01",
    "weather_code": 86,
-   "temp_max_c": 9.4,
-   "temp_min_c": 2.0,
+   "temp_max_c": 9.3,
+   "temp_min_c": 1.8,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 22.2,
+   "precip_sum_mm": 25.7,
    "uv_index_max": 3.3,
-   "wind_speed_max_kmh": 31.1,
-   "humidity_avg_pct": 81,
+   "wind_speed_max_kmh": 32.7,
+   "humidity_avg_pct": 82,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:03",
    "sunset": "2027-01-01T16:53",
@@ -284,19 +282,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.5,
-   "temp_min_prev_diff_c": -1.2
+   "temp_max_prev_diff_c": -0.8,
+   "temp_min_prev_diff_c": -1.4
   },
   {
    "date": "2027-01-02",
    "weather_code": 86,
-   "temp_max_c": 5.3,
-   "temp_min_c": 1.8,
+   "temp_max_c": 5.7,
+   "temp_min_c": 1.9,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 5.7,
+   "precip_sum_mm": 6.8,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 25.9,
-   "humidity_avg_pct": 69,
+   "wind_speed_max_kmh": 26.1,
+   "humidity_avg_pct": 70,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:03",
    "sunset": "2027-01-02T16:53",
@@ -312,19 +310,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -4.1,
-   "temp_min_prev_diff_c": -0.2
+   "temp_max_prev_diff_c": -3.6,
+   "temp_min_prev_diff_c": 0.1
   },
   {
    "date": "2027-01-03",
-   "weather_code": 51,
-   "temp_max_c": 5.5,
+   "weather_code": 2,
+   "temp_max_c": 6.9,
    "temp_min_c": 2.4,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 0.6,
+   "precip_sum_mm": 0.0,
    "uv_index_max": 2.6,
-   "wind_speed_max_kmh": 23.1,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 22.0,
+   "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:03",
    "sunset": "2027-01-03T16:54",
@@ -340,8 +338,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.2,
-   "temp_min_prev_diff_c": 0.6
+   "temp_max_prev_diff_c": 1.2,
+   "temp_min_prev_diff_c": 0.5
   },
   {
    "date": "2027-01-04",
@@ -368,7 +366,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.1,
+   "temp_max_prev_diff_c": 1.7,
    "temp_min_prev_diff_c": 0.0
   }
  ],

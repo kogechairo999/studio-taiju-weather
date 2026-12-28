@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "nishio",
   "name": "西尾",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.1,
-  "apparent_temp_c": 3.2,
+  "temp_c": -0.2,
+  "apparent_temp_c": 3.4,
   "weather_code": 1,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1022.5,
-  "dew_point_c": 2.5,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 89,
+  "pressure_hpa": 1022.3,
+  "dew_point_c": 3.0,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "51226",
   "field_sources": {
    "temp_c": "jma",
@@ -228,9 +226,9 @@
    "temp_max_c": 11.5,
    "temp_min_c": 3.2,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 17.0,
+   "precip_sum_mm": 9.1,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 20.8,
+   "wind_speed_max_kmh": 8.3,
    "humidity_avg_pct": 77,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T06:58",
@@ -252,14 +250,14 @@
   },
   {
    "date": "2027-01-01",
-   "weather_code": 63,
-   "temp_max_c": 10.5,
-   "temp_min_c": 0.4,
+   "weather_code": 61,
+   "temp_max_c": 10.8,
+   "temp_min_c": 0.8,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 4.7,
+   "precip_sum_mm": 3.9,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 32.9,
-   "humidity_avg_pct": 75,
+   "wind_speed_max_kmh": 32.1,
+   "humidity_avg_pct": 73,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:59",
    "sunset": "2027-01-01T16:50",
@@ -275,18 +273,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.0,
-   "temp_min_prev_diff_c": -2.8
+   "temp_max_prev_diff_c": -0.7,
+   "temp_min_prev_diff_c": -2.4
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": 6.8,
-   "temp_min_c": 0.1,
+   "temp_max_c": 7.1,
+   "temp_min_c": 0.2,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 0.6,
+   "precip_sum_mm": 0.3,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 19.3,
+   "wind_speed_max_kmh": 18.8,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:59",
@@ -304,18 +302,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -3.7,
-   "temp_min_prev_diff_c": -0.3
+   "temp_min_prev_diff_c": -0.6
   },
   {
    "date": "2027-01-03",
    "weather_code": 1,
-   "temp_max_c": 6.9,
+   "temp_max_c": 8.0,
    "temp_min_c": 0.4,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 18.3,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 16.3,
+   "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T06:59",
    "sunset": "2027-01-03T16:52",
@@ -331,8 +329,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.1,
-   "temp_min_prev_diff_c": 0.3
+   "temp_max_prev_diff_c": 0.9,
+   "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2027-01-04",
@@ -359,7 +357,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.8,
+   "temp_max_prev_diff_c": 1.7,
    "temp_min_prev_diff_c": -1.2
   }
  ],

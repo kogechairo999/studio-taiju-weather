@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "noshiro",
   "name": "能代",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.4,
-  "apparent_temp_c": -5.4,
+  "temp_c": 1.2,
+  "apparent_temp_c": -5.3,
   "weather_code": 1,
   "wind_speed_kmh": 22.7,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 50,
-  "pressure_hpa": 1018.1,
-  "dew_point_c": -4.8,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "humidity_pct": 49,
+  "pressure_hpa": 1018.2,
+  "dew_point_c": -5.0,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "32111",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050010",
   "area_name": "沿岸",
-  "issued_at": "2026-12-28T21:21:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "秋田地方気象台",
   "headline": "秋田県では、高波やなだれ、低温に注意してください。",
   "items": [
@@ -250,10 +248,10 @@
    "temp_max_c": 5.1,
    "temp_min_c": -2.8,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 24.2,
+   "precip_sum_mm": 21.8,
    "uv_index_max": 2.1,
    "wind_speed_max_kmh": 26.9,
-   "humidity_avg_pct": 82,
+   "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:02",
    "sunset": "2026-12-31T16:23",
@@ -275,12 +273,12 @@
   {
    "date": "2027-01-01",
    "weather_code": 85,
-   "temp_max_c": 4.2,
+   "temp_max_c": 4.3,
    "temp_min_c": -2.6,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 18.1,
+   "precip_sum_mm": 18.7,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 49.0,
+   "wind_speed_max_kmh": 48.7,
    "humidity_avg_pct": 80,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:02",
@@ -297,18 +295,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.9,
+   "temp_max_prev_diff_c": -0.8,
    "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": -0.9,
-   "temp_min_c": -3.2,
+   "temp_max_c": -1.2,
+   "temp_min_c": -3.1,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 9.6,
+   "precip_sum_mm": 8.0,
    "uv_index_max": 1.1,
-   "wind_speed_max_kmh": 44.6,
+   "wind_speed_max_kmh": 44.5,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:02",
@@ -325,19 +323,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -5.1,
-   "temp_min_prev_diff_c": -0.6
+   "temp_max_prev_diff_c": -5.5,
+   "temp_min_prev_diff_c": -0.5
   },
   {
    "date": "2027-01-03",
-   "weather_code": 85,
+   "weather_code": 86,
    "temp_max_c": -0.6,
-   "temp_min_c": -3.0,
+   "temp_min_c": -3.4,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 9.7,
+   "precip_sum_mm": 14.0,
    "uv_index_max": 1.1,
    "wind_speed_max_kmh": 45.3,
-   "humidity_avg_pct": 65,
+   "humidity_avg_pct": 66,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:02",
    "sunset": "2027-01-03T16:25",
@@ -353,8 +351,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.3,
-   "temp_min_prev_diff_c": 0.2
+   "temp_max_prev_diff_c": 0.6,
+   "temp_min_prev_diff_c": -0.3
   },
   {
    "date": "2027-01-04",
@@ -382,7 +380,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 1.5,
-   "temp_min_prev_diff_c": 1.8
+   "temp_min_prev_diff_c": 2.2
   }
  ],
  "hourly": [

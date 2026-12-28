@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "joetsu",
   "name": "上越",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.9,
-  "apparent_temp_c": 1.7,
+  "temp_c": 3.0,
+  "apparent_temp_c": 1.6,
   "weather_code": 53,
-  "wind_speed_kmh": 10.4,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 95,
-  "pressure_hpa": 1018.8,
+  "wind_speed_kmh": 9.0,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 94,
+  "pressure_hpa": 1018.7,
   "dew_point_c": 2.3,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "54651",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "150030",
   "area_name": "上越",
-  "issued_at": "2026-12-28T20:43:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "新潟地方気象台",
   "headline": "新潟県では、高波や竜巻などの激しい突風、落雷に注意してください。",
   "items": [
@@ -240,11 +238,11 @@
   },
   {
    "date": "2026-12-31",
-   "weather_code": 80,
+   "weather_code": 53,
    "temp_max_c": 10.2,
    "temp_min_c": 2.8,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 2.5,
+   "precip_sum_mm": 0.9,
    "uv_index_max": 3.1,
    "wind_speed_max_kmh": 16.3,
    "humidity_avg_pct": 61,
@@ -269,13 +267,13 @@
   {
    "date": "2027-01-01",
    "weather_code": 85,
-   "temp_max_c": 8.0,
-   "temp_min_c": 1.9,
+   "temp_max_c": 8.6,
+   "temp_min_c": 1.0,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 28.5,
+   "precip_sum_mm": 27.5,
    "uv_index_max": 1.1,
-   "wind_speed_max_kmh": 44.3,
-   "humidity_avg_pct": 83,
+   "wind_speed_max_kmh": 40.4,
+   "humidity_avg_pct": 82,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:00",
    "sunset": "2027-01-01T16:39",
@@ -291,19 +289,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.2,
-   "temp_min_prev_diff_c": -0.9
+   "temp_max_prev_diff_c": -1.6,
+   "temp_min_prev_diff_c": -1.8
   },
   {
    "date": "2027-01-02",
    "weather_code": 86,
-   "temp_max_c": 3.4,
+   "temp_max_c": 2.7,
    "temp_min_c": 0.4,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 23.0,
+   "precip_sum_mm": 29.7,
    "uv_index_max": 2.1,
-   "wind_speed_max_kmh": 35.3,
-   "humidity_avg_pct": 80,
+   "wind_speed_max_kmh": 32.8,
+   "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:00",
    "sunset": "2027-01-02T16:40",
@@ -319,8 +317,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -4.6,
-   "temp_min_prev_diff_c": -1.5
+   "temp_max_prev_diff_c": -5.9,
+   "temp_min_prev_diff_c": -0.6
   },
   {
    "date": "2027-01-03",
@@ -328,10 +326,10 @@
    "temp_max_c": 3.6,
    "temp_min_c": 0.2,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 25.7,
+   "precip_sum_mm": 24.1,
    "uv_index_max": 2.0,
-   "wind_speed_max_kmh": 23.3,
-   "humidity_avg_pct": 78,
+   "wind_speed_max_kmh": 22.9,
+   "humidity_avg_pct": 81,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:00",
    "sunset": "2027-01-03T16:41",
@@ -347,7 +345,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.2,
+   "temp_max_prev_diff_c": 0.9,
    "temp_min_prev_diff_c": -0.2
   },
   {

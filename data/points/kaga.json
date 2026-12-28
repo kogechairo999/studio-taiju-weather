@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "kaga",
   "name": "加賀",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.0,
-  "apparent_temp_c": 2.2,
-  "weather_code": 63,
-  "wind_speed_kmh": 7.2,
-  "wind_direction_deg": 157.5,
+  "temp_c": 3.1,
+  "apparent_temp_c": 1.4,
+  "weather_code": 61,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 180.0,
   "humidity_pct": 93,
-  "pressure_hpa": 1020.4,
-  "dew_point_c": 3.8,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "pressure_hpa": 1020.3,
+  "dew_point_c": 3.5,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "56301",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "170010",
   "area_name": "加賀",
-  "issued_at": "2026-12-28T20:43:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "金沢地方気象台",
   "headline": "石川県では、高波や竜巻などの激しい突風、落雷に注意してください。加賀では、なだれに注意してください。",
   "items": [
@@ -247,13 +245,13 @@
   {
    "date": "2026-12-31",
    "weather_code": 81,
-   "temp_max_c": 11.1,
+   "temp_max_c": 11.0,
    "temp_min_c": 5.3,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 10.6,
+   "precip_sum_mm": 8.6,
    "uv_index_max": 2.8,
-   "wind_speed_max_kmh": 25.3,
-   "humidity_avg_pct": 65,
+   "wind_speed_max_kmh": 22.1,
+   "humidity_avg_pct": 64,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:05",
    "sunset": "2026-12-31T16:49",
@@ -269,18 +267,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.2,
+   "temp_max_prev_diff_c": 3.1,
    "temp_min_prev_diff_c": 1.7
   },
   {
    "date": "2027-01-01",
    "weather_code": 85,
    "temp_max_c": 9.8,
-   "temp_min_c": 2.1,
+   "temp_min_c": 1.5,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 39.2,
+   "precip_sum_mm": 25.1,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 38.6,
+   "wind_speed_max_kmh": 39.2,
    "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:05",
@@ -297,18 +295,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.3,
-   "temp_min_prev_diff_c": -3.2
+   "temp_max_prev_diff_c": -1.2,
+   "temp_min_prev_diff_c": -3.8
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": 4.4,
-   "temp_min_c": 0.2,
+   "temp_max_c": 5.0,
+   "temp_min_c": 0.6,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 21.6,
+   "precip_sum_mm": 18.4,
    "uv_index_max": 2.4,
-   "wind_speed_max_kmh": 29.7,
+   "wind_speed_max_kmh": 29.5,
    "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:06",
@@ -325,18 +323,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -5.4,
-   "temp_min_prev_diff_c": -1.9
+   "temp_max_prev_diff_c": -4.8,
+   "temp_min_prev_diff_c": -0.9
   },
   {
    "date": "2027-01-03",
    "weather_code": 85,
-   "temp_max_c": 4.2,
-   "temp_min_c": 1.7,
+   "temp_max_c": 4.4,
+   "temp_min_c": 0.9,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 22.1,
+   "precip_sum_mm": 16.9,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 27.2,
+   "wind_speed_max_kmh": 20.5,
    "humidity_avg_pct": 88,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:06",
@@ -353,8 +351,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.2,
-   "temp_min_prev_diff_c": 1.5
+   "temp_max_prev_diff_c": -0.6,
+   "temp_min_prev_diff_c": 0.3
   },
   {
    "date": "2027-01-04",
@@ -381,8 +379,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.5,
-   "temp_min_prev_diff_c": 0.0
+   "temp_max_prev_diff_c": 2.3,
+   "temp_min_prev_diff_c": 0.8
   }
  ],
  "hourly": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "kurayoshi",
   "name": "倉吉",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.0,
+  "temp_c": 3.2,
   "apparent_temp_c": 2.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 17.3,
-  "wind_direction_deg": 180.0,
+  "weather_code": 3,
+  "wind_speed_kmh": 15.1,
+  "wind_direction_deg": 202.5,
   "humidity_pct": 87,
-  "pressure_hpa": 1022.5,
-  "dew_point_c": 2.0,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "pressure_hpa": 1022.2,
+  "dew_point_c": 1.6,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "69101",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "310020",
   "area_name": "中・西部",
-  "issued_at": "2026-12-28T16:58:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "鳥取地方気象台",
   "headline": "鳥取県では、高波や落雷、なだれに注意してください。",
   "items": [
@@ -249,7 +247,7 @@
    "temp_max_c": 11.4,
    "temp_min_c": 3.1,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 22.4,
+   "precip_sum_mm": 19.1,
    "uv_index_max": 0.5,
    "wind_speed_max_kmh": 10.9,
    "humidity_avg_pct": 76,
@@ -274,13 +272,13 @@
   {
    "date": "2027-01-01",
    "weather_code": 85,
-   "temp_max_c": 10.1,
-   "temp_min_c": 1.5,
+   "temp_max_c": 10.0,
+   "temp_min_c": 1.7,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 24.8,
+   "precip_sum_mm": 27.5,
    "uv_index_max": 2.4,
-   "wind_speed_max_kmh": 37.5,
-   "humidity_avg_pct": 83,
+   "wind_speed_max_kmh": 36.4,
+   "humidity_avg_pct": 85,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:13",
    "sunset": "2027-01-01T17:02",
@@ -296,19 +294,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.3,
-   "temp_min_prev_diff_c": -1.6
+   "temp_max_prev_diff_c": -1.4,
+   "temp_min_prev_diff_c": -1.4
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": 4.4,
-   "temp_min_c": 0.6,
+   "temp_max_c": 4.3,
+   "temp_min_c": 1.0,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 8.6,
+   "precip_sum_mm": 10.3,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 22.1,
-   "humidity_avg_pct": 76,
+   "wind_speed_max_kmh": 23.7,
+   "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:13",
    "sunset": "2027-01-02T17:03",
@@ -325,18 +323,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -5.7,
-   "temp_min_prev_diff_c": -0.9
+   "temp_min_prev_diff_c": -0.7
   },
   {
    "date": "2027-01-03",
    "weather_code": 85,
-   "temp_max_c": 4.8,
-   "temp_min_c": 1.7,
+   "temp_max_c": 5.2,
+   "temp_min_c": 1.6,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 4.0,
+   "precip_sum_mm": 2.9,
    "uv_index_max": 2.8,
-   "wind_speed_max_kmh": 25.7,
-   "humidity_avg_pct": 68,
+   "wind_speed_max_kmh": 26.5,
+   "humidity_avg_pct": 70,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:14",
    "sunset": "2027-01-03T17:03",
@@ -352,8 +350,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": 1.1
+   "temp_max_prev_diff_c": 0.9,
+   "temp_min_prev_diff_c": 0.6
   },
   {
    "date": "2027-01-04",
@@ -380,8 +378,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.7,
-   "temp_min_prev_diff_c": 0.4
+   "temp_max_prev_diff_c": 3.3,
+   "temp_min_prev_diff_c": 0.5
   }
  ],
  "hourly": [

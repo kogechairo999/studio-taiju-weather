@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T22:00:56+09:00",
- "generated_at_epoch_ms": 1798462856000,
- "current_updated_at": "2026-12-28T22:50:40+09:00",
- "current_updated_at_epoch_ms": 1798465840000,
+ "generated_at": "2026-12-28T23:00:53+09:00",
+ "generated_at_epoch_ms": 1798466453000,
  "point": {
   "id": "fukui",
   "name": "福井",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.4,
-  "apparent_temp_c": 2.1,
+  "apparent_temp_c": 1.9,
   "weather_code": 63,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 5.4,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 96,
-  "pressure_hpa": 1021.1,
-  "dew_point_c": 3.1,
-  "observed_at": "2026-12-28T22:40:00+09:00",
+  "humidity_pct": 97,
+  "pressure_hpa": 1020.6,
+  "dew_point_c": 3.0,
+  "observed_at": "2026-12-28T22:50:00+09:00",
   "amedas_station_code": "57066",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "180010",
   "area_name": "嶺北",
-  "issued_at": "2026-12-28T16:57:00+09:00",
+  "issued_at": "2026-12-28T22:57:00+09:00",
   "office": "福井地方気象台",
   "headline": "福井県では、高波や竜巻などの激しい突風、落雷に注意してください。",
   "items": [
@@ -244,10 +242,10 @@
    "temp_max_c": 10.8,
    "temp_min_c": 1.6,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 11.2,
+   "precip_sum_mm": 15.3,
    "uv_index_max": 2.5,
-   "wind_speed_max_kmh": 24.9,
-   "humidity_avg_pct": 75,
+   "wind_speed_max_kmh": 19.6,
+   "humidity_avg_pct": 76,
    "jma_weather_code": null,
    "sunrise": "2026-12-31T07:05",
    "sunset": "2026-12-31T16:50",
@@ -268,14 +266,14 @@
   },
   {
    "date": "2027-01-01",
-   "weather_code": 95,
-   "temp_max_c": 8.5,
-   "temp_min_c": 0.8,
+   "weather_code": 85,
+   "temp_max_c": 8.7,
+   "temp_min_c": 0.7,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 29.1,
+   "precip_sum_mm": 25.4,
    "uv_index_max": 2.4,
-   "wind_speed_max_kmh": 29.7,
-   "humidity_avg_pct": 84,
+   "wind_speed_max_kmh": 30.3,
+   "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T07:05",
    "sunset": "2027-01-01T16:50",
@@ -291,19 +289,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.3,
-   "temp_min_prev_diff_c": -0.8
+   "temp_max_prev_diff_c": -2.1,
+   "temp_min_prev_diff_c": -0.9
   },
   {
    "date": "2027-01-02",
-   "weather_code": 85,
-   "temp_max_c": 3.9,
-   "temp_min_c": -1.0,
+   "weather_code": 86,
+   "temp_max_c": 4.1,
+   "temp_min_c": -1.2,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 20.3,
+   "precip_sum_mm": 20.7,
    "uv_index_max": 2.1,
-   "wind_speed_max_kmh": 10.6,
-   "humidity_avg_pct": 89,
+   "wind_speed_max_kmh": 13.4,
+   "humidity_avg_pct": 87,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T07:05",
    "sunset": "2027-01-02T16:51",
@@ -320,18 +318,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -4.6,
-   "temp_min_prev_diff_c": -1.8
+   "temp_min_prev_diff_c": -1.9
   },
   {
    "date": "2027-01-03",
-   "weather_code": 85,
-   "temp_max_c": 2.7,
-   "temp_min_c": 0.5,
+   "weather_code": 86,
+   "temp_max_c": 2.9,
+   "temp_min_c": -0.0,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 19.9,
+   "precip_sum_mm": 26.0,
    "uv_index_max": 2.0,
-   "wind_speed_max_kmh": 14.0,
-   "humidity_avg_pct": 88,
+   "wind_speed_max_kmh": 11.6,
+   "humidity_avg_pct": 87,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T07:05",
    "sunset": "2027-01-03T16:52",
@@ -348,7 +346,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -1.2,
-   "temp_min_prev_diff_c": 1.5
+   "temp_min_prev_diff_c": 1.2
   },
   {
    "date": "2027-01-04",
@@ -375,8 +373,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.9,
-   "temp_min_prev_diff_c": 0.4
+   "temp_max_prev_diff_c": 2.7,
+   "temp_min_prev_diff_c": 0.9
   }
  ],
  "hourly": [
