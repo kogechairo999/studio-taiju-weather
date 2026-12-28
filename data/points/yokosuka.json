@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T01:01:15+09:00",
- "generated_at_epoch_ms": 1798473675000,
- "current_updated_at": "2026-12-29T01:10:42+09:00",
- "current_updated_at_epoch_ms": 1798474242000,
+ "generated_at": "2026-12-29T01:15:33+09:00",
+ "generated_at_epoch_ms": 1798474533000,
  "point": {
   "id": "yokosuka",
   "name": "横須賀",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 22.0,
   "wind_direction_deg": 270.0,
   "humidity_pct": 60,
-  "pressure_hpa": 1017.5,
-  "dew_point_c": 1.8,
+  "pressure_hpa": 1017.4,
+  "dew_point_c": 2.1,
   "observed_at": "2026-12-29T01:00:00+09:00",
   "amedas_station_code": "46211",
   "field_sources": {

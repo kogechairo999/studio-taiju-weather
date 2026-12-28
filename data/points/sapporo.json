@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T01:01:15+09:00",
- "generated_at_epoch_ms": 1798473675000,
- "current_updated_at": "2026-12-29T01:10:42+09:00",
- "current_updated_at_epoch_ms": 1798474242000,
+ "generated_at": "2026-12-29T01:15:33+09:00",
+ "generated_at_epoch_ms": 1798474533000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -28,7 +26,7 @@
   "wind_direction_deg": 315.0,
   "humidity_pct": 71,
   "pressure_hpa": 1016.9,
-  "dew_point_c": -19.0,
+  "dew_point_c": -19.1,
   "observed_at": "2026-12-29T01:00:00+09:00",
   "amedas_station_code": "14163",
   "field_sources": {
