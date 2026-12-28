@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T02:40:42+09:00",
- "current_updated_at_epoch_ms": 1798479642000,
+ "current_updated_at": "2026-12-29T02:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798480243000,
  "point": {
   "id": "nakateshibetsu",
   "name": "中徹別",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -16.3,
+  "temp_c": -16.1,
   "apparent_temp_c": -9.6,
   "weather_code": 3,
-  "wind_speed_kmh": 3.2,
+  "wind_speed_kmh": 2.2,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 83,
+  "humidity_pct": 88,
   "pressure_hpa": 1012.8,
   "dew_point_c": -8.6,
-  "observed_at": "2026-12-29T02:30:00+09:00",
+  "observed_at": "2026-12-29T02:40:00+09:00",
   "amedas_station_code": "19261",
   "field_sources": {
    "temp_c": "jma",

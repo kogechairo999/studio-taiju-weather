@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T02:40:42+09:00",
- "current_updated_at_epoch_ms": 1798479642000,
+ "current_updated_at": "2026-12-29T02:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798480243000,
  "point": {
   "id": "shizuoka-airport",
   "name": "静岡空港",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 3.7,
+  "temp_c": 3.6,
   "apparent_temp_c": null,
   "weather_code": 0,
-  "wind_speed_kmh": 25.6,
+  "wind_speed_kmh": 23.4,
   "wind_direction_deg": 247.5,
   "humidity_pct": 55.2,
   "pressure_hpa": 1018.6,
   "dew_point_c": null,
-  "observed_at": "2026-12-29T02:30:00+09:00",
+  "observed_at": "2026-12-29T02:40:00+09:00",
   "amedas_station_code": "50477",
   "field_sources": {
    "temp_c": "jma",
