@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T06:00:57+09:00",
  "generated_at_epoch_ms": 1798491657000,
- "current_updated_at": "2026-12-29T06:10:44+09:00",
- "current_updated_at_epoch_ms": 1798492244000,
+ "current_updated_at": "2026-12-29T06:20:49+09:00",
+ "current_updated_at_epoch_ms": 1798492849000,
  "point": {
   "id": "noboribetsu",
   "name": "登別",
@@ -29,7 +29,7 @@
   "humidity_pct": 77,
   "pressure_hpa": 1017.3,
   "dew_point_c": -8.7,
-  "observed_at": "2026-12-29T06:00:00+09:00",
+  "observed_at": "2026-12-29T06:10:00+09:00",
   "amedas_station_code": "21312",
   "field_sources": {
    "temp_c": "jma",
