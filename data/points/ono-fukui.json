@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T06:00:57+09:00",
- "generated_at_epoch_ms": 1798491657000,
- "current_updated_at": "2026-12-29T06:50:50+09:00",
- "current_updated_at_epoch_ms": 1798494650000,
+ "generated_at": "2026-12-29T07:00:56+09:00",
+ "generated_at_epoch_ms": 1798495256000,
  "point": {
   "id": "ono-fukui",
   "name": "大野",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.0,
-  "apparent_temp_c": -1.0,
-  "weather_code": 63,
-  "wind_speed_kmh": 2.9,
+  "apparent_temp_c": -0.9,
+  "weather_code": 61,
+  "wind_speed_kmh": 2.5,
   "wind_direction_deg": 315.0,
   "humidity_pct": 100,
-  "pressure_hpa": 1021.0,
-  "dew_point_c": 0.9,
-  "observed_at": "2026-12-29T06:40:00+09:00",
+  "pressure_hpa": 1021.1,
+  "dew_point_c": 1.1,
+  "observed_at": "2026-12-29T06:50:00+09:00",
   "amedas_station_code": "57121",
   "field_sources": {
    "temp_c": "jma",
@@ -45,15 +43,23 @@
  "warnings": {
   "area_code": "180010",
   "area_name": "嶺北",
-  "issued_at": "2026-12-29T04:58:00+09:00",
+  "issued_at": "2026-12-29T06:03:00+09:00",
   "office": "福井地方気象台",
-  "headline": "嶺北では、土砂災害に注意してください。福井県では、高波や竜巻などの激しい突風、落雷に注意してください。",
+  "headline": "嶺北では、土砂災害や大雪、電線等への着雪に注意してください。福井県では、強風や高波、竜巻などの激しい突風、落雷に注意してください。",
   "items": [
    {
     "name": "大雨注意報",
     "code": "10",
     "status": "継続",
     "notes": []
+   },
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
    },
    {
     "name": "雷注意報",
@@ -65,9 +71,21 @@
     ]
    },
    {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   },
+   {
     "name": "波浪注意報",
     "code": "16",
     "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "着雪注意報",
+    "code": "26",
+    "status": "発表",
     "notes": []
    }
   ],

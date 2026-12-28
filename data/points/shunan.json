@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T06:00:57+09:00",
- "generated_at_epoch_ms": 1798491657000,
- "current_updated_at": "2026-12-29T06:50:50+09:00",
- "current_updated_at_epoch_ms": 1798494650000,
+ "generated_at": "2026-12-29T07:00:56+09:00",
+ "generated_at_epoch_ms": 1798495256000,
  "point": {
   "id": "shunan",
   "name": "周南",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.8,
-  "apparent_temp_c": 0.9,
-  "weather_code": 1,
-  "wind_speed_kmh": 4.0,
+  "apparent_temp_c": 0.6,
+  "weather_code": 0,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 22.5,
   "humidity_pct": 85,
-  "pressure_hpa": 1023.8,
-  "dew_point_c": -0.5,
-  "observed_at": "2026-12-29T06:40:00+09:00",
+  "pressure_hpa": 1024.4,
+  "dew_point_c": -1.0,
+  "observed_at": "2026-12-29T06:50:00+09:00",
   "amedas_station_code": "81386",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,20 @@
  "warnings": {
   "area_code": "350020",
   "area_name": "中部",
-  "issued_at": "2026-12-29T04:58:00+09:00",
+  "issued_at": "2026-12-29T06:59:00+09:00",
   "office": "下関地方気象台",
-  "headline": "山口県では、強風に注意してください。",
+  "headline": "山口県では、強風や濃霧による視程障害に注意してください。東部では、高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
     "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "濃霧注意報",
+    "code": "20",
+    "status": "発表",
     "notes": []
    }
   ],
@@ -62,7 +66,7 @@
  },
  "today": {
   "date": "2026-12-29",
-  "weather_code": 2,
+  "weather_code": 1,
   "temp_max_c": 10.0,
   "temp_min_c": 0.2,
   "precip_prob_max_pct": 10,
@@ -70,7 +74,7 @@
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 10.5,
   "humidity_avg_pct": 69,
-  "jma_weather_code": "211",
+  "jma_weather_code": "101",
   "sunrise": "2026-12-29T07:17",
   "sunset": "2026-12-29T17:11",
   "field_sources": {
@@ -147,7 +151,7 @@
  "days": [
   {
    "date": "2026-12-29",
-   "weather_code": 2,
+   "weather_code": 1,
    "temp_max_c": 10.0,
    "temp_min_c": 0.2,
    "precip_prob_max_pct": 10,
@@ -155,7 +159,7 @@
    "uv_index_max": 3.4,
    "wind_speed_max_kmh": 10.5,
    "humidity_avg_pct": 69,
-   "jma_weather_code": "211",
+   "jma_weather_code": "101",
    "sunrise": "2026-12-29T07:17",
    "sunset": "2026-12-29T17:11",
    "field_sources": {

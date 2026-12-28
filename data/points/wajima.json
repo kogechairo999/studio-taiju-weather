@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T06:00:57+09:00",
- "generated_at_epoch_ms": 1798491657000,
- "current_updated_at": "2026-12-29T06:50:50+09:00",
- "current_updated_at_epoch_ms": 1798494650000,
+ "generated_at": "2026-12-29T07:00:56+09:00",
+ "generated_at_epoch_ms": 1798495256000,
  "point": {
   "id": "wajima",
   "name": "輪島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.0,
-  "apparent_temp_c": 2.5,
-  "weather_code": 55,
-  "wind_speed_kmh": 4.7,
+  "apparent_temp_c": 2.0,
+  "weather_code": 61,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 112.5,
   "humidity_pct": 96,
   "pressure_hpa": 1018.3,
-  "dew_point_c": 2.5,
-  "observed_at": "2026-12-29T06:40:00+09:00",
+  "dew_point_c": 2.2,
+  "observed_at": "2026-12-29T06:50:00+09:00",
   "amedas_station_code": "56052",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "170020",
   "area_name": "能登",
-  "issued_at": "2026-12-29T04:58:00+09:00",
+  "issued_at": "2026-12-29T06:05:00+09:00",
   "office": "金沢地方気象台",
   "headline": "石川県では、強風や高波、竜巻などの激しい突風、落雷に注意してください。加賀では、なだれに注意してください。",
   "items": [
