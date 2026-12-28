@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T07:40:44+09:00",
- "current_updated_at_epoch_ms": 1798497644000,
+ "current_updated_at": "2026-12-29T07:50:56+09:00",
+ "current_updated_at_epoch_ms": 1798498256000,
  "point": {
   "id": "musashi",
   "name": "武蔵",
@@ -23,7 +23,7 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 7.1,
+  "temp_c": 6.7,
   "apparent_temp_c": null,
   "weather_code": 2,
   "wind_speed_kmh": 10.8,
@@ -31,7 +31,7 @@
   "humidity_pct": 85.3,
   "pressure_hpa": 1023.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-29T07:30:00+09:00",
+  "observed_at": "2026-12-29T07:40:00+09:00",
   "amedas_station_code": "83126",
   "field_sources": {
    "temp_c": "jma",
