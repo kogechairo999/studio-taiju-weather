@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T04:30:52+09:00",
- "current_updated_at_epoch_ms": 1798486252000,
+ "current_updated_at": "2026-12-29T04:40:37+09:00",
+ "current_updated_at_epoch_ms": 1798486837000,
  "point": {
   "id": "susa",
   "name": "須佐",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.2,
+  "temp_c": 7.9,
   "apparent_temp_c": 5.3,
   "weather_code": 51,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 59,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 61,
   "pressure_hpa": 1022.1,
   "dew_point_c": 3.9,
-  "observed_at": "2026-12-29T04:20:00+09:00",
+  "observed_at": "2026-12-29T04:30:00+09:00",
   "amedas_station_code": "81011",
   "field_sources": {
    "temp_c": "jma",
