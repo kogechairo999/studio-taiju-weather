@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "tsuyama",
   "name": "津山",
@@ -580,7 +578,7 @@
    "wind_direction_deg": 353,
    "dew_point_c": 1.8,
    "pressure_hpa": 1021.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -593,7 +591,7 @@
    "wind_direction_deg": 360,
    "dew_point_c": 2.8,
    "pressure_hpa": 1022.3,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 12,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -606,7 +604,7 @@
    "wind_direction_deg": 180,
    "dew_point_c": 2.9,
    "pressure_hpa": 1022.8,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 16,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -619,7 +617,7 @@
    "wind_direction_deg": 81,
    "dew_point_c": 2.8,
    "pressure_hpa": 1023.0,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 16,
    "precip_mm": 0.3,
    "weather_code": 51,
    "source": "open-meteo"
@@ -632,7 +630,7 @@
    "wind_direction_deg": 351,
    "dew_point_c": 2.6,
    "pressure_hpa": 1023.3,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 13,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -645,7 +643,7 @@
    "wind_direction_deg": 337,
    "dew_point_c": 2.3,
    "pressure_hpa": 1023.2,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -658,7 +656,7 @@
    "wind_direction_deg": 231,
    "dew_point_c": 2.0,
    "pressure_hpa": 1023.2,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -671,7 +669,7 @@
    "wind_direction_deg": 259,
    "dew_point_c": 1.5,
    "pressure_hpa": 1023.0,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"

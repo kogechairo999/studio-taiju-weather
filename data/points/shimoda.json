@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "shimoda",
   "name": "下田",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "220020",
   "area_name": "伊豆",
-  "issued_at": "2026-12-28T10:58:00+09:00",
+  "issued_at": "2026-12-28T12:04:00+09:00",
   "office": "静岡地方気象台",
-  "headline": "伊豆では、強風に注意してください。",
+  "headline": "中部、伊豆、西部では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
@@ -1094,7 +1092,7 @@
    "wind_direction_deg": 320,
    "dew_point_c": 2.2,
    "pressure_hpa": 1022.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1107,7 +1105,7 @@
    "wind_direction_deg": 355,
    "dew_point_c": 2.2,
    "pressure_hpa": 1023.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1120,7 +1118,7 @@
    "wind_direction_deg": 60,
    "dew_point_c": 1.8,
    "pressure_hpa": 1024.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1133,7 +1131,7 @@
    "wind_direction_deg": 77,
    "dew_point_c": 2.0,
    "pressure_hpa": 1024.3,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1146,7 +1144,7 @@
    "wind_direction_deg": 90,
    "dew_point_c": 2.0,
    "pressure_hpa": 1023.6,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1185,7 +1183,7 @@
    "wind_direction_deg": 163,
    "dew_point_c": 2.8,
    "pressure_hpa": 1022.0,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1198,7 +1196,7 @@
    "wind_direction_deg": 184,
    "dew_point_c": 3.1,
    "pressure_hpa": 1022.2,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1211,7 +1209,7 @@
    "wind_direction_deg": 221,
    "dew_point_c": 3.5,
    "pressure_hpa": 1022.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1224,7 +1222,7 @@
    "wind_direction_deg": 266,
    "dew_point_c": 3.7,
    "pressure_hpa": 1023.1,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1237,7 +1235,7 @@
    "wind_direction_deg": 305,
    "dew_point_c": 3.2,
    "pressure_hpa": 1023.7,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1250,7 +1248,7 @@
    "wind_direction_deg": 333,
    "dew_point_c": 2.6,
    "pressure_hpa": 1023.9,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1263,7 +1261,7 @@
    "wind_direction_deg": 345,
    "dew_point_c": 1.9,
    "pressure_hpa": 1024.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 13,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1276,7 +1274,7 @@
    "wind_direction_deg": 337,
    "dew_point_c": 0.7,
    "pressure_hpa": 1024.0,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 14,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1289,7 +1287,7 @@
    "wind_direction_deg": 332,
    "dew_point_c": -0.6,
    "pressure_hpa": 1023.9,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 12,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"

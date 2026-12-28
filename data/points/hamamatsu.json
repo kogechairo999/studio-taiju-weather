@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "hamamatsu",
   "name": "浜松",
@@ -44,11 +42,18 @@
  },
  "warnings": {
   "area_code": "220040",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "西部",
+  "issued_at": "2026-12-28T12:04:00+09:00",
+  "office": "静岡地方気象台",
+  "headline": "中部、伊豆、西部では、強風に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "継続",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

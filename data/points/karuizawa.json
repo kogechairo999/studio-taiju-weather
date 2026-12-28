@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "karuizawa",
   "name": "軽井沢",
@@ -44,11 +42,18 @@
  },
  "warnings": {
   "area_code": "200020",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "中部",
+  "issued_at": "2026-12-28T12:02:00+09:00",
+  "office": "長野地方気象台",
+  "headline": "中部では、強風に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
@@ -814,7 +819,7 @@
    "wind_direction_deg": 257,
    "dew_point_c": -3.4,
    "pressure_hpa": 1018.2,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -827,7 +832,7 @@
    "wind_direction_deg": 257,
    "dew_point_c": -3.1,
    "pressure_hpa": 1017.3,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -840,7 +845,7 @@
    "wind_direction_deg": 260,
    "dew_point_c": -3.6,
    "pressure_hpa": 1015.8,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -866,7 +871,7 @@
    "wind_direction_deg": 283,
    "dew_point_c": -3.9,
    "pressure_hpa": 1015.0,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -879,7 +884,7 @@
    "wind_direction_deg": 280,
    "dew_point_c": -4.8,
    "pressure_hpa": 1015.4,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 6,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -892,7 +897,7 @@
    "wind_direction_deg": 280,
    "dew_point_c": -5.9,
    "pressure_hpa": 1016.0,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -918,7 +923,7 @@
    "wind_direction_deg": 282,
    "dew_point_c": -5.6,
    "pressure_hpa": 1017.5,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -931,7 +936,7 @@
    "wind_direction_deg": 278,
    "dew_point_c": -6.5,
    "pressure_hpa": 1017.9,
-   "precip_prob_pct": 5,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -944,7 +949,7 @@
    "wind_direction_deg": 276,
    "dew_point_c": -6.1,
    "pressure_hpa": 1018.3,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -957,7 +962,7 @@
    "wind_direction_deg": 276,
    "dew_point_c": -6.2,
    "pressure_hpa": 1018.6,
-   "precip_prob_pct": 8,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -970,7 +975,7 @@
    "wind_direction_deg": 274,
    "dew_point_c": -6.2,
    "pressure_hpa": 1019.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -983,7 +988,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -6.8,
    "pressure_hpa": 1019.4,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -996,7 +1001,7 @@
    "wind_direction_deg": 297,
    "dew_point_c": -6.7,
    "pressure_hpa": 1020.3,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1009,7 +1014,7 @@
    "wind_direction_deg": 266,
    "dew_point_c": -6.5,
    "pressure_hpa": 1021.5,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

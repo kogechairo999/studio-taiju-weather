@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "oyama",
   "name": "小山",
@@ -892,7 +890,7 @@
    "wind_direction_deg": 225,
    "dew_point_c": 1.6,
    "pressure_hpa": 1014.0,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -905,7 +903,7 @@
    "wind_direction_deg": 230,
    "dew_point_c": 1.9,
    "pressure_hpa": 1014.7,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -918,7 +916,7 @@
    "wind_direction_deg": 279,
    "dew_point_c": -0.0,
    "pressure_hpa": 1015.6,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -931,7 +929,7 @@
    "wind_direction_deg": 277,
    "dew_point_c": -1.0,
    "pressure_hpa": 1016.2,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -944,7 +942,7 @@
    "wind_direction_deg": 261,
    "dew_point_c": -1.4,
    "pressure_hpa": 1016.6,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -970,7 +968,7 @@
    "wind_direction_deg": 267,
    "dew_point_c": -1.4,
    "pressure_hpa": 1017.6,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

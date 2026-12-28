@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "kisarazu",
   "name": "木更津",
@@ -985,7 +983,7 @@
    "wind_direction_deg": 336,
    "dew_point_c": 0.9,
    "pressure_hpa": 1017.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -998,7 +996,7 @@
    "wind_direction_deg": 320,
    "dew_point_c": 1.5,
    "pressure_hpa": 1018.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1011,7 +1009,7 @@
    "wind_direction_deg": 298,
    "dew_point_c": 1.4,
    "pressure_hpa": 1018.3,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1024,7 +1022,7 @@
    "wind_direction_deg": 320,
    "dew_point_c": -0.2,
    "pressure_hpa": 1019.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1037,7 +1035,7 @@
    "wind_direction_deg": 329,
    "dew_point_c": -0.4,
    "pressure_hpa": 1019.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1297,7 +1295,7 @@
    "wind_direction_deg": 84,
    "dew_point_c": -2.0,
    "pressure_hpa": 1024.7,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1310,7 +1308,7 @@
    "wind_direction_deg": 74,
    "dew_point_c": -1.6,
    "pressure_hpa": 1024.3,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T12:00:53+09:00",
- "generated_at_epoch_ms": 1798426853000,
- "current_updated_at": "2026-12-28T12:10:38+09:00",
- "current_updated_at_epoch_ms": 1798427438000,
+ "generated_at": "2026-12-28T12:11:43+09:00",
+ "generated_at_epoch_ms": 1798427503000,
  "point": {
   "id": "atsugi",
   "name": "厚木",
@@ -899,7 +897,7 @@
    "wind_direction_deg": 49,
    "dew_point_c": 1.0,
    "pressure_hpa": 1013.9,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -912,7 +910,7 @@
    "wind_direction_deg": 17,
    "dew_point_c": 1.9,
    "pressure_hpa": 1014.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -925,7 +923,7 @@
    "wind_direction_deg": 343,
    "dew_point_c": 1.7,
    "pressure_hpa": 1015.6,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -938,7 +936,7 @@
    "wind_direction_deg": 328,
    "dew_point_c": 0.7,
    "pressure_hpa": 1016.5,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -951,7 +949,7 @@
    "wind_direction_deg": 324,
    "dew_point_c": -1.9,
    "pressure_hpa": 1017.1,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
