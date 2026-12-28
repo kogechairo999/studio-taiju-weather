@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T15:40:37+09:00",
- "current_updated_at_epoch_ms": 1798440037000,
+ "current_updated_at": "2026-12-28T15:50:39+09:00",
+ "current_updated_at_epoch_ms": 1798440639000,
  "point": {
   "id": "aniai",
   "name": "阿仁合",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.8,
+  "temp_c": 0.5,
   "apparent_temp_c": -5.3,
   "weather_code": 2,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 94,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 95,
   "pressure_hpa": 1013.6,
   "dew_point_c": -4.3,
-  "observed_at": "2026-12-28T15:30:00+09:00",
+  "observed_at": "2026-12-28T15:40:00+09:00",
   "amedas_station_code": "32311",
   "field_sources": {
    "temp_c": "jma",
