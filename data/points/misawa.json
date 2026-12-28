@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-28T19:20:56+09:00",
- "current_updated_at_epoch_ms": 1798453256000,
+ "current_updated_at": "2026-12-28T19:28:06+09:00",
+ "current_updated_at_epoch_ms": 1798453686000,
  "point": {
   "id": "misawa",
   "name": "三沢",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.6,
+  "temp_c": -0.7,
   "apparent_temp_c": -3.4,
   "weather_code": 51,
   "wind_speed_kmh": 7.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1012.8,
   "dew_point_c": -0.8,
-  "observed_at": "2026-12-28T19:10:00+09:00",
+  "observed_at": "2026-12-28T19:20:00+09:00",
   "amedas_station_code": "31506",
   "field_sources": {
    "temp_c": "jma",
