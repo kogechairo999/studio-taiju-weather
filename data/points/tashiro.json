@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T02:10:45+09:00",
- "current_updated_at_epoch_ms": 1798477845000,
+ "current_updated_at": "2026-12-29T02:20:42+09:00",
+ "current_updated_at_epoch_ms": 1798478442000,
  "point": {
   "id": "tashiro",
   "name": "田代",
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1024.3,
   "dew_point_c": 5.2,
-  "observed_at": "2026-12-29T02:00:00+09:00",
+  "observed_at": "2026-12-29T02:10:00+09:00",
   "amedas_station_code": "88536",
   "field_sources": {
    "temp_c": "jma",
