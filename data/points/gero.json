@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T05:01:08+09:00",
- "generated_at_epoch_ms": 1798488068000,
- "current_updated_at": "2026-12-29T05:50:40+09:00",
- "current_updated_at_epoch_ms": 1798491040000,
+ "generated_at": "2026-12-29T06:00:57+09:00",
+ "generated_at_epoch_ms": 1798491657000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.6,
-  "apparent_temp_c": -3.9,
-  "weather_code": 75,
+  "apparent_temp_c": -4.1,
+  "weather_code": 73,
   "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 180.0,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 96,
-  "pressure_hpa": 1021.0,
-  "dew_point_c": -1.5,
-  "observed_at": "2026-12-29T05:40:00+09:00",
+  "pressure_hpa": 1021.2,
+  "dew_point_c": -1.6,
+  "observed_at": "2026-12-29T05:50:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "210020",
   "area_name": "飛騨地方",
-  "issued_at": "2026-12-29T04:58:00+09:00",
+  "issued_at": "2026-12-29T05:16:00+09:00",
   "office": "岐阜地方気象台",
-  "headline": "岐阜県では、大雪や落雷、電線等への着雪に注意してください。美濃地方では、なだれに注意してください。",
+  "headline": "岐阜県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -65,6 +63,12 @@
      "突風",
      "ひょう"
     ]
+   },
+   {
+    "name": "なだれ注意報",
+    "code": "22",
+    "status": "発表",
+    "notes": []
    },
    {
     "name": "着雪注意報",
