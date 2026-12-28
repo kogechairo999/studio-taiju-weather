@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T22:00:56+09:00",
  "generated_at_epoch_ms": 1798462856000,
+ "current_updated_at": "2026-12-28T22:08:03+09:00",
+ "current_updated_at_epoch_ms": 1798463283000,
  "point": {
   "id": "satsumasendai",
   "name": "薩摩川内",
@@ -27,7 +29,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 1024.7,
   "dew_point_c": 4.5,
-  "observed_at": "2026-12-28T21:50:00+09:00",
+  "observed_at": "2026-12-28T22:00:00+09:00",
   "amedas_station_code": "88151",
   "field_sources": {
    "temp_c": "jma",
