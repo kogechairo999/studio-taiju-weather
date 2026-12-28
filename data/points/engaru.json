@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-28T20:20:54+09:00",
- "current_updated_at_epoch_ms": 1798456854000,
+ "current_updated_at": "2026-12-28T20:30:53+09:00",
+ "current_updated_at_epoch_ms": 1798457453000,
  "point": {
   "id": "engaru",
   "name": "遠軽",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -13.9,
+  "temp_c": -14.7,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 88,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 92,
   "pressure_hpa": 1013.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-28T20:10:00+09:00",
+  "observed_at": "2026-12-28T20:20:00+09:00",
   "amedas_station_code": "17306",
   "field_sources": {
    "temp_c": "jma",
