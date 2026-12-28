@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T14:57:13+09:00",
- "generated_at_epoch_ms": 1798437433000,
+ "generated_at": "2026-12-28T15:07:35+09:00",
+ "generated_at_epoch_ms": 1798438055000,
  "point": {
   "id": "itoigawa",
   "name": "糸魚川",
@@ -20,14 +20,14 @@
  ],
  "current": {
   "temp_c": 8.5,
-  "apparent_temp_c": 1.3,
+  "apparent_temp_c": 1.4,
   "weather_code": 51,
-  "wind_speed_kmh": 14.8,
+  "wind_speed_kmh": 19.4,
   "wind_direction_deg": 225.0,
   "humidity_pct": 48,
-  "pressure_hpa": 1016.1,
-  "dew_point_c": 1.7,
-  "observed_at": "2026-12-28T14:50:00+09:00",
+  "pressure_hpa": 1016.2,
+  "dew_point_c": 1.9,
+  "observed_at": "2026-12-28T15:00:00+09:00",
   "amedas_station_code": "54711",
   "field_sources": {
    "temp_c": "jma",
