@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T07:20:41+09:00",
- "current_updated_at_epoch_ms": 1798496441000,
+ "current_updated_at": "2026-12-29T07:30:52+09:00",
+ "current_updated_at_epoch_ms": 1798497052000,
  "point": {
   "id": "miyagijima-island",
   "name": "宮城島",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.3,
+  "temp_c": 15.4,
   "apparent_temp_c": 11.6,
   "weather_code": 0,
-  "wind_speed_kmh": 16.6,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 45.0,
-  "humidity_pct": 69,
+  "humidity_pct": 68,
   "pressure_hpa": 1024.3,
   "dew_point_c": 9.0,
-  "observed_at": "2026-12-29T07:10:00+09:00",
+  "observed_at": "2026-12-29T07:20:00+09:00",
   "amedas_station_code": "91166",
   "field_sources": {
    "temp_c": "jma",
