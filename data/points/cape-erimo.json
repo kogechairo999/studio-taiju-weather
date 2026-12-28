@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T16:20:51+09:00",
  "generated_at_epoch_ms": 1798442451000,
- "current_updated_at": "2026-12-29T05:04:12+09:00",
- "current_updated_at_epoch_ms": 1798488252000,
+ "current_updated_at": "2026-12-29T05:10:42+09:00",
+ "current_updated_at_epoch_ms": 1798488642000,
  "point": {
   "id": "cape-erimo",
   "name": "えりも岬",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.6,
+  "temp_c": -2.0,
   "apparent_temp_c": -4.6,
   "weather_code": 3,
-  "wind_speed_kmh": 33.8,
+  "wind_speed_kmh": 28.1,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 46,
+  "humidity_pct": 43,
   "pressure_hpa": 1011.9,
   "dew_point_c": -2.8,
-  "observed_at": "2026-12-29T04:50:00+09:00",
+  "observed_at": "2026-12-29T05:00:00+09:00",
   "amedas_station_code": "22391",
   "field_sources": {
    "temp_c": "jma",
