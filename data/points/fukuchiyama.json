@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T16:00:52+09:00",
- "generated_at_epoch_ms": 1798441252000,
- "current_updated_at": "2026-12-28T16:50:41+09:00",
- "current_updated_at_epoch_ms": 1798444241000,
+ "generated_at": "2026-12-28T17:00:55+09:00",
+ "generated_at_epoch_ms": 1798444855000,
  "point": {
   "id": "fukuchiyama",
   "name": "福知山",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.2,
-  "apparent_temp_c": 3.5,
-  "weather_code": 1,
-  "wind_speed_kmh": 4.3,
+  "temp_c": 6.1,
+  "apparent_temp_c": 3.0,
+  "weather_code": 3,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 247.5,
-  "humidity_pct": 65,
-  "pressure_hpa": 1021.2,
-  "dew_point_c": -0.1,
-  "observed_at": "2026-12-28T16:40:00+09:00",
+  "humidity_pct": 66,
+  "pressure_hpa": 1021.6,
+  "dew_point_c": 0.3,
+  "observed_at": "2026-12-28T16:50:00+09:00",
   "amedas_station_code": "61187",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "260020",
   "area_name": "北部",
-  "issued_at": "2026-12-28T10:58:00+09:00",
+  "issued_at": "2026-12-28T16:58:00+09:00",
   "office": "京都地方気象台",
   "headline": "京都府では、高波に注意してください。北部では、落雷に注意してください。",
   "items": [
@@ -83,7 +81,7 @@
   "sunset": "2026-12-28T16:54",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -99,8 +97,8 @@
  "tomorrow": {
   "date": "2026-12-29",
   "weather_code": 80,
-  "temp_max_c": 8.0,
-  "temp_min_c": 0.0,
+  "temp_max_c": 7.0,
+  "temp_min_c": 1.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.0,
@@ -121,8 +119,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 0.0,
-  "temp_min_prev_diff_c": 2.1
+  "temp_max_prev_diff_c": -1.0,
+  "temp_min_prev_diff_c": 3.1
  },
  "day_after_tomorrow": {
   "date": "2026-12-30",
@@ -149,8 +147,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.8,
-  "temp_min_prev_diff_c": 1.9
+  "temp_max_prev_diff_c": 2.8,
+  "temp_min_prev_diff_c": 0.9
  },
  "days": [
   {
@@ -168,7 +166,7 @@
    "sunset": "2026-12-28T16:54",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -184,8 +182,8 @@
   {
    "date": "2026-12-29",
    "weather_code": 80,
-   "temp_max_c": 8.0,
-   "temp_min_c": 0.0,
+   "temp_max_c": 7.0,
+   "temp_min_c": 1.0,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.0,
@@ -206,8 +204,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.0,
-   "temp_min_prev_diff_c": 2.1
+   "temp_max_prev_diff_c": -1.0,
+   "temp_min_prev_diff_c": 3.1
   },
   {
    "date": "2026-12-30",
@@ -234,8 +232,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.8,
-   "temp_min_prev_diff_c": 1.9
+   "temp_max_prev_diff_c": 2.8,
+   "temp_min_prev_diff_c": 0.9
   },
   {
    "date": "2026-12-31",
@@ -270,7 +268,7 @@
    "weather_code": 85,
    "temp_max_c": 8.4,
    "temp_min_c": -0.4,
-   "precip_prob_max_pct": 60,
+   "precip_prob_max_pct": 70,
    "precip_sum_mm": 14.5,
    "uv_index_max": 3.2,
    "wind_speed_max_kmh": 30.2,
