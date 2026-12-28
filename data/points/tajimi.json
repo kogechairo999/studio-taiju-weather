@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T13:00:53+09:00",
- "generated_at_epoch_ms": 1798430453000,
- "current_updated_at": "2026-12-28T13:50:39+09:00",
- "current_updated_at_epoch_ms": 1798433439000,
+ "generated_at": "2026-12-28T14:00:51+09:00",
+ "generated_at_epoch_ms": 1798434051000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 7.1,
-  "apparent_temp_c": 2.3,
+  "apparent_temp_c": 3.2,
   "weather_code": 0,
   "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 45.0,
+  "wind_direction_deg": 337.5,
   "humidity_pct": 44,
-  "pressure_hpa": 1021.2,
-  "dew_point_c": -2.6,
-  "observed_at": "2026-12-28T13:40:00+09:00",
+  "pressure_hpa": 1020.6,
+  "dew_point_c": -2.1,
+  "observed_at": "2026-12-28T13:50:00+09:00",
   "amedas_station_code": "52606",
   "field_sources": {
    "temp_c": "jma",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T13:00:53+09:00",
- "generated_at_epoch_ms": 1798430453000,
- "current_updated_at": "2026-12-28T13:50:39+09:00",
- "current_updated_at_epoch_ms": 1798433439000,
+ "generated_at": "2026-12-28T14:00:51+09:00",
+ "generated_at_epoch_ms": 1798434051000,
  "point": {
   "id": "nayoro",
   "name": "名寄",
@@ -24,12 +22,12 @@
   "temp_c": -4.6,
   "apparent_temp_c": -9.5,
   "weather_code": 3,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 202.5,
   "humidity_pct": 100,
-  "pressure_hpa": 1012.9,
-  "dew_point_c": -9.8,
-  "observed_at": "2026-12-28T13:40:00+09:00",
+  "pressure_hpa": 1013.3,
+  "dew_point_c": -10.0,
+  "observed_at": "2026-12-28T13:50:00+09:00",
   "amedas_station_code": "12181",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "012010",
   "area_name": "上川地方",
-  "issued_at": "2026-12-28T10:23:00+09:00",
+  "issued_at": "2026-12-28T13:37:00+09:00",
   "office": "旭川地方気象台",
-  "headline": "上川地方では、なだれに注意してください。",
+  "headline": "上川・留萌地方では、なだれに注意してください。",
   "items": [
    {
     "name": "なだれ注意報",
