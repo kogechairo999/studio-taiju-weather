@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-28T17:00:55+09:00",
- "generated_at_epoch_ms": 1798444855000,
- "current_updated_at": "2026-12-28T17:50:41+09:00",
- "current_updated_at_epoch_ms": 1798447841000,
+ "generated_at": "2026-12-28T18:01:10+09:00",
+ "generated_at_epoch_ms": 1798448470000,
  "point": {
   "id": "chofu",
   "name": "調布",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.5,
-  "apparent_temp_c": 5.0,
+  "apparent_temp_c": 3.9,
   "weather_code": 0,
-  "wind_speed_kmh": 0.4,
-  "wind_direction_deg": 22.5,
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 47,
-  "pressure_hpa": 1016.5,
-  "dew_point_c": -1.0,
-  "observed_at": "2026-12-28T17:40:00+09:00",
+  "pressure_hpa": 1017.2,
+  "dew_point_c": -1.2,
+  "observed_at": "2026-12-28T17:50:00+09:00",
   "amedas_station_code": "44116",
   "field_sources": {
    "temp_c": "jma",
@@ -44,24 +42,11 @@
  },
  "warnings": {
   "area_code": "130010",
-  "area_name": "東京地方",
-  "issued_at": "2026-12-28T16:57:00+09:00",
-  "office": "気象庁",
-  "headline": "東京地方、伊豆諸島北部、伊豆諸島南部では、強風や高波に注意してください。伊豆諸島南部では、落雷に注意してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
