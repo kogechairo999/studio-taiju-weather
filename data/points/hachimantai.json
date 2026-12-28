@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T12:15:49+09:00",
- "current_updated_at_epoch_ms": 1798427749000,
+ "current_updated_at": "2026-12-28T12:20:57+09:00",
+ "current_updated_at_epoch_ms": 1798428057000,
  "point": {
   "id": "hachimantai",
   "name": "八幡平",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1013.7,
   "dew_point_c": -7.0,
-  "observed_at": "2026-12-28T12:00:00+09:00",
+  "observed_at": "2026-12-28T12:10:00+09:00",
   "amedas_station_code": "32266",
   "field_sources": {
    "temp_c": "jma",
