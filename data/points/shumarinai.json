@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T09:10:39+09:00",
- "current_updated_at_epoch_ms": 1798416639000,
+ "current_updated_at": "2026-12-28T09:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798417239000,
  "point": {
   "id": "shumarinai",
   "name": "朱鞠内",
@@ -29,7 +29,7 @@
   "humidity_pct": 95,
   "pressure_hpa": 1013.8,
   "dew_point_c": -12.4,
-  "observed_at": "2026-12-28T09:00:00+09:00",
+  "observed_at": "2026-12-28T09:10:00+09:00",
   "amedas_station_code": "15041",
   "field_sources": {
    "temp_c": "jma",

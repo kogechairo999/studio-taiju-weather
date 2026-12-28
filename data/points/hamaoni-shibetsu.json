@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T09:10:39+09:00",
- "current_updated_at_epoch_ms": 1798416639000,
+ "current_updated_at": "2026-12-28T09:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798417239000,
  "point": {
   "id": "hamaoni-shibetsu",
   "name": "浜鬼志別",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.7,
+  "temp_c": -8.5,
   "apparent_temp_c": -17.2,
   "weather_code": 1,
   "wind_speed_kmh": 11.2,
@@ -29,7 +29,7 @@
   "humidity_pct": 85,
   "pressure_hpa": 1012.1,
   "dew_point_c": -16.8,
-  "observed_at": "2026-12-28T09:00:00+09:00",
+  "observed_at": "2026-12-28T09:10:00+09:00",
   "amedas_station_code": "11076",
   "field_sources": {
    "temp_c": "jma",
