@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T10:20:39+09:00",
- "current_updated_at_epoch_ms": 1798420839000,
+ "current_updated_at": "2026-12-28T10:30:53+09:00",
+ "current_updated_at_epoch_ms": 1798421453000,
  "point": {
   "id": "misho",
   "name": "御荘",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.1,
+  "temp_c": 10.3,
   "apparent_temp_c": 4.4,
   "weather_code": 1,
   "wind_speed_kmh": 11.5,
@@ -29,7 +29,7 @@
   "humidity_pct": 52,
   "pressure_hpa": 1023.7,
   "dew_point_c": 2.8,
-  "observed_at": "2026-12-28T10:10:00+09:00",
+  "observed_at": "2026-12-28T10:20:00+09:00",
   "amedas_station_code": "73516",
   "field_sources": {
    "temp_c": "jma",
