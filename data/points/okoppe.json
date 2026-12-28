@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-28T07:38:06+09:00",
  "generated_at_epoch_ms": 1798411086000,
- "current_updated_at": "2026-12-28T11:12:55+09:00",
- "current_updated_at_epoch_ms": 1798423975000,
+ "current_updated_at": "2026-12-28T11:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798424439000,
  "point": {
   "id": "okoppe",
   "name": "興部",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.0,
+  "temp_c": -3.6,
   "apparent_temp_c": -13.3,
   "weather_code": 3,
   "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 72,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 71,
   "pressure_hpa": 1013.5,
   "dew_point_c": -12.9,
-  "observed_at": "2026-12-28T11:00:00+09:00",
+  "observed_at": "2026-12-28T11:10:00+09:00",
   "amedas_station_code": "17076",
   "field_sources": {
    "temp_c": "jma",
