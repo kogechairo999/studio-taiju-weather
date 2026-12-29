@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T20:10:44+09:00",
- "current_updated_at_epoch_ms": 1798542644000,
+ "current_updated_at": "2026-12-29T20:20:50+09:00",
+ "current_updated_at_epoch_ms": 1798543250000,
  "point": {
   "id": "shibecha",
   "name": "標茶",
@@ -29,7 +29,7 @@
   "humidity_pct": 93,
   "pressure_hpa": 1014.2,
   "dew_point_c": -12.1,
-  "observed_at": "2026-12-29T20:00:00+09:00",
+  "observed_at": "2026-12-29T20:10:00+09:00",
   "amedas_station_code": "19151",
   "field_sources": {
    "temp_c": "jma",
