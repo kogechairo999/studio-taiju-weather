@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:00:55+09:00",
- "generated_at_epoch_ms": 1798549255000,
- "current_updated_at": "2026-12-29T22:50:46+09:00",
- "current_updated_at_epoch_ms": 1798552246000,
+ "generated_at": "2026-12-29T22:52:58+09:00",
+ "generated_at_epoch_ms": 1798552378000,
  "point": {
   "id": "shimoda",
   "name": "下田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 8.5,
-  "apparent_temp_c": 3.5,
+  "apparent_temp_c": 3.4,
   "weather_code": 0,
   "wind_speed_kmh": 41.8,
   "wind_direction_deg": 270.0,
   "humidity_pct": 64,
-  "pressure_hpa": 1018.6,
-  "dew_point_c": 2.1,
+  "pressure_hpa": 1019.0,
+  "dew_point_c": 1.8,
   "observed_at": "2026-12-29T22:40:00+09:00",
   "amedas_station_code": "50561",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "220020",
   "area_name": "伊豆",
-  "issued_at": "2026-12-29T16:58:00+09:00",
+  "issued_at": "2026-12-29T22:09:00+09:00",
   "office": "静岡地方気象台",
   "headline": "中部、伊豆、西部では、強風や高波に注意してください。",
   "items": [
@@ -239,12 +237,12 @@
    "date": "2027-01-01",
    "weather_code": 65,
    "temp_max_c": 16.0,
-   "temp_min_c": 4.5,
+   "temp_min_c": 4.3,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 46.8,
    "uv_index_max": 3.3,
-   "wind_speed_max_kmh": 43.0,
-   "humidity_avg_pct": 63,
+   "wind_speed_max_kmh": 46.0,
+   "humidity_avg_pct": 64,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:51",
    "sunset": "2027-01-01T16:43",
@@ -261,18 +259,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 0.6,
-   "temp_min_prev_diff_c": -2.7
+   "temp_min_prev_diff_c": -2.9
   },
   {
    "date": "2027-01-02",
    "weather_code": 1,
    "temp_max_c": 7.4,
-   "temp_min_c": 4.0,
+   "temp_min_c": 3.8,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 40.9,
-   "humidity_avg_pct": 57,
+   "wind_speed_max_kmh": 42.1,
+   "humidity_avg_pct": 56,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:51",
    "sunset": "2027-01-02T16:44",
@@ -294,13 +292,13 @@
   {
    "date": "2027-01-03",
    "weather_code": 0,
-   "temp_max_c": 7.7,
-   "temp_min_c": 4.9,
+   "temp_max_c": 7.9,
+   "temp_min_c": 5.0,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 38.0,
-   "humidity_avg_pct": 55,
+   "wind_speed_max_kmh": 38.3,
+   "humidity_avg_pct": 58,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T06:51",
    "sunset": "2027-01-03T16:45",
@@ -316,18 +314,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.3,
-   "temp_min_prev_diff_c": 0.9
+   "temp_max_prev_diff_c": 0.5,
+   "temp_min_prev_diff_c": 1.2
   },
   {
    "date": "2027-01-04",
-   "weather_code": 1,
-   "temp_max_c": 8.1,
-   "temp_min_c": 4.5,
+   "weather_code": 0,
+   "temp_max_c": 8.5,
+   "temp_min_c": 4.9,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.7,
-   "wind_speed_max_kmh": 36.8,
+   "wind_speed_max_kmh": 36.6,
    "humidity_avg_pct": 63,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T06:51",
@@ -344,8 +342,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": -0.4
+   "temp_max_prev_diff_c": 0.6,
+   "temp_min_prev_diff_c": -0.1
   },
   {
    "date": "2027-01-05",
@@ -372,8 +370,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.9,
-   "temp_min_prev_diff_c": 1.2
+   "temp_max_prev_diff_c": 0.5,
+   "temp_min_prev_diff_c": 0.8
   }
  ],
  "hourly": [

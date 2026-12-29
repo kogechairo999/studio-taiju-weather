@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:00:55+09:00",
- "generated_at_epoch_ms": 1798549255000,
- "current_updated_at": "2026-12-29T22:50:46+09:00",
- "current_updated_at_epoch_ms": 1798552246000,
+ "generated_at": "2026-12-29T22:52:58+09:00",
+ "generated_at_epoch_ms": 1798552378000,
  "point": {
   "id": "yurihonjo",
   "name": "由利本荘",
@@ -261,12 +259,12 @@
    "date": "2027-01-01",
    "weather_code": 85,
    "temp_max_c": 8.8,
-   "temp_min_c": -2.9,
+   "temp_min_c": -2.2,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 20.2,
+   "precip_sum_mm": 19.5,
    "uv_index_max": 0.8,
-   "wind_speed_max_kmh": 47.0,
-   "humidity_avg_pct": 77,
+   "wind_speed_max_kmh": 47.2,
+   "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-01T06:59",
    "sunset": "2027-01-01T16:26",
@@ -283,17 +281,17 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -0.7,
-   "temp_min_prev_diff_c": -0.5
+   "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2027-01-02",
    "weather_code": 85,
-   "temp_max_c": 0.2,
+   "temp_max_c": 0.4,
    "temp_min_c": -2.1,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 6.7,
+   "precip_sum_mm": 6.9,
    "uv_index_max": 1.8,
-   "wind_speed_max_kmh": 47.7,
+   "wind_speed_max_kmh": 48.7,
    "humidity_avg_pct": 69,
    "jma_weather_code": null,
    "sunrise": "2027-01-02T06:59",
@@ -310,19 +308,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -8.6,
-   "temp_min_prev_diff_c": 0.8
+   "temp_max_prev_diff_c": -8.4,
+   "temp_min_prev_diff_c": 0.1
   },
   {
    "date": "2027-01-03",
    "weather_code": 85,
-   "temp_max_c": 0.3,
-   "temp_min_c": -1.5,
+   "temp_max_c": 0.7,
+   "temp_min_c": -1.1,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 6.5,
+   "precip_sum_mm": 6.7,
    "uv_index_max": 1.1,
-   "wind_speed_max_kmh": 43.2,
-   "humidity_avg_pct": 69,
+   "wind_speed_max_kmh": 46.2,
+   "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-03T06:59",
    "sunset": "2027-01-03T16:28",
@@ -338,19 +336,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.1,
-   "temp_min_prev_diff_c": 0.6
+   "temp_max_prev_diff_c": 0.3,
+   "temp_min_prev_diff_c": 1.0
   },
   {
    "date": "2027-01-04",
    "weather_code": 85,
    "temp_max_c": 1.8,
-   "temp_min_c": 0.1,
+   "temp_min_c": 0.5,
    "precip_prob_max_pct": 80,
    "precip_sum_mm": 2.3,
    "uv_index_max": 1.2,
-   "wind_speed_max_kmh": 33.6,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 34.4,
+   "humidity_avg_pct": 66,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T06:59",
    "sunset": "2027-01-04T16:28",
@@ -366,7 +364,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.5,
+   "temp_max_prev_diff_c": 1.1,
    "temp_min_prev_diff_c": 1.6
   },
   {
@@ -395,7 +393,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 0.0,
-   "temp_min_prev_diff_c": -6.9
+   "temp_min_prev_diff_c": -7.3
   }
  ],
  "hourly": [
