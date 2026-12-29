@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T07:00:56+09:00",
  "generated_at_epoch_ms": 1798581656000,
- "current_updated_at": "2026-12-30T07:10:46+09:00",
- "current_updated_at_epoch_ms": 1798582246000,
+ "current_updated_at": "2026-12-30T07:20:44+09:00",
+ "current_updated_at_epoch_ms": 1798582844000,
  "point": {
   "id": "maebashi",
   "name": "前橋",
@@ -29,7 +29,7 @@
   "humidity_pct": 70,
   "pressure_hpa": 1023.7,
   "dew_point_c": -3.0,
-  "observed_at": "2026-12-30T07:00:00+09:00",
+  "observed_at": "2026-12-30T07:10:00+09:00",
   "amedas_station_code": "42251",
   "field_sources": {
    "temp_c": "jma",
