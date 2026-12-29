@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T20:00:57+09:00",
- "generated_at_epoch_ms": 1798542057000,
- "current_updated_at": "2026-12-29T20:50:45+09:00",
- "current_updated_at_epoch_ms": 1798545045000,
+ "generated_at": "2026-12-29T21:01:10+09:00",
+ "generated_at_epoch_ms": 1798545670000,
  "point": {
   "id": "beppu",
   "name": "別府",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 8.4,
-  "apparent_temp_c": 3.1,
+  "apparent_temp_c": 2.8,
   "weather_code": 0,
-  "wind_speed_kmh": 8.6,
+  "wind_speed_kmh": 10.1,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 63,
-  "pressure_hpa": 1027.7,
-  "dew_point_c": 1.5,
-  "observed_at": "2026-12-29T20:40:00+09:00",
+  "humidity_pct": 61,
+  "pressure_hpa": 1028.2,
+  "dew_point_c": 0.7,
+  "observed_at": "2026-12-29T20:50:00+09:00",
   "amedas_station_code": "83216",
   "field_sources": {
    "temp_c": "jma",
@@ -44,24 +42,11 @@
  },
  "warnings": {
   "area_code": "440010",
-  "area_name": "中部",
-  "issued_at": "2026-12-29T16:58:00+09:00",
-  "office": "大分地方気象台",
-  "headline": "中部、北部、南部では、強風に注意してください。中部、北部では、高波に注意してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
@@ -270,7 +255,7 @@
    "temp_min_c": 1.0,
    "precip_prob_max_pct": 40,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 3.5,
+   "uv_index_max": 3.7,
    "wind_speed_max_kmh": 23.5,
    "humidity_avg_pct": 62,
    "jma_weather_code": null,
@@ -298,7 +283,7 @@
    "temp_min_c": 1.8,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 2.5,
+   "uv_index_max": 3.4,
    "wind_speed_max_kmh": 23.7,
    "humidity_avg_pct": 63,
    "jma_weather_code": null,
@@ -326,7 +311,7 @@
    "temp_min_c": 2.1,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.6,
-   "uv_index_max": 2.8,
+   "uv_index_max": 2.5,
    "wind_speed_max_kmh": 15.9,
    "humidity_avg_pct": 66,
    "jma_weather_code": null,
@@ -354,7 +339,7 @@
    "temp_min_c": 3.4,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 2.5,
+   "uv_index_max": 1.0,
    "wind_speed_max_kmh": 15.8,
    "humidity_avg_pct": 67,
    "jma_weather_code": null,
