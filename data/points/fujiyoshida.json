@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T04:00:57+09:00",
  "generated_at_epoch_ms": 1798570857000,
+ "current_updated_at": "2026-12-30T04:13:48+09:00",
+ "current_updated_at_epoch_ms": 1798571628000,
  "point": {
   "id": "fujiyoshida",
   "name": "富士吉田",
@@ -27,7 +29,7 @@
   "humidity_pct": 55,
   "pressure_hpa": 1023.1,
   "dew_point_c": -10.0,
-  "observed_at": "2026-12-30T03:50:00+09:00",
+  "observed_at": "2026-12-30T04:00:00+09:00",
   "amedas_station_code": "49256",
   "field_sources": {
    "temp_c": "jma",
