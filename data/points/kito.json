@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T22:10:45+09:00",
- "current_updated_at_epoch_ms": 1798549845000,
+ "current_updated_at": "2026-12-29T22:20:48+09:00",
+ "current_updated_at_epoch_ms": 1798550448000,
  "point": {
   "id": "kito",
   "name": "木頭",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.5,
+  "temp_c": -0.1,
   "apparent_temp_c": 4.8,
   "weather_code": 0,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 92,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 91,
   "pressure_hpa": 1021.0,
   "dew_point_c": -0.7,
-  "observed_at": "2026-12-29T22:00:00+09:00",
+  "observed_at": "2026-12-29T22:10:00+09:00",
   "amedas_station_code": "71251",
   "field_sources": {
    "temp_c": "jma",
