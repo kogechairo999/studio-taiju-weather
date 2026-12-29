@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T13:52:03+09:00",
- "generated_at_epoch_ms": 1798519923000,
- "current_updated_at": "2026-12-29T14:00:04+09:00",
- "current_updated_at_epoch_ms": 1798520404000,
+ "generated_at": "2026-12-29T14:01:04+09:00",
+ "generated_at_epoch_ms": 1798520464000,
  "point": {
   "id": "maizuru",
   "name": "舞鶴",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 19.8,
   "wind_direction_deg": 270.0,
   "humidity_pct": 57,
-  "pressure_hpa": 1021.3,
-  "dew_point_c": 0.9,
+  "pressure_hpa": 1021.4,
+  "dew_point_c": 0.7,
   "observed_at": "2026-12-29T13:50:00+09:00",
   "amedas_station_code": "61111",
   "field_sources": {
