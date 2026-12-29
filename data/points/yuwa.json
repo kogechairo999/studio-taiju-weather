@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T10:20:43+09:00",
- "current_updated_at_epoch_ms": 1798507243000,
+ "current_updated_at": "2026-12-29T10:30:53+09:00",
+ "current_updated_at_epoch_ms": 1798507853000,
  "point": {
   "id": "yuwa",
   "name": "雄和",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.5,
+  "temp_c": -1.4,
   "apparent_temp_c": -5.1,
   "weather_code": 2,
   "wind_speed_kmh": 7.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 73,
   "pressure_hpa": 1019.1,
   "dew_point_c": -5.9,
-  "observed_at": "2026-12-29T10:10:00+09:00",
+  "observed_at": "2026-12-29T10:20:00+09:00",
   "amedas_station_code": "32451",
   "field_sources": {
    "temp_c": "jma",
