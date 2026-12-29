@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T17:50:43+09:00",
- "current_updated_at_epoch_ms": 1798534243000,
+ "current_updated_at": "2026-12-29T18:05:17+09:00",
+ "current_updated_at_epoch_ms": 1798535117000,
  "point": {
   "id": "kasari",
   "name": "笠利",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 15.8,
+  "temp_c": 15.5,
   "apparent_temp_c": 14.6,
   "weather_code": 2,
   "wind_speed_kmh": 8.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 56,
   "pressure_hpa": 1024.6,
   "dew_point_c": 8.4,
-  "observed_at": "2026-12-29T17:40:00+09:00",
+  "observed_at": "2026-12-29T17:50:00+09:00",
   "amedas_station_code": "88821",
   "field_sources": {
    "temp_c": "jma",
