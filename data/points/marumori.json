@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
- "current_updated_at": "2026-12-30T04:20:44+09:00",
- "current_updated_at_epoch_ms": 1798572044000,
+ "current_updated_at": "2026-12-30T04:30:56+09:00",
+ "current_updated_at_epoch_ms": 1798572656000,
  "point": {
   "id": "marumori",
   "name": "丸森",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.1,
+  "temp_c": -3.3,
   "apparent_temp_c": -4.5,
   "weather_code": 0,
   "wind_speed_kmh": 2.9,
@@ -29,7 +29,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 1020.0,
   "dew_point_c": -2.7,
-  "observed_at": "2026-12-30T04:10:00+09:00",
+  "observed_at": "2026-12-30T04:20:00+09:00",
   "amedas_station_code": "34506",
   "field_sources": {
    "temp_c": "jma",
