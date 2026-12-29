@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "tajimi",
   "name": "多治見",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.5,
-  "apparent_temp_c": -0.4,
+  "temp_c": 1.6,
+  "apparent_temp_c": -0.5,
   "weather_code": 0,
-  "wind_speed_kmh": 3.2,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 93,
-  "pressure_hpa": 1023.1,
+  "humidity_pct": 94,
+  "pressure_hpa": 1023.2,
   "dew_point_c": 1.5,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "52606",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "210010",
   "area_name": "美濃地方",
-  "issued_at": "2026-12-29T22:15:00+09:00",
+  "issued_at": "2026-12-29T22:57:00+09:00",
   "office": "岐阜地方気象台",
   "headline": "飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷やなだれに注意してください。",
   "items": [

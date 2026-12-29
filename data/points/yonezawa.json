@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "yonezawa",
   "name": "米沢",
@@ -22,12 +22,12 @@
   "temp_c": -1.2,
   "apparent_temp_c": -4.5,
   "weather_code": 73,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 100,
-  "pressure_hpa": 1020.7,
+  "pressure_hpa": 1020.8,
   "dew_point_c": -2.2,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "35552",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "060020",
   "area_name": "置賜",
-  "issued_at": "2026-12-29T16:57:00+09:00",
+  "issued_at": "2026-12-29T22:57:00+09:00",
   "office": "山形地方気象台",
   "headline": "庄内では、風雪に注意してください。山形県では、高波や落雷に注意してください。",
   "items": [

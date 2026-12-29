@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "ishigaki",
   "name": "石垣",
@@ -22,12 +22,12 @@
   "temp_c": 20.1,
   "apparent_temp_c": 19.9,
   "weather_code": 61,
-  "wind_speed_kmh": 20.9,
+  "wind_speed_kmh": 23.0,
   "wind_direction_deg": 90.0,
-  "humidity_pct": 93,
+  "humidity_pct": 92,
   "pressure_hpa": 1020.9,
   "dew_point_c": 18.9,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "94081",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "474010",
   "area_name": "石垣島地方",
-  "issued_at": "2026-12-29T16:58:00+09:00",
+  "issued_at": "2026-12-29T22:58:00+09:00",
   "office": "石垣島地方気象台",
   "headline": "八重山地方では、高波に注意してください。",
   "items": [

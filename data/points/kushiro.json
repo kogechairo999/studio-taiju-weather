@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "kushiro",
   "name": "釧路",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.6,
-  "apparent_temp_c": -13.5,
+  "temp_c": -12.0,
+  "apparent_temp_c": -13.4,
   "weather_code": 1,
-  "wind_speed_kmh": 13.0,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 83,
+  "humidity_pct": 81,
   "pressure_hpa": 1012.9,
-  "dew_point_c": -13.3,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "dew_point_c": -13.1,
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "19432",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "014020",
   "area_name": "釧路地方",
-  "issued_at": "2026-12-29T16:57:00+09:00",
+  "issued_at": "2026-12-29T22:57:00+09:00",
   "office": "釧路地方気象台",
   "headline": "釧路・根室地方では、強風に注意してください。",
   "items": [

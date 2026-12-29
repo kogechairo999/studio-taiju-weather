@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "uji",
   "name": "宇治",
@@ -20,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.8,
-  "apparent_temp_c": 0.6,
+  "apparent_temp_c": 0.5,
   "weather_code": 0,
-  "wind_speed_kmh": 6.8,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 270.0,
   "humidity_pct": 57,
   "pressure_hpa": 1025.5,
   "dew_point_c": -2.0,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "61326",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "260010",
   "area_name": "南部",
-  "issued_at": "2026-12-29T16:58:00+09:00",
+  "issued_at": "2026-12-29T22:57:00+09:00",
   "office": "京都地方気象台",
   "headline": "北部では、強風に注意してください。京都府では、高波や落雷に注意してください。",
   "items": [

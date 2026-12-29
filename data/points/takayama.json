@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T22:52:58+09:00",
- "generated_at_epoch_ms": 1798552378000,
+ "generated_at": "2026-12-29T23:03:55+09:00",
+ "generated_at_epoch_ms": 1798553035000,
  "point": {
   "id": "takayama",
   "name": "高山",
@@ -20,21 +20,21 @@
  ],
  "current": {
   "temp_c": -0.1,
-  "apparent_temp_c": -3.7,
+  "apparent_temp_c": -3.8,
   "weather_code": 73,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 98,
-  "pressure_hpa": 1023.6,
-  "dew_point_c": -1.6,
-  "observed_at": "2026-12-29T22:40:00+09:00",
+  "wind_speed_kmh": 0.0,
+  "wind_direction_deg": 198,
+  "humidity_pct": 99,
+  "pressure_hpa": 1023.7,
+  "dew_point_c": -1.7,
+  "observed_at": "2026-12-29T22:50:00+09:00",
   "amedas_station_code": "52146",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma",
    "pressure_hpa": "open-meteo",
    "dew_point_c": "open-meteo"
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "210020",
   "area_name": "飛騨地方",
-  "issued_at": "2026-12-29T22:15:00+09:00",
+  "issued_at": "2026-12-29T22:57:00+09:00",
   "office": "岐阜地方気象台",
   "headline": "飛騨地方では、大雪や電線等への着雪に注意してください。岐阜県では、落雷やなだれに注意してください。",
   "items": [
