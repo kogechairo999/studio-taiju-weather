@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:00:58+09:00",
  "generated_at_epoch_ms": 1798556458000,
- "current_updated_at": "2026-12-30T00:20:43+09:00",
- "current_updated_at_epoch_ms": 1798557643000,
+ "current_updated_at": "2026-12-30T00:31:00+09:00",
+ "current_updated_at_epoch_ms": 1798558260000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.5,
+  "temp_c": 5.2,
   "apparent_temp_c": 3.4,
   "weather_code": 0,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 67.5,
+  "wind_speed_kmh": 4.7,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 71,
   "pressure_hpa": 1027.6,
   "dew_point_c": -1.1,
-  "observed_at": "2026-12-30T00:10:00+09:00",
+  "observed_at": "2026-12-30T00:20:00+09:00",
   "amedas_station_code": "81428",
   "field_sources": {
    "temp_c": "jma",

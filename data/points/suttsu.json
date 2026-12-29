@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
+ "current_updated_at": "2026-12-30T00:31:00+09:00",
+ "current_updated_at_epoch_ms": 1798558260000,
  "point": {
   "id": "suttsu",
   "name": "寿都",
@@ -19,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -6.0,
+  "temp_c": -5.8,
   "apparent_temp_c": -12.0,
   "weather_code": 85,
   "wind_speed_kmh": 28.1,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 86,
+  "humidity_pct": 82,
   "pressure_hpa": 1016.3,
   "dew_point_c": -10.9,
-  "observed_at": "2026-12-30T00:10:00+09:00",
+  "observed_at": "2026-12-30T00:20:00+09:00",
   "amedas_station_code": "16252",
   "field_sources": {
    "temp_c": "jma",

@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
+ "current_updated_at": "2026-12-30T00:31:00+09:00",
+ "current_updated_at_epoch_ms": 1798558260000,
  "point": {
   "id": "hirose",
   "name": "広瀬",
@@ -22,12 +24,12 @@
   "temp_c": -0.5,
   "apparent_temp_c": -2.5,
   "weather_code": 0,
-  "wind_speed_kmh": 2.9,
+  "wind_speed_kmh": 3.2,
   "wind_direction_deg": 157.5,
   "humidity_pct": 100,
   "pressure_hpa": 1027.9,
   "dew_point_c": -3.1,
-  "observed_at": "2026-12-30T00:10:00+09:00",
+  "observed_at": "2026-12-30T00:20:00+09:00",
   "amedas_station_code": "81231",
   "field_sources": {
    "temp_c": "jma",
