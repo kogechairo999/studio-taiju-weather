@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T17:40:43+09:00",
- "current_updated_at_epoch_ms": 1798533643000,
+ "current_updated_at": "2026-12-29T17:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798534243000,
  "point": {
   "id": "kikaijima-island",
   "name": "喜界島",
@@ -29,7 +29,7 @@
   "humidity_pct": 55,
   "pressure_hpa": 1024.6,
   "dew_point_c": 8.4,
-  "observed_at": "2026-12-29T17:30:00+09:00",
+  "observed_at": "2026-12-29T17:40:00+09:00",
   "amedas_station_code": "88851",
   "field_sources": {
    "temp_c": "jma",
