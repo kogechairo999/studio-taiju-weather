@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T19:00:53+09:00",
  "generated_at_epoch_ms": 1798538453000,
- "current_updated_at": "2026-12-29T19:07:08+09:00",
- "current_updated_at_epoch_ms": 1798538828000,
+ "current_updated_at": "2026-12-29T19:10:48+09:00",
+ "current_updated_at_epoch_ms": 1798539048000,
  "point": {
   "id": "matsue",
   "name": "松江",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.4,
+  "temp_c": 5.9,
   "apparent_temp_c": 1.4,
   "weather_code": 2,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 70,
+  "wind_speed_kmh": 16.6,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 64,
   "pressure_hpa": 1026.3,
   "dew_point_c": -1.2,
-  "observed_at": "2026-12-29T18:50:00+09:00",
+  "observed_at": "2026-12-29T19:00:00+09:00",
   "amedas_station_code": "68132",
   "field_sources": {
    "temp_c": "jma",

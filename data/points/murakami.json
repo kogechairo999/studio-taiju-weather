@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T19:07:08+09:00",
- "current_updated_at_epoch_ms": 1798538828000,
+ "current_updated_at": "2026-12-29T19:10:48+09:00",
+ "current_updated_at_epoch_ms": 1798539048000,
  "point": {
   "id": "murakami",
   "name": "村上",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1016.0,
   "dew_point_c": -4.0,
-  "observed_at": "2026-12-29T18:50:00+09:00",
+  "observed_at": "2026-12-29T19:00:00+09:00",
   "amedas_station_code": "54086",
   "field_sources": {
    "temp_c": "jma",

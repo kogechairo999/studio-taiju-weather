@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T19:00:53+09:00",
  "generated_at_epoch_ms": 1798538453000,
- "current_updated_at": "2026-12-29T19:07:08+09:00",
- "current_updated_at_epoch_ms": 1798538828000,
+ "current_updated_at": "2026-12-29T19:10:48+09:00",
+ "current_updated_at_epoch_ms": 1798539048000,
  "point": {
   "id": "takayama",
   "name": "高山",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.4,
+  "temp_c": 0.5,
   "apparent_temp_c": -3.6,
   "weather_code": 73,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 3.2,
   "wind_direction_deg": 22.5,
   "humidity_pct": 96,
   "pressure_hpa": 1022.3,
   "dew_point_c": -1.5,
-  "observed_at": "2026-12-29T18:50:00+09:00",
+  "observed_at": "2026-12-29T19:00:00+09:00",
   "amedas_station_code": "52146",
   "field_sources": {
    "temp_c": "jma",
