@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T18:00:56+09:00",
  "generated_at_epoch_ms": 1798534856000,
- "current_updated_at": "2026-12-29T18:20:46+09:00",
- "current_updated_at_epoch_ms": 1798536046000,
+ "current_updated_at": "2026-12-29T18:30:57+09:00",
+ "current_updated_at_epoch_ms": 1798536657000,
  "point": {
   "id": "marugame",
   "name": "丸亀",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.2,
+  "temp_c": 8.1,
   "apparent_temp_c": 1.8,
   "weather_code": 0,
-  "wind_speed_kmh": 20.2,
+  "wind_speed_kmh": 23.8,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 49,
+  "humidity_pct": 47,
   "pressure_hpa": 1025.2,
   "dew_point_c": -0.4,
-  "observed_at": "2026-12-29T18:10:00+09:00",
+  "observed_at": "2026-12-29T18:20:00+09:00",
   "amedas_station_code": "72111",
   "field_sources": {
    "temp_c": "jma",
