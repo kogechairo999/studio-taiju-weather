@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T16:00:53+09:00",
- "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798530644000,
+ "generated_at": "2026-12-29T17:00:54+09:00",
+ "generated_at_epoch_ms": 1798531254000,
  "point": {
   "id": "nobeoka",
   "name": "延岡",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 10.7,
-  "apparent_temp_c": 8.6,
+  "apparent_temp_c": 7.8,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
+  "wind_speed_kmh": 15.1,
   "wind_direction_deg": 270.0,
   "humidity_pct": 45,
-  "pressure_hpa": 1023.1,
+  "pressure_hpa": 1024.0,
   "dew_point_c": -0.5,
-  "observed_at": "2026-12-29T16:40:00+09:00",
+  "observed_at": "2026-12-29T16:50:00+09:00",
   "amedas_station_code": "87141",
   "field_sources": {
    "temp_c": "jma",
@@ -56,9 +54,9 @@
  "today": {
   "date": "2026-12-29",
   "weather_code": 0,
-  "temp_max_c": 14.0,
+  "temp_max_c": 12.9,
   "temp_min_c": 5.7,
-  "precip_prob_max_pct": 10,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.7,
   "wind_speed_max_kmh": 14.0,
@@ -68,7 +66,7 @@
   "sunset": "2026-12-29T17:15",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -78,20 +76,20 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.5,
+  "temp_max_prev_diff_c": 0.4,
   "temp_min_prev_diff_c": 2.9
  },
  "tomorrow": {
   "date": "2026-12-30",
-  "weather_code": 0,
+  "weather_code": 2,
   "temp_max_c": 12.0,
   "temp_min_c": 1.0,
-  "precip_prob_max_pct": 20,
+  "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.6,
   "wind_speed_max_kmh": 9.6,
   "humidity_avg_pct": 63,
-  "jma_weather_code": "100",
+  "jma_weather_code": "111",
   "sunrise": "2026-12-30T07:14",
   "sunset": "2026-12-30T17:16",
   "field_sources": {
@@ -106,7 +104,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -2.0,
+  "temp_max_prev_diff_c": -0.9,
   "temp_min_prev_diff_c": -4.7
  },
  "day_after_tomorrow": {
@@ -114,7 +112,7 @@
   "weather_code": 61,
   "temp_max_c": 17.7,
   "temp_min_c": 8.8,
-  "precip_prob_max_pct": 90,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 26.4,
   "uv_index_max": 0.2,
   "wind_speed_max_kmh": 16.1,
@@ -141,9 +139,9 @@
   {
    "date": "2026-12-29",
    "weather_code": 0,
-   "temp_max_c": 14.0,
+   "temp_max_c": 12.9,
    "temp_min_c": 5.7,
-   "precip_prob_max_pct": 10,
+   "precip_prob_max_pct": 0,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.7,
    "wind_speed_max_kmh": 14.0,
@@ -153,7 +151,7 @@
    "sunset": "2026-12-29T17:15",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -163,20 +161,20 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.5,
+   "temp_max_prev_diff_c": 0.4,
    "temp_min_prev_diff_c": 2.9
   },
   {
    "date": "2026-12-30",
-   "weather_code": 0,
+   "weather_code": 2,
    "temp_max_c": 12.0,
    "temp_min_c": 1.0,
-   "precip_prob_max_pct": 20,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.6,
    "wind_speed_max_kmh": 9.6,
    "humidity_avg_pct": 63,
-   "jma_weather_code": "100",
+   "jma_weather_code": "111",
    "sunrise": "2026-12-30T07:14",
    "sunset": "2026-12-30T17:16",
    "field_sources": {
@@ -191,7 +189,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.0,
+   "temp_max_prev_diff_c": -0.9,
    "temp_min_prev_diff_c": -4.7
   },
   {
@@ -199,7 +197,7 @@
    "weather_code": 61,
    "temp_max_c": 17.7,
    "temp_min_c": 8.8,
-   "precip_prob_max_pct": 90,
+   "precip_prob_max_pct": 80,
    "precip_sum_mm": 26.4,
    "uv_index_max": 0.2,
    "wind_speed_max_kmh": 16.1,

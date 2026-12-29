@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T16:00:53+09:00",
- "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798530644000,
+ "generated_at": "2026-12-29T17:00:54+09:00",
+ "generated_at_epoch_ms": 1798531254000,
  "point": {
   "id": "nagoya",
   "name": "名古屋",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.1,
-  "apparent_temp_c": 4.7,
+  "temp_c": 7.8,
+  "apparent_temp_c": 4.2,
   "weather_code": 1,
-  "wind_speed_kmh": 16.2,
+  "wind_speed_kmh": 15.8,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 55,
-  "pressure_hpa": 1020.3,
-  "dew_point_c": 0.8,
-  "observed_at": "2026-12-29T16:40:00+09:00",
+  "humidity_pct": 58,
+  "pressure_hpa": 1020.9,
+  "dew_point_c": 1.5,
+  "observed_at": "2026-12-29T16:50:00+09:00",
   "amedas_station_code": "51106",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "230010",
   "area_name": "西部",
-  "issued_at": "2026-12-29T10:58:00+09:00",
+  "issued_at": "2026-12-29T16:58:00+09:00",
   "office": "名古屋地方気象台",
   "headline": "愛知県では、強風や落雷に注意してください。",
   "items": [
@@ -72,7 +70,7 @@
  "today": {
   "date": "2026-12-29",
   "weather_code": 2,
-  "temp_max_c": 10.0,
+  "temp_max_c": 9.2,
   "temp_min_c": 2.0,
   "precip_prob_max_pct": 20,
   "precip_sum_mm": 0.0,
@@ -84,7 +82,7 @@
   "sunset": "2026-12-29T16:48",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -94,14 +92,14 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 3.1,
+  "temp_max_prev_diff_c": 2.3,
   "temp_min_prev_diff_c": 3.4
  },
  "tomorrow": {
   "date": "2026-12-30",
   "weather_code": 1,
-  "temp_max_c": 11.0,
-  "temp_min_c": 3.0,
+  "temp_max_c": 10.0,
+  "temp_min_c": 2.0,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.2,
@@ -122,8 +120,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
-  "temp_min_prev_diff_c": 1.0
+  "temp_max_prev_diff_c": 0.8,
+  "temp_min_prev_diff_c": 0.0
  },
  "day_after_tomorrow": {
   "date": "2026-12-31",
@@ -150,14 +148,14 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 0.4,
-  "temp_min_prev_diff_c": -1.4
+  "temp_max_prev_diff_c": 1.4,
+  "temp_min_prev_diff_c": -0.4
  },
  "days": [
   {
    "date": "2026-12-29",
    "weather_code": 2,
-   "temp_max_c": 10.0,
+   "temp_max_c": 9.2,
    "temp_min_c": 2.0,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
@@ -169,7 +167,7 @@
    "sunset": "2026-12-29T16:48",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -179,14 +177,14 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.1,
+   "temp_max_prev_diff_c": 2.3,
    "temp_min_prev_diff_c": 3.4
   },
   {
    "date": "2026-12-30",
    "weather_code": 1,
-   "temp_max_c": 11.0,
-   "temp_min_c": 3.0,
+   "temp_max_c": 10.0,
+   "temp_min_c": 2.0,
    "precip_prob_max_pct": 10,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.2,
@@ -207,8 +205,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
-   "temp_min_prev_diff_c": 1.0
+   "temp_max_prev_diff_c": 0.8,
+   "temp_min_prev_diff_c": 0.0
   },
   {
    "date": "2026-12-31",
@@ -235,8 +233,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": -1.4
+   "temp_max_prev_diff_c": 1.4,
+   "temp_min_prev_diff_c": -0.4
   },
   {
    "date": "2027-01-01",

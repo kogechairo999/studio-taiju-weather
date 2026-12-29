@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T16:00:53+09:00",
- "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798530644000,
+ "generated_at": "2026-12-29T17:00:54+09:00",
+ "generated_at_epoch_ms": 1798531254000,
  "point": {
   "id": "nayoro",
   "name": "名寄",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -7.6,
-  "apparent_temp_c": -11.4,
-  "weather_code": 85,
-  "wind_speed_kmh": 4.0,
+  "apparent_temp_c": -12.2,
+  "weather_code": 71,
+  "wind_speed_kmh": 1.8,
   "wind_direction_deg": 0.0,
   "humidity_pct": 100,
-  "pressure_hpa": 1013.9,
+  "pressure_hpa": 1013.8,
   "dew_point_c": -10.0,
-  "observed_at": "2026-12-29T16:40:00+09:00",
+  "observed_at": "2026-12-29T16:50:00+09:00",
   "amedas_station_code": "12181",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "012010",
   "area_name": "上川地方",
-  "issued_at": "2026-12-29T15:56:00+09:00",
+  "issued_at": "2026-12-29T16:57:00+09:00",
   "office": "旭川地方気象台",
   "headline": "留萌地方では、風雪に注意してください。上川・留萌地方では、高波やなだれに注意してください。",
   "items": [
@@ -63,7 +61,7 @@
  "today": {
   "date": "2026-12-29",
   "weather_code": 71,
-  "temp_max_c": -5.0,
+  "temp_max_c": -5.4,
   "temp_min_c": -14.9,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 4.2,
@@ -75,7 +73,7 @@
   "sunset": "2026-12-29T15:58",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -85,12 +83,12 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -0.6,
+  "temp_max_prev_diff_c": -1.0,
   "temp_min_prev_diff_c": -2.6
  },
  "tomorrow": {
   "date": "2026-12-30",
-  "weather_code": 71,
+  "weather_code": 85,
   "temp_max_c": -6.0,
   "temp_min_c": -10.0,
   "precip_prob_max_pct": 50,
@@ -98,7 +96,7 @@
   "uv_index_max": 1.5,
   "wind_speed_max_kmh": 11.3,
   "humidity_avg_pct": 72,
-  "jma_weather_code": "413",
+  "jma_weather_code": "204",
   "sunrise": "2026-12-30T07:05",
   "sunset": "2026-12-30T15:59",
   "field_sources": {
@@ -113,7 +111,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -1.0,
+  "temp_max_prev_diff_c": -0.6,
   "temp_min_prev_diff_c": 4.9
  },
  "day_after_tomorrow": {
@@ -148,7 +146,7 @@
   {
    "date": "2026-12-29",
    "weather_code": 71,
-   "temp_max_c": -5.0,
+   "temp_max_c": -5.4,
    "temp_min_c": -14.9,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 4.2,
@@ -160,7 +158,7 @@
    "sunset": "2026-12-29T15:58",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -170,12 +168,12 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.6,
+   "temp_max_prev_diff_c": -1.0,
    "temp_min_prev_diff_c": -2.6
   },
   {
    "date": "2026-12-30",
-   "weather_code": 71,
+   "weather_code": 85,
    "temp_max_c": -6.0,
    "temp_min_c": -10.0,
    "precip_prob_max_pct": 50,
@@ -183,7 +181,7 @@
    "uv_index_max": 1.5,
    "wind_speed_max_kmh": 11.3,
    "humidity_avg_pct": 72,
-   "jma_weather_code": "413",
+   "jma_weather_code": "204",
    "sunrise": "2026-12-30T07:05",
    "sunset": "2026-12-30T15:59",
    "field_sources": {
@@ -198,7 +196,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.0,
+   "temp_max_prev_diff_c": -0.6,
    "temp_min_prev_diff_c": 4.9
   },
   {

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T16:00:53+09:00",
- "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798530644000,
+ "generated_at": "2026-12-29T17:00:54+09:00",
+ "generated_at_epoch_ms": 1798531254000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 1.7,
-  "apparent_temp_c": -2.0,
+  "apparent_temp_c": -2.7,
   "weather_code": 1,
   "wind_speed_kmh": 1.8,
   "wind_direction_deg": 225.0,
   "humidity_pct": 94,
-  "pressure_hpa": 1020.3,
-  "dew_point_c": -3.4,
-  "observed_at": "2026-12-29T16:40:00+09:00",
+  "pressure_hpa": 1020.9,
+  "dew_point_c": -3.3,
+  "observed_at": "2026-12-29T16:50:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "210020",
   "area_name": "飛騨地方",
-  "issued_at": "2026-12-29T10:57:00+09:00",
+  "issued_at": "2026-12-29T16:58:00+09:00",
   "office": "岐阜地方気象台",
   "headline": "岐阜県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
@@ -85,20 +83,20 @@
  },
  "today": {
   "date": "2026-12-29",
-  "weather_code": 71,
-  "temp_max_c": 2.0,
+  "weather_code": 73,
+  "temp_max_c": 2.5,
   "temp_min_c": -3.2,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 5.7,
   "uv_index_max": 3.1,
   "wind_speed_max_kmh": 7.3,
   "humidity_avg_pct": 87,
-  "jma_weather_code": "402",
+  "jma_weather_code": "400",
   "sunrise": "2026-12-29T07:00",
   "sunset": "2026-12-29T16:45",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -108,13 +106,13 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 2.1,
+  "temp_max_prev_diff_c": 2.6,
   "temp_min_prev_diff_c": 3.4
  },
  "tomorrow": {
   "date": "2026-12-30",
   "weather_code": 85,
-  "temp_max_c": 3.0,
+  "temp_max_c": 4.0,
   "temp_min_c": -2.0,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 0.0,
@@ -136,7 +134,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
+  "temp_max_prev_diff_c": 1.5,
   "temp_min_prev_diff_c": 1.2
  },
  "day_after_tomorrow": {
@@ -164,26 +162,26 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 5.3,
+  "temp_max_prev_diff_c": 4.3,
   "temp_min_prev_diff_c": 1.0
  },
  "days": [
   {
    "date": "2026-12-29",
-   "weather_code": 71,
-   "temp_max_c": 2.0,
+   "weather_code": 73,
+   "temp_max_c": 2.5,
    "temp_min_c": -3.2,
    "precip_prob_max_pct": 70,
    "precip_sum_mm": 5.7,
    "uv_index_max": 3.1,
    "wind_speed_max_kmh": 7.3,
    "humidity_avg_pct": 87,
-   "jma_weather_code": "402",
+   "jma_weather_code": "400",
    "sunrise": "2026-12-29T07:00",
    "sunset": "2026-12-29T16:45",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -193,13 +191,13 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.1,
+   "temp_max_prev_diff_c": 2.6,
    "temp_min_prev_diff_c": 3.4
   },
   {
    "date": "2026-12-30",
    "weather_code": 85,
-   "temp_max_c": 3.0,
+   "temp_max_c": 4.0,
    "temp_min_c": -2.0,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 0.0,
@@ -221,7 +219,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
+   "temp_max_prev_diff_c": 1.5,
    "temp_min_prev_diff_c": 1.2
   },
   {
@@ -249,7 +247,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 5.3,
+   "temp_max_prev_diff_c": 4.3,
    "temp_min_prev_diff_c": 1.0
   },
   {

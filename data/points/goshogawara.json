@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T16:00:53+09:00",
- "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798530644000,
+ "generated_at": "2026-12-29T17:00:54+09:00",
+ "generated_at_epoch_ms": 1798531254000,
  "point": {
   "id": "goshogawara",
   "name": "五所川原",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -1.9,
-  "apparent_temp_c": -5.3,
+  "apparent_temp_c": -5.4,
   "weather_code": 2,
-  "wind_speed_kmh": 10.8,
+  "wind_speed_kmh": 8.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 95,
-  "pressure_hpa": 1017.1,
-  "dew_point_c": -6.4,
-  "observed_at": "2026-12-29T16:40:00+09:00",
+  "humidity_pct": 97,
+  "pressure_hpa": 1017.5,
+  "dew_point_c": -5.5,
+  "observed_at": "2026-12-29T16:50:00+09:00",
   "amedas_station_code": "31296",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "020010",
   "area_name": "津軽",
-  "issued_at": "2026-12-29T15:54:00+09:00",
+  "issued_at": "2026-12-29T16:57:00+09:00",
   "office": "青森地方気象台",
   "headline": "津軽では、風雪に注意してください。青森県では、大雪や高波、落雷、電線等への着雪に注意してください。津軽、三八上北では、なだれに注意してください。",
   "items": [
    {
     "name": "大雪注意報",
     "code": "12",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "降雪による交通障害"
     ]
@@ -60,13 +58,13 @@
    {
     "name": "風雪注意報",
     "code": "13",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風"
     ]
@@ -74,19 +72,19 @@
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "なだれ注意報",
     "code": "22",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "着雪注意報",
     "code": "26",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
@@ -96,20 +94,20 @@
  },
  "today": {
   "date": "2026-12-29",
-  "weather_code": 71,
-  "temp_max_c": 2.0,
+  "weather_code": 73,
+  "temp_max_c": 1.0,
   "temp_min_c": -1.6,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 1.4,
   "uv_index_max": 2.0,
   "wind_speed_max_kmh": 21.3,
   "humidity_avg_pct": 65,
-  "jma_weather_code": "217",
+  "jma_weather_code": "400",
   "sunrise": "2026-12-29T07:01",
   "sunset": "2026-12-29T16:18",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -119,7 +117,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.5,
+  "temp_max_prev_diff_c": 0.5,
   "temp_min_prev_diff_c": 2.8
  },
  "tomorrow": {
@@ -147,7 +145,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.0,
+  "temp_max_prev_diff_c": -2.0,
   "temp_min_prev_diff_c": -2.4
  },
  "day_after_tomorrow": {
@@ -181,20 +179,20 @@
  "days": [
   {
    "date": "2026-12-29",
-   "weather_code": 71,
-   "temp_max_c": 2.0,
+   "weather_code": 73,
+   "temp_max_c": 1.0,
    "temp_min_c": -1.6,
    "precip_prob_max_pct": 80,
    "precip_sum_mm": 1.4,
    "uv_index_max": 2.0,
    "wind_speed_max_kmh": 21.3,
    "humidity_avg_pct": 65,
-   "jma_weather_code": "217",
+   "jma_weather_code": "400",
    "sunrise": "2026-12-29T07:01",
    "sunset": "2026-12-29T16:18",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -204,7 +202,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.5,
+   "temp_max_prev_diff_c": 0.5,
    "temp_min_prev_diff_c": 2.8
   },
   {
@@ -232,7 +230,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.0,
+   "temp_max_prev_diff_c": -2.0,
    "temp_min_prev_diff_c": -2.4
   },
   {
