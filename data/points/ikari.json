@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
- "current_updated_at": "2026-12-30T06:40:46+09:00",
- "current_updated_at_epoch_ms": 1798580446000,
+ "current_updated_at": "2026-12-30T06:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798581046000,
  "point": {
   "id": "ikari",
   "name": "五十里",
@@ -29,7 +29,7 @@
   "humidity_pct": 90,
   "pressure_hpa": 1020.4,
   "dew_point_c": -4.4,
-  "observed_at": "2026-12-30T06:30:00+09:00",
+  "observed_at": "2026-12-30T06:40:00+09:00",
   "amedas_station_code": "41076",
   "field_sources": {
    "temp_c": "jma",
