@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T13:01:04+09:00",
- "generated_at_epoch_ms": 1798516864000,
- "current_updated_at": "2026-12-29T13:50:41+09:00",
- "current_updated_at_epoch_ms": 1798519841000,
+ "generated_at": "2026-12-29T13:52:03+09:00",
+ "generated_at_epoch_ms": 1798519923000,
  "point": {
   "id": "hikone",
   "name": "彦根",
@@ -23,12 +21,12 @@
  "current": {
   "temp_c": 9.5,
   "apparent_temp_c": 3.0,
-  "weather_code": 2,
+  "weather_code": 1,
   "wind_speed_kmh": 29.2,
   "wind_direction_deg": 292.5,
   "humidity_pct": 51,
   "pressure_hpa": 1020.3,
-  "dew_point_c": 0.4,
+  "dew_point_c": 0.6,
   "observed_at": "2026-12-29T13:40:00+09:00",
   "amedas_station_code": "60131",
   "field_sources": {
