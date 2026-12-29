@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T01:27:56+09:00",
  "generated_at_epoch_ms": 1798561676000,
- "current_updated_at": "2026-12-30T01:40:46+09:00",
- "current_updated_at_epoch_ms": 1798562446000,
+ "current_updated_at": "2026-12-30T01:50:49+09:00",
+ "current_updated_at_epoch_ms": 1798563049000,
  "point": {
   "id": "utsunomiya",
   "name": "宇都宮",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 3.1,
+  "temp_c": 3.0,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 25.9,
+  "wind_speed_kmh": 28.4,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 60,
+  "humidity_pct": 61,
   "pressure_hpa": 1020.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T01:30:00+09:00",
+  "observed_at": "2026-12-30T01:40:00+09:00",
   "amedas_station_code": "41277",
   "field_sources": {
    "temp_c": "jma",

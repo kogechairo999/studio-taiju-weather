@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
- "current_updated_at": "2026-12-30T01:40:46+09:00",
- "current_updated_at_epoch_ms": 1798562446000,
+ "current_updated_at": "2026-12-30T01:50:49+09:00",
+ "current_updated_at_epoch_ms": 1798563049000,
  "point": {
   "id": "ota-19376",
   "name": "太田",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.3,
+  "temp_c": -8.8,
   "apparent_temp_c": -17.2,
   "weather_code": 0,
-  "wind_speed_kmh": 15.1,
+  "wind_speed_kmh": 13.3,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 63,
+  "humidity_pct": 64,
   "pressure_hpa": 1012.4,
   "dew_point_c": -16.2,
-  "observed_at": "2026-12-30T01:30:00+09:00",
+  "observed_at": "2026-12-30T01:40:00+09:00",
   "amedas_station_code": "19376",
   "field_sources": {
    "temp_c": "jma",
