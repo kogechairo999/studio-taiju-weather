@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T23:40:47+09:00",
- "current_updated_at_epoch_ms": 1798555247000,
+ "current_updated_at": "2026-12-29T23:50:47+09:00",
+ "current_updated_at_epoch_ms": 1798555847000,
  "point": {
   "id": "hateruma",
   "name": "波照間",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 20.3,
+  "temp_c": 20.4,
   "apparent_temp_c": 20.8,
   "weather_code": 51,
-  "wind_speed_kmh": 20.5,
+  "wind_speed_kmh": 18.0,
   "wind_direction_deg": 112.5,
   "humidity_pct": 93,
   "pressure_hpa": 1021.8,
   "dew_point_c": 16.8,
-  "observed_at": "2026-12-29T23:30:00+09:00",
+  "observed_at": "2026-12-29T23:40:00+09:00",
   "amedas_station_code": "94116",
   "field_sources": {
    "temp_c": "jma",
