@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T09:01:02+09:00",
  "generated_at_epoch_ms": 1798502462000,
- "current_updated_at": "2026-12-29T09:30:53+09:00",
- "current_updated_at_epoch_ms": 1798504253000,
+ "current_updated_at": "2026-12-29T09:40:44+09:00",
+ "current_updated_at_epoch_ms": 1798504844000,
  "point": {
   "id": "shizuoka",
   "name": "静岡",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.4,
+  "temp_c": 10.5,
   "apparent_temp_c": 4.5,
   "weather_code": 0,
   "wind_speed_kmh": 16.2,
@@ -29,7 +29,7 @@
   "humidity_pct": 41,
   "pressure_hpa": 1019.0,
   "dew_point_c": 0.5,
-  "observed_at": "2026-12-29T09:20:00+09:00",
+  "observed_at": "2026-12-29T09:30:00+09:00",
   "amedas_station_code": "50331",
   "field_sources": {
    "temp_c": "jma",
