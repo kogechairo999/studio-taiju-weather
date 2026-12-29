@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T20:41:17+09:00",
- "current_updated_at_epoch_ms": 1798544477000,
+ "current_updated_at": "2026-12-29T20:50:45+09:00",
+ "current_updated_at_epoch_ms": 1798545045000,
  "point": {
   "id": "ueno",
   "name": "上野",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.4,
+  "temp_c": 5.3,
   "apparent_temp_c": 4.2,
   "weather_code": 0,
-  "wind_speed_kmh": 16.2,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 55,
+  "humidity_pct": 56,
   "pressure_hpa": 1020.0,
   "dew_point_c": -0.8,
-  "observed_at": "2026-12-29T20:30:00+09:00",
+  "observed_at": "2026-12-29T20:40:00+09:00",
   "amedas_station_code": "53112",
   "field_sources": {
    "temp_c": "jma",
