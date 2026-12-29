@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:01:02+09:00",
- "generated_at_epoch_ms": 1798502462000,
- "current_updated_at": "2026-12-29T09:50:45+09:00",
- "current_updated_at_epoch_ms": 1798505445000,
+ "generated_at": "2026-12-29T09:57:00+09:00",
+ "generated_at_epoch_ms": 1798505820000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -4.2,
-  "apparent_temp_c": -10.2,
+  "apparent_temp_c": -9.2,
   "weather_code": 85,
-  "wind_speed_kmh": 16.6,
+  "wind_speed_kmh": 18.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 68,
+  "humidity_pct": 70,
   "pressure_hpa": 1016.1,
-  "dew_point_c": -11.7,
-  "observed_at": "2026-12-29T09:40:00+09:00",
+  "dew_point_c": -10.2,
+  "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "012020",
   "area_name": "留萌地方",
-  "issued_at": "2026-12-28T16:57:00+09:00",
+  "issued_at": "2026-12-29T09:52:00+09:00",
   "office": "旭川地方気象台",
   "headline": "上川・留萌地方では、なだれに注意してください。",
   "items": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:01:02+09:00",
- "generated_at_epoch_ms": 1798502462000,
- "current_updated_at": "2026-12-29T09:50:45+09:00",
- "current_updated_at_epoch_ms": 1798505445000,
+ "generated_at": "2026-12-29T09:57:00+09:00",
+ "generated_at_epoch_ms": 1798505820000,
  "point": {
   "id": "asahikawa",
   "name": "旭川",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -6.7,
-  "apparent_temp_c": -16.1,
-  "weather_code": 3,
-  "wind_speed_kmh": 7.2,
+  "apparent_temp_c": -13.1,
+  "weather_code": 71,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 157.5,
   "humidity_pct": 79,
   "pressure_hpa": 1016.5,
-  "dew_point_c": -15.4,
-  "observed_at": "2026-12-29T09:40:00+09:00",
+  "dew_point_c": -13.5,
+  "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "12442",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "012010",
   "area_name": "上川地方",
-  "issued_at": "2026-12-28T16:57:00+09:00",
+  "issued_at": "2026-12-29T09:52:00+09:00",
   "office": "旭川地方気象台",
   "headline": "上川・留萌地方では、なだれに注意してください。",
   "items": [
