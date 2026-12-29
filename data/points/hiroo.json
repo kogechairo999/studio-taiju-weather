@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T16:07:24+09:00",
- "current_updated_at_epoch_ms": 1798528044000,
+ "current_updated_at": "2026-12-29T16:07:50+09:00",
+ "current_updated_at_epoch_ms": 1798528070000,
  "point": {
   "id": "hiroo",
   "name": "広尾",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.6,
+  "temp_c": -2.8,
   "apparent_temp_c": -5.3,
   "weather_code": 0,
-  "wind_speed_kmh": 11.9,
+  "wind_speed_kmh": 8.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 44,
+  "humidity_pct": 46,
   "pressure_hpa": 1014.4,
   "dew_point_c": -10.3,
-  "observed_at": "2026-12-29T15:50:00+09:00",
+  "observed_at": "2026-12-29T16:00:00+09:00",
   "amedas_station_code": "20751",
   "field_sources": {
    "temp_c": "jma",

@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T16:00:53+09:00",
  "generated_at_epoch_ms": 1798527653000,
- "current_updated_at": "2026-12-29T16:07:24+09:00",
- "current_updated_at_epoch_ms": 1798528044000,
+ "current_updated_at": "2026-12-29T16:07:50+09:00",
+ "current_updated_at_epoch_ms": 1798528070000,
  "point": {
   "id": "saku",
   "name": "佐久",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.7,
+  "temp_c": 4.5,
   "apparent_temp_c": -0.6,
   "weather_code": 1,
   "wind_speed_kmh": 7.2,
@@ -29,7 +29,7 @@
   "humidity_pct": 55,
   "pressure_hpa": 1015.8,
   "dew_point_c": -5.1,
-  "observed_at": "2026-12-29T15:50:00+09:00",
+  "observed_at": "2026-12-29T16:00:00+09:00",
   "amedas_station_code": "48386",
   "field_sources": {
    "temp_c": "jma",
