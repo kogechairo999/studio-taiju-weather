@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T01:27:56+09:00",
- "generated_at_epoch_ms": 1798561676000,
- "current_updated_at": "2026-12-30T01:50:49+09:00",
- "current_updated_at_epoch_ms": 1798563049000,
+ "generated_at": "2026-12-30T02:00:55+09:00",
+ "generated_at_epoch_ms": 1798563655000,
  "point": {
   "id": "nagano",
   "name": "長野",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.0,
-  "apparent_temp_c": -3.0,
+  "apparent_temp_c": -3.4,
   "weather_code": 71,
-  "wind_speed_kmh": 4.7,
+  "wind_speed_kmh": 2.5,
   "wind_direction_deg": 67.5,
   "humidity_pct": 98,
-  "pressure_hpa": 1022.7,
-  "dew_point_c": -0.6,
-  "observed_at": "2026-12-30T01:40:00+09:00",
+  "pressure_hpa": 1023.2,
+  "dew_point_c": -1.4,
+  "observed_at": "2026-12-30T01:50:00+09:00",
   "amedas_station_code": "48156",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "200010",
   "area_name": "北部",
-  "issued_at": "2026-12-29T22:57:00+09:00",
+  "issued_at": "2026-12-30T01:41:00+09:00",
   "office": "長野地方気象台",
-  "headline": "北部では、大雪や落雷に注意してください。長野県では、濃霧による視程障害に注意してください。",
+  "headline": "北部では、大雪に警戒してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
+    "name": "大雪警報",
+    "code": "06",
+    "status": "発表",
     "notes": [
      "降雪による交通障害"
     ]
