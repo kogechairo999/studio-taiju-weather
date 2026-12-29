@@ -1,8 +1,8 @@
 {
  "format_version": 1,
  "tier": "1",
- "generated_at": "2026-12-29T12:00:57+09:00",
- "generated_at_epoch_ms": 1798513257000,
+ "generated_at": "2026-12-29T13:01:04+09:00",
+ "generated_at_epoch_ms": 1798516864000,
  "run_result": "ok",
  "points_total": 303,
  "points_ok": 303,
@@ -321,9 +321,9 @@
  },
  "sources_status": {
   "jma": "ok",
-  "open-meteo": "partial",
+  "open-meteo": "ok",
   "openweather": "not_attempted",
-  "met-norway": "ok",
+  "met-norway": "not_attempted",
   "7timer": "not_attempted"
  },
  "sources_detail": {
@@ -333,15 +333,15 @@
   },
   "open-meteo": {
    "attempted": 303,
-   "ok": 297
+   "ok": 303
   },
   "openweather": {
    "attempted": 0,
    "ok": 0
   },
   "met-norway": {
-   "attempted": 6,
-   "ok": 6
+   "attempted": 0,
+   "ok": 0
   },
   "7timer": {
    "attempted": 0,
