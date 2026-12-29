@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
+ "current_updated_at": "2026-12-29T13:10:52+09:00",
+ "current_updated_at_epoch_ms": 1798517452000,
  "point": {
   "id": "rebun",
   "name": "礼文",
@@ -12,8 +14,8 @@
  },
  "sources_used": [
   "jma",
-  "met-norway",
-  "open-meteo"
+  "open-meteo",
+  "met-norway"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -21,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -7.5,
+  "temp_c": -7.3,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 77,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 79,
   "pressure_hpa": 1013.8,
   "dew_point_c": null,
-  "observed_at": "2026-12-29T12:50:00+09:00",
+  "observed_at": "2026-12-29T13:00:00+09:00",
   "amedas_station_code": "11046",
   "field_sources": {
    "temp_c": "jma",
