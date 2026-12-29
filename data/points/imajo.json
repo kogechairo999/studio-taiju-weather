@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T15:51:03+09:00",
- "current_updated_at_epoch_ms": 1798527063000,
+ "current_updated_at": "2026-12-29T16:07:24+09:00",
+ "current_updated_at_epoch_ms": 1798528044000,
  "point": {
   "id": "imajo",
   "name": "今庄",
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1020.1,
   "dew_point_c": 1.7,
-  "observed_at": "2026-12-29T15:40:00+09:00",
+  "observed_at": "2026-12-29T15:50:00+09:00",
   "amedas_station_code": "57206",
   "field_sources": {
    "temp_c": "jma",
