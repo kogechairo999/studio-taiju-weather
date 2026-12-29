@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:57:00+09:00",
- "generated_at_epoch_ms": 1798505820000,
- "current_updated_at": "2026-12-29T10:00:43+09:00",
- "current_updated_at_epoch_ms": 1798506043000,
+ "generated_at": "2026-12-29T10:04:54+09:00",
+ "generated_at_epoch_ms": 1798506294000,
  "point": {
   "id": "yokohama",
   "name": "横浜",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 10.1,
-  "apparent_temp_c": 5.6,
+  "apparent_temp_c": 6.1,
   "weather_code": 0,
   "wind_speed_kmh": 13.0,
   "wind_direction_deg": 270.0,
   "humidity_pct": 44,
-  "pressure_hpa": 1017.5,
-  "dew_point_c": -0.9,
+  "pressure_hpa": 1017.4,
+  "dew_point_c": -0.8,
   "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "46106",
   "field_sources": {

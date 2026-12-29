@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:57:00+09:00",
- "generated_at_epoch_ms": 1798505820000,
- "current_updated_at": "2026-12-29T10:00:43+09:00",
- "current_updated_at_epoch_ms": 1798506043000,
+ "generated_at": "2026-12-29T10:04:54+09:00",
+ "generated_at_epoch_ms": 1798506294000,
  "point": {
   "id": "abashiri",
   "name": "網走",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.0,
-  "apparent_temp_c": -12.4,
+  "apparent_temp_c": -11.9,
   "weather_code": 0,
   "wind_speed_kmh": 3.2,
   "wind_direction_deg": 247.5,
   "humidity_pct": 73,
-  "pressure_hpa": 1016.0,
-  "dew_point_c": -12.2,
+  "pressure_hpa": 1015.9,
+  "dew_point_c": -12.0,
   "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "17341",
   "field_sources": {
@@ -491,7 +489,7 @@
    "pressure_hpa": 1016.3,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 1,
+   "weather_code": 45,
    "source": "open-meteo"
   },
   {
@@ -647,7 +645,7 @@
    "pressure_hpa": 1013.1,
    "precip_prob_pct": 0,
    "precip_mm": 0.0,
-   "weather_code": 2,
+   "weather_code": 45,
    "source": "open-meteo"
   },
   {
@@ -660,7 +658,7 @@
    "pressure_hpa": 1013.2,
    "precip_prob_pct": 10,
    "precip_mm": 0.0,
-   "weather_code": 3,
+   "weather_code": 45,
    "source": "open-meteo"
   },
   {

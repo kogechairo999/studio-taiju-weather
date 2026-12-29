@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:57:00+09:00",
- "generated_at_epoch_ms": 1798505820000,
- "current_updated_at": "2026-12-29T10:00:43+09:00",
- "current_updated_at_epoch_ms": 1798506043000,
+ "generated_at": "2026-12-29T10:04:54+09:00",
+ "generated_at_epoch_ms": 1798506294000,
  "point": {
   "id": "mito",
   "name": "水戸",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 4.9,
-  "apparent_temp_c": 2.1,
+  "apparent_temp_c": 2.9,
   "weather_code": 0,
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 0.0,
   "humidity_pct": 70,
-  "pressure_hpa": 1017.9,
-  "dew_point_c": -2.6,
+  "pressure_hpa": 1017.8,
+  "dew_point_c": -2.3,
   "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "40201",
   "field_sources": {

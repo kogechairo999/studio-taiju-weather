@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T09:57:00+09:00",
- "generated_at_epoch_ms": 1798505820000,
- "current_updated_at": "2026-12-29T10:00:43+09:00",
- "current_updated_at_epoch_ms": 1798506043000,
+ "generated_at": "2026-12-29T10:04:54+09:00",
+ "generated_at_epoch_ms": 1798506294000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -3.6,
-  "apparent_temp_c": -17.1,
+  "apparent_temp_c": -16.2,
   "weather_code": 2,
   "wind_speed_kmh": 3.6,
   "wind_direction_deg": 337.5,
   "humidity_pct": 52,
-  "pressure_hpa": 1017.2,
-  "dew_point_c": -17.1,
+  "pressure_hpa": 1017.1,
+  "dew_point_c": -16.6,
   "observed_at": "2026-12-29T09:50:00+09:00",
   "amedas_station_code": "14163",
   "field_sources": {
@@ -45,17 +43,15 @@
  "warnings": {
   "area_code": "016010",
   "area_name": "石狩地方",
-  "issued_at": "2026-12-29T04:57:00+09:00",
+  "issued_at": "2026-12-29T09:58:00+09:00",
   "office": "札幌管区気象台",
-  "headline": "石狩・空知・後志地方では、大雪やなだれに注意してください。",
+  "headline": "石狩地方では、風雪に注意してください。石狩、空知地方では、なだれに注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "発表",
+    "notes": []
    },
    {
     "name": "なだれ注意報",
