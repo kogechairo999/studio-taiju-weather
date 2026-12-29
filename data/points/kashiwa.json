@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T00:00:58+09:00",
- "generated_at_epoch_ms": 1798556458000,
- "current_updated_at": "2026-12-30T00:50:46+09:00",
- "current_updated_at_epoch_ms": 1798559446000,
+ "generated_at": "2026-12-30T01:00:58+09:00",
+ "generated_at_epoch_ms": 1798560058000,
  "point": {
   "id": "kashiwa",
   "name": "柏",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.2,
-  "apparent_temp_c": 1.7,
+  "temp_c": 5.9,
+  "apparent_temp_c": 0.8,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 55,
-  "pressure_hpa": 1018.9,
-  "dew_point_c": -2.6,
-  "observed_at": "2026-12-30T00:40:00+09:00",
+  "humidity_pct": 49,
+  "pressure_hpa": 1020.2,
+  "dew_point_c": -2.4,
+  "observed_at": "2026-12-30T00:50:00+09:00",
   "amedas_station_code": "45061",
   "field_sources": {
    "temp_c": "jma",
