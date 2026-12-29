@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T12:58:25+09:00",
  "generated_at_epoch_ms": 1798516705000,
- "current_updated_at": "2026-12-29T23:10:46+09:00",
- "current_updated_at_epoch_ms": 1798553446000,
+ "current_updated_at": "2026-12-29T23:20:47+09:00",
+ "current_updated_at_epoch_ms": 1798554047000,
  "point": {
   "id": "awashima-island",
   "name": "粟島",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.4,
+  "temp_c": 2.5,
   "apparent_temp_c": -1.1,
   "weather_code": 51,
-  "wind_speed_kmh": 19.8,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 81,
+  "wind_speed_kmh": 18.4,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 80,
   "pressure_hpa": 1016.7,
   "dew_point_c": 1.6,
-  "observed_at": "2026-12-29T23:00:00+09:00",
+  "observed_at": "2026-12-29T23:10:00+09:00",
   "amedas_station_code": "54012",
   "field_sources": {
    "temp_c": "jma",
