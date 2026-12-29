@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T00:25:41+09:00",
  "generated_at_epoch_ms": 1798557941000,
- "current_updated_at": "2026-12-30T03:40:49+09:00",
- "current_updated_at_epoch_ms": 1798569649000,
+ "current_updated_at": "2026-12-30T03:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798570243000,
  "point": {
   "id": "koniya",
   "name": "古仁屋",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.5,
+  "temp_c": 16.3,
   "apparent_temp_c": 14.9,
   "weather_code": 2,
   "wind_speed_kmh": 8.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 50,
   "pressure_hpa": 1024.7,
   "dew_point_c": 8.7,
-  "observed_at": "2026-12-30T03:30:00+09:00",
+  "observed_at": "2026-12-30T03:40:00+09:00",
   "amedas_station_code": "88901",
   "field_sources": {
    "temp_c": "jma",
