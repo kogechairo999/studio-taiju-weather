@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T10:30:53+09:00",
- "current_updated_at_epoch_ms": 1798507853000,
+ "current_updated_at": "2026-12-29T10:40:57+09:00",
+ "current_updated_at_epoch_ms": 1798508457000,
  "point": {
   "id": "enbetsu",
   "name": "遠別",
@@ -29,7 +29,7 @@
   "humidity_pct": 88,
   "pressure_hpa": 1015.4,
   "dew_point_c": -12.1,
-  "observed_at": "2026-12-29T10:20:00+09:00",
+  "observed_at": "2026-12-29T10:30:00+09:00",
   "amedas_station_code": "13086",
   "field_sources": {
    "temp_c": "jma",
