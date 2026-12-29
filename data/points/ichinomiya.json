@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-29T10:04:54+09:00",
- "generated_at_epoch_ms": 1798506294000,
- "current_updated_at": "2026-12-29T10:50:43+09:00",
- "current_updated_at_epoch_ms": 1798509043000,
+ "generated_at": "2026-12-29T11:00:55+09:00",
+ "generated_at_epoch_ms": 1798509655000,
  "point": {
   "id": "ichinomiya",
   "name": "一宮",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.6,
-  "apparent_temp_c": 3.5,
-  "weather_code": 1,
+  "apparent_temp_c": 5.3,
+  "weather_code": 0,
   "wind_speed_kmh": 8.3,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 62,
-  "pressure_hpa": 1022.0,
-  "dew_point_c": 1.4,
-  "observed_at": "2026-12-29T10:40:00+09:00",
+  "humidity_pct": 64,
+  "pressure_hpa": 1021.1,
+  "dew_point_c": 2.7,
+  "observed_at": "2026-12-29T10:50:00+09:00",
   "amedas_station_code": "52586",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "230010",
   "area_name": "西部",
-  "issued_at": "2026-12-29T06:22:00+09:00",
+  "issued_at": "2026-12-29T10:58:00+09:00",
   "office": "名古屋地方気象台",
   "headline": "愛知県では、強風や落雷に注意してください。",
   "items": [
@@ -61,7 +59,7 @@
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
@@ -71,7 +69,7 @@
  },
  "today": {
   "date": "2026-12-29",
-  "weather_code": 1,
+  "weather_code": 2,
   "temp_max_c": 10.0,
   "temp_min_c": 1.3,
   "precip_prob_max_pct": 20,
@@ -79,7 +77,7 @@
   "uv_index_max": 2.8,
   "wind_speed_max_kmh": 14.3,
   "humidity_avg_pct": 78,
-  "jma_weather_code": "101",
+  "jma_weather_code": "201",
   "sunrise": "2026-12-29T07:00",
   "sunset": "2026-12-29T16:48",
   "field_sources": {
@@ -127,19 +125,19 @@
  },
  "day_after_tomorrow": {
   "date": "2026-12-31",
-  "weather_code": 81,
+  "weather_code": 61,
   "temp_max_c": 9.1,
   "temp_min_c": 1.9,
-  "precip_prob_max_pct": 60,
-  "precip_sum_mm": 9.0,
+  "precip_prob_max_pct": 80,
+  "precip_sum_mm": 9.8,
   "uv_index_max": 2.9,
   "wind_speed_max_kmh": 9.7,
   "humidity_avg_pct": 73,
-  "jma_weather_code": null,
+  "jma_weather_code": "214",
   "sunrise": "2026-12-31T07:01",
   "sunset": "2026-12-31T16:49",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
@@ -156,7 +154,7 @@
  "days": [
   {
    "date": "2026-12-29",
-   "weather_code": 1,
+   "weather_code": 2,
    "temp_max_c": 10.0,
    "temp_min_c": 1.3,
    "precip_prob_max_pct": 20,
@@ -164,7 +162,7 @@
    "uv_index_max": 2.8,
    "wind_speed_max_kmh": 14.3,
    "humidity_avg_pct": 78,
-   "jma_weather_code": "101",
+   "jma_weather_code": "201",
    "sunrise": "2026-12-29T07:00",
    "sunset": "2026-12-29T16:48",
    "field_sources": {
@@ -212,19 +210,19 @@
   },
   {
    "date": "2026-12-31",
-   "weather_code": 81,
+   "weather_code": 61,
    "temp_max_c": 9.1,
    "temp_min_c": 1.9,
-   "precip_prob_max_pct": 60,
-   "precip_sum_mm": 9.0,
+   "precip_prob_max_pct": 80,
+   "precip_sum_mm": 9.8,
    "uv_index_max": 2.9,
    "wind_speed_max_kmh": 9.7,
    "humidity_avg_pct": 73,
-   "jma_weather_code": null,
+   "jma_weather_code": "214",
    "sunrise": "2026-12-31T07:01",
    "sunset": "2026-12-31T16:49",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
@@ -240,11 +238,11 @@
   },
   {
    "date": "2027-01-01",
-   "weather_code": 80,
+   "weather_code": 61,
    "temp_max_c": 9.3,
    "temp_min_c": 1.4,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 3.3,
+   "precip_sum_mm": 3.1,
    "uv_index_max": 3.3,
    "wind_speed_max_kmh": 32.5,
    "humidity_avg_pct": 73,
@@ -268,10 +266,10 @@
   },
   {
    "date": "2027-01-02",
-   "weather_code": 71,
+   "weather_code": 85,
    "temp_max_c": 6.6,
    "temp_min_c": 1.2,
-   "precip_prob_max_pct": 30,
+   "precip_prob_max_pct": 40,
    "precip_sum_mm": 1.5,
    "uv_index_max": 3.4,
    "wind_speed_max_kmh": 24.7,
@@ -355,7 +353,7 @@
    "weather_code": 3,
    "temp_max_c": 9.3,
    "temp_min_c": 0.6,
-   "precip_prob_max_pct": 4,
+   "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.9,
    "wind_speed_max_kmh": 18.1,
@@ -367,7 +365,7 @@
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "open-meteo",
+    "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
     "uv_index_max": "open-meteo",
     "wind_speed_max_kmh": "open-meteo",
@@ -1221,7 +1219,7 @@
    "dew_point_c": 1.6,
    "pressure_hpa": 1013.4,
    "precip_prob_pct": 67,
-   "precip_mm": 0.2,
+   "precip_mm": 0.3,
    "weather_code": 51,
    "source": "open-meteo"
   },
@@ -1247,8 +1245,8 @@
    "dew_point_c": 3.1,
    "pressure_hpa": 1011.7,
    "precip_prob_pct": 98,
-   "precip_mm": 0.7,
-   "weather_code": 53,
+   "precip_mm": 1.3,
+   "weather_code": 80,
    "source": "open-meteo"
   },
   {
@@ -1260,8 +1258,8 @@
    "dew_point_c": 3.6,
    "pressure_hpa": 1009.9,
    "precip_prob_pct": 100,
-   "precip_mm": 0.5,
-   "weather_code": 53,
+   "precip_mm": 2.3,
+   "weather_code": 80,
    "source": "open-meteo"
   },
   {
@@ -1273,8 +1271,8 @@
    "dew_point_c": 3.9,
    "pressure_hpa": 1009.2,
    "precip_prob_pct": 100,
-   "precip_mm": 1.5,
-   "weather_code": 61,
+   "precip_mm": 2.8,
+   "weather_code": 81,
    "source": "open-meteo"
   },
   {
@@ -1286,8 +1284,8 @@
    "dew_point_c": 3.9,
    "pressure_hpa": 1006.8,
    "precip_prob_pct": 98,
-   "precip_mm": 0.9,
-   "weather_code": 53,
+   "precip_mm": 1.9,
+   "weather_code": 80,
    "source": "open-meteo"
   },
   {
@@ -1299,8 +1297,8 @@
    "dew_point_c": 3.9,
    "pressure_hpa": 1003.5,
    "precip_prob_pct": 99,
-   "precip_mm": 3.2,
-   "weather_code": 81,
+   "precip_mm": 0.5,
+   "weather_code": 53,
    "source": "open-meteo"
   },
   {
@@ -1312,8 +1310,8 @@
    "dew_point_c": 4.3,
    "pressure_hpa": 1001.5,
    "precip_prob_pct": 99,
-   "precip_mm": 1.3,
-   "weather_code": 80,
+   "precip_mm": 0.0,
+   "weather_code": 3,
    "source": "open-meteo"
   }
  ],
