@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-29T05:18:31+09:00",
  "generated_at_epoch_ms": 1798489111000,
- "current_updated_at": "2026-12-29T11:40:46+09:00",
- "current_updated_at_epoch_ms": 1798512046000,
+ "current_updated_at": "2026-12-29T11:50:47+09:00",
+ "current_updated_at_epoch_ms": 1798512647000,
  "point": {
   "id": "saroma",
   "name": "佐呂間",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.4,
+  "temp_c": -7.3,
   "apparent_temp_c": -17.4,
   "weather_code": 1,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 67,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 66,
   "pressure_hpa": 1015.4,
   "dew_point_c": -15.0,
-  "observed_at": "2026-12-29T11:30:00+09:00",
+  "observed_at": "2026-12-29T11:40:00+09:00",
   "amedas_station_code": "17316",
   "field_sources": {
    "temp_c": "jma",
