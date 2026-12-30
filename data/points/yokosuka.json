@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T06:00:57+09:00",
  "generated_at_epoch_ms": 1798664457000,
- "current_updated_at": "2026-12-31T06:20:47+09:00",
- "current_updated_at_epoch_ms": 1798665647000,
+ "current_updated_at": "2026-12-31T06:30:55+09:00",
+ "current_updated_at_epoch_ms": 1798666255000,
  "point": {
   "id": "yokosuka",
   "name": "横須賀",
@@ -23,7 +23,7 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 5.2,
+  "temp_c": 5.1,
   "apparent_temp_c": null,
   "weather_code": 2,
   "wind_speed_kmh": 10.1,
@@ -31,7 +31,7 @@
   "humidity_pct": 65,
   "pressure_hpa": 1019.8,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T06:10:00+09:00",
+  "observed_at": "2026-12-31T06:20:00+09:00",
   "amedas_station_code": "46211",
   "field_sources": {
    "temp_c": "jma",
