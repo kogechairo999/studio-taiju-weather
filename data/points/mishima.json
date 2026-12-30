@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T02:55:46+09:00",
- "generated_at_epoch_ms": 1798653346000,
+ "generated_at": "2026-12-31T03:05:16+09:00",
+ "generated_at_epoch_ms": 1798653916000,
  "point": {
   "id": "mishima",
   "name": "三島",
@@ -20,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.1,
-  "apparent_temp_c": 3.2,
+  "apparent_temp_c": 3.1,
   "weather_code": 2,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 86,
-  "pressure_hpa": 1022.1,
-  "dew_point_c": 1.2,
-  "observed_at": "2026-12-31T02:40:00+09:00",
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 87,
+  "pressure_hpa": 1022.0,
+  "dew_point_c": 1.4,
+  "observed_at": "2026-12-31T02:50:00+09:00",
   "amedas_station_code": "50206",
   "field_sources": {
    "temp_c": "jma",

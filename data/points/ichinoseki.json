@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T02:55:46+09:00",
- "generated_at_epoch_ms": 1798653346000,
+ "generated_at": "2026-12-31T03:05:16+09:00",
+ "generated_at_epoch_ms": 1798653916000,
  "point": {
   "id": "ichinoseki",
   "name": "一関",
@@ -20,14 +20,14 @@
  ],
  "current": {
   "temp_c": -4.5,
-  "apparent_temp_c": -8.2,
+  "apparent_temp_c": -8.1,
   "weather_code": 3,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1024.7,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 89,
+  "pressure_hpa": 1024.6,
   "dew_point_c": -7.2,
-  "observed_at": "2026-12-31T02:40:00+09:00",
+  "observed_at": "2026-12-31T02:50:00+09:00",
   "amedas_station_code": "33911",
   "field_sources": {
    "temp_c": "jma",

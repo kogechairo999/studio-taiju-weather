@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T02:55:46+09:00",
- "generated_at_epoch_ms": 1798653346000,
+ "generated_at": "2026-12-31T03:05:16+09:00",
+ "generated_at_epoch_ms": 1798653916000,
  "point": {
   "id": "tambasasayama",
   "name": "丹波篠山",
@@ -23,11 +23,11 @@
   "apparent_temp_c": 0.4,
   "weather_code": 3,
   "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 92,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 91,
   "pressure_hpa": 1021.0,
   "dew_point_c": -1.1,
-  "observed_at": "2026-12-31T02:40:00+09:00",
+  "observed_at": "2026-12-31T02:50:00+09:00",
   "amedas_station_code": "63216",
   "field_sources": {
    "temp_c": "jma",

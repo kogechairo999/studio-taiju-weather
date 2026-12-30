@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T02:55:46+09:00",
- "generated_at_epoch_ms": 1798653346000,
+ "generated_at": "2026-12-31T03:05:16+09:00",
+ "generated_at_epoch_ms": 1798653916000,
  "point": {
   "id": "uwajima",
   "name": "宇和島",
@@ -22,12 +22,12 @@
   "temp_c": 7.2,
   "apparent_temp_c": 6.4,
   "weather_code": 61,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 96,
+  "wind_speed_kmh": 6.8,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 97,
   "pressure_hpa": 1018.8,
   "dew_point_c": 7.2,
-  "observed_at": "2026-12-31T02:40:00+09:00",
+  "observed_at": "2026-12-31T02:50:00+09:00",
   "amedas_station_code": "73442",
   "field_sources": {
    "temp_c": "jma",

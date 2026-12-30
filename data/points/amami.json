@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T02:55:46+09:00",
- "generated_at_epoch_ms": 1798653346000,
+ "generated_at": "2026-12-31T03:05:16+09:00",
+ "generated_at_epoch_ms": 1798653916000,
  "point": {
   "id": "amami",
   "name": "奄美",
@@ -19,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 20.9,
+  "temp_c": 21.1,
   "apparent_temp_c": 20.4,
   "weather_code": 53,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 94,
+  "wind_speed_kmh": 9.0,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 95,
   "pressure_hpa": 1007.9,
   "dew_point_c": 18.8,
-  "observed_at": "2026-12-31T02:40:00+09:00",
+  "observed_at": "2026-12-31T02:50:00+09:00",
   "amedas_station_code": "88837",
   "field_sources": {
    "temp_c": "jma",
@@ -43,16 +43,10 @@
  "warnings": {
   "area_code": "460040",
   "area_name": "奄美地方",
-  "issued_at": "2026-12-30T23:04:00+09:00",
+  "issued_at": "2026-12-31T03:01:00+09:00",
   "office": "名瀬測候所",
-  "headline": "奄美地方では、土砂災害や低い土地の浸水、強風、高波、竜巻などの激しい突風、落雷に注意してください。",
+  "headline": "奄美地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。",
   "items": [
-   {
-    "name": "大雨注意報",
-    "code": "10",
-    "status": "継続",
-    "notes": []
-   },
    {
     "name": "雷注意報",
     "code": "14",
