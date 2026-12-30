@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T15:20:44+09:00",
- "current_updated_at_epoch_ms": 1798611644000,
+ "current_updated_at": "2026-12-30T15:31:08+09:00",
+ "current_updated_at_epoch_ms": 1798612268000,
  "point": {
   "id": "sakaino",
   "name": "境野",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.3,
+  "temp_c": -8.5,
   "apparent_temp_c": -22.1,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 61,
+  "wind_speed_kmh": 8.6,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 55,
   "pressure_hpa": 1014.5,
   "dew_point_c": -19.0,
-  "observed_at": "2026-12-30T15:10:00+09:00",
+  "observed_at": "2026-12-30T15:20:00+09:00",
   "amedas_station_code": "17607",
   "field_sources": {
    "temp_c": "jma",
