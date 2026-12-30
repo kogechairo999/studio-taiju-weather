@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T19:01:07+09:00",
  "generated_at_epoch_ms": 1798624867000,
- "current_updated_at": "2026-12-30T19:30:55+09:00",
- "current_updated_at_epoch_ms": 1798626655000,
+ "current_updated_at": "2026-12-30T19:40:44+09:00",
+ "current_updated_at_epoch_ms": 1798627244000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -29,7 +29,7 @@
   "humidity_pct": 65,
   "pressure_hpa": 1024.4,
   "dew_point_c": 1.0,
-  "observed_at": "2026-12-30T19:20:00+09:00",
+  "observed_at": "2026-12-30T19:30:00+09:00",
   "amedas_station_code": "73166",
   "field_sources": {
    "temp_c": "jma",
