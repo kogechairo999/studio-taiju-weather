@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T20:44:37+09:00",
  "generated_at_epoch_ms": 1798631077000,
+ "current_updated_at": "2026-12-30T20:52:28+09:00",
+ "current_updated_at_epoch_ms": 1798631548000,
  "point": {
   "id": "shunan",
   "name": "周南",
@@ -27,7 +29,7 @@
   "humidity_pct": 52,
   "pressure_hpa": 1023.2,
   "dew_point_c": -2.0,
-  "observed_at": "2026-12-30T20:30:00+09:00",
+  "observed_at": "2026-12-30T20:40:00+09:00",
   "amedas_station_code": "81386",
   "field_sources": {
    "temp_c": "jma",
