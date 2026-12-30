@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T19:01:07+09:00",
- "generated_at_epoch_ms": 1798624867000,
- "current_updated_at": "2026-12-30T19:50:41+09:00",
- "current_updated_at_epoch_ms": 1798627841000,
+ "generated_at": "2026-12-30T20:01:05+09:00",
+ "generated_at_epoch_ms": 1798628465000,
  "point": {
   "id": "yamaguchi",
   "name": "山口",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.1,
-  "apparent_temp_c": 2.5,
-  "weather_code": 3,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 45.0,
+  "apparent_temp_c": 2.4,
+  "weather_code": 2,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 78,
-  "pressure_hpa": 1024.0,
-  "dew_point_c": 1.0,
-  "observed_at": "2026-12-30T19:40:00+09:00",
+  "pressure_hpa": 1024.3,
+  "dew_point_c": -0.0,
+  "observed_at": "2026-12-30T19:50:00+09:00",
   "amedas_station_code": "81286",
   "field_sources": {
    "temp_c": "jma",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "350020",
-  "area_name": "中部",
-  "issued_at": "2026-12-30T08:13:00+09:00",
-  "office": "下関地方気象台",
-  "headline": "山口県では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。",
-  "items": [
-   {
-    "name": "乾燥注意報",
-    "code": "21",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
