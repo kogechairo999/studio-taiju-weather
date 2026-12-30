@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T08:31:05+09:00",
- "current_updated_at_epoch_ms": 1798673465000,
+ "current_updated_at": "2026-12-31T08:40:40+09:00",
+ "current_updated_at_epoch_ms": 1798674040000,
  "point": {
   "id": "centrair",
   "name": "セントレア",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.9,
+  "temp_c": 6.1,
   "apparent_temp_c": 2.5,
   "weather_code": 2,
-  "wind_speed_kmh": 8.6,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 22.5,
   "humidity_pct": 78,
   "pressure_hpa": 1022.8,
   "dew_point_c": 2.7,
-  "observed_at": "2026-12-31T08:20:00+09:00",
+  "observed_at": "2026-12-31T08:30:00+09:00",
   "amedas_station_code": "51261",
   "field_sources": {
    "temp_c": "jma",
