@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T15:00:53+09:00",
  "generated_at_epoch_ms": 1798610453000,
- "current_updated_at": "2026-12-30T15:40:45+09:00",
- "current_updated_at_epoch_ms": 1798612845000,
+ "current_updated_at": "2026-12-30T15:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798613446000,
  "point": {
   "id": "toyota",
   "name": "豊田",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 9.0,
+  "temp_c": 9.1,
   "apparent_temp_c": null,
   "weather_code": 0,
-  "wind_speed_kmh": 6.8,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 36,
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 37,
   "pressure_hpa": 1023.4,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T15:30:00+09:00",
+  "observed_at": "2026-12-30T15:40:00+09:00",
   "amedas_station_code": "51116",
   "field_sources": {
    "temp_c": "jma",
