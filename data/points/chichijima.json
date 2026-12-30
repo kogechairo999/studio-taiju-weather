@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T16:00:53+09:00",
- "generated_at_epoch_ms": 1798614053000,
- "current_updated_at": "2026-12-30T16:50:46+09:00",
- "current_updated_at_epoch_ms": 1798617046000,
+ "generated_at": "2026-12-30T17:00:58+09:00",
+ "generated_at_epoch_ms": 1798617658000,
  "point": {
   "id": "chichijima",
   "name": "父島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 19.1,
-  "apparent_temp_c": 15.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 10.4,
+  "apparent_temp_c": 15.6,
+  "weather_code": 1,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 63,
-  "pressure_hpa": 1020.0,
-  "dew_point_c": 14.4,
-  "observed_at": "2026-12-30T16:40:00+09:00",
+  "humidity_pct": 65,
+  "pressure_hpa": 1020.6,
+  "dew_point_c": 13.9,
+  "observed_at": "2026-12-30T16:50:00+09:00",
   "amedas_station_code": "44301",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "130040",
   "area_name": "小笠原諸島",
-  "issued_at": "2026-12-30T11:23:00+09:00",
+  "issued_at": "2026-12-30T16:57:00+09:00",
   "office": "気象庁",
   "headline": "小笠原諸島では、高波に注意してください。",
   "items": [
@@ -65,7 +63,7 @@
  "today": {
   "date": "2026-12-30",
   "weather_code": 2,
-  "temp_max_c": 22.0,
+  "temp_max_c": 22.2,
   "temp_min_c": 19.3,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.6,
@@ -77,7 +75,7 @@
   "sunset": "2026-12-30T16:47",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -87,13 +85,13 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 0.2,
+  "temp_max_prev_diff_c": 0.4,
   "temp_min_prev_diff_c": -0.5
  },
  "tomorrow": {
   "date": "2026-12-31",
   "weather_code": 61,
-  "temp_max_c": 23.0,
+  "temp_max_c": 22.0,
   "temp_min_c": 18.0,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 16.3,
@@ -115,7 +113,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
+  "temp_max_prev_diff_c": -0.2,
   "temp_min_prev_diff_c": -1.3
  },
  "day_after_tomorrow": {
@@ -143,14 +141,14 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.2,
+  "temp_max_prev_diff_c": 2.2,
   "temp_min_prev_diff_c": 2.4
  },
  "days": [
   {
    "date": "2026-12-30",
    "weather_code": 2,
-   "temp_max_c": 22.0,
+   "temp_max_c": 22.2,
    "temp_min_c": 19.3,
    "precip_prob_max_pct": 10,
    "precip_sum_mm": 0.6,
@@ -162,7 +160,7 @@
    "sunset": "2026-12-30T16:47",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -172,13 +170,13 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.2,
+   "temp_max_prev_diff_c": 0.4,
    "temp_min_prev_diff_c": -0.5
   },
   {
    "date": "2026-12-31",
    "weather_code": 61,
-   "temp_max_c": 23.0,
+   "temp_max_c": 22.0,
    "temp_min_c": 18.0,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 16.3,
@@ -200,7 +198,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
+   "temp_max_prev_diff_c": -0.2,
    "temp_min_prev_diff_c": -1.3
   },
   {
@@ -228,7 +226,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.2,
+   "temp_max_prev_diff_c": 2.2,
    "temp_min_prev_diff_c": 2.4
   },
   {
