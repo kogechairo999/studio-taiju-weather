@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T12:00:57+09:00",
- "generated_at_epoch_ms": 1798599657000,
- "current_updated_at": "2026-12-30T12:20:48+09:00",
- "current_updated_at_epoch_ms": 1798600848000,
+ "generated_at": "2026-12-30T12:26:00+09:00",
+ "generated_at_epoch_ms": 1798601160000,
  "point": {
   "id": "nagaoka",
   "name": "長岡",
@@ -23,11 +21,11 @@
  "current": {
   "temp_c": 1.1,
   "apparent_temp_c": 0.1,
-  "weather_code": 51,
+  "weather_code": 3,
   "wind_speed_kmh": 6.5,
   "wind_direction_deg": 180.0,
   "humidity_pct": 100,
-  "pressure_hpa": 1026.5,
+  "pressure_hpa": 1026.4,
   "dew_point_c": -1.5,
   "observed_at": "2026-12-30T12:10:00+09:00",
   "amedas_station_code": "54501",
@@ -45,31 +43,15 @@
  "warnings": {
   "area_code": "150020",
   "area_name": "中越",
-  "issued_at": "2026-12-30T10:57:00+09:00",
+  "issued_at": "2026-12-30T12:02:00+09:00",
   "office": "新潟地方気象台",
-  "headline": "中越、上越では、土砂災害に注意してください。中越では、大雪や電線等への着雪に注意してください。新潟県では、高波や落雷に注意してください。",
+  "headline": "中越、上越では、土砂災害に注意してください。新潟県では、高波に注意してください。中越では、なだれに注意してください。",
   "items": [
    {
     "name": "大雨注意報",
     "code": "10",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
    },
    {
     "name": "波浪注意報",
@@ -80,9 +62,9 @@
     ]
    },
    {
-    "name": "着雪注意報",
-    "code": "26",
-    "status": "継続",
+    "name": "なだれ注意報",
+    "code": "22",
+    "status": "発表",
     "notes": []
    }
   ],
