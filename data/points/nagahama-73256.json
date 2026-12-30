@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T16:12:40+09:00",
  "generated_at_epoch_ms": 1798614760000,
- "current_updated_at": "2026-12-30T23:21:01+09:00",
- "current_updated_at_epoch_ms": 1798640461000,
+ "current_updated_at": "2026-12-30T23:31:01+09:00",
+ "current_updated_at_epoch_ms": 1798641061000,
  "point": {
   "id": "nagahama-73256",
   "name": "長浜",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.5,
+  "temp_c": 6.3,
   "apparent_temp_c": 6.7,
   "weather_code": 2,
-  "wind_speed_kmh": 11.5,
+  "wind_speed_kmh": 13.0,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 78,
+  "humidity_pct": 79,
   "pressure_hpa": 1023.1,
   "dew_point_c": 1.7,
-  "observed_at": "2026-12-30T23:10:00+09:00",
+  "observed_at": "2026-12-30T23:20:00+09:00",
   "amedas_station_code": "73256",
   "field_sources": {
    "temp_c": "jma",
