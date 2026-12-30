@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T18:00:55+09:00",
  "generated_at_epoch_ms": 1798621255000,
- "current_updated_at": "2026-12-30T18:20:44+09:00",
- "current_updated_at_epoch_ms": 1798622444000,
+ "current_updated_at": "2026-12-30T18:30:59+09:00",
+ "current_updated_at_epoch_ms": 1798623059000,
  "point": {
   "id": "hamamatsu",
   "name": "浜松",
@@ -31,7 +31,7 @@
   "humidity_pct": 49,
   "pressure_hpa": 1023.3,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T18:10:00+09:00",
+  "observed_at": "2026-12-30T18:20:00+09:00",
   "amedas_station_code": "50456",
   "field_sources": {
    "temp_c": "jma",
