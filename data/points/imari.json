@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T00:00:55+09:00",
  "generated_at_epoch_ms": 1798642855000,
- "current_updated_at": "2026-12-31T00:40:45+09:00",
- "current_updated_at_epoch_ms": 1798645245000,
+ "current_updated_at": "2026-12-31T00:50:44+09:00",
+ "current_updated_at_epoch_ms": 1798645844000,
  "point": {
   "id": "imari",
   "name": "伊万里",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.6,
+  "temp_c": 5.5,
   "apparent_temp_c": 2.3,
   "weather_code": 51,
   "wind_speed_kmh": 5.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 89,
   "pressure_hpa": 1020.8,
   "dew_point_c": 3.8,
-  "observed_at": "2026-12-31T00:30:00+09:00",
+  "observed_at": "2026-12-31T00:40:00+09:00",
   "amedas_station_code": "85116",
   "field_sources": {
    "temp_c": "jma",

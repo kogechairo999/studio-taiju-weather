@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T00:00:55+09:00",
  "generated_at_epoch_ms": 1798642855000,
- "current_updated_at": "2026-12-31T00:40:45+09:00",
- "current_updated_at_epoch_ms": 1798645245000,
+ "current_updated_at": "2026-12-31T00:50:44+09:00",
+ "current_updated_at_epoch_ms": 1798645844000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -11.1,
+  "temp_c": -11.5,
   "apparent_temp_c": null,
   "weather_code": 45,
-  "wind_speed_kmh": 7.2,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 22.5,
   "humidity_pct": 88,
   "pressure_hpa": 1023.6,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T00:30:00+09:00",
+  "observed_at": "2026-12-31T00:40:00+09:00",
   "amedas_station_code": "16217",
   "field_sources": {
    "temp_c": "jma",
