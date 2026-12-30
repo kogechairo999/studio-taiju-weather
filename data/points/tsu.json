@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T00:00:55+09:00",
- "generated_at_epoch_ms": 1798642855000,
- "current_updated_at": "2026-12-31T00:50:44+09:00",
- "current_updated_at_epoch_ms": 1798645844000,
+ "generated_at": "2026-12-31T01:00:57+09:00",
+ "generated_at_epoch_ms": 1798646457000,
  "point": {
   "id": "tsu",
   "name": "津",
@@ -14,8 +12,8 @@
  },
  "sources_used": [
   "jma",
-  "open-meteo",
-  "met-norway"
+  "met-norway",
+  "open-meteo"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -23,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 4.6,
+  "temp_c": 4.7,
   "apparent_temp_c": null,
   "weather_code": 3,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 74,
-  "pressure_hpa": 1023.0,
+  "pressure_hpa": 1023.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T00:40:00+09:00",
+  "observed_at": "2026-12-31T00:50:00+09:00",
   "amedas_station_code": "53133",
   "field_sources": {
    "temp_c": "jma",
@@ -331,19 +329,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-31T00:00:00+09:00",
-   "temp_c": 3.0,
-   "humidity_pct": 83.3,
-   "wind_speed_kmh": 9.0,
-   "wind_direction_deg": 298.9,
-   "dew_point_c": null,
-   "pressure_hpa": 1023.0,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 3,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-31T01:00:00+09:00",
    "temp_c": 3.8,

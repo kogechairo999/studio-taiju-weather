@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T00:00:55+09:00",
- "generated_at_epoch_ms": 1798642855000,
- "current_updated_at": "2026-12-31T00:50:44+09:00",
- "current_updated_at_epoch_ms": 1798645844000,
+ "generated_at": "2026-12-31T01:00:57+09:00",
+ "generated_at_epoch_ms": 1798646457000,
  "point": {
   "id": "tomakomai",
   "name": "苫小牧",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -11.3,
-  "apparent_temp_c": -13.1,
+  "apparent_temp_c": -13.7,
   "weather_code": 0,
-  "wind_speed_kmh": 10.4,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 22.5,
   "humidity_pct": 78,
-  "pressure_hpa": 1022.7,
-  "dew_point_c": -12.6,
-  "observed_at": "2026-12-31T00:40:00+09:00",
+  "pressure_hpa": 1022.5,
+  "dew_point_c": -12.9,
+  "observed_at": "2026-12-31T00:50:00+09:00",
   "amedas_station_code": "21187",
   "field_sources": {
    "temp_c": "jma",
