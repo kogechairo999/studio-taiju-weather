@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T18:00:55+09:00",
- "generated_at_epoch_ms": 1798621255000,
- "current_updated_at": "2026-12-30T18:40:43+09:00",
- "current_updated_at_epoch_ms": 1798623643000,
+ "generated_at": "2026-12-30T18:47:22+09:00",
+ "generated_at_epoch_ms": 1798624042000,
  "point": {
   "id": "matsue",
   "name": "松江",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.8,
-  "apparent_temp_c": 4.6,
-  "weather_code": 2,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 157.5,
+  "apparent_temp_c": 3.8,
+  "weather_code": 3,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 74,
-  "pressure_hpa": 1024.1,
-  "dew_point_c": 0.3,
-  "observed_at": "2026-12-30T18:30:00+09:00",
+  "pressure_hpa": 1024.2,
+  "dew_point_c": 0.1,
+  "observed_at": "2026-12-30T18:40:00+09:00",
   "amedas_station_code": "68132",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "320010",
   "area_name": "東部",
-  "issued_at": "2026-12-30T10:58:00+09:00",
+  "issued_at": "2026-12-30T18:19:00+09:00",
   "office": "松江地方気象台",
-  "headline": "隠岐では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。東部では、なだれに注意してください。",
+  "headline": "東部では、なだれに注意してください。",
   "items": [
    {
     "name": "なだれ注意報",
