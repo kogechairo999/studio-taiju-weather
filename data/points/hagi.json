@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T23:01:01+09:00",
  "generated_at_epoch_ms": 1798639261000,
- "current_updated_at": "2026-12-30T23:10:44+09:00",
- "current_updated_at_epoch_ms": 1798639844000,
+ "current_updated_at": "2026-12-30T23:21:01+09:00",
+ "current_updated_at_epoch_ms": 1798640461000,
  "point": {
   "id": "hagi",
   "name": "萩",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 8.7,
+  "temp_c": 8.5,
   "apparent_temp_c": null,
   "weather_code": 3,
-  "wind_speed_kmh": 13.0,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 10.8,
+  "wind_direction_deg": 180.0,
   "humidity_pct": 65,
   "pressure_hpa": 1021.6,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T23:00:00+09:00",
+  "observed_at": "2026-12-30T23:10:00+09:00",
   "amedas_station_code": "81071",
   "field_sources": {
    "temp_c": "jma",
