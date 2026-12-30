@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T08:40:40+09:00",
- "current_updated_at_epoch_ms": 1798674040000,
+ "current_updated_at": "2026-12-31T08:50:55+09:00",
+ "current_updated_at_epoch_ms": 1798674655000,
  "point": {
   "id": "yakumo",
   "name": "八雲",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.4,
+  "temp_c": -6.9,
   "apparent_temp_c": -12.2,
   "weather_code": 0,
   "wind_speed_kmh": 4.3,
@@ -29,7 +29,7 @@
   "humidity_pct": 95,
   "pressure_hpa": 1022.3,
   "dew_point_c": -11.9,
-  "observed_at": "2026-12-31T08:30:00+09:00",
+  "observed_at": "2026-12-31T08:40:00+09:00",
   "amedas_station_code": "23086",
   "field_sources": {
    "temp_c": "jma",
