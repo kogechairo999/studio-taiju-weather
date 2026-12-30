@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T18:47:22+09:00",
- "generated_at_epoch_ms": 1798624042000,
- "current_updated_at": "2026-12-30T18:51:49+09:00",
- "current_updated_at_epoch_ms": 1798624309000,
+ "generated_at": "2026-12-30T19:01:07+09:00",
+ "generated_at_epoch_ms": 1798624867000,
  "point": {
   "id": "chichibu",
   "name": "秩父",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.1,
-  "apparent_temp_c": 0.1,
+  "apparent_temp_c": -0.1,
   "weather_code": 0,
-  "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 180.0,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 202.5,
   "humidity_pct": 72,
-  "pressure_hpa": 1025.3,
-  "dew_point_c": -2.9,
-  "observed_at": "2026-12-30T18:40:00+09:00",
+  "pressure_hpa": 1025.4,
+  "dew_point_c": -3.2,
+  "observed_at": "2026-12-30T18:50:00+09:00",
   "amedas_station_code": "43156",
   "field_sources": {
    "temp_c": "jma",
