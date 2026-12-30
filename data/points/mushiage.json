@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T10:50:44+09:00",
- "current_updated_at_epoch_ms": 1798595444000,
+ "current_updated_at": "2026-12-30T11:12:40+09:00",
+ "current_updated_at_epoch_ms": 1798596760000,
  "point": {
   "id": "mushiage",
   "name": "虫明",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.0,
+  "temp_c": 7.5,
   "apparent_temp_c": -2.2,
   "weather_code": 0,
-  "wind_speed_kmh": 9.0,
-  "wind_direction_deg": 270.0,
+  "wind_speed_kmh": 14.8,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 51,
   "pressure_hpa": 1027.8,
   "dew_point_c": -2.1,
-  "observed_at": "2026-12-30T10:40:00+09:00",
+  "observed_at": "2026-12-30T11:00:00+09:00",
   "amedas_station_code": "66421",
   "field_sources": {
    "temp_c": "jma",
