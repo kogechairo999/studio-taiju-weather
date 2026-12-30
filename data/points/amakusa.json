@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T22:00:56+09:00",
- "generated_at_epoch_ms": 1798635656000,
- "current_updated_at": "2026-12-30T22:50:44+09:00",
- "current_updated_at_epoch_ms": 1798638644000,
+ "generated_at": "2026-12-30T23:01:01+09:00",
+ "generated_at_epoch_ms": 1798639261000,
  "point": {
   "id": "amakusa",
   "name": "天草",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 7.0,
-  "apparent_temp_c": 7.3,
-  "weather_code": 53,
-  "wind_speed_kmh": 6.5,
+  "apparent_temp_c": 7.2,
+  "weather_code": 51,
+  "wind_speed_kmh": 4.0,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 88,
-  "pressure_hpa": 1021.8,
-  "dew_point_c": 7.6,
-  "observed_at": "2026-12-30T22:40:00+09:00",
+  "humidity_pct": 89,
+  "pressure_hpa": 1020.9,
+  "dew_point_c": 7.7,
+  "observed_at": "2026-12-30T22:50:00+09:00",
   "amedas_station_code": "86316",
   "field_sources": {
    "temp_c": "jma",

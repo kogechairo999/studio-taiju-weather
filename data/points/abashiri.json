@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T22:00:56+09:00",
- "generated_at_epoch_ms": 1798635656000,
- "current_updated_at": "2026-12-30T22:50:44+09:00",
- "current_updated_at_epoch_ms": 1798638644000,
+ "generated_at": "2026-12-30T23:01:01+09:00",
+ "generated_at_epoch_ms": 1798639261000,
  "point": {
   "id": "abashiri",
   "name": "網走",
@@ -24,12 +22,12 @@
   "temp_c": -8.6,
   "apparent_temp_c": -17.4,
   "weather_code": 0,
-  "wind_speed_kmh": 19.1,
+  "wind_speed_kmh": 21.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 57,
-  "pressure_hpa": 1021.4,
-  "dew_point_c": -16.3,
-  "observed_at": "2026-12-30T22:40:00+09:00",
+  "humidity_pct": 55,
+  "pressure_hpa": 1021.6,
+  "dew_point_c": -16.5,
+  "observed_at": "2026-12-30T22:50:00+09:00",
   "amedas_station_code": "17341",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "013010",
   "area_name": "網走地方",
-  "issued_at": "2026-12-30T21:28:00+09:00",
+  "issued_at": "2026-12-30T22:57:00+09:00",
   "office": "網走地方気象台",
   "headline": "網走地方では、高波に注意してください。網走、北見、紋別地方では、低温に注意してください。網走、紋別地方では、着氷に注意してください。",
   "items": [

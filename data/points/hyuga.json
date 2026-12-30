@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T22:00:56+09:00",
- "generated_at_epoch_ms": 1798635656000,
- "current_updated_at": "2026-12-30T22:50:44+09:00",
- "current_updated_at_epoch_ms": 1798638644000,
+ "generated_at": "2026-12-30T23:01:01+09:00",
+ "generated_at_epoch_ms": 1798639261000,
  "point": {
   "id": "hyuga",
   "name": "日向",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 8.3,
-  "apparent_temp_c": 5.4,
-  "weather_code": 61,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 247.5,
+  "apparent_temp_c": 4.8,
+  "weather_code": 51,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 73,
-  "pressure_hpa": 1022.9,
-  "dew_point_c": 6.4,
-  "observed_at": "2026-12-30T22:40:00+09:00",
+  "pressure_hpa": 1022.2,
+  "dew_point_c": 5.9,
+  "observed_at": "2026-12-30T22:50:00+09:00",
   "amedas_station_code": "87181",
   "field_sources": {
    "temp_c": "jma",
