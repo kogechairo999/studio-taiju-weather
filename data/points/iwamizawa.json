@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T23:01:01+09:00",
  "generated_at_epoch_ms": 1798639261000,
+ "current_updated_at": "2026-12-30T23:07:21+09:00",
+ "current_updated_at_epoch_ms": 1798639641000,
  "point": {
   "id": "iwamizawa",
   "name": "岩見沢",
@@ -19,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.1,
+  "temp_c": -8.2,
   "apparent_temp_c": -17.6,
   "weather_code": 2,
   "wind_speed_kmh": 3.6,
@@ -27,7 +29,7 @@
   "humidity_pct": 86,
   "pressure_hpa": 1023.9,
   "dew_point_c": -16.1,
-  "observed_at": "2026-12-30T22:50:00+09:00",
+  "observed_at": "2026-12-30T23:00:00+09:00",
   "amedas_station_code": "15356",
   "field_sources": {
    "temp_c": "jma",
