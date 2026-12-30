@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T04:50:47+09:00",
- "current_updated_at_epoch_ms": 1798660247000,
+ "current_updated_at": "2026-12-31T05:09:23+09:00",
+ "current_updated_at_epoch_ms": 1798661363000,
  "point": {
   "id": "mori",
   "name": "森",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -9.5,
+  "temp_c": -7.3,
   "apparent_temp_c": -11.0,
   "weather_code": 0,
-  "wind_speed_kmh": 9.4,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 81,
+  "wind_speed_kmh": 14.0,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 73,
   "pressure_hpa": 1022.4,
   "dew_point_c": -10.7,
-  "observed_at": "2026-12-31T04:40:00+09:00",
+  "observed_at": "2026-12-31T05:00:00+09:00",
   "amedas_station_code": "23166",
   "field_sources": {
    "temp_c": "jma",
