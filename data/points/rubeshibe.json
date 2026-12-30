@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T12:40:42+09:00",
- "current_updated_at_epoch_ms": 1798602042000,
+ "current_updated_at": "2026-12-30T12:50:45+09:00",
+ "current_updated_at_epoch_ms": 1798602645000,
  "point": {
   "id": "rubeshibe",
   "name": "留辺蘂",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -8.7,
+  "temp_c": -8.9,
   "apparent_temp_c": null,
   "weather_code": 1,
-  "wind_speed_kmh": 16.9,
+  "wind_speed_kmh": 17.3,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 47,
+  "humidity_pct": 49,
   "pressure_hpa": 1014.0,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T12:30:00+09:00",
+  "observed_at": "2026-12-30T12:40:00+09:00",
   "amedas_station_code": "17596",
   "field_sources": {
    "temp_c": "jma",
