@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T03:11:16+09:00",
- "current_updated_at_epoch_ms": 1798654276000,
+ "current_updated_at": "2026-12-31T03:20:45+09:00",
+ "current_updated_at_epoch_ms": 1798654845000,
  "point": {
   "id": "miiri",
   "name": "三入",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 4.1,
+  "temp_c": 3.8,
   "apparent_temp_c": null,
   "weather_code": 61,
-  "wind_speed_kmh": 7.6,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 81,
+  "wind_speed_kmh": 2.9,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 86,
   "pressure_hpa": 1020.4,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T03:00:00+09:00",
+  "observed_at": "2026-12-31T03:10:00+09:00",
   "amedas_station_code": "67292",
   "field_sources": {
    "temp_c": "jma",
