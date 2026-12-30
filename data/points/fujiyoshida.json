@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T14:00:56+09:00",
- "generated_at_epoch_ms": 1798606856000,
- "current_updated_at": "2026-12-30T14:50:56+09:00",
- "current_updated_at_epoch_ms": 1798609856000,
+ "generated_at": "2026-12-30T15:00:53+09:00",
+ "generated_at_epoch_ms": 1798610453000,
  "point": {
   "id": "fujiyoshida",
   "name": "富士吉田",
@@ -14,8 +12,8 @@
  },
  "sources_used": [
   "jma",
-  "open-meteo",
-  "met-norway"
+  "met-norway",
+  "open-meteo"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -23,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 3.4,
+  "temp_c": 3.2,
   "apparent_temp_c": null,
-  "weather_code": 2,
-  "wind_speed_kmh": 6.8,
+  "weather_code": 1,
+  "wind_speed_kmh": 9.4,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 52,
-  "pressure_hpa": 1022.0,
+  "humidity_pct": 53,
+  "pressure_hpa": 1022.5,
   "dew_point_c": null,
-  "observed_at": "2026-12-30T14:40:00+09:00",
+  "observed_at": "2026-12-30T14:50:00+09:00",
   "amedas_station_code": "49256",
   "field_sources": {
    "temp_c": "jma",
@@ -61,8 +59,8 @@
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
   "uv_index_max": null,
-  "wind_speed_max_kmh": 12.2,
-  "humidity_avg_pct": 84,
+  "wind_speed_max_kmh": 10.8,
+  "humidity_avg_pct": 87,
   "jma_weather_code": "111",
   "sunrise": null,
   "sunset": null,
@@ -137,8 +135,8 @@
    "precip_prob_max_pct": 10,
    "precip_sum_mm": 0.0,
    "uv_index_max": null,
-   "wind_speed_max_kmh": 12.2,
-   "humidity_avg_pct": 84,
+   "wind_speed_max_kmh": 10.8,
+   "humidity_avg_pct": 87,
    "jma_weather_code": "111",
    "sunrise": null,
    "sunset": null,
@@ -331,19 +329,6 @@
   }
  ],
  "hourly": [
-  {
-   "time": "2026-12-30T14:00:00+09:00",
-   "temp_c": 2.2,
-   "humidity_pct": 60.4,
-   "wind_speed_kmh": 12.2,
-   "wind_direction_deg": 189.0,
-   "dew_point_c": null,
-   "pressure_hpa": 1022.0,
-   "precip_prob_pct": 0,
-   "precip_mm": 0.0,
-   "weather_code": 2,
-   "source": "met-norway"
-  },
   {
    "time": "2026-12-30T15:00:00+09:00",
    "temp_c": 1.8,
