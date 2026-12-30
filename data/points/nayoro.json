@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-30T20:44:37+09:00",
- "generated_at_epoch_ms": 1798631077000,
- "current_updated_at": "2026-12-30T20:52:48+09:00",
- "current_updated_at_epoch_ms": 1798631568000,
+ "generated_at": "2026-12-30T21:00:55+09:00",
+ "generated_at_epoch_ms": 1798632055000,
  "point": {
   "id": "nayoro",
   "name": "名寄",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.4,
-  "apparent_temp_c": -18.7,
+  "temp_c": -11.2,
+  "apparent_temp_c": -19.1,
   "weather_code": 1,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 100,
-  "pressure_hpa": 1022.7,
-  "dew_point_c": -17.3,
-  "observed_at": "2026-12-30T20:40:00+09:00",
+  "wind_speed_kmh": 5.4,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 99,
+  "pressure_hpa": 1022.8,
+  "dew_point_c": -17.7,
+  "observed_at": "2026-12-30T20:50:00+09:00",
   "amedas_station_code": "12181",
   "field_sources": {
    "temp_c": "jma",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "012010",
-  "area_name": "上川地方",
-  "issued_at": "2026-12-30T18:19:00+09:00",
-  "office": "旭川地方気象台",
-  "headline": "上川・留萌地方では、高波やなだれに注意してください。",
-  "items": [
-   {
-    "name": "なだれ注意報",
-    "code": "22",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
