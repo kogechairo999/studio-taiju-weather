@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T02:40:46+09:00",
- "current_updated_at_epoch_ms": 1798652446000,
+ "current_updated_at": "2026-12-31T02:50:44+09:00",
+ "current_updated_at_epoch_ms": 1798653044000,
  "point": {
   "id": "kawatabi",
   "name": "川渡",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.7,
+  "temp_c": -3.9,
   "apparent_temp_c": -7.0,
   "weather_code": 3,
   "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 87,
+  "wind_direction_deg": 112.5,
+  "humidity_pct": 89,
   "pressure_hpa": 1024.8,
   "dew_point_c": -7.0,
-  "observed_at": "2026-12-31T02:30:00+09:00",
+  "observed_at": "2026-12-31T02:40:00+09:00",
   "amedas_station_code": "34096",
   "field_sources": {
    "temp_c": "jma",
