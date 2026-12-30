@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T13:07:15+09:00",
- "current_updated_at_epoch_ms": 1798603635000,
+ "current_updated_at": "2026-12-30T13:10:43+09:00",
+ "current_updated_at_epoch_ms": 1798603843000,
  "point": {
   "id": "ureshino",
   "name": "嬉野",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.5,
+  "temp_c": 8.4,
   "apparent_temp_c": -2.0,
   "weather_code": 0,
-  "wind_speed_kmh": 7.2,
+  "wind_speed_kmh": 6.8,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 56,
+  "humidity_pct": 54,
   "pressure_hpa": 1027.4,
   "dew_point_c": 0.3,
-  "observed_at": "2026-12-30T12:50:00+09:00",
+  "observed_at": "2026-12-30T13:00:00+09:00",
   "amedas_station_code": "85161",
   "field_sources": {
    "temp_c": "jma",
