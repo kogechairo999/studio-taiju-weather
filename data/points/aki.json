@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T07:30:59+09:00",
- "current_updated_at_epoch_ms": 1798669859000,
+ "current_updated_at": "2026-12-31T07:40:44+09:00",
+ "current_updated_at_epoch_ms": 1798670444000,
  "point": {
   "id": "aki",
   "name": "安芸",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.0,
+  "temp_c": 9.3,
   "apparent_temp_c": 4.8,
   "weather_code": 51,
-  "wind_speed_kmh": 12.2,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 88,
+  "humidity_pct": 85,
   "pressure_hpa": 1020.7,
   "dew_point_c": 5.7,
-  "observed_at": "2026-12-31T07:20:00+09:00",
+  "observed_at": "2026-12-31T07:30:00+09:00",
   "amedas_station_code": "74271",
   "field_sources": {
    "temp_c": "jma",

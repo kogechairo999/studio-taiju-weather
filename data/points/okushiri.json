@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T07:30:59+09:00",
- "current_updated_at_epoch_ms": 1798669859000,
+ "current_updated_at": "2026-12-31T07:40:44+09:00",
+ "current_updated_at_epoch_ms": 1798670444000,
  "point": {
   "id": "okushiri",
   "name": "奥尻",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.3,
+  "temp_c": -0.1,
   "apparent_temp_c": -5.7,
   "weather_code": 1,
-  "wind_speed_kmh": 39.6,
+  "wind_speed_kmh": 40.3,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 83,
+  "humidity_pct": 84,
   "pressure_hpa": 1021.8,
   "dew_point_c": -9.6,
-  "observed_at": "2026-12-31T07:20:00+09:00",
+  "observed_at": "2026-12-31T07:30:00+09:00",
   "amedas_station_code": "24101",
   "field_sources": {
    "temp_c": "jma",

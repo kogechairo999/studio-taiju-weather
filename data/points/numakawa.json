@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T07:30:59+09:00",
- "current_updated_at_epoch_ms": 1798669859000,
+ "current_updated_at": "2026-12-31T07:40:44+09:00",
+ "current_updated_at_epoch_ms": 1798670444000,
  "point": {
   "id": "numakawa",
   "name": "沼川",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.9,
+  "temp_c": -13.0,
   "apparent_temp_c": -17.5,
   "weather_code": 2,
-  "wind_speed_kmh": 4.3,
+  "wind_speed_kmh": 5.4,
   "wind_direction_deg": 90.0,
-  "humidity_pct": 86,
+  "humidity_pct": 85,
   "pressure_hpa": 1020.9,
   "dew_point_c": -17.7,
-  "observed_at": "2026-12-31T07:20:00+09:00",
+  "observed_at": "2026-12-31T07:30:00+09:00",
   "amedas_station_code": "11121",
   "field_sources": {
    "temp_c": "jma",
