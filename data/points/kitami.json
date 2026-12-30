@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T04:00:59+09:00",
- "generated_at_epoch_ms": 1798657259000,
- "current_updated_at": "2026-12-31T04:20:47+09:00",
- "current_updated_at_epoch_ms": 1798658447000,
+ "generated_at": "2026-12-31T04:23:19+09:00",
+ "generated_at_epoch_ms": 1798658599000,
  "point": {
   "id": "kitami",
   "name": "北見",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -21.7,
-  "apparent_temp_c": -23.6,
-  "weather_code": 0,
+  "apparent_temp_c": -24.0,
+  "weather_code": 1,
   "wind_speed_kmh": 2.9,
   "wind_direction_deg": 157.5,
   "humidity_pct": 93,
-  "pressure_hpa": 1022.3,
-  "dew_point_c": -20.9,
+  "pressure_hpa": 1022.4,
+  "dew_point_c": -21.1,
   "observed_at": "2026-12-31T04:10:00+09:00",
   "amedas_station_code": "17521",
   "field_sources": {
@@ -44,20 +42,11 @@
  },
  "warnings": {
   "area_code": "013020",
-  "area_name": "北見地方",
-  "issued_at": "2026-12-30T22:57:00+09:00",
-  "office": "網走地方気象台",
-  "headline": "網走地方では、高波に注意してください。網走、北見、紋別地方では、低温に注意してください。網走、紋別地方では、着氷に注意してください。",
-  "items": [
-   {
-    "name": "低温注意報",
-    "code": "23",
-    "status": "継続",
-    "notes": [
-     "水道凍結"
-    ]
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

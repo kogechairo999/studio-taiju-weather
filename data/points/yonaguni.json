@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T04:00:59+09:00",
- "generated_at_epoch_ms": 1798657259000,
- "current_updated_at": "2026-12-31T04:20:47+09:00",
- "current_updated_at_epoch_ms": 1798658447000,
+ "generated_at": "2026-12-31T04:23:19+09:00",
+ "generated_at_epoch_ms": 1798658599000,
  "point": {
   "id": "yonaguni",
   "name": "与那国",

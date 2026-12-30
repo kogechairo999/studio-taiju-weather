@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T04:00:59+09:00",
- "generated_at_epoch_ms": 1798657259000,
- "current_updated_at": "2026-12-31T04:20:47+09:00",
- "current_updated_at_epoch_ms": 1798658447000,
+ "generated_at": "2026-12-31T04:23:19+09:00",
+ "generated_at_epoch_ms": 1798658599000,
  "point": {
   "id": "kumejima",
   "name": "久米島",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 21.2,
-  "apparent_temp_c": 19.9,
+  "apparent_temp_c": 19.8,
   "weather_code": 1,
   "wind_speed_kmh": 23.4,
   "wind_direction_deg": 315.0,
   "humidity_pct": 95,
-  "pressure_hpa": 1010.1,
-  "dew_point_c": 20.4,
+  "pressure_hpa": 1010.2,
+  "dew_point_c": 20.2,
   "observed_at": "2026-12-31T04:10:00+09:00",
   "amedas_station_code": "91146",
   "field_sources": {
@@ -45,29 +43,17 @@
  "warnings": {
   "area_code": "471030",
   "area_name": "久米島",
-  "issued_at": "2026-12-30T22:57:00+09:00",
+  "issued_at": "2026-12-31T04:09:00+09:00",
   "office": "沖縄気象台",
-  "headline": "沖縄本島地方では、強風や高波、竜巻などの激しい突風、落雷に注意してください。",
+  "headline": "沖縄本島地方では、高波に注意してください。",
   "items": [
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "竜巻"
-    ]
-   },
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   },
    {
     "name": "波浪注意報",
     "code": "16",
     "status": "継続",
-    "notes": []
+    "notes": [
+     "うねり"
+    ]
    }
   ],
   "source": "jma-warning",

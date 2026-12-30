@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T04:00:59+09:00",
- "generated_at_epoch_ms": 1798657259000,
- "current_updated_at": "2026-12-31T04:20:47+09:00",
- "current_updated_at_epoch_ms": 1798658447000,
+ "generated_at": "2026-12-31T04:23:19+09:00",
+ "generated_at_epoch_ms": 1798658599000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -45,24 +43,10 @@
  "warnings": {
   "area_code": "011000",
   "area_name": "宗谷地方",
-  "issued_at": "2026-12-30T22:57:00+09:00",
+  "issued_at": "2026-12-31T04:11:00+09:00",
   "office": "稚内地方気象台",
-  "headline": "宗谷地方では、なだれや低温、着氷に注意してください。",
+  "headline": "宗谷地方では、着氷に注意してください。",
   "items": [
-   {
-    "name": "なだれ注意報",
-    "code": "22",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "低温注意報",
-    "code": "23",
-    "status": "継続",
-    "notes": [
-     "水道凍結"
-    ]
-   },
    {
     "name": "着氷注意報",
     "code": "25",

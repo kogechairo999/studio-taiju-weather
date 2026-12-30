@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T04:00:59+09:00",
- "generated_at_epoch_ms": 1798657259000,
- "current_updated_at": "2026-12-31T04:20:47+09:00",
- "current_updated_at_epoch_ms": 1798658447000,
+ "generated_at": "2026-12-31T04:23:19+09:00",
+ "generated_at_epoch_ms": 1798658599000,
  "point": {
   "id": "narita",
   "name": "成田",
@@ -26,9 +24,9 @@
   "weather_code": 51,
   "wind_speed_kmh": 18.7,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 79,
-  "pressure_hpa": 1021.4,
-  "dew_point_c": 0.7,
+  "humidity_pct": 81,
+  "pressure_hpa": 1021.2,
+  "dew_point_c": 0.8,
   "observed_at": "2026-12-31T04:10:00+09:00",
   "amedas_station_code": "45121",
   "field_sources": {
