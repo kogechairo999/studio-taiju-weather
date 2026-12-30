@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T02:16:57+09:00",
  "generated_at_epoch_ms": 1798651017000,
- "current_updated_at": "2026-12-31T04:30:58+09:00",
- "current_updated_at_epoch_ms": 1798659058000,
+ "current_updated_at": "2026-12-31T04:40:46+09:00",
+ "current_updated_at_epoch_ms": 1798659646000,
  "point": {
   "id": "nou",
   "name": "能生",
@@ -29,7 +29,7 @@
   "humidity_pct": 88,
   "pressure_hpa": 1021.2,
   "dew_point_c": -3.2,
-  "observed_at": "2026-12-31T04:20:00+09:00",
+  "observed_at": "2026-12-31T04:30:00+09:00",
   "amedas_station_code": "54721",
   "field_sources": {
    "temp_c": "jma",
