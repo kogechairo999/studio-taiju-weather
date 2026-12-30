@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T06:00:57+09:00",
- "generated_at_epoch_ms": 1798664457000,
- "current_updated_at": "2026-12-31T06:50:41+09:00",
- "current_updated_at_epoch_ms": 1798667441000,
+ "generated_at": "2026-12-31T07:00:56+09:00",
+ "generated_at_epoch_ms": 1798668056000,
  "point": {
   "id": "muroto",
   "name": "室戸",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 9.9,
-  "apparent_temp_c": 2.7,
+  "apparent_temp_c": 3.0,
   "weather_code": 53,
-  "wind_speed_kmh": 45.7,
+  "wind_speed_kmh": 44.6,
   "wind_direction_deg": 67.5,
   "humidity_pct": 82,
-  "pressure_hpa": 1017.6,
-  "dew_point_c": 3.9,
-  "observed_at": "2026-12-31T06:40:00+09:00",
+  "pressure_hpa": 1016.8,
+  "dew_point_c": 4.5,
+  "observed_at": "2026-12-31T06:50:00+09:00",
   "amedas_station_code": "74372",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,20 @@
  },
  "warnings": {
   "area_code": "390020",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "東部",
+  "issued_at": "2026-12-31T06:21:00+09:00",
+  "office": "高知地方気象台",
+  "headline": "西部では、強風に注意してください。高知県では、落雷に注意してください。",
+  "items": [
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "突風"
+    ]
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

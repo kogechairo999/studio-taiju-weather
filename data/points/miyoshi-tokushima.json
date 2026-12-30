@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T06:00:57+09:00",
- "generated_at_epoch_ms": 1798664457000,
- "current_updated_at": "2026-12-31T06:50:41+09:00",
- "current_updated_at_epoch_ms": 1798667441000,
+ "generated_at": "2026-12-31T07:00:56+09:00",
+ "generated_at_epoch_ms": 1798668056000,
  "point": {
   "id": "miyoshi-tokushima",
   "name": "三好",
@@ -22,21 +20,21 @@
  ],
  "current": {
   "temp_c": 2.9,
-  "apparent_temp_c": -0.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 292.5,
+  "apparent_temp_c": 0.8,
+  "weather_code": 55,
+  "wind_speed_kmh": 0.4,
+  "wind_direction_deg": 160,
   "humidity_pct": 98,
-  "pressure_hpa": 1017.6,
-  "dew_point_c": 1.6,
-  "observed_at": "2026-12-31T06:40:00+09:00",
+  "pressure_hpa": 1016.6,
+  "dew_point_c": 2.4,
+  "observed_at": "2026-12-31T06:50:00+09:00",
   "amedas_station_code": "71066",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma",
    "pressure_hpa": "open-meteo",
    "dew_point_c": "open-meteo"
@@ -44,11 +42,20 @@
  },
  "warnings": {
   "area_code": "360010",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "北部",
+  "issued_at": "2026-12-31T06:21:00+09:00",
+  "office": "徳島地方気象台",
+  "headline": "徳島県では、落雷に注意してください。",
+  "items": [
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "突風"
+    ]
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
