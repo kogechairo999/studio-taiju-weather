@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T16:12:40+09:00",
  "generated_at_epoch_ms": 1798614760000,
- "current_updated_at": "2026-12-30T21:40:44+09:00",
- "current_updated_at_epoch_ms": 1798634444000,
+ "current_updated_at": "2026-12-30T21:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798635046000,
  "point": {
   "id": "iwaizumi",
   "name": "岩泉",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.5,
+  "temp_c": -4.3,
   "apparent_temp_c": -7.6,
   "weather_code": 0,
-  "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 66,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 68,
   "pressure_hpa": 1023.2,
   "dew_point_c": -10.6,
-  "observed_at": "2026-12-30T21:30:00+09:00",
+  "observed_at": "2026-12-30T21:40:00+09:00",
   "amedas_station_code": "33326",
   "field_sources": {
    "temp_c": "jma",
