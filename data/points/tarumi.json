@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T09:40:43+09:00",
- "current_updated_at_epoch_ms": 1798591243000,
+ "current_updated_at": "2026-12-30T09:49:25+09:00",
+ "current_updated_at_epoch_ms": 1798591765000,
  "point": {
   "id": "tarumi",
   "name": "樽見",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.9,
+  "temp_c": 2.0,
   "apparent_temp_c": -3.0,
   "weather_code": 0,
-  "wind_speed_kmh": 1.1,
-  "wind_direction_deg": 112.5,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 90.0,
   "humidity_pct": 100,
   "pressure_hpa": 1025.7,
   "dew_point_c": -1.6,
-  "observed_at": "2026-12-30T09:30:00+09:00",
+  "observed_at": "2026-12-30T09:40:00+09:00",
   "amedas_station_code": "52381",
   "field_sources": {
    "temp_c": "jma",
