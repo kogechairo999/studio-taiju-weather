@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-30T06:55:02+09:00",
  "generated_at_epoch_ms": 1798581302000,
- "current_updated_at": "2026-12-30T14:10:55+09:00",
- "current_updated_at_epoch_ms": 1798607455000,
+ "current_updated_at": "2026-12-30T14:20:45+09:00",
+ "current_updated_at_epoch_ms": 1798608045000,
  "point": {
   "id": "kitsuki",
   "name": "杵築",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.9,
+  "temp_c": 9.8,
   "apparent_temp_c": -0.0,
   "weather_code": 0,
   "wind_speed_kmh": 13.7,
@@ -29,7 +29,7 @@
   "humidity_pct": 61,
   "pressure_hpa": 1027.7,
   "dew_point_c": -0.7,
-  "observed_at": "2026-12-30T14:00:00+09:00",
+  "observed_at": "2026-12-30T14:10:00+09:00",
   "amedas_station_code": "83121",
   "field_sources": {
    "temp_c": "jma",
