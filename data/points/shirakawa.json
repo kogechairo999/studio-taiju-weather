@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T06:05:15+09:00",
- "current_updated_at_epoch_ms": 1798751115000,
+ "current_updated_at": "2027-01-01T06:10:44+09:00",
+ "current_updated_at_epoch_ms": 1798751444000,
  "point": {
   "id": "shirakawa",
   "name": "白川",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.0,
+  "temp_c": 0.9,
   "apparent_temp_c": 2.3,
   "weather_code": 55,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 96,
+  "wind_speed_kmh": 4.0,
+  "wind_direction_deg": 90.0,
+  "humidity_pct": 97,
   "pressure_hpa": 999.6,
   "dew_point_c": 3.0,
-  "observed_at": "2027-01-01T05:50:00+09:00",
+  "observed_at": "2027-01-01T06:00:00+09:00",
   "amedas_station_code": "52081",
   "field_sources": {
    "temp_c": "jma",
