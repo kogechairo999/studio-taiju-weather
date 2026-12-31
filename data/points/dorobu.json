@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T03:07:02+09:00",
- "current_updated_at_epoch_ms": 1798740422000,
+ "current_updated_at": "2027-01-01T03:07:33+09:00",
+ "current_updated_at_epoch_ms": 1798740453000,
  "point": {
   "id": "dorobu",
   "name": "土呂部",
@@ -29,7 +29,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 995.0,
   "dew_point_c": 0.2,
-  "observed_at": "2027-01-01T02:50:00+09:00",
+  "observed_at": "2027-01-01T03:00:00+09:00",
   "amedas_station_code": "41116",
   "field_sources": {
    "temp_c": "jma",
