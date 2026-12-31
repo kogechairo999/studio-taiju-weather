@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T13:00:56+09:00",
  "generated_at_epoch_ms": 1798689656000,
- "current_updated_at": "2026-12-31T13:10:46+09:00",
- "current_updated_at_epoch_ms": 1798690246000,
+ "current_updated_at": "2026-12-31T13:20:47+09:00",
+ "current_updated_at_epoch_ms": 1798690847000,
  "point": {
   "id": "imari",
   "name": "伊万里",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 9.1,
+  "temp_c": 9.3,
   "apparent_temp_c": null,
   "weather_code": 63,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 96,
+  "humidity_pct": 95,
   "pressure_hpa": 1009.5,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T13:00:00+09:00",
+  "observed_at": "2026-12-31T13:10:00+09:00",
   "amedas_station_code": "85116",
   "field_sources": {
    "temp_c": "jma",

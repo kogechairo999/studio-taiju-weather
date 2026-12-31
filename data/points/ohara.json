@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T13:10:46+09:00",
- "current_updated_at_epoch_ms": 1798690246000,
+ "current_updated_at": "2026-12-31T13:20:47+09:00",
+ "current_updated_at_epoch_ms": 1798690847000,
  "point": {
   "id": "ohara",
   "name": "大原",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 24.1,
+  "temp_c": 24.0,
   "apparent_temp_c": 21.5,
   "weather_code": 3,
-  "wind_speed_kmh": 6.8,
-  "wind_direction_deg": 112.5,
-  "humidity_pct": 70,
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 67.5,
+  "humidity_pct": 68,
   "pressure_hpa": 1015.2,
   "dew_point_c": 17.5,
-  "observed_at": "2026-12-31T13:00:00+09:00",
+  "observed_at": "2026-12-31T13:10:00+09:00",
   "amedas_station_code": "94101",
   "field_sources": {
    "temp_c": "jma",

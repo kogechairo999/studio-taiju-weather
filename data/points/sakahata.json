@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T13:10:46+09:00",
- "current_updated_at_epoch_ms": 1798690246000,
+ "current_updated_at": "2026-12-31T13:20:47+09:00",
+ "current_updated_at_epoch_ms": 1798690847000,
  "point": {
   "id": "sakahata",
   "name": "坂畑",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.8,
+  "temp_c": 6.9,
   "apparent_temp_c": 2.3,
   "weather_code": 0,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 79,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 80,
   "pressure_hpa": 1019.3,
   "dew_point_c": 1.7,
-  "observed_at": "2026-12-31T13:00:00+09:00",
+  "observed_at": "2026-12-31T13:10:00+09:00",
   "amedas_station_code": "45326",
   "field_sources": {
    "temp_c": "jma",
