@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T07:07:03+09:00",
  "generated_at_epoch_ms": 1798754823000,
- "current_updated_at": "2027-01-01T07:26:31+09:00",
- "current_updated_at_epoch_ms": 1798755991000,
+ "current_updated_at": "2027-01-01T07:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798756250000,
  "point": {
   "id": "hamamatsu",
   "name": "浜松",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.9,
+  "temp_c": 9.0,
   "apparent_temp_c": 5.0,
   "weather_code": 1,
-  "wind_speed_kmh": 23.0,
+  "wind_speed_kmh": 20.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
+  "humidity_pct": 71,
   "pressure_hpa": 998.5,
   "dew_point_c": 4.9,
-  "observed_at": "2027-01-01T07:10:00+09:00",
+  "observed_at": "2027-01-01T07:20:00+09:00",
   "amedas_station_code": "50456",
   "field_sources": {
    "temp_c": "jma",
