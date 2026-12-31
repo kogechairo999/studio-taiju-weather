@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T08:01:03+09:00",
- "current_updated_at_epoch_ms": 1798758063000,
+ "current_updated_at": "2027-01-01T08:11:34+09:00",
+ "current_updated_at_epoch_ms": 1798758694000,
  "point": {
   "id": "niijima-island",
   "name": "新島",
@@ -29,7 +29,7 @@
   "humidity_pct": 80,
   "pressure_hpa": 995.8,
   "dew_point_c": 10.3,
-  "observed_at": "2027-01-01T07:50:00+09:00",
+  "observed_at": "2027-01-01T08:00:00+09:00",
   "amedas_station_code": "44207",
   "field_sources": {
    "temp_c": "jma",
