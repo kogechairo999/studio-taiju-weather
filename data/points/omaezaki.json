@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "current_updated_at": "2027-01-01T07:04:19+09:00",
+ "current_updated_at_epoch_ms": 1798754659000,
  "point": {
   "id": "omaezaki",
   "name": "御前崎",
@@ -29,7 +29,7 @@
   "humidity_pct": 76,
   "pressure_hpa": 996.7,
   "dew_point_c": 7.0,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "50551",
   "field_sources": {
    "temp_c": "jma",
