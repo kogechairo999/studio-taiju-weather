@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T14:40:43+09:00",
- "current_updated_at_epoch_ms": 1798695643000,
+ "current_updated_at": "2026-12-31T14:50:45+09:00",
+ "current_updated_at_epoch_ms": 1798696245000,
  "point": {
   "id": "namiai",
   "name": "浪合",
@@ -31,7 +31,7 @@
   "humidity_pct": 81,
   "pressure_hpa": 1017.7,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T14:30:00+09:00",
+  "observed_at": "2026-12-31T14:40:00+09:00",
   "amedas_station_code": "48826",
   "field_sources": {
    "temp_c": "jma",
