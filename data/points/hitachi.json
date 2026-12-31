@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T09:07:05+09:00",
  "generated_at_epoch_ms": 1798675625000,
- "current_updated_at": "2026-12-31T09:15:56+09:00",
- "current_updated_at_epoch_ms": 1798676156000,
+ "current_updated_at": "2026-12-31T09:20:49+09:00",
+ "current_updated_at_epoch_ms": 1798676449000,
  "point": {
   "id": "hitachi",
   "name": "日立",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.0,
+  "temp_c": 7.3,
   "apparent_temp_c": 2.8,
   "weather_code": 2,
   "wind_speed_kmh": 13.7,
@@ -29,7 +29,7 @@
   "humidity_pct": 66,
   "pressure_hpa": 1020.0,
   "dew_point_c": 2.6,
-  "observed_at": "2026-12-31T09:00:00+09:00",
+  "observed_at": "2026-12-31T09:10:00+09:00",
   "amedas_station_code": "40136",
   "field_sources": {
    "temp_c": "jma",
