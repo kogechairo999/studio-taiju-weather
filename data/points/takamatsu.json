@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T19:00:57+09:00",
- "generated_at_epoch_ms": 1798711257000,
- "current_updated_at": "2026-12-31T19:50:41+09:00",
- "current_updated_at_epoch_ms": 1798714241000,
+ "generated_at": "2026-12-31T20:00:57+09:00",
+ "generated_at_epoch_ms": 1798714857000,
  "point": {
   "id": "takamatsu",
   "name": "高松",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 7.9,
-  "apparent_temp_c": 7.1,
-  "weather_code": 61,
-  "wind_speed_kmh": 6.8,
-  "wind_direction_deg": 247.5,
+  "apparent_temp_c": 7.2,
+  "weather_code": 55,
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 96,
-  "pressure_hpa": 1007.1,
-  "dew_point_c": 7.8,
-  "observed_at": "2026-12-31T19:40:00+09:00",
+  "pressure_hpa": 1006.4,
+  "dew_point_c": 7.7,
+  "observed_at": "2026-12-31T19:50:00+09:00",
   "amedas_station_code": "72086",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,24 @@
  },
  "warnings": {
   "area_code": "370000",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "香川県",
+  "issued_at": "2026-12-31T19:07:00+09:00",
+  "office": "高松地方気象台",
+  "headline": "香川県では、強風や高波に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
