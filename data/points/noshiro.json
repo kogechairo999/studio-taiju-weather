@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T07:07:03+09:00",
- "generated_at_epoch_ms": 1798754823000,
- "current_updated_at": "2027-01-01T07:30:50+09:00",
- "current_updated_at_epoch_ms": 1798756250000,
+ "generated_at": "2027-01-01T07:36:13+09:00",
+ "generated_at_epoch_ms": 1798756573000,
  "point": {
   "id": "noshiro",
   "name": "能代",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.1,
-  "apparent_temp_c": 1.4,
-  "weather_code": 61,
+  "apparent_temp_c": 0.2,
+  "weather_code": 55,
   "wind_speed_kmh": 7.2,
   "wind_direction_deg": 45.0,
   "humidity_pct": 98,
-  "pressure_hpa": 989.5,
-  "dew_point_c": 3.9,
+  "pressure_hpa": 989.1,
+  "dew_point_c": 4.0,
   "observed_at": "2027-01-01T07:20:00+09:00",
   "amedas_station_code": "32111",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050010",
   "area_name": "沿岸",
-  "issued_at": "2027-01-01T07:03:00+09:00",
+  "issued_at": "2027-01-01T07:07:00+09:00",
   "office": "秋田地方気象台",
   "headline": "沿岸では、暴風雪に警戒してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "大雨注意報",
     "code": "10",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {

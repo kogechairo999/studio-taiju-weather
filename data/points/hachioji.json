@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T07:07:03+09:00",
- "generated_at_epoch_ms": 1798754823000,
- "current_updated_at": "2027-01-01T07:30:50+09:00",
- "current_updated_at_epoch_ms": 1798756250000,
+ "generated_at": "2027-01-01T07:36:13+09:00",
+ "generated_at_epoch_ms": 1798756573000,
  "point": {
   "id": "hachioji",
   "name": "八王子",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 3.3,
-  "apparent_temp_c": 2.1,
+  "apparent_temp_c": 2.4,
   "weather_code": 0,
   "wind_speed_kmh": 1.8,
   "wind_direction_deg": 202.5,
   "humidity_pct": 97,
   "pressure_hpa": 993.1,
-  "dew_point_c": 3.1,
+  "dew_point_c": 3.2,
   "observed_at": "2027-01-01T07:20:00+09:00",
   "amedas_station_code": "44112",
   "field_sources": {
@@ -45,10 +43,19 @@
  "warnings": {
   "area_code": "130010",
   "area_name": "東京地方",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T07:13:00+09:00",
   "office": "気象庁",
-  "headline": "東京都では、強風や高波に注意してください。",
+  "headline": "伊豆諸島南部では、高波に警戒してください。",
   "items": [
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "継続",
+    "notes": [
+     "突風",
+     "ひょう"
+    ]
+   },
    {
     "name": "強風注意報",
     "code": "15",

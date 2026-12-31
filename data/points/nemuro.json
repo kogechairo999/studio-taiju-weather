@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T07:07:03+09:00",
- "generated_at_epoch_ms": 1798754823000,
- "current_updated_at": "2027-01-01T07:30:50+09:00",
- "current_updated_at_epoch_ms": 1798756250000,
+ "generated_at": "2027-01-01T07:36:13+09:00",
+ "generated_at_epoch_ms": 1798756573000,
  "point": {
   "id": "nemuro",
   "name": "根室",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.0,
-  "apparent_temp_c": -6.9,
-  "weather_code": 61,
+  "apparent_temp_c": -5.9,
+  "weather_code": 3,
   "wind_speed_kmh": 33.1,
   "wind_direction_deg": 22.5,
   "humidity_pct": 97,
-  "pressure_hpa": 986.2,
-  "dew_point_c": 0.3,
+  "pressure_hpa": 985.5,
+  "dew_point_c": 0.4,
   "observed_at": "2027-01-01T07:20:00+09:00",
   "amedas_station_code": "18273",
   "field_sources": {
@@ -45,33 +43,19 @@
  "warnings": {
   "area_code": "014010",
   "area_name": "根室地方",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T07:21:00+09:00",
   "office": "釧路地方気象台",
-  "headline": "釧路・根室地方では、風雪や大雪、高波、電線等への着雪に注意してください。",
+  "headline": "釧路・根室地方では、強風や高波に注意してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   },
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
     "notes": []
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
     "status": "継続",
     "notes": []
    }

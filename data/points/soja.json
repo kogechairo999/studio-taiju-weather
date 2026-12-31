@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T07:07:03+09:00",
- "generated_at_epoch_ms": 1798754823000,
- "current_updated_at": "2027-01-01T07:30:50+09:00",
- "current_updated_at_epoch_ms": 1798756250000,
+ "generated_at": "2027-01-01T07:36:13+09:00",
+ "generated_at_epoch_ms": 1798756573000,
  "point": {
   "id": "soja",
   "name": "総社",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 7.4,
-  "apparent_temp_c": 1.5,
+  "apparent_temp_c": 0.4,
   "weather_code": 2,
   "wind_speed_kmh": 15.5,
   "wind_direction_deg": 270.0,
   "humidity_pct": 72,
-  "pressure_hpa": 1005.8,
-  "dew_point_c": -0.4,
+  "pressure_hpa": 1006.5,
+  "dew_point_c": -1.7,
   "observed_at": "2027-01-01T07:20:00+09:00",
   "amedas_station_code": "66446",
   "field_sources": {
