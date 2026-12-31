@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T21:00:56+09:00",
  "generated_at_epoch_ms": 1798718456000,
+ "current_updated_at": "2026-12-31T21:10:41+09:00",
+ "current_updated_at_epoch_ms": 1798719041000,
  "point": {
   "id": "kanazawa",
   "name": "金沢",
@@ -12,8 +14,8 @@
  },
  "sources_used": [
   "jma",
-  "met-norway",
-  "open-meteo"
+  "open-meteo",
+  "met-norway"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -24,12 +26,12 @@
   "temp_c": 6.0,
   "apparent_temp_c": null,
   "weather_code": 61,
-  "wind_speed_kmh": 15.1,
+  "wind_speed_kmh": 12.6,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 90,
+  "humidity_pct": 91,
   "pressure_hpa": 1004.4,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T20:50:00+09:00",
+  "observed_at": "2026-12-31T21:00:00+09:00",
   "amedas_station_code": "56227",
   "field_sources": {
    "temp_c": "jma",
