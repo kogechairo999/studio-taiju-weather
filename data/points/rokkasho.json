@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T10:40:44+09:00",
- "current_updated_at_epoch_ms": 1798681244000,
+ "current_updated_at": "2026-12-31T10:50:46+09:00",
+ "current_updated_at_epoch_ms": 1798681846000,
  "point": {
   "id": "rokkasho",
   "name": "六ケ所",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.1,
+  "temp_c": -2.9,
   "apparent_temp_c": -8.4,
   "weather_code": 71,
-  "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 135.0,
-  "humidity_pct": 97,
+  "wind_speed_kmh": 2.2,
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 95,
   "pressure_hpa": 1019.7,
   "dew_point_c": -5.9,
-  "observed_at": "2026-12-31T10:30:00+09:00",
+  "observed_at": "2026-12-31T10:40:00+09:00",
   "amedas_station_code": "31336",
   "field_sources": {
    "temp_c": "jma",
