@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "itoshima",
   "name": "糸島",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 10.4,
-  "apparent_temp_c": 7.0,
+  "apparent_temp_c": 6.9,
   "weather_code": 51,
   "wind_speed_kmh": 3.6,
   "wind_direction_deg": 202.5,
   "humidity_pct": 90,
   "pressure_hpa": 1008.2,
-  "dew_point_c": 7.4,
+  "dew_point_c": 7.3,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "82171",
   "field_sources": {
@@ -68,20 +66,20 @@
  },
  "today": {
   "date": "2026-12-31",
-  "weather_code": 63,
-  "temp_max_c": 10.0,
+  "weather_code": 61,
+  "temp_max_c": 10.4,
   "temp_min_c": 5.8,
-  "precip_prob_max_pct": 80,
+  "precip_prob_max_pct": 40,
   "precip_sum_mm": 11.6,
   "uv_index_max": 0.9,
   "wind_speed_max_kmh": 16.0,
   "humidity_avg_pct": 89,
-  "jma_weather_code": "300",
+  "jma_weather_code": "313",
   "sunrise": "2026-12-31T07:23",
   "sunset": "2026-12-31T17:20",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -91,7 +89,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -1.2,
+  "temp_max_prev_diff_c": -0.8,
   "temp_min_prev_diff_c": 2.8
  },
  "tomorrow": {
@@ -119,7 +117,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -6.0,
+  "temp_max_prev_diff_c": -6.4,
   "temp_min_prev_diff_c": -2.8
  },
  "day_after_tomorrow": {
@@ -153,20 +151,20 @@
  "days": [
   {
    "date": "2026-12-31",
-   "weather_code": 63,
-   "temp_max_c": 10.0,
+   "weather_code": 61,
+   "temp_max_c": 10.4,
    "temp_min_c": 5.8,
-   "precip_prob_max_pct": 80,
+   "precip_prob_max_pct": 40,
    "precip_sum_mm": 11.6,
    "uv_index_max": 0.9,
    "wind_speed_max_kmh": 16.0,
    "humidity_avg_pct": 89,
-   "jma_weather_code": "300",
+   "jma_weather_code": "313",
    "sunrise": "2026-12-31T07:23",
    "sunset": "2026-12-31T17:20",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -176,7 +174,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.2,
+   "temp_max_prev_diff_c": -0.8,
    "temp_min_prev_diff_c": 2.8
   },
   {
@@ -204,7 +202,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -6.0,
+   "temp_max_prev_diff_c": -6.4,
    "temp_min_prev_diff_c": -2.8
   },
   {

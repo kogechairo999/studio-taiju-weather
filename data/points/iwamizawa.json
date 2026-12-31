@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "iwamizawa",
   "name": "岩見沢",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.3,
-  "apparent_temp_c": -8.7,
+  "apparent_temp_c": -8.8,
   "weather_code": 73,
   "wind_speed_kmh": 4.0,
   "wind_direction_deg": 337.5,
   "humidity_pct": 89,
-  "pressure_hpa": 1007.7,
-  "dew_point_c": -4.7,
+  "pressure_hpa": 1006.9,
+  "dew_point_c": -4.2,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "15356",
   "field_sources": {
@@ -62,20 +60,20 @@
  },
  "today": {
   "date": "2026-12-31",
-  "weather_code": 71,
-  "temp_max_c": 0.0,
+  "weather_code": 73,
+  "temp_max_c": 1.8,
   "temp_min_c": -15.7,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 5.2,
   "uv_index_max": 1.5,
   "wind_speed_max_kmh": 41.5,
   "humidity_avg_pct": 79,
-  "jma_weather_code": "217",
+  "jma_weather_code": "400",
   "sunrise": "2026-12-31T07:04",
   "sunset": "2026-12-31T16:06",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -85,7 +83,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 5.7,
+  "temp_max_prev_diff_c": 7.5,
   "temp_min_prev_diff_c": -3.2
  },
  "tomorrow": {
@@ -113,7 +111,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
+  "temp_max_prev_diff_c": -0.8,
   "temp_min_prev_diff_c": 14.7
  },
  "day_after_tomorrow": {
@@ -147,20 +145,20 @@
  "days": [
   {
    "date": "2026-12-31",
-   "weather_code": 71,
-   "temp_max_c": 0.0,
+   "weather_code": 73,
+   "temp_max_c": 1.8,
    "temp_min_c": -15.7,
    "precip_prob_max_pct": 70,
    "precip_sum_mm": 5.2,
    "uv_index_max": 1.5,
    "wind_speed_max_kmh": 41.5,
    "humidity_avg_pct": 79,
-   "jma_weather_code": "217",
+   "jma_weather_code": "400",
    "sunrise": "2026-12-31T07:04",
    "sunset": "2026-12-31T16:06",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -170,7 +168,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 5.7,
+   "temp_max_prev_diff_c": 7.5,
    "temp_min_prev_diff_c": -3.2
   },
   {
@@ -198,7 +196,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
+   "temp_max_prev_diff_c": -0.8,
    "temp_min_prev_diff_c": 14.7
   },
   {

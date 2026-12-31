@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "takarazuka",
   "name": "宝塚",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 7.7,
-  "apparent_temp_c": 5.6,
+  "apparent_temp_c": 5.4,
   "weather_code": 55,
   "wind_speed_kmh": 16.2,
   "wind_direction_deg": 67.5,
-  "humidity_pct": 93,
-  "pressure_hpa": 1007.6,
+  "humidity_pct": 94,
+  "pressure_hpa": 1007.0,
   "dew_point_c": 6.2,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "62051",
@@ -69,7 +67,7 @@
  "today": {
   "date": "2026-12-31",
   "weather_code": 63,
-  "temp_max_c": 11.0,
+  "temp_max_c": 7.7,
   "temp_min_c": 3.7,
   "precip_prob_max_pct": 80,
   "precip_sum_mm": 9.5,
@@ -81,7 +79,7 @@
   "sunset": "2026-12-31T16:56",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -91,15 +89,15 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 2.4,
+  "temp_max_prev_diff_c": -0.9,
   "temp_min_prev_diff_c": 0.6
  },
  "tomorrow": {
   "date": "2027-01-01",
   "weather_code": 3,
   "temp_max_c": 8.0,
-  "temp_min_c": 6.0,
-  "precip_prob_max_pct": 20,
+  "temp_min_c": 7.0,
+  "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.2,
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 15.7,
@@ -119,8 +117,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.0,
-  "temp_min_prev_diff_c": 2.3
+  "temp_max_prev_diff_c": 0.3,
+  "temp_min_prev_diff_c": 3.3
  },
  "day_after_tomorrow": {
   "date": "2027-01-02",
@@ -148,13 +146,13 @@
    "sunset": "open-meteo"
   },
   "temp_max_prev_diff_c": -2.1,
-  "temp_min_prev_diff_c": -5.8
+  "temp_min_prev_diff_c": -6.8
  },
  "days": [
   {
    "date": "2026-12-31",
    "weather_code": 63,
-   "temp_max_c": 11.0,
+   "temp_max_c": 7.7,
    "temp_min_c": 3.7,
    "precip_prob_max_pct": 80,
    "precip_sum_mm": 9.5,
@@ -166,7 +164,7 @@
    "sunset": "2026-12-31T16:56",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -176,15 +174,15 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.4,
+   "temp_max_prev_diff_c": -0.9,
    "temp_min_prev_diff_c": 0.6
   },
   {
    "date": "2027-01-01",
    "weather_code": 3,
    "temp_max_c": 8.0,
-   "temp_min_c": 6.0,
-   "precip_prob_max_pct": 20,
+   "temp_min_c": 7.0,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.2,
    "uv_index_max": 3.2,
    "wind_speed_max_kmh": 15.7,
@@ -204,8 +202,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.0,
-   "temp_min_prev_diff_c": 2.3
+   "temp_max_prev_diff_c": 0.3,
+   "temp_min_prev_diff_c": 3.3
   },
   {
    "date": "2027-01-02",
@@ -233,7 +231,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -2.1,
-   "temp_min_prev_diff_c": -5.8
+   "temp_min_prev_diff_c": -6.8
   },
   {
    "date": "2027-01-03",

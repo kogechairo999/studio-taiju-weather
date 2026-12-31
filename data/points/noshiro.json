@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "noshiro",
   "name": "能代",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 0.8,
-  "apparent_temp_c": -0.2,
+  "apparent_temp_c": -1.1,
   "weather_code": 51,
   "wind_speed_kmh": 14.4,
   "wind_direction_deg": 90.0,
   "humidity_pct": 96,
-  "pressure_hpa": 1008.6,
-  "dew_point_c": 2.2,
+  "pressure_hpa": 1007.8,
+  "dew_point_c": 1.9,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "32111",
   "field_sources": {
@@ -72,9 +70,9 @@
  "today": {
   "date": "2026-12-31",
   "weather_code": 61,
-  "temp_max_c": 1.0,
+  "temp_max_c": 4.5,
   "temp_min_c": -3.8,
-  "precip_prob_max_pct": 60,
+  "precip_prob_max_pct": 40,
   "precip_sum_mm": 23.0,
   "uv_index_max": 1.4,
   "wind_speed_max_kmh": 30.0,
@@ -84,7 +82,7 @@
   "sunset": "2026-12-31T16:23",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -94,7 +92,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -0.8,
+  "temp_max_prev_diff_c": 2.7,
   "temp_min_prev_diff_c": -0.7
  },
  "tomorrow": {
@@ -122,7 +120,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 2.0,
+  "temp_max_prev_diff_c": -1.5,
   "temp_min_prev_diff_c": 2.8
  },
  "day_after_tomorrow": {
@@ -157,9 +155,9 @@
   {
    "date": "2026-12-31",
    "weather_code": 61,
-   "temp_max_c": 1.0,
+   "temp_max_c": 4.5,
    "temp_min_c": -3.8,
-   "precip_prob_max_pct": 60,
+   "precip_prob_max_pct": 40,
    "precip_sum_mm": 23.0,
    "uv_index_max": 1.4,
    "wind_speed_max_kmh": 30.0,
@@ -169,7 +167,7 @@
    "sunset": "2026-12-31T16:23",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -179,7 +177,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.8,
+   "temp_max_prev_diff_c": 2.7,
    "temp_min_prev_diff_c": -0.7
   },
   {
@@ -207,7 +205,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.0,
+   "temp_max_prev_diff_c": -1.5,
    "temp_min_prev_diff_c": 2.8
   },
   {

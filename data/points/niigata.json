@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "niigata",
   "name": "新潟",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 6.5,
-  "apparent_temp_c": 5.1,
-  "weather_code": 2,
+  "apparent_temp_c": 4.8,
+  "weather_code": 3,
   "wind_speed_kmh": 13.3,
   "wind_direction_deg": 180.0,
   "humidity_pct": 72,
-  "pressure_hpa": 1008.7,
+  "pressure_hpa": 1008.2,
   "dew_point_c": 0.1,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "54232",
@@ -44,31 +42,41 @@
  },
  "warnings": {
   "area_code": "150010",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "下越",
+  "issued_at": "2026-12-31T16:41:00+09:00",
+  "office": "新潟地方気象台",
+  "headline": "佐渡では、強風や高波に注意してください。新潟県では、竜巻などの激しい突風や落雷に注意してください。中越では、なだれに注意してください。",
+  "items": [
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "竜巻",
+     "ひょう"
+    ]
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
  },
  "today": {
   "date": "2026-12-31",
-  "weather_code": 80,
-  "temp_max_c": 10.0,
+  "weather_code": 61,
+  "temp_max_c": 10.2,
   "temp_min_c": 2.2,
   "precip_prob_max_pct": 60,
   "precip_sum_mm": 0.2,
   "uv_index_max": 3.0,
   "wind_speed_max_kmh": 19.0,
   "humidity_avg_pct": 63,
-  "jma_weather_code": "112",
+  "jma_weather_code": "214",
   "sunrise": "2026-12-31T06:59",
   "sunset": "2026-12-31T16:34",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -78,13 +86,13 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 4.9,
+  "temp_max_prev_diff_c": 5.1,
   "temp_min_prev_diff_c": 0.5
  },
  "tomorrow": {
   "date": "2027-01-01",
   "weather_code": 75,
-  "temp_max_c": 7.0,
+  "temp_max_c": 6.0,
   "temp_min_c": 3.0,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 17.2,
@@ -106,7 +114,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.0,
+  "temp_max_prev_diff_c": -4.2,
   "temp_min_prev_diff_c": 0.8
  },
  "day_after_tomorrow": {
@@ -134,26 +142,26 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.8,
+  "temp_max_prev_diff_c": -2.8,
   "temp_min_prev_diff_c": -1.8
  },
  "days": [
   {
    "date": "2026-12-31",
-   "weather_code": 80,
-   "temp_max_c": 10.0,
+   "weather_code": 61,
+   "temp_max_c": 10.2,
    "temp_min_c": 2.2,
    "precip_prob_max_pct": 60,
    "precip_sum_mm": 0.2,
    "uv_index_max": 3.0,
    "wind_speed_max_kmh": 19.0,
    "humidity_avg_pct": 63,
-   "jma_weather_code": "112",
+   "jma_weather_code": "214",
    "sunrise": "2026-12-31T06:59",
    "sunset": "2026-12-31T16:34",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -163,13 +171,13 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 4.9,
+   "temp_max_prev_diff_c": 5.1,
    "temp_min_prev_diff_c": 0.5
   },
   {
    "date": "2027-01-01",
    "weather_code": 75,
-   "temp_max_c": 7.0,
+   "temp_max_c": 6.0,
    "temp_min_c": 3.0,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 17.2,
@@ -191,7 +199,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.0,
+   "temp_max_prev_diff_c": -4.2,
    "temp_min_prev_diff_c": 0.8
   },
   {
@@ -219,7 +227,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.8,
+   "temp_max_prev_diff_c": -2.8,
    "temp_min_prev_diff_c": -1.8
   },
   {

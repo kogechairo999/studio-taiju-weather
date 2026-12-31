@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "izumi-kagoshima",
   "name": "出水",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 9.2,
+  "apparent_temp_c": 9.3,
   "weather_code": 3,
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 112.5,
   "humidity_pct": 94,
-  "pressure_hpa": 1006.7,
-  "dew_point_c": 10.0,
+  "pressure_hpa": 1006.8,
+  "dew_point_c": 9.9,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "86451",
   "field_sources": {
@@ -45,18 +43,10 @@
  "warnings": {
   "area_code": "460010",
   "area_name": "薩摩地方",
-  "issued_at": "2026-12-31T10:58:00+09:00",
+  "issued_at": "2026-12-31T16:25:00+09:00",
   "office": "鹿児島地方気象台",
-  "headline": "薩摩、大隅、種子島・屋久島地方では、強風や高波、落雷に注意してください。",
+  "headline": "薩摩、大隅、種子島・屋久島地方では、強風や高波に注意してください。",
   "items": [
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
-   },
    {
     "name": "強風注意報",
     "code": "15",
@@ -77,9 +67,9 @@
  "today": {
   "date": "2026-12-31",
   "weather_code": 61,
-  "temp_max_c": 12.0,
+  "temp_max_c": 11.1,
   "temp_min_c": 8.3,
-  "precip_prob_max_pct": 60,
+  "precip_prob_max_pct": 30,
   "precip_sum_mm": 17.5,
   "uv_index_max": 0.3,
   "wind_speed_max_kmh": 13.2,
@@ -89,7 +79,7 @@
   "sunset": "2026-12-31T17:23",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -99,14 +89,14 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -0.9,
+  "temp_max_prev_diff_c": -1.8,
   "temp_min_prev_diff_c": 5.5
  },
  "tomorrow": {
   "date": "2027-01-01",
   "weather_code": 3,
   "temp_max_c": 6.0,
-  "temp_min_c": 4.0,
+  "temp_min_c": 5.0,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.3,
   "uv_index_max": 2.6,
@@ -127,8 +117,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -6.0,
-  "temp_min_prev_diff_c": -4.3
+  "temp_max_prev_diff_c": -5.1,
+  "temp_min_prev_diff_c": -3.3
  },
  "day_after_tomorrow": {
   "date": "2027-01-02",
@@ -156,15 +146,15 @@
    "sunset": "open-meteo"
   },
   "temp_max_prev_diff_c": 3.3,
-  "temp_min_prev_diff_c": 0.9
+  "temp_min_prev_diff_c": -0.1
  },
  "days": [
   {
    "date": "2026-12-31",
    "weather_code": 61,
-   "temp_max_c": 12.0,
+   "temp_max_c": 11.1,
    "temp_min_c": 8.3,
-   "precip_prob_max_pct": 60,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 17.5,
    "uv_index_max": 0.3,
    "wind_speed_max_kmh": 13.2,
@@ -174,7 +164,7 @@
    "sunset": "2026-12-31T17:23",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -184,14 +174,14 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.9,
+   "temp_max_prev_diff_c": -1.8,
    "temp_min_prev_diff_c": 5.5
   },
   {
    "date": "2027-01-01",
    "weather_code": 3,
    "temp_max_c": 6.0,
-   "temp_min_c": 4.0,
+   "temp_min_c": 5.0,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.3,
    "uv_index_max": 2.6,
@@ -212,8 +202,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -6.0,
-   "temp_min_prev_diff_c": -4.3
+   "temp_max_prev_diff_c": -5.1,
+   "temp_min_prev_diff_c": -3.3
   },
   {
    "date": "2027-01-02",
@@ -241,7 +231,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 3.3,
-   "temp_min_prev_diff_c": 0.9
+   "temp_min_prev_diff_c": -0.1
   },
   {
    "date": "2027-01-03",

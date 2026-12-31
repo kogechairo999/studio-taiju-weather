@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:19:21+09:00",
- "generated_at_epoch_ms": 1798701561000,
- "current_updated_at": "2026-12-31T16:50:44+09:00",
- "current_updated_at_epoch_ms": 1798703444000,
+ "generated_at": "2026-12-31T16:51:19+09:00",
+ "generated_at_epoch_ms": 1798703479000,
  "point": {
   "id": "narita",
   "name": "成田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 6.3,
-  "apparent_temp_c": 5.7,
+  "apparent_temp_c": 5.3,
   "weather_code": 55,
   "wind_speed_kmh": 7.6,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 79,
-  "pressure_hpa": 1010.9,
-  "dew_point_c": 4.4,
+  "humidity_pct": 86,
+  "pressure_hpa": 1010.7,
+  "dew_point_c": 5.1,
   "observed_at": "2026-12-31T16:40:00+09:00",
   "amedas_station_code": "45121",
   "field_sources": {
@@ -68,7 +66,7 @@
   "sunset": "2026-12-31T16:34",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -153,7 +151,7 @@
    "sunset": "2026-12-31T16:34",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
