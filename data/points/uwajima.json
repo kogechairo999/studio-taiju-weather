@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T10:09:25+09:00",
- "generated_at_epoch_ms": 1798679365000,
- "current_updated_at": "2026-12-31T10:55:55+09:00",
- "current_updated_at_epoch_ms": 1798682155000,
+ "generated_at": "2026-12-31T11:00:56+09:00",
+ "generated_at_epoch_ms": 1798682456000,
  "point": {
   "id": "uwajima",
   "name": "宇和島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.5,
-  "apparent_temp_c": 8.0,
+  "temp_c": 11.7,
+  "apparent_temp_c": 8.9,
   "weather_code": 61,
-  "wind_speed_kmh": 14.0,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 81,
-  "pressure_hpa": 1012.1,
-  "dew_point_c": 8.7,
-  "observed_at": "2026-12-31T10:40:00+09:00",
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 80,
+  "pressure_hpa": 1010.5,
+  "dew_point_c": 9.4,
+  "observed_at": "2026-12-31T10:50:00+09:00",
   "amedas_station_code": "73442",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,24 @@
  },
  "warnings": {
   "area_code": "380030",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "南予",
+  "issued_at": "2026-12-31T10:58:00+09:00",
+  "office": "松山地方気象台",
+  "headline": "南予では、強風や高波に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "継続",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
@@ -56,7 +67,7 @@
  "today": {
   "date": "2026-12-31",
   "weather_code": 61,
-  "temp_max_c": 12.0,
+  "temp_max_c": 13.0,
   "temp_min_c": 7.7,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 38.7,
@@ -78,7 +89,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 0.9,
+  "temp_max_prev_diff_c": 1.9,
   "temp_min_prev_diff_c": 5.1
  },
  "tomorrow": {
@@ -106,12 +117,12 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -5.0,
+  "temp_max_prev_diff_c": -6.0,
   "temp_min_prev_diff_c": -2.7
  },
  "day_after_tomorrow": {
   "date": "2027-01-02",
-  "weather_code": 51,
+  "weather_code": 3,
   "temp_max_c": 8.0,
   "temp_min_c": 3.2,
   "precip_prob_max_pct": 40,
@@ -119,11 +130,11 @@
   "uv_index_max": 2.9,
   "wind_speed_max_kmh": 26.6,
   "humidity_avg_pct": 69,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "sunrise": "2027-01-02T07:13",
   "sunset": "2027-01-02T17:13",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
@@ -141,7 +152,7 @@
   {
    "date": "2026-12-31",
    "weather_code": 61,
-   "temp_max_c": 12.0,
+   "temp_max_c": 13.0,
    "temp_min_c": 7.7,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 38.7,
@@ -163,7 +174,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.9,
+   "temp_max_prev_diff_c": 1.9,
    "temp_min_prev_diff_c": 5.1
   },
   {
@@ -191,12 +202,12 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -5.0,
+   "temp_max_prev_diff_c": -6.0,
    "temp_min_prev_diff_c": -2.7
   },
   {
    "date": "2027-01-02",
-   "weather_code": 51,
+   "weather_code": 3,
    "temp_max_c": 8.0,
    "temp_min_c": 3.2,
    "precip_prob_max_pct": 40,
@@ -204,11 +215,11 @@
    "uv_index_max": 2.9,
    "wind_speed_max_kmh": 26.6,
    "humidity_avg_pct": 69,
-   "jma_weather_code": null,
+   "jma_weather_code": "200",
    "sunrise": "2027-01-02T07:13",
    "sunset": "2027-01-02T17:13",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
@@ -339,7 +350,7 @@
    "weather_code": 51,
    "temp_max_c": 5.7,
    "temp_min_c": -0.3,
-   "precip_prob_max_pct": 66,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.4,
    "uv_index_max": 3.1,
    "wind_speed_max_kmh": 24.5,
@@ -351,7 +362,7 @@
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "open-meteo",
+    "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
     "uv_index_max": "open-meteo",
     "wind_speed_max_kmh": "open-meteo",
