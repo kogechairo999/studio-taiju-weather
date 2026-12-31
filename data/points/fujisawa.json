@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T07:00:51+09:00",
- "generated_at_epoch_ms": 1798754451000,
- "current_updated_at": "2027-01-01T07:04:39+09:00",
- "current_updated_at_epoch_ms": 1798754679000,
+ "generated_at": "2027-01-01T07:07:03+09:00",
+ "generated_at_epoch_ms": 1798754823000,
  "point": {
   "id": "fujisawa",
   "name": "藤沢",
@@ -45,19 +43,19 @@
  "warnings": {
   "area_code": "140010",
   "area_name": "東部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T07:05:00+09:00",
   "office": "横浜地方気象台",
-  "headline": "神奈川県では、強風や高波に注意してください。",
+  "headline": "東部では、高波に警戒してください。",
   "items": [
    {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
+    "name": "波浪警報",
+    "code": "07",
+    "status": "発表",
     "notes": []
    },
    {
-    "name": "波浪注意報",
-    "code": "16",
+    "name": "強風注意報",
+    "code": "15",
     "status": "継続",
     "notes": []
    }
