@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T21:11:18+09:00",
- "current_updated_at_epoch_ms": 1798719078000,
+ "current_updated_at": "2026-12-31T21:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798719639000,
  "point": {
   "id": "hateruma",
   "name": "波照間",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 22.4,
+  "temp_c": 22.3,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 21.2,
+  "wind_speed_kmh": 24.1,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 76,
+  "humidity_pct": 74,
   "pressure_hpa": 1015.1,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T21:00:00+09:00",
+  "observed_at": "2026-12-31T21:10:00+09:00",
   "amedas_station_code": "94116",
   "field_sources": {
    "temp_c": "jma",
