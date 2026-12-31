@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T04:01:03+09:00",
- "current_updated_at_epoch_ms": 1798743663000,
+ "current_updated_at": "2027-01-01T04:12:58+09:00",
+ "current_updated_at_epoch_ms": 1798744378000,
  "point": {
   "id": "hamaoni-shibetsu",
   "name": "浜鬼志別",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 996.3,
   "dew_point_c": -3.4,
-  "observed_at": "2027-01-01T03:50:00+09:00",
+  "observed_at": "2027-01-01T04:00:00+09:00",
   "amedas_station_code": "11076",
   "field_sources": {
    "temp_c": "jma",
