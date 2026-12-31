@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "current_updated_at": "2027-01-01T01:36:12+09:00",
+ "current_updated_at_epoch_ms": 1798734972000,
  "point": {
   "id": "saikai",
   "name": "西海",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.8,
+  "temp_c": 9.7,
   "apparent_temp_c": 6.0,
   "weather_code": 53,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 84,
+  "wind_speed_kmh": 13.0,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 82,
   "pressure_hpa": 1013.1,
   "dew_point_c": 7.8,
-  "observed_at": "2027-01-01T01:10:00+09:00",
+  "observed_at": "2027-01-01T01:20:00+09:00",
   "amedas_station_code": "84306",
   "field_sources": {
    "temp_c": "jma",
