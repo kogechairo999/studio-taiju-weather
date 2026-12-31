@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T05:00:51+09:00",
- "generated_at_epoch_ms": 1798747251000,
- "current_updated_at": "2027-01-01T05:50:39+09:00",
- "current_updated_at_epoch_ms": 1798750239000,
+ "generated_at": "2027-01-01T06:00:56+09:00",
+ "generated_at_epoch_ms": 1798750856000,
  "point": {
   "id": "himeji",
   "name": "姫路",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.7,
-  "apparent_temp_c": 4.5,
-  "weather_code": 2,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 270.0,
+  "apparent_temp_c": 4.4,
+  "weather_code": 1,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 247.5,
   "humidity_pct": 90,
-  "pressure_hpa": 1002.2,
-  "dew_point_c": 3.3,
-  "observed_at": "2027-01-01T05:40:00+09:00",
+  "pressure_hpa": 1002.4,
+  "dew_point_c": 3.5,
+  "observed_at": "2027-01-01T05:50:00+09:00",
   "amedas_station_code": "63383",
   "field_sources": {
    "temp_c": "jma",
@@ -45,10 +43,18 @@
  "warnings": {
   "area_code": "280010",
   "area_name": "南部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T05:55:00+09:00",
   "office": "神戸地方気象台",
-  "headline": "兵庫県では、強風や高波に注意してください。北部では、落雷に注意してください。",
+  "headline": "南部では、強風に注意してください。北部では、風雪や落雷に注意してください。兵庫県では、大雪や高波、電線等への着雪に注意してください。",
   "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "強風注意報",
     "code": "15",
@@ -59,6 +65,12 @@
     "name": "波浪注意報",
     "code": "16",
     "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "着雪注意報",
+    "code": "26",
+    "status": "発表",
     "notes": []
    }
   ],
