@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T18:00:54+09:00",
  "generated_at_epoch_ms": 1798707654000,
- "current_updated_at": "2026-12-31T18:10:40+09:00",
- "current_updated_at_epoch_ms": 1798708240000,
+ "current_updated_at": "2026-12-31T18:20:45+09:00",
+ "current_updated_at_epoch_ms": 1798708845000,
  "point": {
   "id": "miyazaki",
   "name": "宮崎",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.1,
+  "temp_c": 13.0,
   "apparent_temp_c": 13.1,
   "weather_code": 61,
   "wind_speed_kmh": 8.3,
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1005.4,
   "dew_point_c": 11.7,
-  "observed_at": "2026-12-31T18:00:00+09:00",
+  "observed_at": "2026-12-31T18:10:00+09:00",
   "amedas_station_code": "87376",
   "field_sources": {
    "temp_c": "jma",
