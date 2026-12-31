@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T18:00:54+09:00",
- "generated_at_epoch_ms": 1798707654000,
- "current_updated_at": "2026-12-31T18:50:50+09:00",
- "current_updated_at_epoch_ms": 1798710650000,
+ "generated_at": "2026-12-31T19:00:57+09:00",
+ "generated_at_epoch_ms": 1798711257000,
  "point": {
   "id": "otsu",
   "name": "大津",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.8,
-  "apparent_temp_c": 4.6,
-  "weather_code": 61,
-  "wind_speed_kmh": 6.1,
+  "apparent_temp_c": 4.4,
+  "weather_code": 53,
+  "wind_speed_kmh": 5.0,
   "wind_direction_deg": 67.5,
   "humidity_pct": 93,
-  "pressure_hpa": 1006.6,
-  "dew_point_c": 6.5,
-  "observed_at": "2026-12-31T18:40:00+09:00",
+  "pressure_hpa": 1006.3,
+  "dew_point_c": 6.2,
+  "observed_at": "2026-12-31T18:50:00+09:00",
   "amedas_station_code": "60216",
   "field_sources": {
    "temp_c": "jma",

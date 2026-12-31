@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T18:00:54+09:00",
- "generated_at_epoch_ms": 1798707654000,
- "current_updated_at": "2026-12-31T18:50:50+09:00",
- "current_updated_at_epoch_ms": 1798710650000,
+ "generated_at": "2026-12-31T19:00:57+09:00",
+ "generated_at_epoch_ms": 1798711257000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 7.8,
-  "weather_code": 51,
-  "wind_speed_kmh": 12.6,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 78,
-  "pressure_hpa": 1008.1,
-  "dew_point_c": 9.8,
-  "observed_at": "2026-12-31T18:40:00+09:00",
+  "apparent_temp_c": 7.7,
+  "weather_code": 3,
+  "wind_speed_kmh": 14.4,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 79,
+  "pressure_hpa": 1008.9,
+  "dew_point_c": 9.1,
+  "observed_at": "2026-12-31T18:50:00+09:00",
   "amedas_station_code": "84523",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-31T16:58:00+09:00",
+  "issued_at": "2026-12-31T18:15:00+09:00",
   "office": "長崎地方気象台",
-  "headline": "長崎県では、強風や高波に注意してください。",
+  "headline": "長崎県の海上では、暴風に警戒してください。",
   "items": [
    {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
+    "name": "暴風警報",
+    "code": "05",
+    "status": "発表",
     "notes": []
    },
    {
