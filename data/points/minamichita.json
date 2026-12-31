@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "current_updated_at": "2026-12-31T23:08:43+09:00",
+ "current_updated_at_epoch_ms": 1798726123000,
  "point": {
   "id": "minamichita",
   "name": "南知多",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.9,
+  "temp_c": 6.0,
   "apparent_temp_c": 4.0,
   "weather_code": 2,
   "wind_speed_kmh": 14.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 95,
   "pressure_hpa": 1018.6,
   "dew_point_c": 2.2,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "observed_at": "2026-12-31T23:00:00+09:00",
   "amedas_station_code": "51311",
   "field_sources": {
    "temp_c": "jma",
