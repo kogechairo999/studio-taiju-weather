@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T14:00:58+09:00",
  "generated_at_epoch_ms": 1798693258000,
- "current_updated_at": "2026-12-31T14:05:12+09:00",
- "current_updated_at_epoch_ms": 1798693512000,
+ "current_updated_at": "2026-12-31T14:10:54+09:00",
+ "current_updated_at_epoch_ms": 1798693854000,
  "point": {
   "id": "kitakyushu",
   "name": "北九州",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 8.5,
+  "temp_c": 8.4,
   "apparent_temp_c": null,
   "weather_code": 65,
-  "wind_speed_kmh": 5.4,
+  "wind_speed_kmh": 3.6,
   "wind_direction_deg": 202.5,
   "humidity_pct": 100,
   "pressure_hpa": 1009.2,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T13:50:00+09:00",
+  "observed_at": "2026-12-31T14:00:00+09:00",
   "amedas_station_code": "82056",
   "field_sources": {
    "temp_c": "jma",
