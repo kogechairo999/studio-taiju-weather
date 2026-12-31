@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T09:07:05+09:00",
  "generated_at_epoch_ms": 1798675625000,
- "current_updated_at": "2026-12-31T09:30:59+09:00",
- "current_updated_at_epoch_ms": 1798677059000,
+ "current_updated_at": "2026-12-31T09:40:43+09:00",
+ "current_updated_at_epoch_ms": 1798677643000,
  "point": {
   "id": "yanagawa",
   "name": "柳川",
@@ -29,7 +29,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 1013.4,
   "dew_point_c": 6.5,
-  "observed_at": "2026-12-31T09:20:00+09:00",
+  "observed_at": "2026-12-31T09:30:00+09:00",
   "amedas_station_code": "85176",
   "field_sources": {
    "temp_c": "jma",
