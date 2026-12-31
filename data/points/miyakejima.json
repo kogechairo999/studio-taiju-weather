@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T13:00:56+09:00",
- "generated_at_epoch_ms": 1798689656000,
- "current_updated_at": "2026-12-31T13:50:45+09:00",
- "current_updated_at_epoch_ms": 1798692645000,
+ "generated_at": "2026-12-31T14:00:58+09:00",
+ "generated_at_epoch_ms": 1798693258000,
  "point": {
   "id": "miyakejima",
   "name": "三宅島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.7,
+  "temp_c": 14.0,
   "apparent_temp_c": 7.0,
-  "weather_code": 2,
-  "wind_speed_kmh": 4.0,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 59,
-  "pressure_hpa": 1013.1,
-  "dew_point_c": 2.2,
-  "observed_at": "2026-12-31T13:40:00+09:00",
+  "weather_code": 3,
+  "wind_speed_kmh": 5.0,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 65,
+  "pressure_hpa": 1011.8,
+  "dew_point_c": 3.5,
+  "observed_at": "2026-12-31T13:50:00+09:00",
   "amedas_station_code": "44228",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,32 @@
  },
  "warnings": {
   "area_code": "130030",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "伊豆諸島南部",
+  "issued_at": "2026-12-31T13:13:00+09:00",
+  "office": "気象庁",
+  "headline": "伊豆諸島北部、伊豆諸島南部では、強風や竜巻などの激しい突風、落雷に注意してください。伊豆諸島南部では、高波に注意してください。",
+  "items": [
+   {
+    "name": "雷注意報",
+    "code": "14",
+    "status": "発表",
+    "notes": [
+     "竜巻"
+    ]
+   },
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
