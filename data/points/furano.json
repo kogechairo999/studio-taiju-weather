@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "furano",
   "name": "富良野",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -5.4,
-  "apparent_temp_c": -8.4,
+  "apparent_temp_c": -7.7,
   "weather_code": 73,
-  "wind_speed_kmh": 19.4,
+  "wind_speed_kmh": 16.2,
   "wind_direction_deg": 180.0,
-  "humidity_pct": 96,
-  "pressure_hpa": 1003.3,
-  "dew_point_c": -6.6,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "humidity_pct": 97,
+  "pressure_hpa": 1001.6,
+  "dew_point_c": -6.0,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "12626",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "012010",
   "area_name": "上川地方",
-  "issued_at": "2026-12-31T16:57:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "旭川地方気象台",
   "headline": "上川・留萌地方では、風雪や電線等への着雪に注意してください。",
   "items": [

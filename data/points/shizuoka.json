@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "shizuoka",
   "name": "静岡",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 8.6,
-  "apparent_temp_c": 6.1,
-  "weather_code": 51,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1000.9,
-  "dew_point_c": 6.6,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "temp_c": 8.2,
+  "apparent_temp_c": 6.2,
+  "weather_code": 2,
+  "wind_speed_kmh": 4.3,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 92,
+  "pressure_hpa": 999.2,
+  "dew_point_c": 6.7,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "50331",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "220010",
   "area_name": "中部",
-  "issued_at": "2026-12-31T21:11:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "静岡地方気象台",
   "headline": "静岡県では、強風に注意してください。中部、伊豆、西部では、高波に注意してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

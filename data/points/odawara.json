@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "odawara",
   "name": "小田原",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.6,
-  "apparent_temp_c": 3.5,
+  "apparent_temp_c": 3.9,
   "weather_code": 51,
-  "wind_speed_kmh": 2.2,
+  "wind_speed_kmh": 4.3,
   "wind_direction_deg": 292.5,
   "humidity_pct": 100,
-  "pressure_hpa": 1001.9,
+  "pressure_hpa": 999.9,
   "dew_point_c": 5.3,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "46166",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "140020",
   "area_name": "西部",
-  "issued_at": "2026-12-31T16:58:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "横浜地方気象台",
   "headline": "神奈川県では、強風に注意してください。",
   "items": [

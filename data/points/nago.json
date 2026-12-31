@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "nago",
   "name": "名護",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 19.2,
-  "apparent_temp_c": 16.7,
+  "apparent_temp_c": 16.2,
   "weather_code": 1,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 24.8,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 70,
-  "pressure_hpa": 1014.2,
-  "dew_point_c": 13.9,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "humidity_pct": 69,
+  "pressure_hpa": 1014.4,
+  "dew_point_c": 13.4,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "91107",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "471020",
   "area_name": "本島北部",
-  "issued_at": "2026-12-31T16:58:00+09:00",
+  "issued_at": "2026-12-31T22:58:00+09:00",
   "office": "沖縄気象台",
   "headline": "沖縄本島地方では、強風や高波に注意してください。",
   "items": [

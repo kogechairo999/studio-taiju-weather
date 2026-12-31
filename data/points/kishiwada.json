@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "kishiwada",
   "name": "岸和田",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.5,
-  "apparent_temp_c": 5.4,
-  "weather_code": 51,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 315.0,
+  "apparent_temp_c": 5.6,
+  "weather_code": 53,
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 97,
-  "pressure_hpa": 1004.4,
-  "dew_point_c": 6.4,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "pressure_hpa": 1003.7,
+  "dew_point_c": 6.3,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "62131",
   "field_sources": {
    "temp_c": "jma",
@@ -45,20 +43,20 @@
  "warnings": {
   "area_code": "270000",
   "area_name": "大阪府",
-  "issued_at": "2026-12-31T21:20:00+09:00",
+  "issued_at": "2026-12-31T22:58:00+09:00",
   "office": "大阪管区気象台",
   "headline": "大阪府では、強風や高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

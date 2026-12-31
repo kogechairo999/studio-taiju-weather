@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "mishima",
   "name": "三島",
@@ -22,21 +20,21 @@
  ],
  "current": {
   "temp_c": 7.2,
-  "apparent_temp_c": 5.9,
-  "weather_code": 51,
+  "apparent_temp_c": 6.4,
+  "weather_code": 2,
   "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 67.5,
-  "humidity_pct": 96,
-  "pressure_hpa": 1001.1,
-  "dew_point_c": 6.4,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "wind_direction_deg": 122,
+  "humidity_pct": 97,
+  "pressure_hpa": 999.0,
+  "dew_point_c": 6.7,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "50206",
   "field_sources": {
    "temp_c": "jma",
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma",
    "pressure_hpa": "open-meteo",
    "dew_point_c": "open-meteo"
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "220030",
   "area_name": "東部",
-  "issued_at": "2026-12-31T21:11:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "静岡地方気象台",
   "headline": "静岡県では、強風に注意してください。中部、伊豆、西部では、高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

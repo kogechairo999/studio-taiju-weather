@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "akita",
   "name": "秋田",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 1.9,
-  "apparent_temp_c": -1.1,
+  "apparent_temp_c": -1.2,
   "weather_code": 51,
-  "wind_speed_kmh": 19.4,
+  "wind_speed_kmh": 17.3,
   "wind_direction_deg": 135.0,
   "humidity_pct": 82,
-  "pressure_hpa": 1002.1,
-  "dew_point_c": -2.1,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "pressure_hpa": 1000.2,
+  "dew_point_c": -2.2,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "32402",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050010",
   "area_name": "沿岸",
-  "issued_at": "2026-12-31T19:31:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "秋田地方気象台",
   "headline": "沿岸では、風雪に注意してください。秋田県では、落雷や濃霧による視程障害に注意してください。",
   "items": [

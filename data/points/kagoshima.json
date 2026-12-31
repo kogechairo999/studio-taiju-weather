@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "kagoshima",
   "name": "鹿児島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 12.3,
-  "apparent_temp_c": 10.9,
+  "apparent_temp_c": 10.0,
   "weather_code": 3,
   "wind_speed_kmh": 19.4,
   "wind_direction_deg": 292.5,
   "humidity_pct": 86,
-  "pressure_hpa": 1008.4,
-  "dew_point_c": 9.9,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "pressure_hpa": 1008.6,
+  "dew_point_c": 8.1,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "88317",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "460010",
   "area_name": "薩摩地方",
-  "issued_at": "2026-12-31T21:15:00+09:00",
+  "issued_at": "2026-12-31T22:58:00+09:00",
   "office": "鹿児島地方気象台",
   "headline": "薩摩、大隅地方の海上では、暴風に警戒してください。",
   "items": [
    {
     "name": "暴風警報",
     "code": "05",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {

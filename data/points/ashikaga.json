@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T22:01:01+09:00",
- "generated_at_epoch_ms": 1798722061000,
- "current_updated_at": "2026-12-31T22:50:39+09:00",
- "current_updated_at_epoch_ms": 1798725039000,
+ "generated_at": "2026-12-31T23:00:52+09:00",
+ "generated_at_epoch_ms": 1798725652000,
  "point": {
   "id": "ashikaga",
   "name": "足利",
@@ -24,12 +22,12 @@
   "temp_c": 4.4,
   "apparent_temp_c": 1.1,
   "weather_code": 51,
-  "wind_speed_kmh": 2.2,
-  "wind_direction_deg": 45.0,
-  "humidity_pct": 89,
-  "pressure_hpa": 1003.6,
-  "dew_point_c": 2.4,
-  "observed_at": "2026-12-31T22:40:00+09:00",
+  "wind_speed_kmh": 3.2,
+  "wind_direction_deg": 22.5,
+  "humidity_pct": 90,
+  "pressure_hpa": 1001.2,
+  "dew_point_c": 2.5,
+  "observed_at": "2026-12-31T22:50:00+09:00",
   "amedas_station_code": "41361",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "090010",
   "area_name": "南部",
-  "issued_at": "2026-12-31T16:58:00+09:00",
+  "issued_at": "2026-12-31T22:57:00+09:00",
   "office": "宇都宮地方気象台",
   "headline": "北部では、強風に注意してください。栃木県では、濃霧による視程障害に注意してください。",
   "items": [
