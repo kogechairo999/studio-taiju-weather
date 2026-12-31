@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T17:00:53+09:00",
- "generated_at_epoch_ms": 1798704053000,
- "current_updated_at": "2026-12-31T17:50:39+09:00",
- "current_updated_at_epoch_ms": 1798707039000,
+ "generated_at": "2026-12-31T18:00:54+09:00",
+ "generated_at_epoch_ms": 1798707654000,
  "point": {
   "id": "maizuru",
   "name": "舞鶴",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.4,
-  "apparent_temp_c": 5.2,
+  "apparent_temp_c": 5.1,
   "weather_code": 61,
   "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 97,
-  "pressure_hpa": 1007.8,
-  "dew_point_c": 6.2,
-  "observed_at": "2026-12-31T17:40:00+09:00",
+  "wind_direction_deg": 157.5,
+  "humidity_pct": 98,
+  "pressure_hpa": 1007.4,
+  "dew_point_c": 6.1,
+  "observed_at": "2026-12-31T17:50:00+09:00",
   "amedas_station_code": "61111",
   "field_sources": {
    "temp_c": "jma",

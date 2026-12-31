@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T17:00:53+09:00",
- "generated_at_epoch_ms": 1798704053000,
- "current_updated_at": "2026-12-31T17:50:39+09:00",
- "current_updated_at_epoch_ms": 1798707039000,
+ "generated_at": "2026-12-31T18:00:54+09:00",
+ "generated_at_epoch_ms": 1798707654000,
  "point": {
   "id": "hyuga",
   "name": "日向",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 11.3,
-  "apparent_temp_c": 10.3,
-  "weather_code": 53,
-  "wind_speed_kmh": 3.2,
-  "wind_direction_deg": 270.0,
+  "apparent_temp_c": 10.8,
+  "weather_code": 55,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 247.5,
   "humidity_pct": 97,
-  "pressure_hpa": 1005.1,
-  "dew_point_c": 10.1,
-  "observed_at": "2026-12-31T17:40:00+09:00",
+  "pressure_hpa": 1005.5,
+  "dew_point_c": 9.8,
+  "observed_at": "2026-12-31T17:50:00+09:00",
   "amedas_station_code": "87181",
   "field_sources": {
    "temp_c": "jma",
@@ -62,7 +60,7 @@
  },
  "today": {
   "date": "2026-12-31",
-  "weather_code": 61,
+  "weather_code": 3,
   "temp_max_c": 11.8,
   "temp_min_c": 7.2,
   "precip_prob_max_pct": 20,
@@ -70,7 +68,7 @@
   "uv_index_max": 0.2,
   "wind_speed_max_kmh": 12.4,
   "humidity_avg_pct": 92,
-  "jma_weather_code": "313",
+  "jma_weather_code": "200",
   "sunrise": "2026-12-31T07:14",
   "sunset": "2026-12-31T17:17",
   "field_sources": {
@@ -147,7 +145,7 @@
  "days": [
   {
    "date": "2026-12-31",
-   "weather_code": 61,
+   "weather_code": 3,
    "temp_max_c": 11.8,
    "temp_min_c": 7.2,
    "precip_prob_max_pct": 20,
@@ -155,7 +153,7 @@
    "uv_index_max": 0.2,
    "wind_speed_max_kmh": 12.4,
    "humidity_avg_pct": 92,
-   "jma_weather_code": "313",
+   "jma_weather_code": "200",
    "sunrise": "2026-12-31T07:14",
    "sunset": "2026-12-31T17:17",
    "field_sources": {

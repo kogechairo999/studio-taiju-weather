@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T17:00:53+09:00",
- "generated_at_epoch_ms": 1798704053000,
- "current_updated_at": "2026-12-31T17:50:39+09:00",
- "current_updated_at_epoch_ms": 1798707039000,
+ "generated_at": "2026-12-31T18:00:54+09:00",
+ "generated_at_epoch_ms": 1798707654000,
  "point": {
   "id": "iwamizawa",
   "name": "岩見沢",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -6.8,
-  "apparent_temp_c": -8.8,
+  "apparent_temp_c": -8.7,
   "weather_code": 73,
-  "wind_speed_kmh": 5.8,
-  "wind_direction_deg": 0.0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 22.5,
   "humidity_pct": 91,
-  "pressure_hpa": 1006.5,
-  "dew_point_c": -4.0,
-  "observed_at": "2026-12-31T17:40:00+09:00",
+  "pressure_hpa": 1005.3,
+  "dew_point_c": -2.9,
+  "observed_at": "2026-12-31T17:50:00+09:00",
   "amedas_station_code": "15356",
   "field_sources": {
    "temp_c": "jma",
