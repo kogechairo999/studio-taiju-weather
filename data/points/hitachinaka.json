@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T14:00:58+09:00",
  "generated_at_epoch_ms": 1798693258000,
- "current_updated_at": "2026-12-31T14:30:56+09:00",
- "current_updated_at_epoch_ms": 1798695056000,
+ "current_updated_at": "2026-12-31T14:40:43+09:00",
+ "current_updated_at_epoch_ms": 1798695643000,
  "point": {
   "id": "hitachinaka",
   "name": "ひたちなか",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.2,
+  "temp_c": 9.0,
   "apparent_temp_c": 10.1,
   "weather_code": 1,
   "wind_speed_kmh": 6.1,
@@ -29,7 +29,7 @@
   "humidity_pct": 66,
   "pressure_hpa": 1011.9,
   "dew_point_c": 6.6,
-  "observed_at": "2026-12-31T14:20:00+09:00",
+  "observed_at": "2026-12-31T14:30:00+09:00",
   "amedas_station_code": "40201",
   "field_sources": {
    "temp_c": "jma",

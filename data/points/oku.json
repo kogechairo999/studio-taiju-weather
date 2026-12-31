@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T14:30:56+09:00",
- "current_updated_at_epoch_ms": 1798695056000,
+ "current_updated_at": "2026-12-31T14:40:43+09:00",
+ "current_updated_at_epoch_ms": 1798695643000,
  "point": {
   "id": "oku",
   "name": "奥",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 19.9,
+  "temp_c": 19.5,
   "apparent_temp_c": 19.0,
   "weather_code": 51,
-  "wind_speed_kmh": 22.3,
+  "wind_speed_kmh": 22.7,
   "wind_direction_deg": 292.5,
   "humidity_pct": 76,
   "pressure_hpa": 1011.3,
   "dew_point_c": 18.2,
-  "observed_at": "2026-12-31T14:20:00+09:00",
+  "observed_at": "2026-12-31T14:30:00+09:00",
   "amedas_station_code": "91021",
   "field_sources": {
    "temp_c": "jma",
