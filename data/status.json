@@ -1,8 +1,8 @@
 {
  "format_version": 1,
  "tier": "1",
- "generated_at": "2026-12-31T21:00:56+09:00",
- "generated_at_epoch_ms": 1798718456000,
+ "generated_at": "2026-12-31T22:01:01+09:00",
+ "generated_at_epoch_ms": 1798722061000,
  "run_result": "ok",
  "points_total": 303,
  "points_ok": 303,
@@ -314,7 +314,7 @@
   "nishitokyo": "ok"
  },
  "warnings": {
-  "points_active": 210,
+  "points_active": 254,
   "points_carried_over": 0,
   "fetch_failed": false,
   "failed_offices": []
@@ -333,15 +333,15 @@
   },
   "open-meteo": {
    "attempted": 303,
-   "ok": 288
+   "ok": 296
   },
   "openweather": {
    "attempted": 0,
    "ok": 0
   },
   "met-norway": {
-   "attempted": 15,
-   "ok": 15
+   "attempted": 7,
+   "ok": 7
   },
   "7timer": {
    "attempted": 0,
