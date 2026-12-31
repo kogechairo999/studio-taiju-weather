@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T16:51:19+09:00",
  "generated_at_epoch_ms": 1798703479000,
+ "current_updated_at": "2026-12-31T16:57:28+09:00",
+ "current_updated_at_epoch_ms": 1798703848000,
  "point": {
   "id": "fuchu-tokyo",
   "name": "府中",
@@ -12,8 +14,8 @@
  },
  "sources_used": [
   "jma",
-  "met-norway",
-  "open-meteo"
+  "open-meteo",
+  "met-norway"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -29,7 +31,7 @@
   "humidity_pct": 58,
   "pressure_hpa": 1010.8,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T16:40:00+09:00",
+  "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "44116",
   "field_sources": {
    "temp_c": "jma",
