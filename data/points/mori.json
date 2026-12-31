@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T00:01:01+09:00",
- "current_updated_at_epoch_ms": 1798729261000,
+ "current_updated_at": "2027-01-01T00:15:47+09:00",
+ "current_updated_at_epoch_ms": 1798730147000,
  "point": {
   "id": "mori",
   "name": "森",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 1.0,
+  "temp_c": 0.8,
   "apparent_temp_c": null,
   "weather_code": 71,
-  "wind_speed_kmh": 5.4,
-  "wind_direction_deg": 157.5,
-  "humidity_pct": 95,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 180.0,
+  "humidity_pct": 94,
   "pressure_hpa": 1018.3,
   "dew_point_c": null,
-  "observed_at": "2026-12-31T23:50:00+09:00",
+  "observed_at": "2027-01-01T00:00:00+09:00",
   "amedas_station_code": "23166",
   "field_sources": {
    "temp_c": "jma",
