@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T02:50:46+09:00",
- "current_updated_at_epoch_ms": 1798739446000,
+ "current_updated_at": "2027-01-01T03:07:02+09:00",
+ "current_updated_at_epoch_ms": 1798740422000,
  "point": {
   "id": "mikuni",
   "name": "三国",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.4,
+  "temp_c": 5.3,
   "apparent_temp_c": 5.9,
   "weather_code": 53,
   "wind_speed_kmh": 17.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 999.8,
   "dew_point_c": 6.4,
-  "observed_at": "2027-01-01T02:40:00+09:00",
+  "observed_at": "2027-01-01T02:50:00+09:00",
   "amedas_station_code": "57001",
   "field_sources": {
    "temp_c": "jma",
