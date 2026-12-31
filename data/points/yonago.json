@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T08:56:43+09:00",
- "generated_at_epoch_ms": 1798675003000,
+ "generated_at": "2026-12-31T09:07:05+09:00",
+ "generated_at_epoch_ms": 1798675625000,
  "point": {
   "id": "yonago",
   "name": "米子",
@@ -19,7 +19,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.5,
+  "temp_c": 7.7,
   "apparent_temp_c": 4.3,
   "weather_code": 3,
   "wind_speed_kmh": 7.9,
@@ -27,7 +27,7 @@
   "humidity_pct": 69,
   "pressure_hpa": 1015.7,
   "dew_point_c": 2.9,
-  "observed_at": "2026-12-31T08:40:00+09:00",
+  "observed_at": "2026-12-31T08:50:00+09:00",
   "amedas_station_code": "69076",
   "field_sources": {
    "temp_c": "jma",

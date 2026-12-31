@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T08:56:43+09:00",
- "generated_at_epoch_ms": 1798675003000,
+ "generated_at": "2026-12-31T09:07:05+09:00",
+ "generated_at_epoch_ms": 1798675625000,
  "point": {
   "id": "sakai",
   "name": "堺",
@@ -27,7 +27,7 @@
   "humidity_pct": 63,
   "pressure_hpa": 1017.2,
   "dew_point_c": 3.4,
-  "observed_at": "2026-12-31T08:40:00+09:00",
+  "observed_at": "2026-12-31T08:50:00+09:00",
   "amedas_station_code": "62091",
   "field_sources": {
    "temp_c": "jma",
