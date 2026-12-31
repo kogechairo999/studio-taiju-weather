@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T05:40:48+09:00",
- "current_updated_at_epoch_ms": 1798749648000,
+ "current_updated_at": "2027-01-01T05:50:39+09:00",
+ "current_updated_at_epoch_ms": 1798750239000,
  "point": {
   "id": "makkari",
   "name": "真狩",
@@ -29,7 +29,7 @@
   "humidity_pct": 93,
   "pressure_hpa": 993.9,
   "dew_point_c": -1.0,
-  "observed_at": "2027-01-01T05:30:00+09:00",
+  "observed_at": "2027-01-01T05:40:00+09:00",
   "amedas_station_code": "16281",
   "field_sources": {
    "temp_c": "jma",
