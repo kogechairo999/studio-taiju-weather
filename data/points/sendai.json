@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "sendai",
   "name": "仙台",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.9,
-  "apparent_temp_c": -0.5,
-  "weather_code": 2,
-  "wind_speed_kmh": 4.7,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 78,
-  "pressure_hpa": 991.5,
-  "dew_point_c": -0.0,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "temp_c": 2.5,
+  "apparent_temp_c": -0.4,
+  "weather_code": 1,
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 82,
+  "pressure_hpa": 991.1,
+  "dew_point_c": 0.3,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "34392",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,20 @@
  "warnings": {
   "area_code": "040010",
   "area_name": "東部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:58:00+09:00",
   "office": "仙台管区気象台",
-  "headline": "宮城県では、風雪に注意してください。",
+  "headline": "東部では、暴風雪に警戒してください。",
   "items": [
    {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "暴風雪警報",
+    "code": "02",
+    "status": "発表",
+    "notes": []
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "発表",
     "notes": []
    }
   ],

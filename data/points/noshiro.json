@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "noshiro",
   "name": "能代",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.1,
-  "apparent_temp_c": 2.2,
+  "temp_c": 1.2,
+  "apparent_temp_c": 1.4,
   "weather_code": 61,
-  "wind_speed_kmh": 6.5,
+  "wind_speed_kmh": 7.9,
   "wind_direction_deg": 90.0,
   "humidity_pct": 97,
-  "pressure_hpa": 990.5,
-  "dew_point_c": 4.3,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "pressure_hpa": 989.5,
+  "dew_point_c": 3.9,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "32111",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "050010",
   "area_name": "沿岸",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:17:00+09:00",
   "office": "秋田地方気象台",
-  "headline": "秋田県では、風雪や高波、落雷、濃霧による視程障害に注意してください。",
+  "headline": "沿岸では、暴風雪に警戒してください。",
   "items": [
    {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "暴風雪警報",
+    "code": "02",
+    "status": "発表",
     "notes": []
    },
    {

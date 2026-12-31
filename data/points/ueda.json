@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "ueda",
   "name": "上田",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -0.2,
-  "apparent_temp_c": -1.1,
-  "weather_code": 1,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 202.5,
+  "apparent_temp_c": -1.8,
+  "weather_code": 2,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 99,
-  "pressure_hpa": 995.6,
-  "dew_point_c": 0.1,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "pressure_hpa": 995.2,
+  "dew_point_c": 0.2,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "48256",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "200020",
   "area_name": "中部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:55:00+09:00",
   "office": "長野地方気象台",
-  "headline": "中部では、風雪に注意してください。長野県では、大雪や落雷、濃霧による視程障害に注意してください。北部では、なだれに注意してください。",
+  "headline": "北部では、大雪に警戒してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -70,12 +68,6 @@
     "notes": [
      "突風"
     ]
-   },
-   {
-    "name": "濃霧注意報",
-    "code": "20",
-    "status": "継続",
-    "notes": []
    }
   ],
   "source": "jma-warning",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -0.9,
-  "apparent_temp_c": -4.8,
+  "apparent_temp_c": -5.3,
   "weather_code": 73,
-  "wind_speed_kmh": 11.2,
+  "wind_speed_kmh": 11.9,
   "wind_direction_deg": 292.5,
   "humidity_pct": 99,
-  "pressure_hpa": 990.9,
-  "dew_point_c": -1.9,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "pressure_hpa": 990.4,
+  "dew_point_c": -2.1,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "16217",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "016030",
   "area_name": "後志地方",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:34:00+09:00",
   "office": "札幌管区気象台",
-  "headline": "石狩・空知・後志地方では、風雪やなだれ、電線等への着雪に注意してください。後志地方では、大雪や高波に注意してください。",
+  "headline": "石狩・空知・後志地方では、風雪や高波、なだれ、電線等への着雪に注意してください。後志地方では、大雪に注意してください。",
   "items": [
    {
     "name": "大雪注意報",

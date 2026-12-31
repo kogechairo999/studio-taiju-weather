@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "tsuruoka",
   "name": "鶴岡",
@@ -23,13 +21,13 @@
  "current": {
   "temp_c": 6.7,
   "apparent_temp_c": 4.8,
-  "weather_code": 61,
-  "wind_speed_kmh": 16.2,
+  "weather_code": 55,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 247.5,
-  "humidity_pct": 85,
-  "pressure_hpa": 992.1,
-  "dew_point_c": 5.7,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "humidity_pct": 82,
+  "pressure_hpa": 990.7,
+  "dew_point_c": 5.4,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "35141",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "060030",
   "area_name": "庄内",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:17:00+09:00",
   "office": "山形地方気象台",
-  "headline": "庄内では、風雪に注意してください。山形県では、高波や落雷に注意してください。村山、置賜、最上では、濃霧による視程障害に注意してください。",
+  "headline": "庄内では、暴風雪に警戒してください。",
   "items": [
    {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
+    "name": "暴風雪警報",
+    "code": "02",
+    "status": "発表",
     "notes": []
    },
    {

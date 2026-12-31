@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 5.9,
-  "apparent_temp_c": -3.3,
+  "temp_c": 5.6,
+  "apparent_temp_c": -4.9,
   "weather_code": 3,
-  "wind_speed_kmh": 40.3,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 60,
-  "pressure_hpa": 1012.4,
-  "dew_point_c": -0.0,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "wind_speed_kmh": 40.0,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 57,
+  "pressure_hpa": 1014.0,
+  "dew_point_c": -1.3,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "81428",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "350010",
   "area_name": "西部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T06:15:00+09:00",
   "office": "下関地方気象台",
-  "headline": "山口県の海上では、暴風に警戒してください。中部、東部では、高波に警戒してください。",
+  "headline": "山口県の海上では、暴風雪に警戒してください。中部、東部では、高波に警戒してください。",
   "items": [
    {
-    "name": "暴風警報",
-    "code": "05",
-    "status": "継続",
+    "name": "暴風雪警報",
+    "code": "02",
+    "status": "発表",
     "notes": []
    },
    {

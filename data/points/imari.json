@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T06:00:56+09:00",
- "generated_at_epoch_ms": 1798750856000,
- "current_updated_at": "2027-01-01T06:50:38+09:00",
- "current_updated_at_epoch_ms": 1798753838000,
+ "generated_at": "2027-01-01T07:00:51+09:00",
+ "generated_at_epoch_ms": 1798754451000,
  "point": {
   "id": "imari",
   "name": "伊万里",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.2,
-  "apparent_temp_c": -1.4,
+  "apparent_temp_c": -2.4,
   "weather_code": 3,
-  "wind_speed_kmh": 34.6,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 55,
-  "pressure_hpa": 1014.8,
-  "dew_point_c": 0.2,
-  "observed_at": "2027-01-01T06:40:00+09:00",
+  "wind_speed_kmh": 31.0,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 57,
+  "pressure_hpa": 1016.1,
+  "dew_point_c": -0.6,
+  "observed_at": "2027-01-01T06:50:00+09:00",
   "amedas_station_code": "85116",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "410020",
   "area_name": "北部",
-  "issued_at": "2027-01-01T04:59:00+09:00",
+  "issued_at": "2027-01-01T06:15:00+09:00",
   "office": "佐賀地方気象台",
-  "headline": "佐賀県では、強風や高波に注意してください。",
+  "headline": "佐賀県では、風雪や高波に注意してください。",
   "items": [
    {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "発表",
     "notes": []
    },
    {
