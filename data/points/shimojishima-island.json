@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T00:16:08+09:00",
- "current_updated_at_epoch_ms": 1798730168000,
+ "current_updated_at": "2027-01-01T00:20:41+09:00",
+ "current_updated_at_epoch_ms": 1798730441000,
  "point": {
   "id": "shimojishima-island",
   "name": "下地島",
@@ -29,7 +29,7 @@
   "humidity_pct": 76,
   "pressure_hpa": 1014.7,
   "dew_point_c": 17.5,
-  "observed_at": "2027-01-01T00:00:00+09:00",
+  "observed_at": "2027-01-01T00:10:00+09:00",
   "amedas_station_code": "93012",
   "field_sources": {
    "temp_c": "jma",

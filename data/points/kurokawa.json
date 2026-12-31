@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T00:16:08+09:00",
- "current_updated_at_epoch_ms": 1798730168000,
+ "current_updated_at": "2027-01-01T00:20:41+09:00",
+ "current_updated_at_epoch_ms": 1798730441000,
  "point": {
   "id": "kurokawa",
   "name": "黒川",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 2.5,
+  "temp_c": 2.4,
   "apparent_temp_c": null,
   "weather_code": 1,
   "wind_speed_kmh": 0.7,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 98,
+  "humidity_pct": 99,
   "pressure_hpa": 1017.8,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T00:00:00+09:00",
+  "observed_at": "2027-01-01T00:10:00+09:00",
   "amedas_station_code": "52482",
   "field_sources": {
    "temp_c": "jma",
