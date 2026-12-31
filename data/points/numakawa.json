@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T01:01:31+09:00",
- "current_updated_at_epoch_ms": 1798732891000,
+ "current_updated_at": "2027-01-01T01:19:42+09:00",
+ "current_updated_at_epoch_ms": 1798733982000,
  "point": {
   "id": "numakawa",
   "name": "沼川",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -4.6,
+  "temp_c": -4.8,
   "apparent_temp_c": null,
   "weather_code": 3,
-  "wind_speed_kmh": 2.9,
+  "wind_speed_kmh": 3.2,
   "wind_direction_deg": 112.5,
-  "humidity_pct": 92,
+  "humidity_pct": 93,
   "pressure_hpa": 1019.5,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T00:50:00+09:00",
+  "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "11121",
   "field_sources": {
    "temp_c": "jma",
