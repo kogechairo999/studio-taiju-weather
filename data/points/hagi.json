@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:00:56+09:00",
- "generated_at_epoch_ms": 1798700456000,
- "current_updated_at": "2026-12-31T16:10:56+09:00",
- "current_updated_at_epoch_ms": 1798701056000,
+ "generated_at": "2026-12-31T16:19:21+09:00",
+ "generated_at_epoch_ms": 1798701561000,
  "point": {
   "id": "hagi",
   "name": "萩",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 10.0,
-  "apparent_temp_c": 7.7,
-  "weather_code": 55,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 95,
+  "apparent_temp_c": 7.8,
+  "weather_code": 53,
+  "wind_speed_kmh": 1.1,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 94,
   "pressure_hpa": 1007.8,
   "dew_point_c": 8.1,
-  "observed_at": "2026-12-31T16:00:00+09:00",
+  "observed_at": "2026-12-31T16:10:00+09:00",
   "amedas_station_code": "81071",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "350040",
   "area_name": "北部",
-  "issued_at": "2026-12-31T14:33:00+09:00",
+  "issued_at": "2026-12-31T16:02:00+09:00",
   "office": "下関地方気象台",
-  "headline": "西部、東部、北部では、強風に注意してください。",
+  "headline": "山口県では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:00:56+09:00",
- "generated_at_epoch_ms": 1798700456000,
- "current_updated_at": "2026-12-31T16:10:56+09:00",
- "current_updated_at_epoch_ms": 1798701056000,
+ "generated_at": "2026-12-31T16:19:21+09:00",
+ "generated_at_epoch_ms": 1798701561000,
  "point": {
   "id": "shunan",
   "name": "周南",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 8.0,
-  "apparent_temp_c": 6.2,
-  "weather_code": 55,
-  "wind_speed_kmh": 2.9,
-  "wind_direction_deg": 90.0,
+  "apparent_temp_c": 6.1,
+  "weather_code": 51,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 157.5,
   "humidity_pct": 95,
-  "pressure_hpa": 1007.2,
+  "pressure_hpa": 1007.1,
   "dew_point_c": 6.8,
-  "observed_at": "2026-12-31T16:00:00+09:00",
+  "observed_at": "2026-12-31T16:10:00+09:00",
   "amedas_station_code": "81386",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,18 @@
  },
  "warnings": {
   "area_code": "350020",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "中部",
+  "issued_at": "2026-12-31T16:02:00+09:00",
+  "office": "下関地方気象台",
+  "headline": "山口県では、強風に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

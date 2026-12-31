@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:00:56+09:00",
- "generated_at_epoch_ms": 1798700456000,
- "current_updated_at": "2026-12-31T16:10:56+09:00",
- "current_updated_at_epoch_ms": 1798701056000,
+ "generated_at": "2026-12-31T16:19:21+09:00",
+ "generated_at_epoch_ms": 1798701561000,
  "point": {
   "id": "hachijojima",
   "name": "八丈島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 14.0,
-  "apparent_temp_c": 13.4,
+  "temp_c": 13.9,
+  "apparent_temp_c": 13.7,
   "weather_code": 61,
   "wind_speed_kmh": 3.6,
-  "wind_direction_deg": 315.0,
+  "wind_direction_deg": 292.5,
   "humidity_pct": 85,
-  "pressure_hpa": 1008.7,
-  "dew_point_c": 13.1,
-  "observed_at": "2026-12-31T16:00:00+09:00",
+  "pressure_hpa": 1008.2,
+  "dew_point_c": 13.2,
+  "observed_at": "2026-12-31T16:10:00+09:00",
   "amedas_station_code": "44262",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "130030",
   "area_name": "伊豆諸島南部",
-  "issued_at": "2026-12-31T13:13:00+09:00",
+  "issued_at": "2026-12-31T16:02:00+09:00",
   "office": "気象庁",
-  "headline": "伊豆諸島北部、伊豆諸島南部では、強風や竜巻などの激しい突風、落雷に注意してください。伊豆諸島南部では、高波に注意してください。",
+  "headline": "伊豆諸島北部、伊豆諸島南部、小笠原諸島では、強風や高波に注意してください。伊豆諸島北部、伊豆諸島南部では、竜巻などの激しい突風や落雷に注意してください。",
   "items": [
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "竜巻"
     ]
@@ -60,13 +58,13 @@
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

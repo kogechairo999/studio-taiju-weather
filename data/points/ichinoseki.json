@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:00:56+09:00",
- "generated_at_epoch_ms": 1798700456000,
- "current_updated_at": "2026-12-31T16:10:56+09:00",
- "current_updated_at_epoch_ms": 1798701056000,
+ "generated_at": "2026-12-31T16:19:21+09:00",
+ "generated_at_epoch_ms": 1798701561000,
  "point": {
   "id": "ichinoseki",
   "name": "一関",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.5,
-  "apparent_temp_c": 0.9,
+  "apparent_temp_c": 0.6,
   "weather_code": 1,
   "wind_speed_kmh": 3.2,
   "wind_direction_deg": 0.0,
   "humidity_pct": 62,
-  "pressure_hpa": 1011.3,
-  "dew_point_c": -0.3,
-  "observed_at": "2026-12-31T16:00:00+09:00",
+  "pressure_hpa": 1010.9,
+  "dew_point_c": -0.2,
+  "observed_at": "2026-12-31T16:10:00+09:00",
   "amedas_station_code": "33911",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "030010",
   "area_name": "内陸",
-  "issued_at": "2026-12-31T04:58:00+09:00",
+  "issued_at": "2026-12-31T16:01:00+09:00",
   "office": "盛岡地方気象台",
-  "headline": "岩手県では、低温に注意してください。",
+  "headline": "内陸、沿岸北部では、低温に注意してください。",
   "items": [
    {
     "name": "低温注意報",

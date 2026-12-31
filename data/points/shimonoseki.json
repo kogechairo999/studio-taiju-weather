@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:00:56+09:00",
- "generated_at_epoch_ms": 1798700456000,
- "current_updated_at": "2026-12-31T16:10:56+09:00",
- "current_updated_at_epoch_ms": 1798701056000,
+ "generated_at": "2026-12-31T16:19:21+09:00",
+ "generated_at_epoch_ms": 1798701561000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 9.7,
-  "apparent_temp_c": 8.2,
-  "weather_code": 53,
-  "wind_speed_kmh": 9.0,
-  "wind_direction_deg": 22.5,
+  "apparent_temp_c": 8.4,
+  "weather_code": 51,
+  "wind_speed_kmh": 11.9,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 94,
   "pressure_hpa": 1007.7,
   "dew_point_c": 8.4,
-  "observed_at": "2026-12-31T16:00:00+09:00",
+  "observed_at": "2026-12-31T16:10:00+09:00",
   "amedas_station_code": "81428",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "350010",
   "area_name": "西部",
-  "issued_at": "2026-12-31T14:33:00+09:00",
+  "issued_at": "2026-12-31T16:02:00+09:00",
   "office": "下関地方気象台",
-  "headline": "西部、東部、北部では、強風に注意してください。",
+  "headline": "山口県では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
