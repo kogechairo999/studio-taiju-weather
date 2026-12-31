@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T01:50:41+09:00",
- "current_updated_at_epoch_ms": 1798735841000,
+ "current_updated_at": "2027-01-01T02:03:03+09:00",
+ "current_updated_at_epoch_ms": 1798736583000,
  "point": {
   "id": "sakakimachi",
   "name": "榊町",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1022.4,
   "dew_point_c": -17.8,
-  "observed_at": "2027-01-01T01:40:00+09:00",
+  "observed_at": "2027-01-01T01:50:00+09:00",
   "amedas_station_code": "19311",
   "field_sources": {
    "temp_c": "jma",
