@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2026-12-31T17:30:58+09:00",
- "current_updated_at_epoch_ms": 1798705858000,
+ "current_updated_at": "2026-12-31T17:40:55+09:00",
+ "current_updated_at_epoch_ms": 1798706455000,
  "point": {
   "id": "niijima-island",
   "name": "新島",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 11.2,
+  "temp_c": 11.3,
   "apparent_temp_c": 9.3,
   "weather_code": 2,
   "wind_speed_kmh": 10.4,
@@ -29,7 +29,7 @@
   "humidity_pct": 46,
   "pressure_hpa": 1018.1,
   "dew_point_c": 2.0,
-  "observed_at": "2026-12-31T17:20:00+09:00",
+  "observed_at": "2026-12-31T17:30:00+09:00",
   "amedas_station_code": "44207",
   "field_sources": {
    "temp_c": "jma",
