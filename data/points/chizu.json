@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T04:20:39+09:00",
- "current_updated_at_epoch_ms": 1798744839000,
+ "current_updated_at": "2027-01-01T04:30:55+09:00",
+ "current_updated_at_epoch_ms": 1798745455000,
  "point": {
   "id": "chizu",
   "name": "智頭",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.0,
+  "temp_c": 3.8,
   "apparent_temp_c": 4.4,
   "weather_code": 2,
   "wind_speed_kmh": 1.4,
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1003.2,
   "dew_point_c": 4.1,
-  "observed_at": "2027-01-01T04:10:00+09:00",
+  "observed_at": "2027-01-01T04:20:00+09:00",
   "amedas_station_code": "69246",
   "field_sources": {
    "temp_c": "jma",

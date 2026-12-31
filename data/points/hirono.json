@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T02:29:50+09:00",
  "generated_at_epoch_ms": 1798738190000,
- "current_updated_at": "2027-01-01T04:20:39+09:00",
- "current_updated_at_epoch_ms": 1798744839000,
+ "current_updated_at": "2027-01-01T04:30:55+09:00",
+ "current_updated_at_epoch_ms": 1798745455000,
  "point": {
   "id": "hirono",
   "name": "広野",
@@ -29,7 +29,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 994.8,
   "dew_point_c": 4.5,
-  "observed_at": "2027-01-01T04:10:00+09:00",
+  "observed_at": "2027-01-01T04:20:00+09:00",
   "amedas_station_code": "36611",
   "field_sources": {
    "temp_c": "jma",
