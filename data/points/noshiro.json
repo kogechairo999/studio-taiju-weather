@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T04:06:56+09:00",
- "generated_at_epoch_ms": 1798744016000,
- "current_updated_at": "2027-01-01T04:50:38+09:00",
- "current_updated_at_epoch_ms": 1798746638000,
+ "generated_at": "2027-01-01T05:00:51+09:00",
+ "generated_at_epoch_ms": 1798747251000,
  "point": {
   "id": "noshiro",
   "name": "能代",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 1.1,
-  "apparent_temp_c": 1.1,
+  "apparent_temp_c": 1.7,
   "weather_code": 63,
   "wind_speed_kmh": 10.1,
   "wind_direction_deg": 67.5,
   "humidity_pct": 97,
-  "pressure_hpa": 992.7,
-  "dew_point_c": 4.1,
-  "observed_at": "2027-01-01T04:40:00+09:00",
+  "pressure_hpa": 991.7,
+  "dew_point_c": 4.5,
+  "observed_at": "2027-01-01T04:50:00+09:00",
   "amedas_station_code": "32111",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050010",
   "area_name": "沿岸",
-  "issued_at": "2027-01-01T03:53:00+09:00",
+  "issued_at": "2027-01-01T04:58:00+09:00",
   "office": "秋田地方気象台",
   "headline": "秋田県では、風雪や高波、落雷、濃霧による視程障害に注意してください。",
   "items": [
@@ -67,7 +65,7 @@
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
@@ -85,7 +83,7 @@
   "date": "2027-01-01",
   "weather_code": 75,
   "temp_max_c": 3.0,
-  "temp_min_c": -1.0,
+  "temp_min_c": -2.7,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 25.9,
   "uv_index_max": 1.1,
@@ -94,6 +92,34 @@
   "jma_weather_code": "407",
   "sunrise": "2027-01-01T07:02",
   "sunset": "2027-01-01T16:24",
+  "field_sources": {
+   "weather_code": "jma",
+   "temp_max_c": "jma",
+   "temp_min_c": "open-meteo",
+   "precip_prob_max_pct": "jma",
+   "precip_sum_mm": "open-meteo",
+   "uv_index_max": "open-meteo",
+   "wind_speed_max_kmh": "open-meteo",
+   "humidity_avg_pct": "open-meteo",
+   "sunrise": "open-meteo",
+   "sunset": "open-meteo"
+  },
+  "temp_max_prev_diff_c": -1.6,
+  "temp_min_prev_diff_c": 1.1
+ },
+ "tomorrow": {
+  "date": "2027-01-02",
+  "weather_code": 75,
+  "temp_max_c": -2.0,
+  "temp_min_c": -5.0,
+  "precip_prob_max_pct": 80,
+  "precip_sum_mm": 4.4,
+  "uv_index_max": 1.0,
+  "wind_speed_max_kmh": 62.3,
+  "humidity_avg_pct": 77,
+  "jma_weather_code": "407",
+  "sunrise": "2027-01-02T07:02",
+  "sunset": "2027-01-02T16:25",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -106,36 +132,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -1.6,
-  "temp_min_prev_diff_c": 2.8
- },
- "tomorrow": {
-  "date": "2027-01-02",
-  "weather_code": 75,
-  "temp_max_c": -1.1,
-  "temp_min_c": -2.5,
-  "precip_prob_max_pct": 90,
-  "precip_sum_mm": 4.4,
-  "uv_index_max": 1.0,
-  "wind_speed_max_kmh": 62.3,
-  "humidity_avg_pct": 77,
-  "jma_weather_code": "407",
-  "sunrise": "2027-01-02T07:02",
-  "sunset": "2027-01-02T16:25",
-  "field_sources": {
-   "weather_code": "jma",
-   "temp_max_c": "open-meteo",
-   "temp_min_c": "open-meteo",
-   "precip_prob_max_pct": "jma",
-   "precip_sum_mm": "open-meteo",
-   "uv_index_max": "open-meteo",
-   "wind_speed_max_kmh": "open-meteo",
-   "humidity_avg_pct": "open-meteo",
-   "sunrise": "open-meteo",
-   "sunset": "open-meteo"
-  },
-  "temp_max_prev_diff_c": -4.1,
-  "temp_min_prev_diff_c": -1.5
+  "temp_max_prev_diff_c": -5.0,
+  "temp_min_prev_diff_c": -2.3
  },
  "day_after_tomorrow": {
   "date": "2027-01-03",
@@ -162,15 +160,15 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.4,
-  "temp_min_prev_diff_c": 1.4
+  "temp_max_prev_diff_c": 2.3,
+  "temp_min_prev_diff_c": 3.9
  },
  "days": [
   {
    "date": "2027-01-01",
    "weather_code": 75,
    "temp_max_c": 3.0,
-   "temp_min_c": -1.0,
+   "temp_min_c": -2.7,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 25.9,
    "uv_index_max": 1.1,
@@ -179,6 +177,34 @@
    "jma_weather_code": "407",
    "sunrise": "2027-01-01T07:02",
    "sunset": "2027-01-01T16:24",
+   "field_sources": {
+    "weather_code": "jma",
+    "temp_max_c": "jma",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "jma",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   },
+   "temp_max_prev_diff_c": -1.6,
+   "temp_min_prev_diff_c": 1.1
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 75,
+   "temp_max_c": -2.0,
+   "temp_min_c": -5.0,
+   "precip_prob_max_pct": 80,
+   "precip_sum_mm": 4.4,
+   "uv_index_max": 1.0,
+   "wind_speed_max_kmh": 62.3,
+   "humidity_avg_pct": 77,
+   "jma_weather_code": "407",
+   "sunrise": "2027-01-02T07:02",
+   "sunset": "2027-01-02T16:25",
    "field_sources": {
     "weather_code": "jma",
     "temp_max_c": "jma",
@@ -191,36 +217,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.6,
-   "temp_min_prev_diff_c": 2.8
-  },
-  {
-   "date": "2027-01-02",
-   "weather_code": 75,
-   "temp_max_c": -1.1,
-   "temp_min_c": -2.5,
-   "precip_prob_max_pct": 90,
-   "precip_sum_mm": 4.4,
-   "uv_index_max": 1.0,
-   "wind_speed_max_kmh": 62.3,
-   "humidity_avg_pct": 77,
-   "jma_weather_code": "407",
-   "sunrise": "2027-01-02T07:02",
-   "sunset": "2027-01-02T16:25",
-   "field_sources": {
-    "weather_code": "jma",
-    "temp_max_c": "open-meteo",
-    "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "jma",
-    "precip_sum_mm": "open-meteo",
-    "uv_index_max": "open-meteo",
-    "wind_speed_max_kmh": "open-meteo",
-    "humidity_avg_pct": "open-meteo",
-    "sunrise": "open-meteo",
-    "sunset": "open-meteo"
-   },
-   "temp_max_prev_diff_c": -4.1,
-   "temp_min_prev_diff_c": -1.5
+   "temp_max_prev_diff_c": -5.0,
+   "temp_min_prev_diff_c": -2.3
   },
   {
    "date": "2027-01-03",
@@ -247,8 +245,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.4,
-   "temp_min_prev_diff_c": 1.4
+   "temp_max_prev_diff_c": 2.3,
+   "temp_min_prev_diff_c": 3.9
   },
   {
    "date": "2027-01-04",

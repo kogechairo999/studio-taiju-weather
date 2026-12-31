@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T04:06:56+09:00",
- "generated_at_epoch_ms": 1798744016000,
- "current_updated_at": "2027-01-01T04:50:38+09:00",
- "current_updated_at_epoch_ms": 1798746638000,
+ "generated_at": "2027-01-01T05:00:51+09:00",
+ "generated_at_epoch_ms": 1798747251000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.7,
+  "temp_c": -2.5,
   "apparent_temp_c": -4.4,
-  "weather_code": 71,
-  "wind_speed_kmh": 7.2,
+  "weather_code": 73,
+  "wind_speed_kmh": 8.3,
   "wind_direction_deg": 202.5,
   "humidity_pct": 94,
-  "pressure_hpa": 993.7,
-  "dew_point_c": -1.9,
-  "observed_at": "2027-01-01T04:40:00+09:00",
+  "pressure_hpa": 992.6,
+  "dew_point_c": -2.2,
+  "observed_at": "2027-01-01T04:50:00+09:00",
   "amedas_station_code": "11016",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "011000",
   "area_name": "宗谷地方",
-  "issued_at": "2027-01-01T01:09:00+09:00",
+  "issued_at": "2027-01-01T04:57:00+09:00",
   "office": "稚内地方気象台",
   "headline": "宗谷地方では、電線等への着雪に注意してください。",
   "items": [
@@ -64,8 +62,8 @@
   "date": "2027-01-01",
   "weather_code": 75,
   "temp_max_c": 0.0,
-  "temp_min_c": -3.0,
-  "precip_prob_max_pct": 80,
+  "temp_min_c": -3.8,
+  "precip_prob_max_pct": 60,
   "precip_sum_mm": 10.8,
   "uv_index_max": 1.5,
   "wind_speed_max_kmh": 39.8,
@@ -73,6 +71,34 @@
   "jma_weather_code": "407",
   "sunrise": "2027-01-01T07:12",
   "sunset": "2027-01-01T16:00",
+  "field_sources": {
+   "weather_code": "jma",
+   "temp_max_c": "jma",
+   "temp_min_c": "open-meteo",
+   "precip_prob_max_pct": "jma",
+   "precip_sum_mm": "open-meteo",
+   "uv_index_max": "open-meteo",
+   "wind_speed_max_kmh": "open-meteo",
+   "humidity_avg_pct": "open-meteo",
+   "sunrise": "open-meteo",
+   "sunset": "open-meteo"
+  },
+  "temp_max_prev_diff_c": 3.6,
+  "temp_min_prev_diff_c": 7.3
+ },
+ "tomorrow": {
+  "date": "2027-01-02",
+  "weather_code": 75,
+  "temp_max_c": -3.0,
+  "temp_min_c": -4.0,
+  "precip_prob_max_pct": 70,
+  "precip_sum_mm": 19.5,
+  "uv_index_max": 1.1,
+  "wind_speed_max_kmh": 65.4,
+  "humidity_avg_pct": 83,
+  "jma_weather_code": "407",
+  "sunrise": "2027-01-02T07:12",
+  "sunset": "2027-01-02T16:01",
   "field_sources": {
    "weather_code": "jma",
    "temp_max_c": "jma",
@@ -85,36 +111,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 3.6,
-  "temp_min_prev_diff_c": 8.1
- },
- "tomorrow": {
-  "date": "2027-01-02",
-  "weather_code": 75,
-  "temp_max_c": -0.7,
-  "temp_min_c": -4.2,
-  "precip_prob_max_pct": 90,
-  "precip_sum_mm": 19.5,
-  "uv_index_max": 1.1,
-  "wind_speed_max_kmh": 65.4,
-  "humidity_avg_pct": 83,
-  "jma_weather_code": "407",
-  "sunrise": "2027-01-02T07:12",
-  "sunset": "2027-01-02T16:01",
-  "field_sources": {
-   "weather_code": "jma",
-   "temp_max_c": "open-meteo",
-   "temp_min_c": "open-meteo",
-   "precip_prob_max_pct": "jma",
-   "precip_sum_mm": "open-meteo",
-   "uv_index_max": "open-meteo",
-   "wind_speed_max_kmh": "open-meteo",
-   "humidity_avg_pct": "open-meteo",
-   "sunrise": "open-meteo",
-   "sunset": "open-meteo"
-  },
-  "temp_max_prev_diff_c": -0.7,
-  "temp_min_prev_diff_c": -1.2
+  "temp_max_prev_diff_c": -3.0,
+  "temp_min_prev_diff_c": -0.2
  },
  "day_after_tomorrow": {
   "date": "2027-01-03",
@@ -141,16 +139,16 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -2.3,
-  "temp_min_prev_diff_c": -0.2
+  "temp_max_prev_diff_c": 0.0,
+  "temp_min_prev_diff_c": -0.4
  },
  "days": [
   {
    "date": "2027-01-01",
    "weather_code": 75,
    "temp_max_c": 0.0,
-   "temp_min_c": -3.0,
-   "precip_prob_max_pct": 80,
+   "temp_min_c": -3.8,
+   "precip_prob_max_pct": 60,
    "precip_sum_mm": 10.8,
    "uv_index_max": 1.5,
    "wind_speed_max_kmh": 39.8,
@@ -158,6 +156,34 @@
    "jma_weather_code": "407",
    "sunrise": "2027-01-01T07:12",
    "sunset": "2027-01-01T16:00",
+   "field_sources": {
+    "weather_code": "jma",
+    "temp_max_c": "jma",
+    "temp_min_c": "open-meteo",
+    "precip_prob_max_pct": "jma",
+    "precip_sum_mm": "open-meteo",
+    "uv_index_max": "open-meteo",
+    "wind_speed_max_kmh": "open-meteo",
+    "humidity_avg_pct": "open-meteo",
+    "sunrise": "open-meteo",
+    "sunset": "open-meteo"
+   },
+   "temp_max_prev_diff_c": 3.6,
+   "temp_min_prev_diff_c": 7.3
+  },
+  {
+   "date": "2027-01-02",
+   "weather_code": 75,
+   "temp_max_c": -3.0,
+   "temp_min_c": -4.0,
+   "precip_prob_max_pct": 70,
+   "precip_sum_mm": 19.5,
+   "uv_index_max": 1.1,
+   "wind_speed_max_kmh": 65.4,
+   "humidity_avg_pct": 83,
+   "jma_weather_code": "407",
+   "sunrise": "2027-01-02T07:12",
+   "sunset": "2027-01-02T16:01",
    "field_sources": {
     "weather_code": "jma",
     "temp_max_c": "jma",
@@ -170,36 +196,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.6,
-   "temp_min_prev_diff_c": 8.1
-  },
-  {
-   "date": "2027-01-02",
-   "weather_code": 75,
-   "temp_max_c": -0.7,
-   "temp_min_c": -4.2,
-   "precip_prob_max_pct": 90,
-   "precip_sum_mm": 19.5,
-   "uv_index_max": 1.1,
-   "wind_speed_max_kmh": 65.4,
-   "humidity_avg_pct": 83,
-   "jma_weather_code": "407",
-   "sunrise": "2027-01-02T07:12",
-   "sunset": "2027-01-02T16:01",
-   "field_sources": {
-    "weather_code": "jma",
-    "temp_max_c": "open-meteo",
-    "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "jma",
-    "precip_sum_mm": "open-meteo",
-    "uv_index_max": "open-meteo",
-    "wind_speed_max_kmh": "open-meteo",
-    "humidity_avg_pct": "open-meteo",
-    "sunrise": "open-meteo",
-    "sunset": "open-meteo"
-   },
-   "temp_max_prev_diff_c": -0.7,
-   "temp_min_prev_diff_c": -1.2
+   "temp_max_prev_diff_c": -3.0,
+   "temp_min_prev_diff_c": -0.2
   },
   {
    "date": "2027-01-03",
@@ -226,8 +224,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.3,
-   "temp_min_prev_diff_c": -0.2
+   "temp_max_prev_diff_c": 0.0,
+   "temp_min_prev_diff_c": -0.4
   },
   {
    "date": "2027-01-04",
