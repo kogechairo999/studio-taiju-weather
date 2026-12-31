@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2026-12-31T08:59:34+09:00",
  "generated_at_epoch_ms": 1798675174000,
- "current_updated_at": "2027-01-01T01:37:22+09:00",
- "current_updated_at_epoch_ms": 1798735042000,
+ "current_updated_at": "2027-01-01T01:40:42+09:00",
+ "current_updated_at_epoch_ms": 1798735242000,
  "point": {
   "id": "kukokitamachi",
   "name": "空港北町",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 9.2,
+  "temp_c": 9.1,
   "apparent_temp_c": 7.8,
   "weather_code": 51,
-  "wind_speed_kmh": 27.7,
+  "wind_speed_kmh": 26.6,
   "wind_direction_deg": 292.5,
   "humidity_pct": 90,
   "pressure_hpa": 1014.2,
   "dew_point_c": 8.6,
-  "observed_at": "2027-01-01T01:20:00+09:00",
+  "observed_at": "2027-01-01T01:30:00+09:00",
   "amedas_station_code": "82068",
   "field_sources": {
    "temp_c": "jma",
