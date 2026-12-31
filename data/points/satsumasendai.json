@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "satsumasendai",
   "name": "薩摩川内",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 7.5,
+  "apparent_temp_c": 7.2,
   "weather_code": 53,
   "wind_speed_kmh": 5.0,
   "wind_direction_deg": 337.5,
   "humidity_pct": 83,
-  "pressure_hpa": 1009.3,
-  "dew_point_c": 6.7,
+  "pressure_hpa": 1009.5,
+  "dew_point_c": 7.0,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "88151",
   "field_sources": {

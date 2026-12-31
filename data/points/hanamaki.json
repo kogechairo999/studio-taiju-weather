@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "hanamaki",
   "name": "花巻",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -2.3,
-  "apparent_temp_c": -5.2,
+  "apparent_temp_c": -5.4,
   "weather_code": 2,
   "wind_speed_kmh": 4.0,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 97,
-  "pressure_hpa": 998.1,
+  "humidity_pct": 98,
+  "pressure_hpa": 997.2,
   "dew_point_c": -2.3,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "33576",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "030010",
   "area_name": "内陸",
-  "issued_at": "2026-12-31T16:01:00+09:00",
+  "issued_at": "2027-01-01T01:14:00+09:00",
   "office": "盛岡地方気象台",
-  "headline": "内陸、沿岸北部では、低温に注意してください。",
+  "headline": "沿岸北部、沿岸南部では、風雪に注意してください。内陸、沿岸北部では、低温に注意してください。",
   "items": [
    {
     "name": "低温注意報",

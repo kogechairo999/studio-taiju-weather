@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "sagamihara",
   "name": "相模原",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 4.3,
-  "apparent_temp_c": 1.8,
+  "apparent_temp_c": 2.3,
   "weather_code": 1,
   "wind_speed_kmh": 3.2,
   "wind_direction_deg": 292.5,
   "humidity_pct": 94,
-  "pressure_hpa": 997.0,
-  "dew_point_c": 3.2,
+  "pressure_hpa": 996.5,
+  "dew_point_c": 3.6,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "44112",
   "field_sources": {
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "140020",
   "area_name": "西部",
-  "issued_at": "2026-12-31T22:57:00+09:00",
+  "issued_at": "2027-01-01T01:11:00+09:00",
   "office": "横浜地方気象台",
-  "headline": "神奈川県では、強風に注意してください。",
+  "headline": "神奈川県では、強風に注意してください。東部では、高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",

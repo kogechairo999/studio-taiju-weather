@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "iizuka",
   "name": "飯塚",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 8.6,
-  "apparent_temp_c": 5.7,
+  "apparent_temp_c": 5.6,
   "weather_code": 3,
   "wind_speed_kmh": 6.1,
   "wind_direction_deg": 292.5,
   "humidity_pct": 83,
-  "pressure_hpa": 1008.9,
-  "dew_point_c": 4.4,
+  "pressure_hpa": 1009.1,
+  "dew_point_c": 3.7,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "82136",
   "field_sources": {

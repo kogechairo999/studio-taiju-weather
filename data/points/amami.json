@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "amami",
   "name": "奄美",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 18.2,
-  "apparent_temp_c": 13.8,
+  "apparent_temp_c": 13.6,
   "weather_code": 2,
   "wind_speed_kmh": 15.1,
   "wind_direction_deg": 90.0,
   "humidity_pct": 64,
-  "pressure_hpa": 1012.1,
-  "dew_point_c": 12.0,
+  "pressure_hpa": 1012.2,
+  "dew_point_c": 11.9,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "88837",
   "field_sources": {

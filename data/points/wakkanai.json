@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "wakkanai",
   "name": "稚内",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -4.0,
-  "apparent_temp_c": -7.7,
+  "apparent_temp_c": -7.5,
   "weather_code": 73,
   "wind_speed_kmh": 2.9,
   "wind_direction_deg": 180.0,
   "humidity_pct": 93,
-  "pressure_hpa": 997.1,
-  "dew_point_c": -3.8,
+  "pressure_hpa": 996.9,
+  "dew_point_c": -3.6,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "11016",
   "field_sources": {
@@ -45,16 +43,10 @@
  "warnings": {
   "area_code": "011000",
   "area_name": "宗谷地方",
-  "issued_at": "2026-12-31T22:57:00+09:00",
+  "issued_at": "2027-01-01T01:09:00+09:00",
   "office": "稚内地方気象台",
-  "headline": "宗谷地方では、風雪や電線等への着雪に注意してください。",
+  "headline": "宗谷地方では、電線等への着雪に注意してください。",
   "items": [
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
-    "notes": []
-   },
    {
     "name": "着雪注意報",
     "code": "26",

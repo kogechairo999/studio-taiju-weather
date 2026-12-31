@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "hirosaki",
   "name": "弘前",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 2.5,
   "wind_direction_deg": 202.5,
   "humidity_pct": 100,
-  "pressure_hpa": 996.1,
-  "dew_point_c": 0.5,
+  "pressure_hpa": 995.4,
+  "dew_point_c": 0.6,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "31461",
   "field_sources": {
@@ -45,10 +43,16 @@
  "warnings": {
   "area_code": "020010",
   "area_name": "津軽",
-  "issued_at": "2026-12-31T22:57:00+09:00",
+  "issued_at": "2027-01-01T01:14:00+09:00",
   "office": "青森地方気象台",
-  "headline": "津軽では、落雷に注意してください。",
+  "headline": "津軽、下北では、風雪に注意してください。青森県では、高波に注意してください。津軽では、落雷に注意してください。",
   "items": [
+   {
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "発表",
+    "notes": []
+   },
    {
     "name": "雷注意報",
     "code": "14",
@@ -57,6 +61,12 @@
      "突風",
      "ひょう"
     ]
+   },
+   {
+    "name": "波浪注意報",
+    "code": "16",
+    "status": "発表",
+    "notes": []
    }
   ],
   "source": "jma-warning",

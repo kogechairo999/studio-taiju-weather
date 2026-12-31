@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T01:09:53+09:00",
- "generated_at_epoch_ms": 1798733393000,
- "current_updated_at": "2027-01-01T01:19:42+09:00",
- "current_updated_at_epoch_ms": 1798733982000,
+ "generated_at": "2027-01-01T01:27:33+09:00",
+ "generated_at_epoch_ms": 1798734453000,
  "point": {
   "id": "ichinoseki",
   "name": "一関",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 157.5,
   "humidity_pct": 80,
-  "pressure_hpa": 997.7,
-  "dew_point_c": -0.8,
+  "pressure_hpa": 996.9,
+  "dew_point_c": -0.9,
   "observed_at": "2027-01-01T01:10:00+09:00",
   "amedas_station_code": "33911",
   "field_sources": {
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "030010",
   "area_name": "内陸",
-  "issued_at": "2026-12-31T16:01:00+09:00",
+  "issued_at": "2027-01-01T01:14:00+09:00",
   "office": "盛岡地方気象台",
-  "headline": "内陸、沿岸北部では、低温に注意してください。",
+  "headline": "沿岸北部、沿岸南部では、風雪に注意してください。内陸、沿岸北部では、低温に注意してください。",
   "items": [
    {
     "name": "低温注意報",
