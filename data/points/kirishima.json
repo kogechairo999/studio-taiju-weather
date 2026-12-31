@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "kirishima",
   "name": "霧島",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.4,
-  "apparent_temp_c": 10.9,
+  "apparent_temp_c": 11.0,
   "weather_code": 51,
   "wind_speed_kmh": 20.2,
   "wind_direction_deg": 337.5,
   "humidity_pct": 89,
-  "pressure_hpa": 1005.5,
+  "pressure_hpa": 1005.6,
   "dew_point_c": 10.3,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "88166",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "460010",
   "area_name": "薩摩地方",
-  "issued_at": "2026-12-31T16:25:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "鹿児島地方気象台",
   "headline": "薩摩、大隅、種子島・屋久島地方では、強風や高波に注意してください。",
   "items": [

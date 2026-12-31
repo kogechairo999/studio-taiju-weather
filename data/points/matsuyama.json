@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -45,20 +43,20 @@
  "warnings": {
   "area_code": "380010",
   "area_name": "中予",
-  "issued_at": "2026-12-31T16:08:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "松山地方気象台",
   "headline": "愛媛県では、強風や高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

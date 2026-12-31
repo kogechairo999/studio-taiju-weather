@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "kitadaito",
   "name": "北大東",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 29.5,
   "wind_direction_deg": 292.5,
   "humidity_pct": 72,
-  "pressure_hpa": 1010.1,
-  "dew_point_c": 17.6,
+  "pressure_hpa": 1010.2,
+  "dew_point_c": 17.5,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "92006",
   "field_sources": {
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "472000",
   "area_name": "大東島地方",
-  "issued_at": "2026-12-31T15:51:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "南大東島地方気象台",
   "headline": "大東島地方では、強風や高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {

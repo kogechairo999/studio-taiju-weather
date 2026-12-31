@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "daisen",
   "name": "大仙",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -2.1,
-  "apparent_temp_c": -1.5,
+  "apparent_temp_c": -1.9,
   "weather_code": 2,
   "wind_speed_kmh": 2.9,
   "wind_direction_deg": 112.5,
   "humidity_pct": 89,
-  "pressure_hpa": 1008.4,
-  "dew_point_c": -2.4,
+  "pressure_hpa": 1008.1,
+  "dew_point_c": -2.8,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "32551",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050020",
   "area_name": "内陸",
-  "issued_at": "2026-12-31T15:49:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "秋田地方気象台",
   "headline": "沿岸では、風雪に注意してください。秋田県では、落雷に注意してください。",
   "items": [

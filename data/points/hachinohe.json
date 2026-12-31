@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "hachinohe",
   "name": "八戸",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.8,
-  "apparent_temp_c": -0.4,
+  "apparent_temp_c": -0.5,
   "weather_code": 3,
   "wind_speed_kmh": 5.8,
   "wind_direction_deg": 225.0,
   "humidity_pct": 72,
-  "pressure_hpa": 1009.4,
-  "dew_point_c": -1.3,
+  "pressure_hpa": 1009.1,
+  "dew_point_c": -1.2,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "31602",
   "field_sources": {

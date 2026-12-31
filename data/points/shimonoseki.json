@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "shimonoseki",
   "name": "下関",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 9.8,
-  "apparent_temp_c": 8.5,
+  "apparent_temp_c": 8.4,
   "weather_code": 51,
   "wind_speed_kmh": 2.2,
   "wind_direction_deg": 315.0,
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "350010",
   "area_name": "西部",
-  "issued_at": "2026-12-31T16:02:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "下関地方気象台",
   "headline": "山口県では、強風に注意してください。",
   "items": [

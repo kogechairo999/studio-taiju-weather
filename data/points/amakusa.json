@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "amakusa",
   "name": "天草",
@@ -27,7 +25,7 @@
   "wind_speed_kmh": 7.2,
   "wind_direction_deg": 45.0,
   "humidity_pct": 97,
-  "pressure_hpa": 1007.3,
+  "pressure_hpa": 1007.4,
   "dew_point_c": 9.9,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "86316",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "430030",
   "area_name": "天草・芦北地方",
-  "issued_at": "2026-12-31T16:04:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "熊本地方気象台",
   "headline": "熊本、天草・芦北地方では、強風に注意してください。",
   "items": [

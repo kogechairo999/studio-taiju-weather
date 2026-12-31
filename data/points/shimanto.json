@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "shimanto",
   "name": "四万十",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 9.5,
-  "apparent_temp_c": 7.1,
+  "apparent_temp_c": 6.9,
   "weather_code": 55,
   "wind_speed_kmh": 8.3,
   "wind_direction_deg": 292.5,
   "humidity_pct": 94,
   "pressure_hpa": 1004.4,
-  "dew_point_c": 8.6,
+  "dew_point_c": 8.5,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "74381",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "390030",
   "area_name": "西部",
-  "issued_at": "2026-12-31T16:14:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "高知地方気象台",
   "headline": "東部、西部では、強風や高波に注意してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "muroto",
   "name": "室戸",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.5,
-  "apparent_temp_c": 5.5,
+  "apparent_temp_c": 5.6,
   "weather_code": 51,
   "wind_speed_kmh": 55.8,
   "wind_direction_deg": 45.0,
   "humidity_pct": 100,
-  "pressure_hpa": 1002.5,
+  "pressure_hpa": 1002.4,
   "dew_point_c": 7.6,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "74372",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "390020",
   "area_name": "東部",
-  "issued_at": "2026-12-31T16:14:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "高知地方気象台",
   "headline": "東部、西部では、強風や高波に注意してください。",
   "items": [

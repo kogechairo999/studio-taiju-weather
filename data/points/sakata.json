@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "sakata",
   "name": "酒田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 3.5,
-  "apparent_temp_c": 0.9,
+  "apparent_temp_c": 0.8,
   "weather_code": 3,
   "wind_speed_kmh": 11.2,
   "wind_direction_deg": 135.0,
   "humidity_pct": 74,
-  "pressure_hpa": 1008.1,
-  "dew_point_c": -1.0,
+  "pressure_hpa": 1007.9,
+  "dew_point_c": -0.9,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "35052",
   "field_sources": {
@@ -45,20 +43,20 @@
  "warnings": {
   "area_code": "060030",
   "area_name": "庄内",
-  "issued_at": "2026-12-31T15:49:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "山形地方気象台",
   "headline": "庄内では、風雪に注意してください。山形県では、落雷に注意してください。",
   "items": [
    {
     "name": "風雪注意報",
     "code": "13",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風",
      "ひょう"

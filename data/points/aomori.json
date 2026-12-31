@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "aomori",
   "name": "青森",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 0.7,
-  "apparent_temp_c": 0.6,
+  "apparent_temp_c": 0.5,
   "weather_code": 51,
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 180.0,
   "humidity_pct": 97,
-  "pressure_hpa": 1008.0,
+  "pressure_hpa": 1007.7,
   "dew_point_c": 0.8,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "31312",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "020010",
   "area_name": "津軽",
-  "issued_at": "2026-12-31T10:57:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "青森地方気象台",
   "headline": "津軽では、落雷に注意してください。",
   "items": [

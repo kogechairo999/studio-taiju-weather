@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "hamada",
   "name": "浜田",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 9.8,
-  "apparent_temp_c": 7.1,
+  "apparent_temp_c": 7.0,
   "weather_code": 51,
   "wind_speed_kmh": 4.3,
   "wind_direction_deg": 67.5,
   "humidity_pct": 97,
-  "pressure_hpa": 1007.6,
+  "pressure_hpa": 1007.5,
   "dew_point_c": 6.8,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "68376",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "320020",
   "area_name": "西部",
-  "issued_at": "2026-12-31T16:17:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "松江地方気象台",
   "headline": "島根県では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

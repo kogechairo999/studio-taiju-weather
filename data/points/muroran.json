@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "muroran",
   "name": "室蘭",
@@ -23,11 +21,11 @@
  "current": {
   "temp_c": 3.2,
   "apparent_temp_c": -1.8,
-  "weather_code": 2,
+  "weather_code": 3,
   "wind_speed_kmh": 29.2,
   "wind_direction_deg": 180.0,
   "humidity_pct": 83,
-  "pressure_hpa": 1007.2,
+  "pressure_hpa": 1007.0,
   "dew_point_c": 1.5,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "21323",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "015010",
   "area_name": "胆振地方",
-  "issued_at": "2026-12-31T10:57:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "室蘭地方気象台",
   "headline": "胆振・日高地方では、強風や電線等への着雪に注意してください。",
   "items": [

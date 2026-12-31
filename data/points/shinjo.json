@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -0.7,
-  "apparent_temp_c": 1.2,
+  "apparent_temp_c": 1.1,
   "weather_code": 2,
   "wind_speed_kmh": 1.4,
   "wind_direction_deg": 112.5,
   "humidity_pct": 91,
-  "pressure_hpa": 1009.0,
+  "pressure_hpa": 1008.8,
   "dew_point_c": 0.8,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "35162",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "060040",
   "area_name": "最上",
-  "issued_at": "2026-12-31T15:49:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "山形地方気象台",
   "headline": "庄内では、風雪に注意してください。山形県では、落雷に注意してください。",
   "items": [
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風",
      "ひょう"

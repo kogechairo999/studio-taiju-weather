@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "iwamizawa",
   "name": "岩見沢",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 2.9,
   "wind_direction_deg": 315.0,
   "humidity_pct": 90,
-  "pressure_hpa": 1006.9,
-  "dew_point_c": -4.2,
+  "pressure_hpa": 1006.5,
+  "dew_point_c": -4.0,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "15356",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "016020",
   "area_name": "空知地方",
-  "issued_at": "2026-12-31T14:53:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "札幌管区気象台",
   "headline": "石狩、後志地方では、強風に注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。",
   "items": [

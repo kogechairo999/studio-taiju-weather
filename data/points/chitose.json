@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "chitose",
   "name": "千歳",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -0.9,
-  "apparent_temp_c": -6.7,
+  "apparent_temp_c": -6.1,
   "weather_code": 75,
   "wind_speed_kmh": 21.6,
   "wind_direction_deg": 135.0,
-  "humidity_pct": 90,
-  "pressure_hpa": 1008.0,
-  "dew_point_c": -2.7,
+  "humidity_pct": 91,
+  "pressure_hpa": 1007.7,
+  "dew_point_c": -2.2,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "14296",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "016010",
   "area_name": "石狩地方",
-  "issued_at": "2026-12-31T14:53:00+09:00",
+  "issued_at": "2026-12-31T16:57:00+09:00",
   "office": "札幌管区気象台",
   "headline": "石狩、後志地方では、強風に注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。",
   "items": [

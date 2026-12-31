@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "minamata",
   "name": "水俣",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 10.9,
-  "apparent_temp_c": 9.1,
+  "apparent_temp_c": 9.2,
   "weather_code": 51,
   "wind_speed_kmh": 4.0,
   "wind_direction_deg": 90.0,
   "humidity_pct": 94,
-  "pressure_hpa": 1006.9,
+  "pressure_hpa": 1007.0,
   "dew_point_c": 10.2,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "86451",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "430030",
   "area_name": "天草・芦北地方",
-  "issued_at": "2026-12-31T16:04:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "熊本地方気象台",
   "headline": "熊本、天草・芦北地方では、強風に注意してください。",
   "items": [

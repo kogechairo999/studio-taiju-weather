@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2026-12-31T16:51:19+09:00",
- "generated_at_epoch_ms": 1798703479000,
- "current_updated_at": "2026-12-31T16:57:28+09:00",
- "current_updated_at_epoch_ms": 1798703848000,
+ "generated_at": "2026-12-31T17:00:53+09:00",
+ "generated_at_epoch_ms": 1798704053000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -27,7 +25,7 @@
   "wind_speed_kmh": 23.0,
   "wind_direction_deg": 315.0,
   "humidity_pct": 86,
-  "pressure_hpa": 1007.9,
+  "pressure_hpa": 1008.0,
   "dew_point_c": 8.3,
   "observed_at": "2026-12-31T16:50:00+09:00",
   "amedas_station_code": "84371",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "420010",
   "area_name": "南部",
-  "issued_at": "2026-12-31T16:16:00+09:00",
+  "issued_at": "2026-12-31T16:58:00+09:00",
   "office": "長崎地方気象台",
   "headline": "長崎県では、強風や高波に注意してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
