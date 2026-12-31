@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T00:08:18+09:00",
- "generated_at_epoch_ms": 1798729698000,
- "current_updated_at": "2027-01-01T01:01:31+09:00",
- "current_updated_at_epoch_ms": 1798732891000,
+ "generated_at": "2027-01-01T01:09:53+09:00",
+ "generated_at_epoch_ms": 1798733393000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -14,8 +12,8 @@
  },
  "sources_used": [
   "jma",
-  "open-meteo",
-  "met-norway"
+  "met-norway",
+  "open-meteo"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -23,15 +21,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 1.1,
+  "temp_c": 1.2,
   "apparent_temp_c": null,
   "weather_code": 63,
-  "wind_speed_kmh": 7.6,
+  "wind_speed_kmh": 10.1,
   "wind_direction_deg": 337.5,
   "humidity_pct": 93,
   "pressure_hpa": 997.9,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T00:50:00+09:00",
+  "observed_at": "2027-01-01T01:00:00+09:00",
   "amedas_station_code": "14163",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "016010",
   "area_name": "石狩地方",
-  "issued_at": "2026-12-31T22:57:00+09:00",
+  "issued_at": "2027-01-01T00:27:00+09:00",
   "office": "札幌管区気象台",
-  "headline": "石狩、後志地方では、強風に注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。",
+  "headline": "石狩、後志地方では、風雪に注意してください。石狩・空知・後志地方では、電線等への着雪に注意してください。",
   "items": [
    {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "発表",
     "notes": []
    },
    {

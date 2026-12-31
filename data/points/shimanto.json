@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T00:08:18+09:00",
- "generated_at_epoch_ms": 1798729698000,
- "current_updated_at": "2027-01-01T01:01:31+09:00",
- "current_updated_at_epoch_ms": 1798732891000,
+ "generated_at": "2027-01-01T01:09:53+09:00",
+ "generated_at_epoch_ms": 1798733393000,
  "point": {
   "id": "shimanto",
   "name": "四万十",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.0,
-  "apparent_temp_c": 6.0,
-  "weather_code": 2,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 85,
+  "temp_c": 10.1,
+  "apparent_temp_c": 5.9,
+  "weather_code": 1,
+  "wind_speed_kmh": 7.2,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 84,
   "pressure_hpa": 1005.0,
-  "dew_point_c": 7.5,
-  "observed_at": "2027-01-01T00:50:00+09:00",
+  "dew_point_c": 7.1,
+  "observed_at": "2027-01-01T01:00:00+09:00",
   "amedas_station_code": "74381",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "390030",
   "area_name": "西部",
-  "issued_at": "2026-12-31T22:58:00+09:00",
+  "issued_at": "2027-01-01T00:47:00+09:00",
   "office": "高知地方気象台",
-  "headline": "東部、西部では、強風や高波に注意してください。",
+  "headline": "高知県では、強風に注意してください。東部、西部では、高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
