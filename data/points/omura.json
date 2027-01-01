@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T21:01:04+09:00",
  "generated_at_epoch_ms": 1798804864000,
- "current_updated_at": "2027-01-01T21:20:39+09:00",
- "current_updated_at_epoch_ms": 1798806039000,
+ "current_updated_at": "2027-01-01T21:30:48+09:00",
+ "current_updated_at_epoch_ms": 1798806648000,
  "point": {
   "id": "omura",
   "name": "大村",
@@ -29,7 +29,7 @@
   "humidity_pct": 67,
   "pressure_hpa": 1023.0,
   "dew_point_c": -1.6,
-  "observed_at": "2027-01-01T21:10:00+09:00",
+  "observed_at": "2027-01-01T21:20:00+09:00",
   "amedas_station_code": "84371",
   "field_sources": {
    "temp_c": "jma",
