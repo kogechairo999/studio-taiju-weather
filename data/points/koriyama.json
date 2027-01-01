@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T06:00:51+09:00",
- "generated_at_epoch_ms": 1798837251000,
- "current_updated_at": "2027-01-02T06:50:41+09:00",
- "current_updated_at_epoch_ms": 1798840241000,
+ "generated_at": "2027-01-02T07:01:01+09:00",
+ "generated_at_epoch_ms": 1798840861000,
  "point": {
   "id": "koriyama",
   "name": "郡山",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.8,
-  "apparent_temp_c": -7.2,
+  "apparent_temp_c": -7.3,
   "weather_code": 71,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 202.5,
+  "wind_speed_kmh": 16.9,
+  "wind_direction_deg": 180.0,
   "humidity_pct": 100,
   "pressure_hpa": 1006.9,
-  "dew_point_c": -5.1,
-  "observed_at": "2027-01-02T06:40:00+09:00",
+  "dew_point_c": -4.8,
+  "observed_at": "2027-01-02T06:50:00+09:00",
   "amedas_station_code": "36476",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "070010",
   "area_name": "中通り",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T06:43:00+09:00",
   "office": "福島地方気象台",
-  "headline": "浜通りでは、風雪に注意してください。中通り、会津では、大雪や電線等への着雪に注意してください。会津では、なだれに注意してください。",
+  "headline": "会津では、大雪に警戒してください。",
   "items": [
    {
     "name": "大雪注意報",
