@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "minokamo",
   "name": "美濃加茂",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -1.3,
-  "apparent_temp_c": -3.8,
+  "apparent_temp_c": -3.9,
   "weather_code": 73,
   "wind_speed_kmh": 5.4,
   "wind_direction_deg": 112.5,
   "humidity_pct": 96,
-  "pressure_hpa": 1013.3,
-  "dew_point_c": -1.8,
+  "pressure_hpa": 1013.2,
+  "dew_point_c": -1.4,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "52536",
   "field_sources": {

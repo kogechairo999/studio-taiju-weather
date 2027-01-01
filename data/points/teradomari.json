@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "teradomari",
   "name": "寺泊",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.0,
-  "apparent_temp_c": -5.9,
+  "apparent_temp_c": -5.8,
   "weather_code": 53,
   "wind_speed_kmh": 28.1,
   "wind_direction_deg": 292.5,
   "humidity_pct": 89,
-  "pressure_hpa": 1007.7,
-  "dew_point_c": -0.4,
+  "pressure_hpa": 1007.5,
+  "dew_point_c": -0.1,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "54387",
   "field_sources": {

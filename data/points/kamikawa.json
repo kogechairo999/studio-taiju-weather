@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "kamikawa",
   "name": "上川",
@@ -27,7 +25,7 @@
   "wind_speed_kmh": 22.3,
   "wind_direction_deg": 247.5,
   "humidity_pct": 81,
-  "pressure_hpa": 986.2,
+  "pressure_hpa": 986.3,
   "dew_point_c": -12.2,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "12411",

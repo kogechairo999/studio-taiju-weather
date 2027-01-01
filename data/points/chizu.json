@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "chizu",
   "name": "智頭",
@@ -27,8 +25,8 @@
   "wind_speed_kmh": 2.5,
   "wind_direction_deg": 112.5,
   "humidity_pct": 97,
-  "pressure_hpa": 1016.8,
-  "dew_point_c": -5.7,
+  "pressure_hpa": 1016.7,
+  "dew_point_c": -5.9,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "69246",
   "field_sources": {

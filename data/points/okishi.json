@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "okishi",
   "name": "大岸",

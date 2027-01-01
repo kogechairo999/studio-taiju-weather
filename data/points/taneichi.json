@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "taneichi",
   "name": "種市",
@@ -23,12 +21,12 @@
  "current": {
   "temp_c": -5.2,
   "apparent_temp_c": -12.0,
-  "weather_code": 0,
+  "weather_code": 1,
   "wind_speed_kmh": 7.9,
   "wind_direction_deg": 292.5,
   "humidity_pct": 65,
   "pressure_hpa": 998.5,
-  "dew_point_c": -13.0,
+  "dew_point_c": -12.9,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "33006",
   "field_sources": {

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "kakuto",
   "name": "加久藤",
@@ -27,7 +25,7 @@
   "wind_speed_kmh": 16.6,
   "wind_direction_deg": 292.5,
   "humidity_pct": 67,
-  "pressure_hpa": 1022.4,
+  "pressure_hpa": 1022.3,
   "dew_point_c": -1.0,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "87301",

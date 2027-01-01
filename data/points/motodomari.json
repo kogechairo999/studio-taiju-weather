@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "motodomari",
   "name": "本泊",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -4.9,
-  "apparent_temp_c": -14.4,
+  "apparent_temp_c": -13.8,
   "weather_code": 86,
   "wind_speed_kmh": 54.0,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 92,
+  "humidity_pct": 93,
   "pressure_hpa": 979.7,
-  "dew_point_c": -5.9,
+  "dew_point_c": -5.3,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "11091",
   "field_sources": {

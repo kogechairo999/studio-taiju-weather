@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "inukai",
   "name": "犬飼",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -0.1,
-  "apparent_temp_c": -4.8,
-  "weather_code": 1,
+  "apparent_temp_c": -4.6,
+  "weather_code": 2,
   "wind_speed_kmh": 2.9,
   "wind_direction_deg": 0.0,
   "humidity_pct": 69,
   "pressure_hpa": 1021.9,
-  "dew_point_c": -5.0,
+  "dew_point_c": -4.8,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "83341",
   "field_sources": {

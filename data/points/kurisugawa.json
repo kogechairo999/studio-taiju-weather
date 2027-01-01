@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T02:41:50+09:00",
- "generated_at_epoch_ms": 1798825310000,
- "current_updated_at": "2027-01-02T03:10:40+09:00",
- "current_updated_at_epoch_ms": 1798827040000,
+ "generated_at": "2027-01-02T03:10:37+09:00",
+ "generated_at_epoch_ms": 1798827037000,
  "point": {
   "id": "kurisugawa",
   "name": "栗栖川",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.9,
-  "apparent_temp_c": -2.6,
+  "apparent_temp_c": -2.7,
   "weather_code": 1,
   "wind_speed_kmh": 4.7,
   "wind_direction_deg": 292.5,
   "humidity_pct": 62,
   "pressure_hpa": 1017.1,
-  "dew_point_c": -3.7,
+  "dew_point_c": -4.0,
   "observed_at": "2027-01-02T03:00:00+09:00",
   "amedas_station_code": "65256",
   "field_sources": {
