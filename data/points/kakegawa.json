@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T19:01:04+09:00",
- "generated_at_epoch_ms": 1798797664000,
- "current_updated_at": "2027-01-01T19:50:52+09:00",
- "current_updated_at_epoch_ms": 1798800652000,
+ "generated_at": "2027-01-01T20:00:54+09:00",
+ "generated_at_epoch_ms": 1798801254000,
  "point": {
   "id": "kakegawa",
   "name": "掛川",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.4,
-  "apparent_temp_c": -0.1,
+  "temp_c": 2.2,
+  "apparent_temp_c": -0.8,
   "weather_code": 0,
-  "wind_speed_kmh": 6.5,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 50,
-  "pressure_hpa": 1008.0,
-  "dew_point_c": -5.7,
-  "observed_at": "2027-01-01T19:40:00+09:00",
+  "wind_speed_kmh": 7.9,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 51,
+  "pressure_hpa": 1009.4,
+  "dew_point_c": -6.3,
+  "observed_at": "2027-01-01T19:50:00+09:00",
   "amedas_station_code": "50476",
   "field_sources": {
    "temp_c": "jma",
@@ -515,7 +513,7 @@
    "wind_direction_deg": 277,
    "dew_point_c": 4.1,
    "pressure_hpa": 998.0,
-   "precip_prob_pct": 5,
+   "precip_prob_pct": 18,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -528,7 +526,7 @@
    "wind_direction_deg": 282,
    "dew_point_c": 2.9,
    "pressure_hpa": 997.6,
-   "precip_prob_pct": 11,
+   "precip_prob_pct": 41,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -541,7 +539,7 @@
    "wind_direction_deg": 291,
    "dew_point_c": 0.7,
    "pressure_hpa": 997.5,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 53,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -554,7 +552,7 @@
    "wind_direction_deg": 288,
    "dew_point_c": -0.3,
    "pressure_hpa": 997.4,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 43,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -567,7 +565,7 @@
    "wind_direction_deg": 282,
    "dew_point_c": -0.4,
    "pressure_hpa": 998.2,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 21,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -580,7 +578,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -0.1,
    "pressure_hpa": 1000.0,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -593,7 +591,7 @@
    "wind_direction_deg": 290,
    "dew_point_c": -1.5,
    "pressure_hpa": 1001.9,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T19:01:04+09:00",
- "generated_at_epoch_ms": 1798797664000,
- "current_updated_at": "2027-01-01T19:50:52+09:00",
- "current_updated_at_epoch_ms": 1798800652000,
+ "generated_at": "2027-01-01T20:00:54+09:00",
+ "generated_at_epoch_ms": 1798801254000,
  "point": {
   "id": "muroto",
   "name": "室戸",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.2,
-  "apparent_temp_c": -4.9,
+  "apparent_temp_c": -4.8,
   "weather_code": 0,
-  "wind_speed_kmh": 15.5,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 59,
-  "pressure_hpa": 1016.4,
-  "dew_point_c": -8.0,
-  "observed_at": "2027-01-01T19:40:00+09:00",
+  "wind_speed_kmh": 17.3,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 58,
+  "pressure_hpa": 1017.1,
+  "dew_point_c": -7.9,
+  "observed_at": "2027-01-01T19:50:00+09:00",
   "amedas_station_code": "74372",
   "field_sources": {
    "temp_c": "jma",
@@ -476,7 +474,7 @@
    "wind_direction_deg": 290,
    "dew_point_c": 2.4,
    "pressure_hpa": 1003.6,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -489,7 +487,7 @@
    "wind_direction_deg": 282,
    "dew_point_c": 2.2,
    "pressure_hpa": 1004.4,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -515,7 +513,7 @@
    "wind_direction_deg": 283,
    "dew_point_c": 2.3,
    "pressure_hpa": 1006.4,
-   "precip_prob_pct": 13,
+   "precip_prob_pct": 35,
    "precip_mm": 0.2,
    "weather_code": 51,
    "source": "open-meteo"
@@ -528,7 +526,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -2.0,
    "pressure_hpa": 1007.2,
-   "precip_prob_pct": 12,
+   "precip_prob_pct": 65,
    "precip_mm": 0.1,
    "weather_code": 51,
    "source": "open-meteo"
@@ -541,7 +539,7 @@
    "wind_direction_deg": 310,
    "dew_point_c": -2.1,
    "pressure_hpa": 1007.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 78,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -554,7 +552,7 @@
    "wind_direction_deg": 305,
    "dew_point_c": -6.0,
    "pressure_hpa": 1007.6,
-   "precip_prob_pct": 7,
+   "precip_prob_pct": 60,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -567,7 +565,7 @@
    "wind_direction_deg": 304,
    "dew_point_c": -6.3,
    "pressure_hpa": 1008.9,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 26,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
