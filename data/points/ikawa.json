@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T11:11:03+09:00",
- "current_updated_at_epoch_ms": 1798769463000,
+ "current_updated_at": "2027-01-01T11:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798770039000,
  "point": {
   "id": "ikawa",
   "name": "井川",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.5,
+  "temp_c": 2.9,
   "apparent_temp_c": 1.6,
   "weather_code": 0,
-  "wind_speed_kmh": 8.6,
-  "wind_direction_deg": 0.0,
-  "humidity_pct": 77,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 86,
   "pressure_hpa": 995.3,
   "dew_point_c": 0.3,
-  "observed_at": "2027-01-01T11:00:00+09:00",
+  "observed_at": "2027-01-01T11:10:00+09:00",
   "amedas_station_code": "50106",
   "field_sources": {
    "temp_c": "jma",
