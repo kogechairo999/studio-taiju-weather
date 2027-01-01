@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T01:00:52+09:00",
  "generated_at_epoch_ms": 1798819252000,
- "current_updated_at": "2027-01-02T01:20:38+09:00",
- "current_updated_at_epoch_ms": 1798820438000,
+ "current_updated_at": "2027-01-02T01:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798821050000,
  "point": {
   "id": "nobeoka",
   "name": "延岡",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.7,
+  "temp_c": 3.3,
   "apparent_temp_c": -1.4,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 54,
+  "humidity_pct": 57,
   "pressure_hpa": 1022.0,
   "dew_point_c": -4.5,
-  "observed_at": "2027-01-02T01:10:00+09:00",
+  "observed_at": "2027-01-02T01:20:00+09:00",
   "amedas_station_code": "87141",
   "field_sources": {
    "temp_c": "jma",
