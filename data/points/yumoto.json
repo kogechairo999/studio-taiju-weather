@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T06:10:35+09:00",
  "generated_at_epoch_ms": 1798837835000,
- "current_updated_at": "2027-01-02T07:02:58+09:00",
- "current_updated_at_epoch_ms": 1798840978000,
+ "current_updated_at": "2027-01-02T07:10:39+09:00",
+ "current_updated_at_epoch_ms": 1798841439000,
  "point": {
   "id": "yumoto",
   "name": "湯本",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.8,
+  "temp_c": -4.7,
   "apparent_temp_c": -9.5,
   "weather_code": 73,
   "wind_speed_kmh": 4.0,
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1007.4,
   "dew_point_c": -7.2,
-  "observed_at": "2027-01-02T06:50:00+09:00",
+  "observed_at": "2027-01-02T07:00:00+09:00",
   "amedas_station_code": "36562",
   "field_sources": {
    "temp_c": "jma",

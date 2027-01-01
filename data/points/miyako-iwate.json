@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T07:01:01+09:00",
  "generated_at_epoch_ms": 1798840861000,
- "current_updated_at": "2027-01-02T07:02:58+09:00",
- "current_updated_at_epoch_ms": 1798840978000,
+ "current_updated_at": "2027-01-02T07:10:39+09:00",
+ "current_updated_at_epoch_ms": 1798841439000,
  "point": {
   "id": "miyako-iwate",
   "name": "宮古",
@@ -29,7 +29,7 @@
   "humidity_pct": 44,
   "pressure_hpa": 1000.3,
   "dew_point_c": -11.7,
-  "observed_at": "2027-01-02T06:50:00+09:00",
+  "observed_at": "2027-01-02T07:00:00+09:00",
   "amedas_station_code": "33472",
   "field_sources": {
    "temp_c": "jma",
