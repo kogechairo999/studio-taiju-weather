@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T10:03:03+09:00",
- "generated_at_epoch_ms": 1798765383000,
- "current_updated_at": "2027-01-01T10:50:38+09:00",
- "current_updated_at_epoch_ms": 1798768238000,
+ "generated_at": "2027-01-01T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798768850000,
  "point": {
   "id": "takaoka",
   "name": "高岡",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.6,
-  "apparent_temp_c": 3.6,
-  "weather_code": 53,
-  "wind_speed_kmh": 29.2,
+  "temp_c": 4.4,
+  "apparent_temp_c": -0.5,
+  "weather_code": 61,
+  "wind_speed_kmh": 29.5,
   "wind_direction_deg": 315.0,
   "humidity_pct": 87,
-  "pressure_hpa": 997.0,
-  "dew_point_c": 3.2,
-  "observed_at": "2027-01-01T10:40:00+09:00",
+  "pressure_hpa": 999.2,
+  "dew_point_c": 2.3,
+  "observed_at": "2027-01-01T10:50:00+09:00",
   "amedas_station_code": "55091",
   "field_sources": {
    "temp_c": "jma",
@@ -45,10 +43,18 @@
  "warnings": {
   "area_code": "160020",
   "area_name": "西部",
-  "issued_at": "2027-01-01T04:58:00+09:00",
+  "issued_at": "2027-01-01T10:58:00+09:00",
   "office": "富山地方気象台",
-  "headline": "富山県では、強風や竜巻などの激しい突風、落雷に注意してください。東部では、高波に注意してください。",
+  "headline": "富山県では、強風や大雪、竜巻などの激しい突風、落雷、電線等への着雪に注意してください。東部では、高波に注意してください。",
   "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "継続",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "雷注意報",
     "code": "14",
@@ -61,7 +67,13 @@
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "着雪注意報",
+    "code": "26",
+    "status": "継続",
     "notes": []
    }
   ],
@@ -72,7 +84,7 @@
  "today": {
   "date": "2027-01-01",
   "weather_code": 61,
-  "temp_max_c": 6.0,
+  "temp_max_c": 9.0,
   "temp_min_c": -0.4,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 18.6,
@@ -94,7 +106,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -2.8,
+  "temp_max_prev_diff_c": 0.2,
   "temp_min_prev_diff_c": -1.6
  },
  "tomorrow": {
@@ -122,12 +134,12 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -2.0,
+  "temp_max_prev_diff_c": -5.0,
   "temp_min_prev_diff_c": -0.6
  },
  "day_after_tomorrow": {
   "date": "2027-01-03",
-  "weather_code": 61,
+  "weather_code": 71,
   "temp_max_c": 2.9,
   "temp_min_c": 0.5,
   "precip_prob_max_pct": 80,
@@ -135,11 +147,11 @@
   "uv_index_max": 2.2,
   "wind_speed_max_kmh": 8.2,
   "humidity_avg_pct": 94,
-  "jma_weather_code": null,
+  "jma_weather_code": "402",
   "sunrise": "2027-01-03T07:04",
   "sunset": "2027-01-03T16:47",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
@@ -157,7 +169,7 @@
   {
    "date": "2027-01-01",
    "weather_code": 61,
-   "temp_max_c": 6.0,
+   "temp_max_c": 9.0,
    "temp_min_c": -0.4,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 18.6,
@@ -179,7 +191,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.8,
+   "temp_max_prev_diff_c": 0.2,
    "temp_min_prev_diff_c": -1.6
   },
   {
@@ -207,12 +219,12 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.0,
+   "temp_max_prev_diff_c": -5.0,
    "temp_min_prev_diff_c": -0.6
   },
   {
    "date": "2027-01-03",
-   "weather_code": 61,
+   "weather_code": 71,
    "temp_max_c": 2.9,
    "temp_min_c": 0.5,
    "precip_prob_max_pct": 80,
@@ -220,11 +232,11 @@
    "uv_index_max": 2.2,
    "wind_speed_max_kmh": 8.2,
    "humidity_avg_pct": 94,
-   "jma_weather_code": null,
+   "jma_weather_code": "402",
    "sunrise": "2027-01-03T07:04",
    "sunset": "2027-01-03T16:47",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
@@ -299,7 +311,7 @@
    "weather_code": 86,
    "temp_max_c": 3.5,
    "temp_min_c": -8.2,
-   "precip_prob_max_pct": 60,
+   "precip_prob_max_pct": 80,
    "precip_sum_mm": 9.6,
    "uv_index_max": 1.4,
    "wind_speed_max_kmh": 21.6,
@@ -355,7 +367,7 @@
    "weather_code": 85,
    "temp_max_c": 1.2,
    "temp_min_c": -6.2,
-   "precip_prob_max_pct": 71,
+   "precip_prob_max_pct": 70,
    "precip_sum_mm": 5.4,
    "uv_index_max": 3.0,
    "wind_speed_max_kmh": 8.2,
@@ -367,7 +379,7 @@
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "open-meteo",
+    "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
     "uv_index_max": "open-meteo",
     "wind_speed_max_kmh": "open-meteo",

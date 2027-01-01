@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T10:03:03+09:00",
- "generated_at_epoch_ms": 1798765383000,
- "current_updated_at": "2027-01-01T10:50:38+09:00",
- "current_updated_at_epoch_ms": 1798768238000,
+ "generated_at": "2027-01-01T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798768850000,
  "point": {
   "id": "hatsukaichi",
   "name": "廿日市",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.0,
+  "temp_c": 1.7,
   "apparent_temp_c": -4.1,
   "weather_code": 1,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 13.3,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 71,
-  "pressure_hpa": 1013.4,
+  "humidity_pct": 73,
+  "pressure_hpa": 1014.2,
   "dew_point_c": -5.5,
-  "observed_at": "2027-01-01T10:40:00+09:00",
+  "observed_at": "2027-01-01T10:50:00+09:00",
   "amedas_station_code": "67437",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "340010",
   "area_name": "南部",
-  "issued_at": "2027-01-01T09:51:00+09:00",
+  "issued_at": "2027-01-01T10:58:00+09:00",
   "office": "広島地方気象台",
   "headline": "南部では、風雪に注意してください。広島県では、大雪や高波、落雷、電線等への着雪に注意してください。",
   "items": [
    {
     "name": "大雪注意報",
     "code": "12",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "降雪による交通障害"
     ]
@@ -80,7 +78,7 @@
    {
     "name": "着雪注意報",
     "code": "26",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
@@ -90,15 +88,15 @@
  },
  "today": {
   "date": "2027-01-01",
-  "weather_code": 3,
+  "weather_code": 71,
   "temp_max_c": 5.0,
   "temp_min_c": 0.4,
-  "precip_prob_max_pct": 30,
+  "precip_prob_max_pct": 50,
   "precip_sum_mm": 0.2,
   "uv_index_max": 3.5,
   "wind_speed_max_kmh": 20.6,
   "humidity_avg_pct": 67,
-  "jma_weather_code": "200",
+  "jma_weather_code": "413",
   "sunrise": "2027-01-01T07:16",
   "sunset": "2027-01-01T17:11",
   "field_sources": {
@@ -149,16 +147,16 @@
   "weather_code": 3,
   "temp_max_c": 4.7,
   "temp_min_c": 2.3,
-  "precip_prob_max_pct": 40,
+  "precip_prob_max_pct": 30,
   "precip_sum_mm": 0.0,
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 11.2,
   "humidity_avg_pct": 66,
-  "jma_weather_code": null,
+  "jma_weather_code": "200",
   "sunrise": "2027-01-03T07:17",
   "sunset": "2027-01-03T17:12",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
@@ -175,15 +173,15 @@
  "days": [
   {
    "date": "2027-01-01",
-   "weather_code": 3,
+   "weather_code": 71,
    "temp_max_c": 5.0,
    "temp_min_c": 0.4,
-   "precip_prob_max_pct": 30,
+   "precip_prob_max_pct": 50,
    "precip_sum_mm": 0.2,
    "uv_index_max": 3.5,
    "wind_speed_max_kmh": 20.6,
    "humidity_avg_pct": 67,
-   "jma_weather_code": "200",
+   "jma_weather_code": "413",
    "sunrise": "2027-01-01T07:16",
    "sunset": "2027-01-01T17:11",
    "field_sources": {
@@ -234,16 +232,16 @@
    "weather_code": 3,
    "temp_max_c": 4.7,
    "temp_min_c": 2.3,
-   "precip_prob_max_pct": 40,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.2,
    "wind_speed_max_kmh": 11.2,
    "humidity_avg_pct": 66,
-   "jma_weather_code": null,
+   "jma_weather_code": "200",
    "sunrise": "2027-01-03T07:17",
    "sunset": "2027-01-03T17:12",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
@@ -374,7 +372,7 @@
    "weather_code": 71,
    "temp_max_c": 7.1,
    "temp_min_c": -2.8,
-   "precip_prob_max_pct": 8,
+   "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.6,
    "uv_index_max": 3.2,
    "wind_speed_max_kmh": 11.5,
@@ -386,7 +384,7 @@
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "open-meteo",
+    "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
     "uv_index_max": "open-meteo",
     "wind_speed_max_kmh": "open-meteo",
