@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T06:10:35+09:00",
  "generated_at_epoch_ms": 1798837835000,
- "current_updated_at": "2027-01-02T08:30:47+09:00",
- "current_updated_at_epoch_ms": 1798846247000,
+ "current_updated_at": "2027-01-02T08:40:41+09:00",
+ "current_updated_at_epoch_ms": 1798846841000,
  "point": {
   "id": "nikaho",
   "name": "にかほ",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.4,
+  "temp_c": -0.5,
   "apparent_temp_c": -9.7,
   "weather_code": 71,
-  "wind_speed_kmh": 54.7,
+  "wind_speed_kmh": 52.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 76,
+  "humidity_pct": 77,
   "pressure_hpa": 1004.8,
   "dew_point_c": -4.9,
-  "observed_at": "2027-01-02T08:20:00+09:00",
+  "observed_at": "2027-01-02T08:30:00+09:00",
   "amedas_station_code": "32616",
   "field_sources": {
    "temp_c": "jma",
