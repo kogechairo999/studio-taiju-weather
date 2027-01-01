@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T16:20:38+09:00",
- "current_updated_at_epoch_ms": 1798788038000,
+ "current_updated_at": "2027-01-01T16:30:49+09:00",
+ "current_updated_at_epoch_ms": 1798788649000,
  "point": {
   "id": "yoneoka",
   "name": "米岡",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -6.7,
+  "temp_c": -6.9,
   "apparent_temp_c": -10.6,
   "weather_code": 73,
-  "wind_speed_kmh": 60.1,
+  "wind_speed_kmh": 61.2,
   "wind_direction_deg": 292.5,
   "humidity_pct": 88,
   "pressure_hpa": 992.9,
   "dew_point_c": -2.6,
-  "observed_at": "2027-01-01T16:10:00+09:00",
+  "observed_at": "2027-01-01T16:20:00+09:00",
   "amedas_station_code": "24156",
   "field_sources": {
    "temp_c": "jma",
