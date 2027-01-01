@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:22:20+09:00",
- "generated_at_epoch_ms": 1798788140000,
- "current_updated_at": "2027-01-01T16:40:37+09:00",
- "current_updated_at_epoch_ms": 1798789237000,
+ "generated_at": "2027-01-01T16:35:46+09:00",
+ "generated_at_epoch_ms": 1798788946000,
  "point": {
   "id": "omoto",
   "name": "小本",
@@ -14,22 +12,24 @@
  },
  "sources_used": [
   "jma",
-  "met-norway"
+  "met-norway",
+  "open-meteo"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
+  "天気データ：Open-Meteo（open-meteo.com）",
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 1.0,
+  "temp_c": 1.1,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 18.7,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 46,
+  "wind_speed_kmh": 20.2,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 47,
   "pressure_hpa": 988.8,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T16:30:00+09:00",
+  "observed_at": "2027-01-01T16:20:00+09:00",
   "amedas_station_code": "33336",
   "field_sources": {
    "temp_c": "jma",
@@ -43,7 +43,7 @@
  "warnings": {
   "area_code": "030020",
   "area_name": "沿岸北部",
-  "issued_at": "2027-01-01T14:13:00+09:00",
+  "issued_at": "2027-01-01T16:26:00+09:00",
   "office": "盛岡地方気象台",
   "headline": "沿岸北部、沿岸南部では、暴風雪に警戒してください。",
   "items": [
@@ -64,6 +64,15 @@
     "code": "21",
     "status": "継続",
     "notes": []
+   },
+   {
+    "name": "低温注意報",
+    "code": "23",
+    "status": "発表",
+    "notes": [
+     "水道凍結",
+     "路面凍結"
+    ]
    }
   ],
   "source": "jma-warning",
@@ -356,7 +365,7 @@
    "wind_direction_deg": 283.3,
    "dew_point_c": null,
    "pressure_hpa": 988.8,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 67,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -369,7 +378,7 @@
    "wind_direction_deg": 284.5,
    "dew_point_c": null,
    "pressure_hpa": 991.9,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 28,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -382,7 +391,7 @@
    "wind_direction_deg": 295.3,
    "dew_point_c": null,
    "pressure_hpa": 993.8,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -395,7 +404,7 @@
    "wind_direction_deg": 290.4,
    "dew_point_c": null,
    "pressure_hpa": 994.8,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -408,7 +417,7 @@
    "wind_direction_deg": 287.7,
    "dew_point_c": null,
    "pressure_hpa": 995.5,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -421,7 +430,7 @@
    "wind_direction_deg": 286.9,
    "dew_point_c": null,
    "pressure_hpa": 996.3,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -434,7 +443,7 @@
    "wind_direction_deg": 281.2,
    "dew_point_c": null,
    "pressure_hpa": 997.1,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -447,7 +456,7 @@
    "wind_direction_deg": 273.0,
    "dew_point_c": null,
    "pressure_hpa": 997.4,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -460,7 +469,7 @@
    "wind_direction_deg": 269.5,
    "dew_point_c": null,
    "pressure_hpa": 997.5,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -473,7 +482,7 @@
    "wind_direction_deg": 271.3,
    "dew_point_c": null,
    "pressure_hpa": 997.8,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -486,7 +495,7 @@
    "wind_direction_deg": 270.6,
    "dew_point_c": null,
    "pressure_hpa": 998.4,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -499,7 +508,7 @@
    "wind_direction_deg": 269.3,
    "dew_point_c": null,
    "pressure_hpa": 998.6,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -512,7 +521,7 @@
    "wind_direction_deg": 270.6,
    "dew_point_c": null,
    "pressure_hpa": 998.9,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -525,7 +534,7 @@
    "wind_direction_deg": 271.6,
    "dew_point_c": null,
    "pressure_hpa": 999.1,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -538,7 +547,7 @@
    "wind_direction_deg": 271.8,
    "dew_point_c": null,
    "pressure_hpa": 999.1,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -551,7 +560,7 @@
    "wind_direction_deg": 274.2,
    "dew_point_c": null,
    "pressure_hpa": 999.4,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -564,7 +573,7 @@
    "wind_direction_deg": 276.4,
    "dew_point_c": null,
    "pressure_hpa": 999.5,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -577,7 +586,7 @@
    "wind_direction_deg": 269.9,
    "dew_point_c": null,
    "pressure_hpa": 999.4,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -590,7 +599,7 @@
    "wind_direction_deg": 273.4,
    "dew_point_c": null,
    "pressure_hpa": 999.1,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -603,7 +612,7 @@
    "wind_direction_deg": 275.9,
    "dew_point_c": null,
    "pressure_hpa": 998.5,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -616,7 +625,7 @@
    "wind_direction_deg": 276.8,
    "dew_point_c": null,
    "pressure_hpa": 998.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -629,7 +638,7 @@
    "wind_direction_deg": 278.2,
    "dew_point_c": null,
    "pressure_hpa": 998.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -642,7 +651,7 @@
    "wind_direction_deg": 277.0,
    "dew_point_c": null,
    "pressure_hpa": 998.7,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -655,7 +664,7 @@
    "wind_direction_deg": 275.4,
    "dew_point_c": null,
    "pressure_hpa": 999.6,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -668,7 +677,7 @@
    "wind_direction_deg": 278.8,
    "dew_point_c": null,
    "pressure_hpa": 1000.3,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -681,7 +690,7 @@
    "wind_direction_deg": 279.4,
    "dew_point_c": null,
    "pressure_hpa": 1001.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -694,7 +703,7 @@
    "wind_direction_deg": 275.9,
    "dew_point_c": null,
    "pressure_hpa": 1001.9,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -707,7 +716,7 @@
    "wind_direction_deg": 272.8,
    "dew_point_c": null,
    "pressure_hpa": 1002.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -720,7 +729,7 @@
    "wind_direction_deg": 275.1,
    "dew_point_c": null,
    "pressure_hpa": 1002.4,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -733,7 +742,7 @@
    "wind_direction_deg": 274.2,
    "dew_point_c": null,
    "pressure_hpa": 1003.0,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -746,7 +755,7 @@
    "wind_direction_deg": 273.2,
    "dew_point_c": null,
    "pressure_hpa": 1003.4,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -759,7 +768,7 @@
    "wind_direction_deg": 267.5,
    "dew_point_c": null,
    "pressure_hpa": 1003.6,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -772,7 +781,7 @@
    "wind_direction_deg": 259.8,
    "dew_point_c": null,
    "pressure_hpa": 1003.8,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -785,7 +794,7 @@
    "wind_direction_deg": 262.1,
    "dew_point_c": null,
    "pressure_hpa": 1004.0,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -798,7 +807,7 @@
    "wind_direction_deg": 260.3,
    "dew_point_c": null,
    "pressure_hpa": 1004.3,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -811,7 +820,7 @@
    "wind_direction_deg": 261.8,
    "dew_point_c": null,
    "pressure_hpa": 1004.1,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 8,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -824,7 +833,7 @@
    "wind_direction_deg": 266.2,
    "dew_point_c": null,
    "pressure_hpa": 1004.3,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -837,7 +846,7 @@
    "wind_direction_deg": 271.5,
    "dew_point_c": null,
    "pressure_hpa": 1004.8,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -850,7 +859,7 @@
    "wind_direction_deg": 270.3,
    "dew_point_c": null,
    "pressure_hpa": 1005.2,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -863,7 +872,7 @@
    "wind_direction_deg": 269.9,
    "dew_point_c": null,
    "pressure_hpa": 1005.6,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -876,7 +885,7 @@
    "wind_direction_deg": 275.4,
    "dew_point_c": null,
    "pressure_hpa": 1006.1,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -889,7 +898,7 @@
    "wind_direction_deg": 272.5,
    "dew_point_c": null,
    "pressure_hpa": 1006.4,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -902,7 +911,7 @@
    "wind_direction_deg": 280.5,
    "dew_point_c": null,
    "pressure_hpa": 1006.6,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -915,7 +924,7 @@
    "wind_direction_deg": 281.7,
    "dew_point_c": null,
    "pressure_hpa": 1006.4,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -928,7 +937,7 @@
    "wind_direction_deg": 284.8,
    "dew_point_c": null,
    "pressure_hpa": 1006.6,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -941,7 +950,7 @@
    "wind_direction_deg": 286.6,
    "dew_point_c": null,
    "pressure_hpa": 1007.1,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -954,7 +963,7 @@
    "wind_direction_deg": 286.9,
    "dew_point_c": null,
    "pressure_hpa": 1007.9,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -967,7 +976,7 @@
    "wind_direction_deg": 287.6,
    "dew_point_c": null,
    "pressure_hpa": 1008.9,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -980,7 +989,7 @@
    "wind_direction_deg": 287.7,
    "dew_point_c": null,
    "pressure_hpa": 1010.0,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -993,7 +1002,7 @@
    "wind_direction_deg": 292.4,
    "dew_point_c": null,
    "pressure_hpa": 1011.0,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "met-norway"
@@ -1006,7 +1015,7 @@
    "wind_direction_deg": 295.5,
    "dew_point_c": null,
    "pressure_hpa": 1011.7,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -1019,7 +1028,7 @@
    "wind_direction_deg": 297.3,
    "dew_point_c": null,
    "pressure_hpa": 1012.4,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -1032,7 +1041,7 @@
    "wind_direction_deg": 296.7,
    "dew_point_c": null,
    "pressure_hpa": 1012.8,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -1045,7 +1054,7 @@
    "wind_direction_deg": 300.5,
    "dew_point_c": null,
    "pressure_hpa": 1013.1,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -1058,7 +1067,7 @@
    "wind_direction_deg": 304.4,
    "dew_point_c": null,
    "pressure_hpa": 1013.4,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"
@@ -1071,7 +1080,7 @@
    "wind_direction_deg": 312.5,
    "dew_point_c": null,
    "pressure_hpa": 1013.5,
-   "precip_prob_pct": null,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "met-norway"

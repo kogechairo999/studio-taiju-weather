@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:22:20+09:00",
- "generated_at_epoch_ms": 1798788140000,
- "current_updated_at": "2027-01-01T16:40:37+09:00",
- "current_updated_at_epoch_ms": 1798789237000,
+ "generated_at": "2027-01-01T16:35:46+09:00",
+ "generated_at_epoch_ms": 1798788946000,
  "point": {
   "id": "sawauchi",
   "name": "沢内",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -5.4,
-  "apparent_temp_c": -11.2,
+  "temp_c": -5.5,
+  "apparent_temp_c": -11.8,
   "weather_code": 73,
-  "wind_speed_kmh": 12.6,
+  "wind_speed_kmh": 14.4,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 80,
-  "pressure_hpa": 995.9,
-  "dew_point_c": -9.9,
-  "observed_at": "2027-01-01T16:30:00+09:00",
+  "humidity_pct": 87,
+  "pressure_hpa": 996.1,
+  "dew_point_c": -10.4,
+  "observed_at": "2027-01-01T16:20:00+09:00",
   "amedas_station_code": "33486",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,37 @@
  "warnings": {
   "area_code": "030010",
   "area_name": "内陸",
-  "issued_at": "2027-01-01T14:13:00+09:00",
+  "issued_at": "2027-01-01T16:26:00+09:00",
   "office": "盛岡地方気象台",
   "headline": "沿岸北部、沿岸南部では、暴風雪に警戒してください。",
   "items": [
    {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
+   {
     "name": "風雪注意報",
     "code": "13",
     "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "低温注意報",
+    "code": "23",
+    "status": "発表",
+    "notes": [
+     "水道凍結",
+     "路面凍結"
+    ]
+   },
+   {
+    "name": "着雪注意報",
+    "code": "26",
+    "status": "発表",
     "notes": []
    }
   ],

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:22:20+09:00",
- "generated_at_epoch_ms": 1798788140000,
- "current_updated_at": "2027-01-01T16:40:37+09:00",
- "current_updated_at_epoch_ms": 1798789237000,
+ "generated_at": "2027-01-01T16:35:46+09:00",
+ "generated_at_epoch_ms": 1798788946000,
  "point": {
   "id": "fudai",
   "name": "普代",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.5,
-  "apparent_temp_c": -7.0,
+  "apparent_temp_c": -7.4,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 40,
-  "pressure_hpa": 988.8,
+  "wind_speed_kmh": 21.6,
+  "wind_direction_deg": 202.5,
+  "humidity_pct": 44,
+  "pressure_hpa": 990.1,
   "dew_point_c": -10.5,
-  "observed_at": "2027-01-01T16:30:00+09:00",
+  "observed_at": "2027-01-01T16:20:00+09:00",
   "amedas_station_code": "33206",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "030020",
   "area_name": "沿岸北部",
-  "issued_at": "2027-01-01T14:13:00+09:00",
+  "issued_at": "2027-01-01T16:26:00+09:00",
   "office": "盛岡地方気象台",
   "headline": "沿岸北部、沿岸南部では、暴風雪に警戒してください。",
   "items": [
@@ -66,6 +64,15 @@
     "code": "21",
     "status": "継続",
     "notes": []
+   },
+   {
+    "name": "低温注意報",
+    "code": "23",
+    "status": "発表",
+    "notes": [
+     "水道凍結",
+     "路面凍結"
+    ]
    }
   ],
   "source": "jma-warning",
