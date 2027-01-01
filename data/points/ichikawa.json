@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:00:50+09:00",
- "generated_at_epoch_ms": 1798794050000,
- "current_updated_at": "2027-01-01T18:50:38+09:00",
- "current_updated_at_epoch_ms": 1798797038000,
+ "generated_at": "2027-01-01T19:01:04+09:00",
+ "generated_at_epoch_ms": 1798797664000,
  "point": {
   "id": "ichikawa",
   "name": "市川",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 4.8,
-  "apparent_temp_c": -0.8,
+  "apparent_temp_c": -1.1,
   "weather_code": 0,
-  "wind_speed_kmh": 22.3,
+  "wind_speed_kmh": 27.7,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 41,
-  "pressure_hpa": 1003.3,
-  "dew_point_c": -6.5,
-  "observed_at": "2027-01-01T18:40:00+09:00",
+  "humidity_pct": 40,
+  "pressure_hpa": 1005.1,
+  "dew_point_c": -7.7,
+  "observed_at": "2027-01-01T18:50:00+09:00",
   "amedas_station_code": "44136",
   "field_sources": {
    "temp_c": "jma",

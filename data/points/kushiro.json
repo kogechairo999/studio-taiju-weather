@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:00:50+09:00",
- "generated_at_epoch_ms": 1798794050000,
- "current_updated_at": "2027-01-01T18:50:38+09:00",
- "current_updated_at_epoch_ms": 1798797038000,
+ "generated_at": "2027-01-01T19:01:04+09:00",
+ "generated_at_epoch_ms": 1798797664000,
  "point": {
   "id": "kushiro",
   "name": "釧路",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 1.2,
-  "apparent_temp_c": -7.0,
-  "weather_code": 1,
-  "wind_speed_kmh": 54.0,
+  "temp_c": 1.0,
+  "apparent_temp_c": -9.9,
+  "weather_code": 2,
+  "wind_speed_kmh": 48.2,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 62,
-  "pressure_hpa": 980.0,
-  "dew_point_c": -4.0,
-  "observed_at": "2027-01-01T18:40:00+09:00",
+  "humidity_pct": 64,
+  "pressure_hpa": 980.4,
+  "dew_point_c": -6.4,
+  "observed_at": "2027-01-01T18:50:00+09:00",
   "amedas_station_code": "19432",
   "field_sources": {
    "temp_c": "jma",
@@ -45,20 +43,20 @@
  "warnings": {
   "area_code": "014020",
   "area_name": "釧路地方",
-  "issued_at": "2027-01-01T16:57:00+09:00",
+  "issued_at": "2027-01-01T18:45:00+09:00",
   "office": "釧路地方気象台",
-  "headline": "釧路・根室地方では、強風や高波に注意してください。",
+  "headline": "釧路・根室地方では、暴風や高波に警戒してください。根室地方の海上では、暴風雪に警戒してください。",
   "items": [
    {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
+    "name": "暴風警報",
+    "code": "05",
+    "status": "発表",
     "notes": []
    },
    {
-    "name": "波浪注意報",
-    "code": "16",
-    "status": "継続",
+    "name": "波浪警報",
+    "code": "07",
+    "status": "発表",
     "notes": []
    }
   ],

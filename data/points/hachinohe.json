@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:00:50+09:00",
- "generated_at_epoch_ms": 1798794050000,
- "current_updated_at": "2027-01-01T18:50:38+09:00",
- "current_updated_at_epoch_ms": 1798797038000,
+ "generated_at": "2027-01-01T19:01:04+09:00",
+ "generated_at_epoch_ms": 1798797664000,
  "point": {
   "id": "hachinohe",
   "name": "八戸",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -5.4,
-  "apparent_temp_c": -11.5,
+  "apparent_temp_c": -11.6,
   "weather_code": 1,
-  "wind_speed_kmh": 48.6,
+  "wind_speed_kmh": 42.1,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 75,
-  "pressure_hpa": 995.1,
-  "dew_point_c": -12.3,
-  "observed_at": "2027-01-01T18:40:00+09:00",
+  "humidity_pct": 73,
+  "pressure_hpa": 995.8,
+  "dew_point_c": -12.0,
+  "observed_at": "2027-01-01T18:50:00+09:00",
   "amedas_station_code": "31602",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "020030",
   "area_name": "三八上北",
-  "issued_at": "2027-01-01T16:57:00+09:00",
+  "issued_at": "2027-01-01T18:10:00+09:00",
   "office": "青森地方気象台",
   "headline": "津軽では、高波に警戒してください。",
   "items": [
@@ -61,17 +59,13 @@
     "name": "風雪注意報",
     "code": "13",
     "status": "継続",
-    "notes": []
+    "notes": [
+     "地吹雪"
+    ]
    },
    {
     "name": "波浪注意報",
     "code": "16",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "着雪注意報",
-    "code": "26",
     "status": "継続",
     "notes": []
    }

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:00:50+09:00",
- "generated_at_epoch_ms": 1798794050000,
- "current_updated_at": "2027-01-01T18:50:38+09:00",
- "current_updated_at_epoch_ms": 1798797038000,
+ "generated_at": "2027-01-01T19:01:04+09:00",
+ "generated_at_epoch_ms": 1798797664000,
  "point": {
   "id": "koshigaya",
   "name": "越谷",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.1,
-  "apparent_temp_c": -1.5,
+  "temp_c": 3.0,
+  "apparent_temp_c": -1.8,
   "weather_code": 0,
-  "wind_speed_kmh": 11.2,
-  "wind_direction_deg": 337.5,
+  "wind_speed_kmh": 12.2,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 46,
-  "pressure_hpa": 1003.3,
-  "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T18:40:00+09:00",
+  "pressure_hpa": 1005.0,
+  "dew_point_c": -7.8,
+  "observed_at": "2027-01-01T18:50:00+09:00",
   "amedas_station_code": "43256",
   "field_sources": {
    "temp_c": "jma",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "110010",
-  "area_name": "南部",
-  "issued_at": "2027-01-01T16:06:00+09:00",
-  "office": "熊谷地方気象台",
-  "headline": "埼玉県では、強風に注意してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

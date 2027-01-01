@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:00:50+09:00",
- "generated_at_epoch_ms": 1798794050000,
- "current_updated_at": "2027-01-01T18:50:38+09:00",
- "current_updated_at_epoch_ms": 1798797038000,
+ "generated_at": "2027-01-01T19:01:04+09:00",
+ "generated_at_epoch_ms": 1798797664000,
  "point": {
   "id": "yonago",
   "name": "米子",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.8,
-  "apparent_temp_c": -3.0,
+  "apparent_temp_c": -2.8,
   "weather_code": 53,
-  "wind_speed_kmh": 8.3,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 94,
-  "pressure_hpa": 1015.5,
-  "dew_point_c": 0.8,
-  "observed_at": "2027-01-01T18:40:00+09:00",
+  "humidity_pct": 93,
+  "pressure_hpa": 1016.0,
+  "dew_point_c": -1.1,
+  "observed_at": "2027-01-01T18:50:00+09:00",
   "amedas_station_code": "69076",
   "field_sources": {
    "temp_c": "jma",
