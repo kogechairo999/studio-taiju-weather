@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T16:46:28+09:00",
  "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T17:10:38+09:00",
- "current_updated_at_epoch_ms": 1798791038000,
+ "current_updated_at": "2027-01-01T17:20:40+09:00",
+ "current_updated_at_epoch_ms": 1798791640000,
  "point": {
   "id": "kukokitamachi",
   "name": "空港北町",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 2.6,
+  "temp_c": 2.7,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 23.4,
+  "wind_speed_kmh": 22.3,
   "wind_direction_deg": 292.5,
   "humidity_pct": 54.2,
   "pressure_hpa": 1018.6,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T17:00:00+09:00",
+  "observed_at": "2027-01-01T17:10:00+09:00",
   "amedas_station_code": "82068",
   "field_sources": {
    "temp_c": "jma",
