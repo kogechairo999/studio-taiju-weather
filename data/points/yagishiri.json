@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T21:10:51+09:00",
  "generated_at_epoch_ms": 1798805451000,
- "current_updated_at": "2027-01-01T23:40:40+09:00",
- "current_updated_at_epoch_ms": 1798814440000,
+ "current_updated_at": "2027-01-01T23:50:38+09:00",
+ "current_updated_at_epoch_ms": 1798815038000,
  "point": {
   "id": "yagishiri",
   "name": "焼尻",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -6.3,
+  "temp_c": -6.5,
   "apparent_temp_c": -17.5,
   "weather_code": 85,
-  "wind_speed_kmh": 46.1,
+  "wind_speed_kmh": 47.2,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 95,
+  "humidity_pct": 94,
   "pressure_hpa": 981.9,
   "dew_point_c": -4.6,
-  "observed_at": "2027-01-01T23:30:00+09:00",
+  "observed_at": "2027-01-01T23:40:00+09:00",
   "amedas_station_code": "13146",
   "field_sources": {
    "temp_c": "jma",
