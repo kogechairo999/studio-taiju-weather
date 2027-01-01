@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:00:48+09:00",
- "generated_at_epoch_ms": 1798786848000,
- "current_updated_at": "2027-01-01T16:50:42+09:00",
- "current_updated_at_epoch_ms": 1798789842000,
+ "generated_at": "2027-01-01T17:00:49+09:00",
+ "generated_at_epoch_ms": 1798790449000,
  "point": {
   "id": "higashihiroshima",
   "name": "東広島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 0.3,
-  "apparent_temp_c": -5.1,
+  "apparent_temp_c": -5.3,
   "weather_code": 2,
-  "wind_speed_kmh": 10.1,
+  "wind_speed_kmh": 11.5,
   "wind_direction_deg": 270.0,
   "humidity_pct": 64,
-  "pressure_hpa": 1015.9,
+  "pressure_hpa": 1017.1,
   "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T16:40:00+09:00",
+  "observed_at": "2027-01-01T16:50:00+09:00",
   "amedas_station_code": "67376",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "340010",
   "area_name": "南部",
-  "issued_at": "2027-01-01T10:58:00+09:00",
+  "issued_at": "2027-01-01T16:58:00+09:00",
   "office": "広島地方気象台",
   "headline": "南部では、風雪に注意してください。広島県では、大雪や高波、落雷、電線等への着雪に注意してください。",
   "items": [
@@ -91,9 +89,9 @@
  "today": {
   "date": "2027-01-01",
   "weather_code": 71,
-  "temp_max_c": 5.0,
+  "temp_max_c": 5.9,
   "temp_min_c": -1.4,
-  "precip_prob_max_pct": 50,
+  "precip_prob_max_pct": 30,
   "precip_sum_mm": 1.4,
   "uv_index_max": 3.4,
   "wind_speed_max_kmh": 19.0,
@@ -103,7 +101,7 @@
   "sunset": "2027-01-01T17:09",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -113,7 +111,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -1.6,
+  "temp_max_prev_diff_c": -0.7,
   "temp_min_prev_diff_c": -3.6
  },
  "tomorrow": {
@@ -141,7 +139,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
+  "temp_max_prev_diff_c": 0.1,
   "temp_min_prev_diff_c": 1.4
  },
  "day_after_tomorrow": {
@@ -176,9 +174,9 @@
   {
    "date": "2027-01-01",
    "weather_code": 71,
-   "temp_max_c": 5.0,
+   "temp_max_c": 5.9,
    "temp_min_c": -1.4,
-   "precip_prob_max_pct": 50,
+   "precip_prob_max_pct": 30,
    "precip_sum_mm": 1.4,
    "uv_index_max": 3.4,
    "wind_speed_max_kmh": 19.0,
@@ -188,7 +186,7 @@
    "sunset": "2027-01-01T17:09",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -198,7 +196,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.6,
+   "temp_max_prev_diff_c": -0.7,
    "temp_min_prev_diff_c": -3.6
   },
   {
@@ -226,7 +224,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
+   "temp_max_prev_diff_c": 0.1,
    "temp_min_prev_diff_c": 1.4
   },
   {

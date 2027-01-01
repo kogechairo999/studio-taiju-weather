@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:00:48+09:00",
- "generated_at_epoch_ms": 1798786848000,
- "current_updated_at": "2027-01-01T16:50:42+09:00",
- "current_updated_at_epoch_ms": 1798789842000,
+ "generated_at": "2027-01-01T17:00:49+09:00",
+ "generated_at_epoch_ms": 1798790449000,
  "point": {
   "id": "kumagaya",
   "name": "熊谷",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.9,
-  "apparent_temp_c": -1.4,
+  "temp_c": 3.7,
+  "apparent_temp_c": -2.0,
   "weather_code": 0,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 22.3,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 53,
-  "pressure_hpa": 999.5,
-  "dew_point_c": -5.5,
-  "observed_at": "2027-01-01T16:40:00+09:00",
+  "humidity_pct": 54,
+  "pressure_hpa": 1001.6,
+  "dew_point_c": -6.3,
+  "observed_at": "2027-01-01T16:50:00+09:00",
   "amedas_station_code": "43056",
   "field_sources": {
    "temp_c": "jma",
@@ -45,19 +43,10 @@
  "warnings": {
   "area_code": "110020",
   "area_name": "北部",
-  "issued_at": "2027-01-01T12:43:00+09:00",
+  "issued_at": "2027-01-01T16:06:00+09:00",
   "office": "熊谷地方気象台",
-  "headline": "埼玉県では、強風や落雷に注意してください。",
+  "headline": "埼玉県では、強風に注意してください。",
   "items": [
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風",
-     "ひょう"
-    ]
-   },
    {
     "name": "強風注意報",
     "code": "15",
@@ -71,20 +60,20 @@
  },
  "today": {
   "date": "2027-01-01",
-  "weather_code": 2,
-  "temp_max_c": 17.0,
+  "weather_code": 0,
+  "temp_max_c": 14.8,
   "temp_min_c": 0.5,
-  "precip_prob_max_pct": 20,
+  "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.4,
   "uv_index_max": 3.2,
   "wind_speed_max_kmh": 32.2,
   "humidity_avg_pct": 63,
-  "jma_weather_code": "211",
+  "jma_weather_code": "100",
   "sunrise": "2027-01-01T06:53",
   "sunset": "2027-01-01T16:38",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -94,13 +83,13 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 9.3,
+  "temp_max_prev_diff_c": 7.1,
   "temp_min_prev_diff_c": -0.2
  },
  "tomorrow": {
   "date": "2027-01-02",
   "weather_code": 0,
-  "temp_max_c": 9.0,
+  "temp_max_c": 10.0,
   "temp_min_c": -2.0,
   "precip_prob_max_pct": 0,
   "precip_sum_mm": 0.0,
@@ -122,7 +111,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -8.0,
+  "temp_max_prev_diff_c": -4.8,
   "temp_min_prev_diff_c": -2.5
  },
  "day_after_tomorrow": {
@@ -150,26 +139,26 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -1.4,
+  "temp_max_prev_diff_c": -2.4,
   "temp_min_prev_diff_c": 1.0
  },
  "days": [
   {
    "date": "2027-01-01",
-   "weather_code": 2,
-   "temp_max_c": 17.0,
+   "weather_code": 0,
+   "temp_max_c": 14.8,
    "temp_min_c": 0.5,
-   "precip_prob_max_pct": 20,
+   "precip_prob_max_pct": 0,
    "precip_sum_mm": 0.4,
    "uv_index_max": 3.2,
    "wind_speed_max_kmh": 32.2,
    "humidity_avg_pct": 63,
-   "jma_weather_code": "211",
+   "jma_weather_code": "100",
    "sunrise": "2027-01-01T06:53",
    "sunset": "2027-01-01T16:38",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -179,13 +168,13 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 9.3,
+   "temp_max_prev_diff_c": 7.1,
    "temp_min_prev_diff_c": -0.2
   },
   {
    "date": "2027-01-02",
    "weather_code": 0,
-   "temp_max_c": 9.0,
+   "temp_max_c": 10.0,
    "temp_min_c": -2.0,
    "precip_prob_max_pct": 0,
    "precip_sum_mm": 0.0,
@@ -207,7 +196,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -8.0,
+   "temp_max_prev_diff_c": -4.8,
    "temp_min_prev_diff_c": -2.5
   },
   {
@@ -235,7 +224,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.4,
+   "temp_max_prev_diff_c": -2.4,
    "temp_min_prev_diff_c": 1.0
   },
   {

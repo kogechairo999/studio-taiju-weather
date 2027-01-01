@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:00:48+09:00",
- "generated_at_epoch_ms": 1798786848000,
- "current_updated_at": "2027-01-01T16:50:42+09:00",
- "current_updated_at_epoch_ms": 1798789842000,
+ "generated_at": "2027-01-01T17:00:49+09:00",
+ "generated_at_epoch_ms": 1798790449000,
  "point": {
   "id": "nagano",
   "name": "長野",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.0,
-  "apparent_temp_c": -4.3,
+  "apparent_temp_c": -5.2,
   "weather_code": 71,
-  "wind_speed_kmh": 15.1,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 90,
-  "pressure_hpa": 1004.8,
-  "dew_point_c": -6.2,
-  "observed_at": "2027-01-01T16:40:00+09:00",
+  "wind_speed_kmh": 12.2,
+  "wind_direction_deg": 45.0,
+  "humidity_pct": 89,
+  "pressure_hpa": 1006.2,
+  "dew_point_c": -7.4,
+  "observed_at": "2027-01-01T16:50:00+09:00",
   "amedas_station_code": "48156",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "200010",
   "area_name": "北部",
-  "issued_at": "2027-01-01T10:58:00+09:00",
+  "issued_at": "2027-01-01T16:58:00+09:00",
   "office": "長野地方気象台",
   "headline": "北部では、大雪に警戒してください。",
   "items": [
@@ -79,9 +77,9 @@
  "today": {
   "date": "2027-01-01",
   "weather_code": 73,
-  "temp_max_c": 5.0,
+  "temp_max_c": 6.8,
   "temp_min_c": -4.2,
-  "precip_prob_max_pct": 70,
+  "precip_prob_max_pct": 50,
   "precip_sum_mm": 2.5,
   "uv_index_max": 2.4,
   "wind_speed_max_kmh": 11.2,
@@ -91,7 +89,7 @@
   "sunset": "2027-01-01T16:41",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -101,14 +99,14 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.4,
+  "temp_max_prev_diff_c": -1.6,
   "temp_min_prev_diff_c": -3.7
  },
  "tomorrow": {
   "date": "2027-01-02",
   "weather_code": 73,
   "temp_max_c": 2.0,
-  "temp_min_c": -4.0,
+  "temp_min_c": -5.0,
   "precip_prob_max_pct": 70,
   "precip_sum_mm": 9.3,
   "uv_index_max": 3.0,
@@ -129,8 +127,8 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.0,
-  "temp_min_prev_diff_c": 0.2
+  "temp_max_prev_diff_c": -4.8,
+  "temp_min_prev_diff_c": -0.8
  },
  "day_after_tomorrow": {
   "date": "2027-01-03",
@@ -158,15 +156,15 @@
    "sunset": "open-meteo"
   },
   "temp_max_prev_diff_c": -1.8,
-  "temp_min_prev_diff_c": 1.0
+  "temp_min_prev_diff_c": 2.0
  },
  "days": [
   {
    "date": "2027-01-01",
    "weather_code": 73,
-   "temp_max_c": 5.0,
+   "temp_max_c": 6.8,
    "temp_min_c": -4.2,
-   "precip_prob_max_pct": 70,
+   "precip_prob_max_pct": 50,
    "precip_sum_mm": 2.5,
    "uv_index_max": 2.4,
    "wind_speed_max_kmh": 11.2,
@@ -176,7 +174,7 @@
    "sunset": "2027-01-01T16:41",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -186,14 +184,14 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.4,
+   "temp_max_prev_diff_c": -1.6,
    "temp_min_prev_diff_c": -3.7
   },
   {
    "date": "2027-01-02",
    "weather_code": 73,
    "temp_max_c": 2.0,
-   "temp_min_c": -4.0,
+   "temp_min_c": -5.0,
    "precip_prob_max_pct": 70,
    "precip_sum_mm": 9.3,
    "uv_index_max": 3.0,
@@ -214,8 +212,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.0,
-   "temp_min_prev_diff_c": 0.2
+   "temp_max_prev_diff_c": -4.8,
+   "temp_min_prev_diff_c": -0.8
   },
   {
    "date": "2027-01-03",
@@ -243,7 +241,7 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": -1.8,
-   "temp_min_prev_diff_c": 1.0
+   "temp_min_prev_diff_c": 2.0
   },
   {
    "date": "2027-01-04",
