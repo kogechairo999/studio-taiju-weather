@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T07:01:01+09:00",
- "generated_at_epoch_ms": 1798840861000,
- "current_updated_at": "2027-01-02T07:50:40+09:00",
- "current_updated_at_epoch_ms": 1798843840000,
+ "generated_at": "2027-01-02T08:00:52+09:00",
+ "generated_at_epoch_ms": 1798844452000,
  "point": {
   "id": "kochi",
   "name": "高知",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.8,
-  "apparent_temp_c": -1.9,
+  "temp_c": -0.7,
+  "apparent_temp_c": -1.6,
   "weather_code": 1,
-  "wind_speed_kmh": 2.5,
-  "wind_direction_deg": 180.0,
-  "humidity_pct": 84,
-  "pressure_hpa": 1019.7,
-  "dew_point_c": -4.8,
-  "observed_at": "2027-01-02T07:40:00+09:00",
+  "wind_speed_kmh": 1.4,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 83,
+  "pressure_hpa": 1020.2,
+  "dew_point_c": -4.7,
+  "observed_at": "2027-01-02T07:50:00+09:00",
   "amedas_station_code": "74182",
   "field_sources": {
    "temp_c": "jma",
@@ -44,11 +42,18 @@
  },
  "warnings": {
   "area_code": "390010",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "中部",
+  "issued_at": "2027-01-02T07:06:00+09:00",
+  "office": "高知地方気象台",
+  "headline": "高知県では、強風に注意してください。",
+  "items": [
+   {
+    "name": "強風注意報",
+    "code": "15",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
