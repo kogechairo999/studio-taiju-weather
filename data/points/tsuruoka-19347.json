@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T21:10:51+09:00",
  "generated_at_epoch_ms": 1798805451000,
- "current_updated_at": "2027-01-01T22:30:50+09:00",
- "current_updated_at_epoch_ms": 1798810250000,
+ "current_updated_at": "2027-01-01T22:40:38+09:00",
+ "current_updated_at_epoch_ms": 1798810838000,
  "point": {
   "id": "tsuruoka-19347",
   "name": "鶴丘",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.9,
+  "temp_c": -5.1,
   "apparent_temp_c": -13.6,
   "weather_code": 0,
   "wind_speed_kmh": 28.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 66,
   "pressure_hpa": 981.8,
   "dew_point_c": -11.2,
-  "observed_at": "2027-01-01T22:20:00+09:00",
+  "observed_at": "2027-01-01T22:30:00+09:00",
   "amedas_station_code": "19347",
   "field_sources": {
    "temp_c": "jma",
