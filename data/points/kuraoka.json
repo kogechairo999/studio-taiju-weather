@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "kuraoka",
   "name": "鞍岡",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -3.4,
-  "apparent_temp_c": -9.4,
+  "apparent_temp_c": -10.1,
   "weather_code": 0,
-  "wind_speed_kmh": 4.3,
-  "wind_direction_deg": 90.0,
+  "wind_speed_kmh": 3.6,
+  "wind_direction_deg": 67.5,
   "humidity_pct": 72,
-  "pressure_hpa": 1019.4,
-  "dew_point_c": -10.8,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "pressure_hpa": 1021.2,
+  "dew_point_c": -10.0,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "87071",
   "field_sources": {
    "temp_c": "jma",

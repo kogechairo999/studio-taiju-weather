@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "nishiaizu",
   "name": "西会津",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.1,
-  "apparent_temp_c": -7.1,
-  "weather_code": 73,
-  "wind_speed_kmh": 17.9,
-  "wind_direction_deg": 292,
+  "apparent_temp_c": -7.9,
+  "weather_code": 71,
+  "wind_speed_kmh": 17.4,
+  "wind_direction_deg": 288,
   "humidity_pct": 78,
-  "pressure_hpa": 1002.0,
-  "dew_point_c": -4.7,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "pressure_hpa": 1004.0,
+  "dew_point_c": -6.6,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "36251",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "070030",
   "area_name": "会津",
-  "issued_at": "2027-01-01T15:48:00+09:00",
+  "issued_at": "2027-01-01T16:57:00+09:00",
   "office": "福島地方気象台",
   "headline": "中通り、浜通りでは、暴風雪に警戒してください。",
   "items": [
@@ -66,7 +64,7 @@
    {
     "name": "なだれ注意報",
     "code": "22",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    },
    {
@@ -85,7 +83,7 @@
   "weather_code": 73,
   "temp_max_c": 7.0,
   "temp_min_c": -3.2,
-  "precip_prob_max_pct": 90,
+  "precip_prob_max_pct": 80,
   "precip_sum_mm": 11.6,
   "uv_index_max": 2.2,
   "wind_speed_max_kmh": 18.5,
@@ -95,7 +93,7 @@
   "sunset": "2027-01-01T16:32",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -170,7 +168,7 @@
    "weather_code": 73,
    "temp_max_c": 7.0,
    "temp_min_c": -3.2,
-   "precip_prob_max_pct": 90,
+   "precip_prob_max_pct": 80,
    "precip_sum_mm": 11.6,
    "uv_index_max": 2.2,
    "wind_speed_max_kmh": 18.5,
@@ -180,7 +178,7 @@
    "sunset": "2027-01-01T16:32",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",

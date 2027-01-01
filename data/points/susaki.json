@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "susaki",
   "name": "須崎",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.9,
-  "apparent_temp_c": -2.3,
+  "apparent_temp_c": -2.6,
   "weather_code": 0,
-  "wind_speed_kmh": 14.4,
-  "wind_direction_deg": 337.5,
+  "wind_speed_kmh": 15.5,
+  "wind_direction_deg": 315.0,
   "humidity_pct": 48,
-  "pressure_hpa": 1015.0,
-  "dew_point_c": -6.7,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "pressure_hpa": 1016.8,
+  "dew_point_c": -6.6,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "74311",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "390010",
   "area_name": "中部",
-  "issued_at": "2027-01-01T10:59:00+09:00",
+  "issued_at": "2027-01-01T16:58:00+09:00",
   "office": "高知地方気象台",
   "headline": "高知県では、強風に注意してください。東部、西部では、高波に注意してください。",
   "items": [

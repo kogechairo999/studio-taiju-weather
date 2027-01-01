@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "ohara",
   "name": "大原",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 15.1,
-  "apparent_temp_c": 10.9,
-  "weather_code": 51,
-  "wind_speed_kmh": 22.3,
+  "apparent_temp_c": 10.7,
+  "weather_code": 3,
+  "wind_speed_kmh": 21.6,
   "wind_direction_deg": 0.0,
-  "humidity_pct": 63,
-  "pressure_hpa": 1022.9,
-  "dew_point_c": 10.1,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "humidity_pct": 64,
+  "pressure_hpa": 1023.8,
+  "dew_point_c": 9.8,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "94101",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "474010",
   "area_name": "石垣島地方",
-  "issued_at": "2027-01-01T16:11:00+09:00",
+  "issued_at": "2027-01-01T16:59:00+09:00",
   "office": "石垣島地方気象台",
   "headline": "石垣島地方では、強風に注意してください。八重山地方では、高波に注意してください。",
   "items": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "nikkawa",
   "name": "新川",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -3.3,
-  "apparent_temp_c": -7.7,
+  "apparent_temp_c": -9.1,
   "weather_code": 73,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 87,
-  "pressure_hpa": 997.1,
-  "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "humidity_pct": 88,
+  "pressure_hpa": 998.8,
+  "dew_point_c": -7.5,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "34311",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "040010",
   "area_name": "東部",
-  "issued_at": "2027-01-01T15:32:00+09:00",
+  "issued_at": "2027-01-01T16:57:00+09:00",
   "office": "仙台管区気象台",
   "headline": "東部では、暴風雪に警戒してください。",
   "items": [

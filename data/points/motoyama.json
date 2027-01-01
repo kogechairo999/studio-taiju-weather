@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "motoyama",
   "name": "本山",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.9,
+  "temp_c": 0.8,
   "apparent_temp_c": -5.3,
   "weather_code": 1,
-  "wind_speed_kmh": 18.7,
-  "wind_direction_deg": 202.5,
+  "wind_speed_kmh": 16.6,
+  "wind_direction_deg": 225.0,
   "humidity_pct": 57,
-  "pressure_hpa": 1014.7,
+  "pressure_hpa": 1016.5,
   "dew_point_c": -5.7,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "74071",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "390010",
   "area_name": "中部",
-  "issued_at": "2027-01-01T10:59:00+09:00",
+  "issued_at": "2027-01-01T16:58:00+09:00",
   "office": "高知地方気象台",
   "headline": "高知県では、強風に注意してください。東部、西部では、高波に注意してください。",
   "items": [

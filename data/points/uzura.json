@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "uzura",
   "name": "鶉",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -7.0,
-  "apparent_temp_c": -13.4,
+  "apparent_temp_c": -14.1,
   "weather_code": 73,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 292.5,
   "humidity_pct": 65,
-  "pressure_hpa": 995.1,
-  "dew_point_c": -11.6,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "pressure_hpa": 995.4,
+  "dew_point_c": -11.5,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "24201",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "017010",
   "area_name": "渡島地方",
-  "issued_at": "2027-01-01T15:23:00+09:00",
+  "issued_at": "2027-01-01T16:57:00+09:00",
   "office": "函館地方気象台",
   "headline": "渡島・檜山地方では、暴風雪や高波に警戒してください。",
   "items": [
@@ -64,7 +62,7 @@
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風"
     ]
@@ -89,7 +87,7 @@
   "sunset": "2027-01-01T16:17",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -132,7 +130,7 @@
  },
  "day_after_tomorrow": {
   "date": "2027-01-03",
-  "weather_code": 73,
+  "weather_code": 85,
   "temp_max_c": -4.5,
   "temp_min_c": -6.6,
   "precip_prob_max_pct": 80,
@@ -140,7 +138,7 @@
   "uv_index_max": 1.8,
   "wind_speed_max_kmh": 16.7,
   "humidity_avg_pct": 76,
-  "jma_weather_code": "400",
+  "jma_weather_code": "204",
   "sunrise": "2027-01-03T07:06",
   "sunset": "2027-01-03T16:19",
   "field_sources": {
@@ -174,7 +172,7 @@
    "sunset": "2027-01-01T16:17",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -217,7 +215,7 @@
   },
   {
    "date": "2027-01-03",
-   "weather_code": 73,
+   "weather_code": 85,
    "temp_max_c": -4.5,
    "temp_min_c": -6.6,
    "precip_prob_max_pct": 80,
@@ -225,7 +223,7 @@
    "uv_index_max": 1.8,
    "wind_speed_max_kmh": 16.7,
    "humidity_avg_pct": 76,
-   "jma_weather_code": "400",
+   "jma_weather_code": "204",
    "sunrise": "2027-01-03T07:06",
    "sunset": "2027-01-03T16:19",
    "field_sources": {

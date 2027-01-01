@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:46:28+09:00",
- "generated_at_epoch_ms": 1798789588000,
- "current_updated_at": "2027-01-01T18:20:38+09:00",
- "current_updated_at_epoch_ms": 1798795238000,
+ "generated_at": "2027-01-01T18:10:36+09:00",
+ "generated_at_epoch_ms": 1798794636000,
  "point": {
   "id": "hitachi-omiya",
   "name": "常陸大宮",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.4,
-  "apparent_temp_c": -2.7,
+  "apparent_temp_c": -3.6,
   "weather_code": 0,
-  "wind_speed_kmh": 11.2,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 337.5,
   "humidity_pct": 51,
-  "pressure_hpa": 999.0,
-  "dew_point_c": -7.7,
-  "observed_at": "2027-01-01T18:10:00+09:00",
+  "pressure_hpa": 1001.7,
+  "dew_point_c": -8.3,
+  "observed_at": "2027-01-01T18:00:00+09:00",
   "amedas_station_code": "40091",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "080010",
   "area_name": "北部",
-  "issued_at": "2027-01-01T16:03:00+09:00",
+  "issued_at": "2027-01-01T16:58:00+09:00",
   "office": "水戸地方気象台",
   "headline": "茨城県では、強風や高波に注意してください。",
   "items": [
@@ -70,20 +68,20 @@
  },
  "today": {
   "date": "2027-01-01",
-  "weather_code": 1,
-  "temp_max_c": 13.0,
+  "weather_code": 0,
+  "temp_max_c": 12.1,
   "temp_min_c": -1.9,
-  "precip_prob_max_pct": 20,
+  "precip_prob_max_pct": 10,
   "precip_sum_mm": 1.9,
   "uv_index_max": 3.1,
   "wind_speed_max_kmh": 19.8,
   "humidity_avg_pct": 65,
-  "jma_weather_code": "101",
+  "jma_weather_code": "100",
   "sunrise": "2027-01-01T06:50",
   "sunset": "2027-01-01T16:33",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -93,13 +91,13 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 2.9,
+  "temp_max_prev_diff_c": 2.0,
   "temp_min_prev_diff_c": -3.4
  },
  "tomorrow": {
   "date": "2027-01-02",
   "weather_code": 1,
-  "temp_max_c": 9.0,
+  "temp_max_c": 10.0,
   "temp_min_c": -1.0,
   "precip_prob_max_pct": 10,
   "precip_sum_mm": 0.0,
@@ -121,7 +119,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -4.0,
+  "temp_max_prev_diff_c": -2.1,
   "temp_min_prev_diff_c": 0.9
  },
  "day_after_tomorrow": {
@@ -149,26 +147,26 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -3.4,
+  "temp_max_prev_diff_c": -4.4,
   "temp_min_prev_diff_c": -3.9
  },
  "days": [
   {
    "date": "2027-01-01",
-   "weather_code": 1,
-   "temp_max_c": 13.0,
+   "weather_code": 0,
+   "temp_max_c": 12.1,
    "temp_min_c": -1.9,
-   "precip_prob_max_pct": 20,
+   "precip_prob_max_pct": 10,
    "precip_sum_mm": 1.9,
    "uv_index_max": 3.1,
    "wind_speed_max_kmh": 19.8,
    "humidity_avg_pct": 65,
-   "jma_weather_code": "101",
+   "jma_weather_code": "100",
    "sunrise": "2027-01-01T06:50",
    "sunset": "2027-01-01T16:33",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -178,13 +176,13 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.9,
+   "temp_max_prev_diff_c": 2.0,
    "temp_min_prev_diff_c": -3.4
   },
   {
    "date": "2027-01-02",
    "weather_code": 1,
-   "temp_max_c": 9.0,
+   "temp_max_c": 10.0,
    "temp_min_c": -1.0,
    "precip_prob_max_pct": 10,
    "precip_sum_mm": 0.0,
@@ -206,7 +204,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -4.0,
+   "temp_max_prev_diff_c": -2.1,
    "temp_min_prev_diff_c": 0.9
   },
   {
@@ -234,7 +232,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -3.4,
+   "temp_max_prev_diff_c": -4.4,
    "temp_min_prev_diff_c": -3.9
   },
   {
