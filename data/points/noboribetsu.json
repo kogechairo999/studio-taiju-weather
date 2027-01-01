@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "noboribetsu",
   "name": "登別",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -9.2,
-  "apparent_temp_c": -14.8,
+  "apparent_temp_c": -15.2,
   "weather_code": 71,
-  "wind_speed_kmh": 25.2,
+  "wind_speed_kmh": 25.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 63,
-  "pressure_hpa": 992.7,
-  "dew_point_c": -11.8,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "humidity_pct": 68,
+  "pressure_hpa": 993.0,
+  "dew_point_c": -11.9,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "21312",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "015010",
   "area_name": "胆振地方",
-  "issued_at": "2027-01-01T16:57:00+09:00",
+  "issued_at": "2027-01-01T22:57:00+09:00",
   "office": "室蘭地方気象台",
   "headline": "胆振・日高地方では、暴風雪に警戒してください。日高地方では、高波に警戒してください。",
   "items": [
@@ -245,9 +243,9 @@
   },
   {
    "date": "2027-01-04",
-   "weather_code": 45,
+   "weather_code": 1,
    "temp_max_c": -2.6,
-   "temp_min_c": -12.4,
+   "temp_min_c": -12.8,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.3,
@@ -269,17 +267,17 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 0.7,
-   "temp_min_prev_diff_c": -8.1
+   "temp_min_prev_diff_c": -8.5
   },
   {
    "date": "2027-01-05",
-   "weather_code": 2,
-   "temp_max_c": -2.3,
-   "temp_min_c": -14.9,
+   "weather_code": 1,
+   "temp_max_c": -2.9,
+   "temp_min_c": -13.3,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.3,
-   "wind_speed_max_kmh": 18.6,
+   "wind_speed_max_kmh": 15.6,
    "humidity_avg_pct": 66,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T07:04",
@@ -296,19 +294,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.3,
-   "temp_min_prev_diff_c": -2.5
+   "temp_max_prev_diff_c": -0.3,
+   "temp_min_prev_diff_c": -0.5
   },
   {
    "date": "2027-01-06",
-   "weather_code": 2,
-   "temp_max_c": -3.8,
-   "temp_min_c": -11.0,
+   "weather_code": 3,
+   "temp_max_c": -3.7,
+   "temp_min_c": -10.0,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 18.1,
-   "humidity_avg_pct": 67,
+   "wind_speed_max_kmh": 13.3,
+   "humidity_avg_pct": 66,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T07:04",
    "sunset": "2027-01-06T16:17",
@@ -324,19 +322,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.5,
-   "temp_min_prev_diff_c": 3.9
+   "temp_max_prev_diff_c": -0.8,
+   "temp_min_prev_diff_c": 3.3
   },
   {
    "date": "2027-01-07",
-   "weather_code": 2,
+   "weather_code": 3,
    "temp_max_c": -3.3,
    "temp_min_c": -15.9,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.0,
-   "wind_speed_max_kmh": 9.8,
-   "humidity_avg_pct": 62,
+   "wind_speed_max_kmh": 9.7,
+   "humidity_avg_pct": 60,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T07:04",
    "sunset": "2027-01-07T16:18",
@@ -352,8 +350,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.5,
-   "temp_min_prev_diff_c": -4.9
+   "temp_max_prev_diff_c": 0.4,
+   "temp_min_prev_diff_c": -5.9
   },
   {
    "date": "2027-01-08",

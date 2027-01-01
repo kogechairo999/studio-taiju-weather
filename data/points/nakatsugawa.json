@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "nakatsugawa",
   "name": "中津川",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.2,
-  "apparent_temp_c": -5.5,
-  "weather_code": 1,
-  "wind_speed_kmh": 1.8,
-  "wind_direction_deg": 202.5,
-  "humidity_pct": 73,
-  "pressure_hpa": 1012.6,
-  "dew_point_c": -8.0,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "temp_c": -1.6,
+  "apparent_temp_c": -6.0,
+  "weather_code": 0,
+  "wind_speed_kmh": 2.5,
+  "wind_direction_deg": 135.0,
+  "humidity_pct": 63,
+  "pressure_hpa": 1012.8,
+  "dew_point_c": -7.4,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "52557",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "210010",
   "area_name": "美濃地方",
-  "issued_at": "2027-01-01T16:58:00+09:00",
+  "issued_at": "2027-01-01T22:58:00+09:00",
   "office": "岐阜地方気象台",
   "headline": "岐阜県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
@@ -255,13 +253,13 @@
   {
    "date": "2027-01-04",
    "weather_code": 71,
-   "temp_max_c": 4.7,
+   "temp_max_c": 4.9,
    "temp_min_c": -0.7,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 1.0,
+   "precip_sum_mm": 0.8,
    "uv_index_max": 3.3,
-   "wind_speed_max_kmh": 7.3,
-   "humidity_avg_pct": 81,
+   "wind_speed_max_kmh": 7.4,
+   "humidity_avg_pct": 80,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T06:59",
    "sunset": "2027-01-04T16:49",
@@ -277,18 +275,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 3.2,
+   "temp_max_prev_diff_c": 3.4,
    "temp_min_prev_diff_c": 0.4
   },
   {
    "date": "2027-01-05",
    "weather_code": 85,
-   "temp_max_c": 3.9,
-   "temp_min_c": -4.2,
+   "temp_max_c": 4.3,
+   "temp_min_c": -5.5,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 6.2,
+   "precip_sum_mm": 5.2,
    "uv_index_max": 2.5,
-   "wind_speed_max_kmh": 8.7,
+   "wind_speed_max_kmh": 8.1,
    "humidity_avg_pct": 80,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T06:59",
@@ -305,19 +303,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.8,
-   "temp_min_prev_diff_c": -3.5
+   "temp_max_prev_diff_c": -0.6,
+   "temp_min_prev_diff_c": -4.8
   },
   {
    "date": "2027-01-06",
-   "weather_code": 85,
-   "temp_max_c": 4.9,
-   "temp_min_c": -7.6,
+   "weather_code": 45,
+   "temp_max_c": 4.7,
+   "temp_min_c": -8.2,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 0.6,
+   "precip_sum_mm": 0.0,
    "uv_index_max": 2.6,
-   "wind_speed_max_kmh": 9.0,
-   "humidity_avg_pct": 76,
+   "wind_speed_max_kmh": 8.1,
+   "humidity_avg_pct": 75,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T06:59",
    "sunset": "2027-01-06T16:51",
@@ -333,19 +331,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
-   "temp_min_prev_diff_c": -3.4
+   "temp_max_prev_diff_c": 0.4,
+   "temp_min_prev_diff_c": -2.7
   },
   {
    "date": "2027-01-07",
    "weather_code": 85,
-   "temp_max_c": 4.2,
+   "temp_max_c": 4.4,
    "temp_min_c": -8.0,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 1.0,
+   "precip_sum_mm": 0.6,
    "uv_index_max": 3.0,
-   "wind_speed_max_kmh": 8.0,
-   "humidity_avg_pct": 78,
+   "wind_speed_max_kmh": 10.9,
+   "humidity_avg_pct": 76,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T06:59",
    "sunset": "2027-01-07T16:52",
@@ -361,8 +359,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.7,
-   "temp_min_prev_diff_c": -0.4
+   "temp_max_prev_diff_c": -0.3,
+   "temp_min_prev_diff_c": 0.2
   },
   {
    "date": "2027-01-08",
@@ -389,7 +387,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.4,
+   "temp_max_prev_diff_c": -1.6,
    "temp_min_prev_diff_c": -2.4
   }
  ],

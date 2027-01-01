@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "kaga",
   "name": "加賀",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -0.1,
-  "apparent_temp_c": -2.2,
-  "weather_code": 2,
-  "wind_speed_kmh": 5.4,
+  "temp_c": 0.0,
+  "apparent_temp_c": -1.8,
+  "weather_code": 1,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 135.0,
   "humidity_pct": 86,
-  "pressure_hpa": 1013.0,
-  "dew_point_c": -3.9,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "pressure_hpa": 1012.3,
+  "dew_point_c": -4.1,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "56301",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "170010",
   "area_name": "加賀",
-  "issued_at": "2027-01-01T16:58:00+09:00",
+  "issued_at": "2027-01-01T22:57:00+09:00",
   "office": "金沢地方気象台",
   "headline": "石川県では、高波に警戒してください。",
   "items": [
@@ -270,7 +268,7 @@
    "temp_max_c": 7.2,
    "temp_min_c": 2.6,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 23.3,
+   "precip_sum_mm": 27.1,
    "uv_index_max": 2.5,
    "wind_speed_max_kmh": 19.5,
    "humidity_avg_pct": 83,
@@ -295,13 +293,13 @@
   {
    "date": "2027-01-05",
    "weather_code": 85,
-   "temp_max_c": 4.4,
-   "temp_min_c": 1.0,
+   "temp_max_c": 4.9,
+   "temp_min_c": 0.6,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 21.6,
+   "precip_sum_mm": 14.5,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 21.3,
-   "humidity_avg_pct": 85,
+   "wind_speed_max_kmh": 21.9,
+   "humidity_avg_pct": 82,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T07:06",
    "sunset": "2027-01-05T16:53",
@@ -317,19 +315,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.8,
-   "temp_min_prev_diff_c": -1.6
+   "temp_max_prev_diff_c": -2.3,
+   "temp_min_prev_diff_c": -2.0
   },
   {
    "date": "2027-01-06",
    "weather_code": 85,
-   "temp_max_c": 4.9,
-   "temp_min_c": 1.1,
+   "temp_max_c": 4.5,
+   "temp_min_c": 1.2,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 14.3,
+   "precip_sum_mm": 16.6,
    "uv_index_max": 2.5,
-   "wind_speed_max_kmh": 22.1,
-   "humidity_avg_pct": 86,
+   "wind_speed_max_kmh": 23.6,
+   "humidity_avg_pct": 88,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T07:06",
    "sunset": "2027-01-06T16:54",
@@ -345,19 +343,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.5,
-   "temp_min_prev_diff_c": 0.1
+   "temp_max_prev_diff_c": -0.4,
+   "temp_min_prev_diff_c": 0.6
   },
   {
    "date": "2027-01-07",
    "weather_code": 86,
-   "temp_max_c": 4.0,
+   "temp_max_c": 4.2,
    "temp_min_c": -0.3,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 30.6,
+   "precip_sum_mm": 23.1,
    "uv_index_max": 2.5,
-   "wind_speed_max_kmh": 24.7,
-   "humidity_avg_pct": 84,
+   "wind_speed_max_kmh": 24.6,
+   "humidity_avg_pct": 82,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T07:06",
    "sunset": "2027-01-07T16:55",
@@ -373,8 +371,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.9,
-   "temp_min_prev_diff_c": -1.4
+   "temp_max_prev_diff_c": -0.3,
+   "temp_min_prev_diff_c": -1.5
   },
   {
    "date": "2027-01-08",
@@ -401,7 +399,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.1,
+   "temp_max_prev_diff_c": -0.3,
    "temp_min_prev_diff_c": 0.0
   }
  ],

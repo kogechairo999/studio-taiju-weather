@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "hachijojima",
   "name": "八丈島",
@@ -23,13 +21,13 @@
  "current": {
   "temp_c": 7.9,
   "apparent_temp_c": 1.5,
-  "weather_code": 2,
-  "wind_speed_kmh": 28.1,
+  "weather_code": 1,
+  "wind_speed_kmh": 28.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 67,
-  "pressure_hpa": 1010.3,
-  "dew_point_c": 4.4,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "humidity_pct": 65,
+  "pressure_hpa": 1011.2,
+  "dew_point_c": 3.6,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "44262",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "130030",
   "area_name": "伊豆諸島南部",
-  "issued_at": "2027-01-01T21:33:00+09:00",
+  "issued_at": "2027-01-01T22:58:00+09:00",
   "office": "気象庁",
   "headline": "伊豆諸島南部、小笠原諸島では、高波に警戒してください。",
   "items": [
@@ -238,7 +236,7 @@
   {
    "date": "2027-01-04",
    "weather_code": 51,
-   "temp_max_c": 13.5,
+   "temp_max_c": 13.8,
    "temp_min_c": 11.5,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.3,
@@ -260,18 +258,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.1,
+   "temp_max_prev_diff_c": 1.4,
    "temp_min_prev_diff_c": 0.7
   },
   {
    "date": "2027-01-05",
    "weather_code": 51,
-   "temp_max_c": 13.6,
-   "temp_min_c": 12.4,
+   "temp_max_c": 13.8,
+   "temp_min_c": 12.1,
    "precip_prob_max_pct": 40,
-   "precip_sum_mm": 0.9,
+   "precip_sum_mm": 1.0,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 50.9,
+   "wind_speed_max_kmh": 52.3,
    "humidity_avg_pct": 62,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T06:44",
@@ -288,18 +286,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.1,
-   "temp_min_prev_diff_c": 0.9
+   "temp_max_prev_diff_c": 0.0,
+   "temp_min_prev_diff_c": 0.6
   },
   {
    "date": "2027-01-06",
    "weather_code": 51,
-   "temp_max_c": 14.0,
-   "temp_min_c": 12.0,
+   "temp_max_c": 13.8,
+   "temp_min_c": 11.7,
    "precip_prob_max_pct": 50,
-   "precip_sum_mm": 1.2,
+   "precip_sum_mm": 1.3,
    "uv_index_max": 3.5,
-   "wind_speed_max_kmh": 40.3,
+   "wind_speed_max_kmh": 35.0,
    "humidity_avg_pct": 65,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T06:44",
@@ -316,19 +314,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
+   "temp_max_prev_diff_c": 0.0,
    "temp_min_prev_diff_c": -0.4
   },
   {
    "date": "2027-01-07",
    "weather_code": 53,
-   "temp_max_c": 13.7,
+   "temp_max_c": 14.0,
    "temp_min_c": 11.4,
    "precip_prob_max_pct": 40,
-   "precip_sum_mm": 3.0,
+   "precip_sum_mm": 5.6,
    "uv_index_max": 2.2,
    "wind_speed_max_kmh": 49.2,
-   "humidity_avg_pct": 67,
+   "humidity_avg_pct": 68,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T06:44",
    "sunset": "2027-01-07T16:49",
@@ -344,8 +342,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.3,
-   "temp_min_prev_diff_c": -0.6
+   "temp_max_prev_diff_c": 0.2,
+   "temp_min_prev_diff_c": -0.3
   },
   {
    "date": "2027-01-08",
@@ -372,7 +370,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.1,
+   "temp_max_prev_diff_c": -1.4,
    "temp_min_prev_diff_c": -1.0
   }
  ],

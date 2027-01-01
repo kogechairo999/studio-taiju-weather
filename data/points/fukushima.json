@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "fukushima",
   "name": "福島",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.3,
-  "apparent_temp_c": -6.5,
-  "weather_code": 0,
-  "wind_speed_kmh": 10.1,
+  "apparent_temp_c": -6.1,
+  "weather_code": 71,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 88,
-  "pressure_hpa": 1005.1,
-  "dew_point_c": -8.4,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "humidity_pct": 87,
+  "pressure_hpa": 1005.2,
+  "dew_point_c": -6.6,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "36127",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "070010",
   "area_name": "中通り",
-  "issued_at": "2027-01-01T19:35:00+09:00",
+  "issued_at": "2027-01-01T22:57:00+09:00",
   "office": "福島地方気象台",
-  "headline": "福島県では、風雪や高波に注意してください。中通り、会津では、大雪や電線等への着雪に注意してください。会津では、なだれに注意してください。",
+  "headline": "浜通りでは、風雪に注意してください。中通り、会津では、大雪や電線等への着雪に注意してください。福島県では、高波に注意してください。会津では、なだれに注意してください。",
   "items": [
    {
     "name": "大雪注意報",
@@ -56,12 +54,6 @@
     "notes": [
      "降雪による交通障害"
     ]
-   },
-   {
-    "name": "風雪注意報",
-    "code": "13",
-    "status": "継続",
-    "notes": []
    },
    {
     "name": "着雪注意報",
@@ -246,13 +238,13 @@
   {
    "date": "2027-01-04",
    "weather_code": 86,
-   "temp_max_c": 3.3,
-   "temp_min_c": -2.9,
+   "temp_max_c": 3.4,
+   "temp_min_c": -3.4,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 9.8,
+   "precip_sum_mm": 9.2,
    "uv_index_max": 2.9,
    "wind_speed_max_kmh": 7.3,
-   "humidity_avg_pct": 84,
+   "humidity_avg_pct": 83,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T06:53",
    "sunset": "2027-01-04T16:32",
@@ -268,19 +260,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": -1.3
+   "temp_max_prev_diff_c": 0.5,
+   "temp_min_prev_diff_c": -1.8
   },
   {
    "date": "2027-01-05",
-   "weather_code": 85,
-   "temp_max_c": 2.4,
-   "temp_min_c": -4.6,
+   "weather_code": 86,
+   "temp_max_c": 2.7,
+   "temp_min_c": -4.7,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 4.9,
+   "precip_sum_mm": 4.6,
    "uv_index_max": 2.8,
-   "wind_speed_max_kmh": 16.5,
-   "humidity_avg_pct": 70,
+   "wind_speed_max_kmh": 16.2,
+   "humidity_avg_pct": 69,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T06:53",
    "sunset": "2027-01-05T16:32",
@@ -296,19 +288,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.9,
-   "temp_min_prev_diff_c": -1.7
+   "temp_max_prev_diff_c": -0.7,
+   "temp_min_prev_diff_c": -1.3
   },
   {
    "date": "2027-01-06",
-   "weather_code": 85,
+   "weather_code": 71,
    "temp_max_c": 3.5,
-   "temp_min_c": -6.2,
+   "temp_min_c": -5.3,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 3.4,
+   "precip_sum_mm": 0.4,
    "uv_index_max": 2.6,
-   "wind_speed_max_kmh": 6.2,
-   "humidity_avg_pct": 68,
+   "wind_speed_max_kmh": 10.4,
+   "humidity_avg_pct": 65,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T06:53",
    "sunset": "2027-01-06T16:33",
@@ -324,19 +316,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.1,
-   "temp_min_prev_diff_c": -1.6
+   "temp_max_prev_diff_c": 0.8,
+   "temp_min_prev_diff_c": -0.6
   },
   {
    "date": "2027-01-07",
    "weather_code": 85,
-   "temp_max_c": 3.0,
-   "temp_min_c": -7.1,
+   "temp_max_c": 3.6,
+   "temp_min_c": -7.0,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 2.4,
+   "precip_sum_mm": 3.6,
    "uv_index_max": 2.1,
-   "wind_speed_max_kmh": 9.2,
-   "humidity_avg_pct": 74,
+   "wind_speed_max_kmh": 11.9,
+   "humidity_avg_pct": 70,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T06:53",
    "sunset": "2027-01-07T16:34",
@@ -352,8 +344,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.5,
-   "temp_min_prev_diff_c": -0.9
+   "temp_max_prev_diff_c": 0.1,
+   "temp_min_prev_diff_c": -1.7
   },
   {
    "date": "2027-01-08",
@@ -380,8 +372,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.3,
-   "temp_min_prev_diff_c": 0.0
+   "temp_max_prev_diff_c": -1.9,
+   "temp_min_prev_diff_c": -0.1
   }
  ],
  "hourly": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "muroto",
   "name": "室戸",
@@ -24,12 +22,12 @@
   "temp_c": 2.0,
   "apparent_temp_c": -4.6,
   "weather_code": 0,
-  "wind_speed_kmh": 15.8,
+  "wind_speed_kmh": 14.8,
   "wind_direction_deg": 292.5,
   "humidity_pct": 61,
-  "pressure_hpa": 1017.6,
-  "dew_point_c": -6.2,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "pressure_hpa": 1017.9,
+  "dew_point_c": -5.9,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "74372",
   "field_sources": {
    "temp_c": "jma",
@@ -45,19 +43,13 @@
  "warnings": {
   "area_code": "390020",
   "area_name": "東部",
-  "issued_at": "2027-01-01T21:51:00+09:00",
+  "issued_at": "2027-01-01T22:58:00+09:00",
   "office": "高知地方気象台",
-  "headline": "東部、西部では、強風や高波に注意してください。",
+  "headline": "東部、西部では、強風に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
     "status": "継続",
     "notes": []
    }
@@ -237,13 +229,13 @@
   },
   {
    "date": "2027-01-04",
-   "weather_code": 2,
+   "weather_code": 1,
    "temp_max_c": 7.5,
    "temp_min_c": 0.8,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.5,
-   "wind_speed_max_kmh": 18.4,
+   "wind_speed_max_kmh": 17.1,
    "humidity_avg_pct": 62,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T07:07",
@@ -266,12 +258,12 @@
   {
    "date": "2027-01-05",
    "weather_code": 2,
-   "temp_max_c": 7.5,
-   "temp_min_c": 0.4,
+   "temp_max_c": 6.9,
+   "temp_min_c": 0.3,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.5,
-   "wind_speed_max_kmh": 20.5,
+   "wind_speed_max_kmh": 17.3,
    "humidity_avg_pct": 61,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T07:07",
@@ -288,18 +280,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.0,
-   "temp_min_prev_diff_c": -0.4
+   "temp_max_prev_diff_c": -0.6,
+   "temp_min_prev_diff_c": -0.5
   },
   {
    "date": "2027-01-06",
    "weather_code": 3,
-   "temp_max_c": 6.5,
-   "temp_min_c": -1.1,
+   "temp_max_c": 6.6,
+   "temp_min_c": -1.5,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 19.6,
+   "wind_speed_max_kmh": 20.2,
    "humidity_avg_pct": 56,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T07:07",
@@ -316,19 +308,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.0,
-   "temp_min_prev_diff_c": -1.5
+   "temp_max_prev_diff_c": -0.3,
+   "temp_min_prev_diff_c": -1.8
   },
   {
    "date": "2027-01-07",
-   "weather_code": 45,
-   "temp_max_c": 5.8,
+   "weather_code": 51,
+   "temp_max_c": 5.4,
    "temp_min_c": -1.7,
    "precip_prob_max_pct": 30,
-   "precip_sum_mm": 0.0,
+   "precip_sum_mm": 0.3,
    "uv_index_max": 3.4,
-   "wind_speed_max_kmh": 33.1,
-   "humidity_avg_pct": 58,
+   "wind_speed_max_kmh": 33.8,
+   "humidity_avg_pct": 53,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T07:07",
    "sunset": "2027-01-07T17:11",
@@ -344,8 +336,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.7,
-   "temp_min_prev_diff_c": -0.6
+   "temp_max_prev_diff_c": -1.2,
+   "temp_min_prev_diff_c": -0.2
   },
   {
    "date": "2027-01-08",
@@ -372,7 +364,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.9,
+   "temp_max_prev_diff_c": 1.3,
    "temp_min_prev_diff_c": -0.5
   }
  ],

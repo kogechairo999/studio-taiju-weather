@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "gero",
   "name": "下呂",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.8,
+  "temp_c": -2.9,
   "apparent_temp_c": -9.0,
   "weather_code": 1,
-  "wind_speed_kmh": 5.0,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 75,
+  "wind_speed_kmh": 5.8,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 76,
   "pressure_hpa": 1012.9,
-  "dew_point_c": -9.5,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "dew_point_c": -9.4,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "52346",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "210020",
   "area_name": "飛騨地方",
-  "issued_at": "2027-01-01T16:58:00+09:00",
+  "issued_at": "2027-01-01T22:58:00+09:00",
   "office": "岐阜地方気象台",
   "headline": "岐阜県では、大雪や落雷、なだれ、電線等への着雪に注意してください。",
   "items": [
@@ -255,13 +253,13 @@
   {
    "date": "2027-01-04",
    "weather_code": 85,
-   "temp_max_c": 0.9,
+   "temp_max_c": 1.1,
    "temp_min_c": -3.0,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 6.4,
+   "precip_sum_mm": 8.9,
    "uv_index_max": 3.1,
-   "wind_speed_max_kmh": 8.8,
-   "humidity_avg_pct": 87,
+   "wind_speed_max_kmh": 8.7,
+   "humidity_avg_pct": 88,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T07:01",
    "sunset": "2027-01-04T16:50",
@@ -277,18 +275,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
+   "temp_max_prev_diff_c": 0.6,
    "temp_min_prev_diff_c": 2.7
   },
   {
    "date": "2027-01-05",
    "weather_code": 85,
-   "temp_max_c": 1.8,
-   "temp_min_c": -6.1,
+   "temp_max_c": 1.9,
+   "temp_min_c": -10.2,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 5.1,
+   "precip_sum_mm": 3.2,
    "uv_index_max": 1.9,
-   "wind_speed_max_kmh": 12.0,
+   "wind_speed_max_kmh": 13.0,
    "humidity_avg_pct": 74,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T07:01",
@@ -305,19 +303,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.9,
-   "temp_min_prev_diff_c": -3.1
+   "temp_max_prev_diff_c": 0.8,
+   "temp_min_prev_diff_c": -7.2
   },
   {
    "date": "2027-01-06",
-   "weather_code": 85,
-   "temp_max_c": 1.2,
-   "temp_min_c": -10.0,
+   "weather_code": 71,
+   "temp_max_c": 1.0,
+   "temp_min_c": -13.0,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 5.6,
+   "precip_sum_mm": 0.4,
    "uv_index_max": 2.8,
-   "wind_speed_max_kmh": 9.9,
-   "humidity_avg_pct": 77,
+   "wind_speed_max_kmh": 8.7,
+   "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T07:01",
    "sunset": "2027-01-06T16:51",
@@ -333,19 +331,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.6,
-   "temp_min_prev_diff_c": -3.9
+   "temp_max_prev_diff_c": -0.9,
+   "temp_min_prev_diff_c": -2.8
   },
   {
    "date": "2027-01-07",
    "weather_code": 85,
-   "temp_max_c": 0.4,
-   "temp_min_c": -8.3,
+   "temp_max_c": 0.8,
+   "temp_min_c": -5.7,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 5.8,
+   "precip_sum_mm": 6.2,
    "uv_index_max": 3.0,
    "wind_speed_max_kmh": 19.6,
-   "humidity_avg_pct": 77,
+   "humidity_avg_pct": 74,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T07:01",
    "sunset": "2027-01-07T16:52",
@@ -361,8 +359,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.8,
-   "temp_min_prev_diff_c": 1.7
+   "temp_max_prev_diff_c": -0.2,
+   "temp_min_prev_diff_c": 7.3
   },
   {
    "date": "2027-01-08",
@@ -389,8 +387,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.8,
-   "temp_min_prev_diff_c": -1.9
+   "temp_max_prev_diff_c": -2.2,
+   "temp_min_prev_diff_c": -4.5
   }
  ],
  "hourly": [

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "ise",
   "name": "伊勢",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.8,
-  "apparent_temp_c": -2.6,
+  "temp_c": 2.5,
+  "apparent_temp_c": -2.9,
   "weather_code": 0,
-  "wind_speed_kmh": 21.2,
+  "wind_speed_kmh": 17.6,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 68,
+  "humidity_pct": 70,
   "pressure_hpa": 1013.2,
-  "dew_point_c": -2.7,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "dew_point_c": -3.5,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "53196",
   "field_sources": {
    "temp_c": "jma",
@@ -45,19 +43,13 @@
  "warnings": {
   "area_code": "240020",
   "area_name": "南部",
-  "issued_at": "2027-01-01T20:24:00+09:00",
+  "issued_at": "2027-01-01T22:58:00+09:00",
   "office": "津地方気象台",
-  "headline": "三重県では、強風に注意してください。北中部では、大雪に注意してください。南部では、高波に注意してください。",
+  "headline": "三重県では、強風に注意してください。北中部では、大雪に注意してください。",
   "items": [
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪注意報",
-    "code": "16",
     "status": "継続",
     "notes": []
    }
@@ -243,8 +235,8 @@
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.3,
-   "wind_speed_max_kmh": 18.9,
-   "humidity_avg_pct": 63,
+   "wind_speed_max_kmh": 15.4,
+   "humidity_avg_pct": 64,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T07:00",
    "sunset": "2027-01-04T16:55",
@@ -265,14 +257,14 @@
   },
   {
    "date": "2027-01-05",
-   "weather_code": 1,
-   "temp_max_c": 8.7,
-   "temp_min_c": 0.9,
+   "weather_code": 2,
+   "temp_max_c": 8.4,
+   "temp_min_c": 1.0,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.3,
-   "wind_speed_max_kmh": 19.8,
-   "humidity_avg_pct": 62,
+   "wind_speed_max_kmh": 20.0,
+   "humidity_avg_pct": 64,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T07:00",
    "sunset": "2027-01-05T16:56",
@@ -288,19 +280,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.1,
-   "temp_min_prev_diff_c": -0.1
+   "temp_max_prev_diff_c": -1.4,
+   "temp_min_prev_diff_c": 0.0
   },
   {
    "date": "2027-01-06",
    "weather_code": 3,
-   "temp_max_c": 8.2,
-   "temp_min_c": 0.5,
+   "temp_max_c": 8.3,
+   "temp_min_c": -0.5,
    "precip_prob_max_pct": 20,
    "precip_sum_mm": 0.0,
    "uv_index_max": 2.1,
-   "wind_speed_max_kmh": 15.3,
-   "humidity_avg_pct": 60,
+   "wind_speed_max_kmh": 14.5,
+   "humidity_avg_pct": 62,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T07:00",
    "sunset": "2027-01-06T16:57",
@@ -316,19 +308,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.5,
-   "temp_min_prev_diff_c": -0.4
+   "temp_max_prev_diff_c": -0.1,
+   "temp_min_prev_diff_c": -1.5
   },
   {
    "date": "2027-01-07",
-   "weather_code": 1,
-   "temp_max_c": 8.5,
-   "temp_min_c": -1.4,
+   "weather_code": 3,
+   "temp_max_c": 7.8,
+   "temp_min_c": -1.3,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
    "uv_index_max": 3.1,
    "wind_speed_max_kmh": 23.3,
-   "humidity_avg_pct": 62,
+   "humidity_avg_pct": 63,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T07:00",
    "sunset": "2027-01-07T16:58",
@@ -344,8 +336,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.3,
-   "temp_min_prev_diff_c": -1.9
+   "temp_max_prev_diff_c": -0.5,
+   "temp_min_prev_diff_c": -0.8
   },
   {
    "date": "2027-01-08",
@@ -372,8 +364,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -2.4,
-   "temp_min_prev_diff_c": -0.1
+   "temp_max_prev_diff_c": -1.7,
+   "temp_min_prev_diff_c": -0.2
   }
  ],
  "hourly": [

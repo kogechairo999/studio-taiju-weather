@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T22:00:50+09:00",
- "generated_at_epoch_ms": 1798808450000,
- "current_updated_at": "2027-01-01T22:50:37+09:00",
- "current_updated_at_epoch_ms": 1798811437000,
+ "generated_at": "2027-01-01T23:00:50+09:00",
+ "generated_at_epoch_ms": 1798812050000,
  "point": {
   "id": "daisen",
   "name": "大仙",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -4.0,
-  "apparent_temp_c": -9.8,
-  "weather_code": 75,
-  "wind_speed_kmh": 28.8,
-  "wind_direction_deg": 292.5,
-  "humidity_pct": 87,
-  "pressure_hpa": 1002.4,
-  "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T22:40:00+09:00",
+  "apparent_temp_c": -10.1,
+  "weather_code": 73,
+  "wind_speed_kmh": 24.5,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 90,
+  "pressure_hpa": 1002.9,
+  "dew_point_c": -6.3,
+  "observed_at": "2027-01-01T22:50:00+09:00",
   "amedas_station_code": "32551",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "050020",
   "area_name": "内陸",
-  "issued_at": "2027-01-01T19:27:00+09:00",
+  "issued_at": "2027-01-01T22:57:00+09:00",
   "office": "秋田地方気象台",
   "headline": "沿岸では、暴風雪に警戒してください。秋田県では、高波に警戒してください。",
   "items": [
@@ -256,14 +254,14 @@
   },
   {
    "date": "2027-01-04",
-   "weather_code": 85,
+   "weather_code": 86,
    "temp_max_c": 1.7,
-   "temp_min_c": -3.3,
+   "temp_min_c": -3.7,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 3.6,
+   "precip_sum_mm": 7.2,
    "uv_index_max": 2.2,
    "wind_speed_max_kmh": 16.4,
-   "humidity_avg_pct": 78,
+   "humidity_avg_pct": 79,
    "jma_weather_code": null,
    "sunrise": "2027-01-04T06:58",
    "sunset": "2027-01-04T16:26",
@@ -280,18 +278,18 @@
     "sunset": "open-meteo"
    },
    "temp_max_prev_diff_c": 2.5,
-   "temp_min_prev_diff_c": 0.5
+   "temp_min_prev_diff_c": 0.1
   },
   {
    "date": "2027-01-05",
    "weather_code": 86,
-   "temp_max_c": 0.2,
-   "temp_min_c": -7.9,
+   "temp_max_c": -0.0,
+   "temp_min_c": -6.7,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 12.2,
+   "precip_sum_mm": 13.9,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 15.4,
-   "humidity_avg_pct": 80,
+   "wind_speed_max_kmh": 14.4,
+   "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T06:58",
    "sunset": "2027-01-05T16:27",
@@ -307,19 +305,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.5,
-   "temp_min_prev_diff_c": -4.6
+   "temp_max_prev_diff_c": -1.7,
+   "temp_min_prev_diff_c": -3.0
   },
   {
    "date": "2027-01-06",
-   "weather_code": 71,
+   "weather_code": 85,
    "temp_max_c": 0.0,
-   "temp_min_c": -9.5,
+   "temp_min_c": -8.9,
    "precip_prob_max_pct": 60,
-   "precip_sum_mm": 0.4,
+   "precip_sum_mm": 4.3,
    "uv_index_max": 2.6,
-   "wind_speed_max_kmh": 6.8,
-   "humidity_avg_pct": 79,
+   "wind_speed_max_kmh": 2.8,
+   "humidity_avg_pct": 72,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T06:58",
    "sunset": "2027-01-06T16:28",
@@ -335,18 +333,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.2,
-   "temp_min_prev_diff_c": -1.6
+   "temp_max_prev_diff_c": 0.0,
+   "temp_min_prev_diff_c": -2.2
   },
   {
    "date": "2027-01-07",
    "weather_code": 85,
-   "temp_max_c": -0.1,
+   "temp_max_c": 1.2,
    "temp_min_c": -10.5,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 2.1,
+   "precip_sum_mm": 1.6,
    "uv_index_max": 2.9,
-   "wind_speed_max_kmh": 9.0,
+   "wind_speed_max_kmh": 11.6,
    "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T06:58",
@@ -363,8 +361,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.1,
-   "temp_min_prev_diff_c": -1.0
+   "temp_max_prev_diff_c": 1.2,
+   "temp_min_prev_diff_c": -1.6
   },
   {
    "date": "2027-01-08",
@@ -391,7 +389,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.4,
+   "temp_max_prev_diff_c": -1.7,
    "temp_min_prev_diff_c": -3.8
   }
  ],
