@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:47:00+09:00",
- "generated_at_epoch_ms": 1798836420000,
- "current_updated_at": "2027-01-02T05:58:03+09:00",
- "current_updated_at_epoch_ms": 1798837083000,
+ "generated_at": "2027-01-02T06:00:51+09:00",
+ "generated_at_epoch_ms": 1798837251000,
  "point": {
   "id": "ome",
   "name": "青梅",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -4.5,
-  "apparent_temp_c": -5.4,
+  "apparent_temp_c": -5.0,
   "weather_code": 0,
   "wind_speed_kmh": 2.5,
   "wind_direction_deg": 315.0,
   "humidity_pct": 79,
-  "pressure_hpa": 1008.7,
-  "dew_point_c": -12.0,
+  "pressure_hpa": 1008.6,
+  "dew_point_c": -11.9,
   "observed_at": "2027-01-02T05:50:00+09:00",
   "amedas_station_code": "44056",
   "field_sources": {
