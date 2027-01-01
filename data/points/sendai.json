@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:42:53+09:00",
- "generated_at_epoch_ms": 1798774973000,
- "current_updated_at": "2027-01-01T12:50:38+09:00",
- "current_updated_at_epoch_ms": 1798775438000,
+ "generated_at": "2027-01-01T13:00:54+09:00",
+ "generated_at_epoch_ms": 1798776054000,
  "point": {
   "id": "sendai",
   "name": "仙台",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.8,
-  "apparent_temp_c": 1.2,
+  "temp_c": 4.6,
+  "apparent_temp_c": -0.2,
   "weather_code": 1,
-  "wind_speed_kmh": 47.5,
+  "wind_speed_kmh": 51.5,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 64,
-  "pressure_hpa": 988.6,
-  "dew_point_c": 1.2,
-  "observed_at": "2027-01-01T12:40:00+09:00",
+  "humidity_pct": 59,
+  "pressure_hpa": 989.7,
+  "dew_point_c": -1.6,
+  "observed_at": "2027-01-01T12:50:00+09:00",
   "amedas_station_code": "34392",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "040010",
   "area_name": "東部",
-  "issued_at": "2027-01-01T12:22:00+09:00",
+  "issued_at": "2027-01-01T12:51:00+09:00",
   "office": "仙台管区気象台",
   "headline": "東部では、暴風雪に警戒してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風",
      "ひょう"

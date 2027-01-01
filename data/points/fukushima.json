@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:42:53+09:00",
- "generated_at_epoch_ms": 1798774973000,
- "current_updated_at": "2027-01-01T12:50:38+09:00",
- "current_updated_at_epoch_ms": 1798775438000,
+ "generated_at": "2027-01-01T13:00:54+09:00",
+ "generated_at_epoch_ms": 1798776054000,
  "point": {
   "id": "fukushima",
   "name": "福島",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.7,
-  "apparent_temp_c": 0.6,
+  "temp_c": 3.3,
+  "apparent_temp_c": -0.5,
   "weather_code": 51,
-  "wind_speed_kmh": 46.1,
+  "wind_speed_kmh": 37.4,
   "wind_direction_deg": 292.5,
   "humidity_pct": 81,
-  "pressure_hpa": 989.9,
-  "dew_point_c": 1.5,
-  "observed_at": "2027-01-01T12:40:00+09:00",
+  "pressure_hpa": 991.3,
+  "dew_point_c": 0.3,
+  "observed_at": "2027-01-01T12:50:00+09:00",
   "amedas_station_code": "36127",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "070010",
   "area_name": "中通り",
-  "issued_at": "2027-01-01T12:19:00+09:00",
+  "issued_at": "2027-01-01T12:53:00+09:00",
   "office": "福島地方気象台",
   "headline": "福島県では、風雪や高波、落雷に注意してください。会津では、大雪や電線等への着雪に注意してください。",
   "items": [
@@ -58,7 +56,7 @@
    {
     "name": "雷注意報",
     "code": "14",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "突風",
      "ひょう"
@@ -72,7 +70,7 @@
  "today": {
   "date": "2027-01-01",
   "weather_code": 2,
-  "temp_max_c": 10.0,
+  "temp_max_c": 11.0,
   "temp_min_c": -1.3,
   "precip_prob_max_pct": 30,
   "precip_sum_mm": 2.4,
@@ -94,7 +92,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.3,
+  "temp_max_prev_diff_c": 2.3,
   "temp_min_prev_diff_c": 0.3
  },
  "tomorrow": {
@@ -122,7 +120,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -8.0,
+  "temp_max_prev_diff_c": -9.0,
   "temp_min_prev_diff_c": 0.3
  },
  "day_after_tomorrow": {
@@ -157,7 +155,7 @@
   {
    "date": "2027-01-01",
    "weather_code": 2,
-   "temp_max_c": 10.0,
+   "temp_max_c": 11.0,
    "temp_min_c": -1.3,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 2.4,
@@ -179,7 +177,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.3,
+   "temp_max_prev_diff_c": 2.3,
    "temp_min_prev_diff_c": 0.3
   },
   {
@@ -207,7 +205,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -8.0,
+   "temp_max_prev_diff_c": -9.0,
    "temp_min_prev_diff_c": 0.3
   },
   {

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:42:53+09:00",
- "generated_at_epoch_ms": 1798774973000,
- "current_updated_at": "2027-01-01T12:50:38+09:00",
- "current_updated_at_epoch_ms": 1798775438000,
+ "generated_at": "2027-01-01T13:00:54+09:00",
+ "generated_at_epoch_ms": 1798776054000,
  "point": {
   "id": "chichibu",
   "name": "秩父",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 14.4,
-  "apparent_temp_c": 6.0,
+  "apparent_temp_c": 5.6,
   "weather_code": 0,
-  "wind_speed_kmh": 27.0,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 20,
-  "pressure_hpa": 990.6,
-  "dew_point_c": -2.9,
-  "observed_at": "2027-01-01T12:40:00+09:00",
+  "wind_speed_kmh": 31.3,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 21,
+  "pressure_hpa": 990.9,
+  "dew_point_c": -2.4,
+  "observed_at": "2027-01-01T12:50:00+09:00",
   "amedas_station_code": "43156",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "110030",
   "area_name": "秩父地方",
-  "issued_at": "2027-01-01T12:39:00+09:00",
+  "issued_at": "2027-01-01T12:43:00+09:00",
   "office": "熊谷地方気象台",
   "headline": "埼玉県では、強風や落雷に注意してください。",
   "items": [
@@ -61,7 +59,7 @@
    {
     "name": "強風注意報",
     "code": "15",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],
