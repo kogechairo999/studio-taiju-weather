@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T18:10:36+09:00",
  "generated_at_epoch_ms": 1798794636000,
- "current_updated_at": "2027-01-01T19:50:52+09:00",
- "current_updated_at_epoch_ms": 1798800652000,
+ "current_updated_at": "2027-01-01T20:05:33+09:00",
+ "current_updated_at_epoch_ms": 1798801533000,
  "point": {
   "id": "nishiaizu",
   "name": "西会津",
@@ -26,10 +26,10 @@
   "weather_code": 71,
   "wind_speed_kmh": 17.4,
   "wind_direction_deg": 288,
-  "humidity_pct": 89,
+  "humidity_pct": 93,
   "pressure_hpa": 1004.0,
   "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T19:40:00+09:00",
+  "observed_at": "2027-01-01T19:50:00+09:00",
   "amedas_station_code": "36251",
   "field_sources": {
    "temp_c": "jma",
