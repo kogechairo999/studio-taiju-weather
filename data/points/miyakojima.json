@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T17:00:49+09:00",
  "generated_at_epoch_ms": 1798790449000,
- "current_updated_at": "2027-01-01T17:06:06+09:00",
- "current_updated_at_epoch_ms": 1798790766000,
+ "current_updated_at": "2027-01-01T17:10:38+09:00",
+ "current_updated_at_epoch_ms": 1798791038000,
  "point": {
   "id": "miyakojima",
   "name": "宮古島",
@@ -29,7 +29,7 @@
   "humidity_pct": 69,
   "pressure_hpa": 1022.7,
   "dew_point_c": 9.9,
-  "observed_at": "2027-01-01T16:50:00+09:00",
+  "observed_at": "2027-01-01T17:00:00+09:00",
   "amedas_station_code": "93042",
   "field_sources": {
    "temp_c": "jma",
