@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T14:50:38+09:00",
- "current_updated_at_epoch_ms": 1798782638000,
+ "current_updated_at": "2027-01-01T15:06:34+09:00",
+ "current_updated_at_epoch_ms": 1798783594000,
  "point": {
   "id": "date",
   "name": "伊達",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.5,
+  "temp_c": -2.9,
   "apparent_temp_c": -5.8,
   "weather_code": 53,
-  "wind_speed_kmh": 34.2,
+  "wind_speed_kmh": 36.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
+  "humidity_pct": 69,
   "pressure_hpa": 989.0,
   "dew_point_c": -0.8,
-  "observed_at": "2027-01-01T14:40:00+09:00",
+  "observed_at": "2027-01-01T14:50:00+09:00",
   "amedas_station_code": "21297",
   "field_sources": {
    "temp_c": "jma",
