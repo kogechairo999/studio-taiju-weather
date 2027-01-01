@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T18:10:36+09:00",
- "generated_at_epoch_ms": 1798794636000,
- "current_updated_at": "2027-01-01T21:10:38+09:00",
- "current_updated_at_epoch_ms": 1798805438000,
+ "generated_at": "2027-01-01T21:10:51+09:00",
+ "generated_at_epoch_ms": 1798805451000,
  "point": {
   "id": "yubetsu",
   "name": "湧別",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -2.8,
-  "apparent_temp_c": -10.2,
-  "weather_code": 1,
+  "apparent_temp_c": -12.4,
+  "weather_code": 2,
   "wind_speed_kmh": 37.1,
   "wind_direction_deg": 270.0,
   "humidity_pct": 49,
-  "pressure_hpa": 978.8,
-  "dew_point_c": -7.8,
+  "pressure_hpa": 977.6,
+  "dew_point_c": -10.0,
   "observed_at": "2027-01-01T21:00:00+09:00",
   "amedas_station_code": "17166",
   "field_sources": {
@@ -101,7 +99,7 @@
   "temp_min_c": -8.0,
   "precip_prob_max_pct": 50,
   "precip_sum_mm": 6.1,
-  "uv_index_max": 1.1,
+  "uv_index_max": 1.4,
   "wind_speed_max_kmh": 55.9,
   "humidity_avg_pct": 68,
   "jma_weather_code": "205",
@@ -186,7 +184,7 @@
    "temp_min_c": -8.0,
    "precip_prob_max_pct": 50,
    "precip_sum_mm": 6.1,
-   "uv_index_max": 1.1,
+   "uv_index_max": 1.4,
    "wind_speed_max_kmh": 55.9,
    "humidity_avg_pct": 68,
    "jma_weather_code": "205",
@@ -298,7 +296,7 @@
    "temp_min_c": -11.8,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.3,
-   "uv_index_max": 1.8,
+   "uv_index_max": 1.7,
    "wind_speed_max_kmh": 11.8,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
@@ -354,7 +352,7 @@
    "temp_min_c": -14.4,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 1.9,
+   "uv_index_max": 2.1,
    "wind_speed_max_kmh": 18.0,
    "humidity_avg_pct": 66,
    "jma_weather_code": null,
@@ -515,7 +513,7 @@
    "wind_direction_deg": 272,
    "dew_point_c": -2.3,
    "pressure_hpa": 985.7,
-   "precip_prob_pct": 94,
+   "precip_prob_pct": 93,
    "precip_mm": 0.6,
    "weather_code": 73,
    "source": "open-meteo"
@@ -528,7 +526,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -2.0,
    "pressure_hpa": 983.8,
-   "precip_prob_pct": 97,
+   "precip_prob_pct": 95,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -554,7 +552,7 @@
    "wind_direction_deg": 301,
    "dew_point_c": -2.2,
    "pressure_hpa": 980.9,
-   "precip_prob_pct": 72,
+   "precip_prob_pct": 80,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -567,7 +565,7 @@
    "wind_direction_deg": 278,
    "dew_point_c": -2.6,
    "pressure_hpa": 980.8,
-   "precip_prob_pct": 43,
+   "precip_prob_pct": 62,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -580,7 +578,7 @@
    "wind_direction_deg": 280,
    "dew_point_c": -3.7,
    "pressure_hpa": 980.2,
-   "precip_prob_pct": 20,
+   "precip_prob_pct": 45,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -593,7 +591,7 @@
    "wind_direction_deg": 274,
    "dew_point_c": -4.4,
    "pressure_hpa": 981.1,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 28,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -606,7 +604,7 @@
    "wind_direction_deg": 278,
    "dew_point_c": -5.8,
    "pressure_hpa": 979.8,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 11,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -658,7 +656,7 @@
    "wind_direction_deg": 249,
    "dew_point_c": -10.0,
    "pressure_hpa": 977.6,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -671,7 +669,7 @@
    "wind_direction_deg": 248,
    "dew_point_c": -10.3,
    "pressure_hpa": 976.6,
-   "precip_prob_pct": 22,
+   "precip_prob_pct": 23,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -684,7 +682,7 @@
    "wind_direction_deg": 256,
    "dew_point_c": -10.6,
    "pressure_hpa": 975.1,
-   "precip_prob_pct": 43,
+   "precip_prob_pct": 51,
    "precip_mm": 0.4,
    "weather_code": 73,
    "source": "open-meteo"
@@ -697,7 +695,7 @@
    "wind_direction_deg": 258,
    "dew_point_c": -11.0,
    "pressure_hpa": 975.1,
-   "precip_prob_pct": 57,
+   "precip_prob_pct": 69,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -710,7 +708,7 @@
    "wind_direction_deg": 257,
    "dew_point_c": -11.8,
    "pressure_hpa": 976.0,
-   "precip_prob_pct": 56,
+   "precip_prob_pct": 66,
    "precip_mm": 0.2,
    "weather_code": 85,
    "source": "open-meteo"
@@ -723,7 +721,7 @@
    "wind_direction_deg": 260,
    "dew_point_c": -11.8,
    "pressure_hpa": 975.6,
-   "precip_prob_pct": 47,
+   "precip_prob_pct": 53,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -736,7 +734,7 @@
    "wind_direction_deg": 262,
    "dew_point_c": -11.9,
    "pressure_hpa": 975.0,
-   "precip_prob_pct": 41,
+   "precip_prob_pct": 45,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -749,7 +747,7 @@
    "wind_direction_deg": 262,
    "dew_point_c": -12.1,
    "pressure_hpa": 974.7,
-   "precip_prob_pct": 43,
+   "precip_prob_pct": 48,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -762,7 +760,7 @@
    "wind_direction_deg": 267,
    "dew_point_c": -11.5,
    "pressure_hpa": 974.6,
-   "precip_prob_pct": 47,
+   "precip_prob_pct": 55,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -775,7 +773,7 @@
    "wind_direction_deg": 269,
    "dew_point_c": -11.3,
    "pressure_hpa": 975.9,
-   "precip_prob_pct": 53,
+   "precip_prob_pct": 63,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -788,7 +786,7 @@
    "wind_direction_deg": 269,
    "dew_point_c": -11.0,
    "pressure_hpa": 976.8,
-   "precip_prob_pct": 60,
+   "precip_prob_pct": 72,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -801,7 +799,7 @@
    "wind_direction_deg": 267,
    "dew_point_c": -10.5,
    "pressure_hpa": 977.4,
-   "precip_prob_pct": 69,
+   "precip_prob_pct": 81,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -814,7 +812,7 @@
    "wind_direction_deg": 262,
    "dew_point_c": -10.2,
    "pressure_hpa": 977.4,
-   "precip_prob_pct": 75,
+   "precip_prob_pct": 88,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -827,7 +825,7 @@
    "wind_direction_deg": 261,
    "dew_point_c": -9.7,
    "pressure_hpa": 977.1,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 92,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -840,7 +838,7 @@
    "wind_direction_deg": 260,
    "dew_point_c": -9.1,
    "pressure_hpa": 977.1,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 93,
    "precip_mm": 0.2,
    "weather_code": 71,
    "source": "open-meteo"
@@ -853,7 +851,7 @@
    "wind_direction_deg": 265,
    "dew_point_c": -8.1,
    "pressure_hpa": 977.4,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 94,
    "precip_mm": 0.5,
    "weather_code": 73,
    "source": "open-meteo"
@@ -866,7 +864,7 @@
    "wind_direction_deg": 270,
    "dew_point_c": -7.2,
    "pressure_hpa": 978.8,
-   "precip_prob_pct": 79,
+   "precip_prob_pct": 96,
    "precip_mm": 1.0,
    "weather_code": 73,
    "source": "open-meteo"
@@ -879,7 +877,7 @@
    "wind_direction_deg": 272,
    "dew_point_c": -6.3,
    "pressure_hpa": 980.9,
-   "precip_prob_pct": 80,
+   "precip_prob_pct": 98,
    "precip_mm": 1.2,
    "weather_code": 75,
    "source": "open-meteo"
@@ -892,7 +890,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -5.3,
    "pressure_hpa": 983.2,
-   "precip_prob_pct": 78,
+   "precip_prob_pct": 96,
    "precip_mm": 1.1,
    "weather_code": 73,
    "source": "open-meteo"
@@ -905,7 +903,7 @@
    "wind_direction_deg": 299,
    "dew_point_c": -4.7,
    "pressure_hpa": 984.9,
-   "precip_prob_pct": 72,
+   "precip_prob_pct": 89,
    "precip_mm": 0.7,
    "weather_code": 73,
    "source": "open-meteo"
@@ -918,7 +916,7 @@
    "wind_direction_deg": 300,
    "dew_point_c": -5.4,
    "pressure_hpa": 986.1,
-   "precip_prob_pct": 63,
+   "precip_prob_pct": 78,
    "precip_mm": 0.4,
    "weather_code": 73,
    "source": "open-meteo"
@@ -931,7 +929,7 @@
    "wind_direction_deg": 298,
    "dew_point_c": -6.2,
    "pressure_hpa": 987.2,
-   "precip_prob_pct": 53,
+   "precip_prob_pct": 65,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -944,7 +942,7 @@
    "wind_direction_deg": 292,
    "dew_point_c": -7.0,
    "pressure_hpa": 987.8,
-   "precip_prob_pct": 40,
+   "precip_prob_pct": 47,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -957,7 +955,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -7.5,
    "pressure_hpa": 988.2,
-   "precip_prob_pct": 26,
+   "precip_prob_pct": 27,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -970,7 +968,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -7.7,
    "pressure_hpa": 988.8,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 12,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -983,7 +981,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -8.0,
    "pressure_hpa": 989.2,
-   "precip_prob_pct": 8,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -996,7 +994,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -8.3,
    "pressure_hpa": 989.5,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1009,7 +1007,7 @@
    "wind_direction_deg": 287,
    "dew_point_c": -8.7,
    "pressure_hpa": 989.7,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1022,7 +1020,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -9.0,
    "pressure_hpa": 990.0,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 5,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1035,7 +1033,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -9.1,
    "pressure_hpa": 990.5,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1048,7 +1046,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -9.0,
    "pressure_hpa": 990.5,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1061,7 +1059,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -9.0,
    "pressure_hpa": 991.1,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1074,7 +1072,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -9.0,
    "pressure_hpa": 991.7,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1087,7 +1085,7 @@
    "wind_direction_deg": 286,
    "dew_point_c": -9.2,
    "pressure_hpa": 992.4,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1100,7 +1098,7 @@
    "wind_direction_deg": 287,
    "dew_point_c": -9.3,
    "pressure_hpa": 993.0,
-   "precip_prob_pct": 5,
+   "precip_prob_pct": 7,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1113,7 +1111,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -9.3,
    "pressure_hpa": 993.8,
-   "precip_prob_pct": 8,
+   "precip_prob_pct": 11,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1126,7 +1124,7 @@
    "wind_direction_deg": 287,
    "dew_point_c": -9.2,
    "pressure_hpa": 994.4,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 14,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1139,7 +1137,7 @@
    "wind_direction_deg": 288,
    "dew_point_c": -8.9,
    "pressure_hpa": 995.0,
-   "precip_prob_pct": 9,
+   "precip_prob_pct": 15,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1152,7 +1150,7 @@
    "wind_direction_deg": 292,
    "dew_point_c": -8.8,
    "pressure_hpa": 995.2,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1165,7 +1163,7 @@
    "wind_direction_deg": 293,
    "dew_point_c": -8.7,
    "pressure_hpa": 995.6,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1178,7 +1176,7 @@
    "wind_direction_deg": 294,
    "dew_point_c": -8.7,
    "pressure_hpa": 996.5,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 17,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1191,7 +1189,7 @@
    "wind_direction_deg": 294,
    "dew_point_c": -8.5,
    "pressure_hpa": 997.7,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 17,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1204,7 +1202,7 @@
    "wind_direction_deg": 294,
    "dew_point_c": -8.5,
    "pressure_hpa": 999.0,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1217,7 +1215,7 @@
    "wind_direction_deg": 291,
    "dew_point_c": -8.5,
    "pressure_hpa": 1000.2,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 13,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1230,7 +1228,7 @@
    "wind_direction_deg": 289,
    "dew_point_c": -8.6,
    "pressure_hpa": 1001.4,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 9,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1243,7 +1241,7 @@
    "wind_direction_deg": 287,
    "dew_point_c": -8.8,
    "pressure_hpa": 1002.4,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 6,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1256,7 +1254,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -8.8,
    "pressure_hpa": 1003.2,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1269,7 +1267,7 @@
    "wind_direction_deg": 285,
    "dew_point_c": -8.8,
    "pressure_hpa": 1004.0,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -1295,7 +1293,7 @@
    "wind_direction_deg": 282,
    "dew_point_c": -9.2,
    "pressure_hpa": 1005.7,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -1308,7 +1306,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -9.3,
    "pressure_hpa": 1006.3,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
