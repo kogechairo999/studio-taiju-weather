@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T21:01:04+09:00",
  "generated_at_epoch_ms": 1798804864000,
- "current_updated_at": "2027-01-01T21:03:07+09:00",
- "current_updated_at_epoch_ms": 1798804987000,
+ "current_updated_at": "2027-01-01T21:10:38+09:00",
+ "current_updated_at_epoch_ms": 1798805438000,
  "point": {
   "id": "hitoyoshi",
   "name": "人吉",
@@ -29,7 +29,7 @@
   "humidity_pct": 57,
   "pressure_hpa": 1022.6,
   "dew_point_c": -5.5,
-  "observed_at": "2027-01-01T20:50:00+09:00",
+  "observed_at": "2027-01-01T21:00:00+09:00",
   "amedas_station_code": "86467",
   "field_sources": {
    "temp_c": "jma",
