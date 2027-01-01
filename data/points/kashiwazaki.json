@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T11:30:51+09:00",
- "current_updated_at_epoch_ms": 1798770651000,
+ "current_updated_at": "2027-01-01T11:40:53+09:00",
+ "current_updated_at_epoch_ms": 1798771253000,
  "point": {
   "id": "kashiwazaki",
   "name": "柏崎",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.9,
+  "temp_c": 3.5,
   "apparent_temp_c": 3.5,
   "weather_code": 61,
-  "wind_speed_kmh": 39.6,
+  "wind_speed_kmh": 36.4,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 88,
+  "humidity_pct": 87,
   "pressure_hpa": 992.1,
   "dew_point_c": 5.8,
-  "observed_at": "2027-01-01T11:20:00+09:00",
+  "observed_at": "2027-01-01T11:30:00+09:00",
   "amedas_station_code": "54541",
   "field_sources": {
    "temp_c": "jma",
