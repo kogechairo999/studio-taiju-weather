@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T13:50:39+09:00",
- "current_updated_at_epoch_ms": 1798779039000,
+ "current_updated_at": "2027-01-01T14:06:32+09:00",
+ "current_updated_at_epoch_ms": 1798779992000,
  "point": {
   "id": "kuromatsunai",
   "name": "黒松内",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.7,
+  "temp_c": -4.3,
   "apparent_temp_c": -6.6,
   "weather_code": 73,
-  "wind_speed_kmh": 21.2,
+  "wind_speed_kmh": 20.5,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 90,
+  "humidity_pct": 93,
   "pressure_hpa": 991.0,
   "dew_point_c": -2.8,
-  "observed_at": "2027-01-01T13:40:00+09:00",
+  "observed_at": "2027-01-01T13:50:00+09:00",
   "amedas_station_code": "16321",
   "field_sources": {
    "temp_c": "jma",
