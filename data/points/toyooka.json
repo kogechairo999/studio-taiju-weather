@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T19:01:04+09:00",
  "generated_at_epoch_ms": 1798797664000,
- "current_updated_at": "2027-01-01T19:02:46+09:00",
- "current_updated_at_epoch_ms": 1798797766000,
+ "current_updated_at": "2027-01-01T19:10:38+09:00",
+ "current_updated_at_epoch_ms": 1798798238000,
  "point": {
   "id": "toyooka",
   "name": "豊岡",
@@ -29,7 +29,7 @@
   "humidity_pct": 97,
   "pressure_hpa": 1014.1,
   "dew_point_c": 0.6,
-  "observed_at": "2027-01-01T18:50:00+09:00",
+  "observed_at": "2027-01-01T19:00:00+09:00",
   "amedas_station_code": "63051",
   "field_sources": {
    "temp_c": "jma",
