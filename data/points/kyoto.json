@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:01:06+09:00",
- "generated_at_epoch_ms": 1798833666000,
- "current_updated_at": "2027-01-02T05:20:38+09:00",
- "current_updated_at_epoch_ms": 1798834838000,
+ "generated_at": "2027-01-02T05:22:20+09:00",
+ "generated_at_epoch_ms": 1798834940000,
  "point": {
   "id": "kyoto",
   "name": "京都",
@@ -22,7 +20,7 @@
  ],
  "current": {
   "temp_c": 0.5,
-  "apparent_temp_c": -3.5,
+  "apparent_temp_c": -3.6,
   "weather_code": 0,
   "wind_speed_kmh": 7.6,
   "wind_direction_deg": 202.5,
@@ -44,20 +42,11 @@
  },
  "warnings": {
   "area_code": "260010",
-  "area_name": "南部",
-  "issued_at": "2027-01-02T04:58:00+09:00",
-  "office": "京都地方気象台",
-  "headline": "京都府では、高波に警戒してください。",
-  "items": [
-   {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

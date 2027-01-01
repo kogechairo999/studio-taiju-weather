@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:01:06+09:00",
- "generated_at_epoch_ms": 1798833666000,
- "current_updated_at": "2027-01-02T05:20:38+09:00",
- "current_updated_at_epoch_ms": 1798834838000,
+ "generated_at": "2027-01-02T05:22:20+09:00",
+ "generated_at_epoch_ms": 1798834940000,
  "point": {
   "id": "matsudo",
   "name": "松戸",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -1.8,
-  "apparent_temp_c": -3.7,
+  "apparent_temp_c": -3.8,
   "weather_code": 0,
   "wind_speed_kmh": 2.2,
   "wind_direction_deg": 90.0,
   "humidity_pct": 58,
   "pressure_hpa": 1009.1,
-  "dew_point_c": -6.8,
+  "dew_point_c": -6.9,
   "observed_at": "2027-01-02T05:10:00+09:00",
   "amedas_station_code": "45106",
   "field_sources": {

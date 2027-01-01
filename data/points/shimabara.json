@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:01:06+09:00",
- "generated_at_epoch_ms": 1798833666000,
- "current_updated_at": "2027-01-02T05:20:38+09:00",
- "current_updated_at_epoch_ms": 1798834838000,
+ "generated_at": "2027-01-02T05:22:20+09:00",
+ "generated_at_epoch_ms": 1798834940000,
  "point": {
   "id": "shimabara",
   "name": "島原",
@@ -22,10 +20,10 @@
  ],
  "current": {
   "temp_c": 2.4,
-  "apparent_temp_c": -0.4,
-  "weather_code": 2,
+  "apparent_temp_c": -0.3,
+  "weather_code": 3,
   "wind_speed_kmh": 0.7,
-  "wind_direction_deg": 202.5,
+  "wind_direction_deg": 315,
   "humidity_pct": 71,
   "pressure_hpa": 1022.5,
   "dew_point_c": -0.1,
@@ -36,7 +34,7 @@
    "apparent_temp_c": "open-meteo",
    "weather_code": "open-meteo",
    "wind_speed_kmh": "jma",
-   "wind_direction_deg": "jma",
+   "wind_direction_deg": "open-meteo",
    "humidity_pct": "jma",
    "pressure_hpa": "open-meteo",
    "dew_point_c": "open-meteo"

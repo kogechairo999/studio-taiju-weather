@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:01:06+09:00",
- "generated_at_epoch_ms": 1798833666000,
- "current_updated_at": "2027-01-02T05:20:38+09:00",
- "current_updated_at_epoch_ms": 1798834838000,
+ "generated_at": "2027-01-02T05:22:20+09:00",
+ "generated_at_epoch_ms": 1798834940000,
  "point": {
   "id": "fukuchiyama",
   "name": "福知山",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "260020",
   "area_name": "北部",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T05:17:00+09:00",
   "office": "京都地方気象台",
   "headline": "京都府では、高波に警戒してください。",
   "items": [
@@ -53,7 +51,9 @@
     "name": "波浪警報",
     "code": "07",
     "status": "継続",
-    "notes": []
+    "notes": [
+     "うねり"
+    ]
    },
    {
     "name": "大雪注意報",
