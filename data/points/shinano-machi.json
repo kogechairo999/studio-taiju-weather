@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T16:22:20+09:00",
  "generated_at_epoch_ms": 1798788140000,
+ "current_updated_at": "2027-01-01T16:40:37+09:00",
+ "current_updated_at_epoch_ms": 1798789237000,
  "point": {
   "id": "shinano-machi",
   "name": "信濃町",
@@ -19,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.6,
+  "temp_c": -4.7,
   "apparent_temp_c": -9.0,
   "weather_code": 73,
   "wind_speed_kmh": 12.7,
@@ -27,7 +29,7 @@
   "humidity_pct": 91,
   "pressure_hpa": 1005.9,
   "dew_point_c": -6.6,
-  "observed_at": "2027-01-01T16:10:00+09:00",
+  "observed_at": "2027-01-01T16:30:00+09:00",
   "amedas_station_code": "48061",
   "field_sources": {
    "temp_c": "jma",
