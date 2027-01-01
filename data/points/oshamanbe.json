@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:35:46+09:00",
- "generated_at_epoch_ms": 1798788946000,
- "current_updated_at": "2027-01-01T16:50:42+09:00",
- "current_updated_at_epoch_ms": 1798789842000,
+ "generated_at": "2027-01-01T16:46:28+09:00",
+ "generated_at_epoch_ms": 1798789588000,
  "point": {
   "id": "oshamanbe",
   "name": "長万部",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -6.7,
-  "apparent_temp_c": -13.2,
+  "apparent_temp_c": -13.4,
   "weather_code": 1,
-  "wind_speed_kmh": 6.1,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 71,
-  "pressure_hpa": 993.3,
-  "dew_point_c": -10.5,
-  "observed_at": "2027-01-01T16:40:00+09:00",
+  "wind_speed_kmh": 7.6,
+  "wind_direction_deg": 337.5,
+  "humidity_pct": 80,
+  "pressure_hpa": 993.5,
+  "dew_point_c": -10.7,
+  "observed_at": "2027-01-01T16:30:00+09:00",
   "amedas_station_code": "23031",
   "field_sources": {
    "temp_c": "jma",

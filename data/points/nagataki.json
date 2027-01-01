@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T16:35:46+09:00",
- "generated_at_epoch_ms": 1798788946000,
- "current_updated_at": "2027-01-01T16:50:42+09:00",
- "current_updated_at_epoch_ms": 1798789842000,
+ "generated_at": "2027-01-01T16:46:28+09:00",
+ "generated_at_epoch_ms": 1798789588000,
  "point": {
   "id": "nagataki",
   "name": "長滝",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.2,
-  "apparent_temp_c": -6.2,
+  "temp_c": -1.0,
+  "apparent_temp_c": -6.5,
   "weather_code": 71,
-  "wind_speed_kmh": 13.0,
-  "wind_direction_deg": 22.5,
-  "humidity_pct": 68,
-  "pressure_hpa": 1007.1,
-  "dew_point_c": -6.1,
-  "observed_at": "2027-01-01T16:40:00+09:00",
+  "wind_speed_kmh": 13.7,
+  "wind_direction_deg": 0.0,
+  "humidity_pct": 66,
+  "pressure_hpa": 1007.5,
+  "dew_point_c": -6.2,
+  "observed_at": "2027-01-01T16:30:00+09:00",
   "amedas_station_code": "52221",
   "field_sources": {
    "temp_c": "jma",
@@ -91,20 +89,20 @@
  },
  "today": {
   "date": "2027-01-01",
-  "weather_code": 61,
-  "temp_max_c": 6.0,
+  "weather_code": 73,
+  "temp_max_c": 5.1,
   "temp_min_c": -3.5,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 14.3,
   "uv_index_max": 3.3,
   "wind_speed_max_kmh": 14.9,
   "humidity_avg_pct": 84,
-  "jma_weather_code": "315",
+  "jma_weather_code": "400",
   "sunrise": "2027-01-01T07:02",
   "sunset": "2027-01-01T16:49",
   "field_sources": {
    "weather_code": "jma",
-   "temp_max_c": "jma",
+   "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
    "precip_sum_mm": "open-meteo",
@@ -114,7 +112,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.4,
+  "temp_max_prev_diff_c": 0.5,
   "temp_min_prev_diff_c": -2.9
  },
  "tomorrow": {
@@ -142,7 +140,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -4.0,
+  "temp_max_prev_diff_c": -3.1,
   "temp_min_prev_diff_c": 1.5
  },
  "day_after_tomorrow": {
@@ -176,20 +174,20 @@
  "days": [
   {
    "date": "2027-01-01",
-   "weather_code": 61,
-   "temp_max_c": 6.0,
+   "weather_code": 73,
+   "temp_max_c": 5.1,
    "temp_min_c": -3.5,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 14.3,
    "uv_index_max": 3.3,
    "wind_speed_max_kmh": 14.9,
    "humidity_avg_pct": 84,
-   "jma_weather_code": "315",
+   "jma_weather_code": "400",
    "sunrise": "2027-01-01T07:02",
    "sunset": "2027-01-01T16:49",
    "field_sources": {
     "weather_code": "jma",
-    "temp_max_c": "jma",
+    "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
@@ -199,7 +197,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.4,
+   "temp_max_prev_diff_c": 0.5,
    "temp_min_prev_diff_c": -2.9
   },
   {
@@ -227,7 +225,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -4.0,
+   "temp_max_prev_diff_c": -3.1,
    "temp_min_prev_diff_c": 1.5
   },
   {
