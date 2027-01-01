@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T10:50:38+09:00",
- "current_updated_at_epoch_ms": 1798768238000,
+ "current_updated_at": "2027-01-01T11:08:45+09:00",
+ "current_updated_at_epoch_ms": 1798769325000,
  "point": {
   "id": "taiza",
   "name": "間人",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.3,
+  "temp_c": 3.4,
   "apparent_temp_c": -4.0,
   "weather_code": 53,
-  "wind_speed_kmh": 32.0,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 95,
+  "wind_speed_kmh": 38.5,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 94,
   "pressure_hpa": 1003.1,
   "dew_point_c": 3.4,
-  "observed_at": "2027-01-01T10:40:00+09:00",
+  "observed_at": "2027-01-01T11:00:00+09:00",
   "amedas_station_code": "61001",
   "field_sources": {
    "temp_c": "jma",
