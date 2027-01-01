@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T05:47:00+09:00",
  "generated_at_epoch_ms": 1798836420000,
+ "current_updated_at": "2027-01-02T05:57:25+09:00",
+ "current_updated_at_epoch_ms": 1798837045000,
  "point": {
   "id": "amami",
   "name": "奄美",
@@ -19,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 13.7,
+  "temp_c": 13.8,
   "apparent_temp_c": 9.0,
   "weather_code": 3,
   "wind_speed_kmh": 19.4,
@@ -27,7 +29,7 @@
   "humidity_pct": 55,
   "pressure_hpa": 1022.8,
   "dew_point_c": 7.8,
-  "observed_at": "2027-01-02T05:40:00+09:00",
+  "observed_at": "2027-01-02T05:50:00+09:00",
   "amedas_station_code": "88837",
   "field_sources": {
    "temp_c": "jma",
