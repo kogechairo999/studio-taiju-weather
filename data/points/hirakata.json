@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:01:15+09:00",
- "generated_at_epoch_ms": 1798772475000,
- "current_updated_at": "2027-01-01T12:03:40+09:00",
- "current_updated_at_epoch_ms": 1798772620000,
+ "generated_at": "2027-01-01T12:07:55+09:00",
+ "generated_at_epoch_ms": 1798772875000,
  "point": {
   "id": "hirakata",
   "name": "枚方",
@@ -21,7 +19,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.9,
+  "temp_c": 7.7,
   "apparent_temp_c": 2.1,
   "weather_code": 1,
   "wind_speed_kmh": 16.6,
@@ -29,7 +27,7 @@
   "humidity_pct": 46,
   "pressure_hpa": 1005.3,
   "dew_point_c": -4.0,
-  "observed_at": "2027-01-01T11:50:00+09:00",
+  "observed_at": "2027-01-01T12:00:00+09:00",
   "amedas_station_code": "62046",
   "field_sources": {
    "temp_c": "jma",

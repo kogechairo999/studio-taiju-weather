@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:01:15+09:00",
- "generated_at_epoch_ms": 1798772475000,
- "current_updated_at": "2027-01-01T12:03:40+09:00",
- "current_updated_at_epoch_ms": 1798772620000,
+ "generated_at": "2027-01-01T12:07:55+09:00",
+ "generated_at_epoch_ms": 1798772875000,
  "point": {
   "id": "odawara",
   "name": "小田原",
@@ -24,12 +22,12 @@
   "temp_c": 14.8,
   "apparent_temp_c": 6.5,
   "weather_code": 0,
-  "wind_speed_kmh": 24.5,
-  "wind_direction_deg": 247.5,
-  "humidity_pct": 39,
+  "wind_speed_kmh": 17.6,
+  "wind_direction_deg": 225.0,
+  "humidity_pct": 41,
   "pressure_hpa": 992.1,
   "dew_point_c": -0.4,
-  "observed_at": "2027-01-01T11:50:00+09:00",
+  "observed_at": "2027-01-01T12:00:00+09:00",
   "amedas_station_code": "46166",
   "field_sources": {
    "temp_c": "jma",

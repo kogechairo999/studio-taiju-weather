@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:01:15+09:00",
- "generated_at_epoch_ms": 1798772475000,
- "current_updated_at": "2027-01-01T12:03:40+09:00",
- "current_updated_at_epoch_ms": 1798772620000,
+ "generated_at": "2027-01-01T12:07:55+09:00",
+ "generated_at_epoch_ms": 1798772875000,
  "point": {
   "id": "fukui",
   "name": "福井",
@@ -24,12 +22,12 @@
   "temp_c": 4.8,
   "apparent_temp_c": 0.1,
   "weather_code": 55,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 24.5,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 81,
+  "humidity_pct": 75,
   "pressure_hpa": 1002.4,
   "dew_point_c": 2.4,
-  "observed_at": "2027-01-01T11:50:00+09:00",
+  "observed_at": "2027-01-01T12:00:00+09:00",
   "amedas_station_code": "57066",
   "field_sources": {
    "temp_c": "jma",
