@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T21:32:27+09:00",
- "generated_at_epoch_ms": 1798806747000,
- "current_updated_at": "2027-01-01T21:50:40+09:00",
- "current_updated_at_epoch_ms": 1798807840000,
+ "generated_at": "2027-01-01T22:00:50+09:00",
+ "generated_at_epoch_ms": 1798808450000,
  "point": {
   "id": "yurihonjo",
   "name": "由利本荘",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -1.7,
-  "apparent_temp_c": -10.1,
+  "temp_c": -1.4,
+  "apparent_temp_c": -10.3,
   "weather_code": 71,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 21.2,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 70,
-  "pressure_hpa": 1003.2,
-  "dew_point_c": -7.9,
-  "observed_at": "2027-01-01T21:40:00+09:00",
+  "humidity_pct": 53,
+  "pressure_hpa": 1003.7,
+  "dew_point_c": -7.5,
+  "observed_at": "2027-01-01T21:50:00+09:00",
   "amedas_station_code": "32571",
   "field_sources": {
    "temp_c": "jma",
