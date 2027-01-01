@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T17:00:49+09:00",
- "generated_at_epoch_ms": 1798790449000,
- "current_updated_at": "2027-01-01T17:50:37+09:00",
- "current_updated_at_epoch_ms": 1798793437000,
+ "generated_at": "2027-01-01T18:00:50+09:00",
+ "generated_at_epoch_ms": 1798794050000,
  "point": {
   "id": "hamamatsu",
   "name": "浜松",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 5.7,
-  "apparent_temp_c": 0.6,
+  "apparent_temp_c": -0.1,
   "weather_code": 0,
-  "wind_speed_kmh": 22.7,
+  "wind_speed_kmh": 24.5,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 42,
-  "pressure_hpa": 1004.6,
-  "dew_point_c": -3.4,
-  "observed_at": "2027-01-01T17:40:00+09:00",
+  "humidity_pct": 38,
+  "pressure_hpa": 1006.9,
+  "dew_point_c": -4.3,
+  "observed_at": "2027-01-01T17:50:00+09:00",
   "amedas_station_code": "50456",
   "field_sources": {
    "temp_c": "jma",
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "220040",
   "area_name": "西部",
-  "issued_at": "2027-01-01T16:58:00+09:00",
+  "issued_at": "2027-01-01T17:05:00+09:00",
   "office": "静岡地方気象台",
-  "headline": "静岡県では、強風に注意してください。中部、伊豆、西部では、高波に注意してください。",
+  "headline": "中部、伊豆、西部では、強風や高波に注意してください。",
   "items": [
    {
     "name": "強風注意報",
