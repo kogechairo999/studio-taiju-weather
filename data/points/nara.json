@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T20:44:28+09:00",
- "generated_at_epoch_ms": 1798803868000,
- "current_updated_at": "2027-01-01T20:50:39+09:00",
- "current_updated_at_epoch_ms": 1798804239000,
+ "generated_at": "2027-01-01T21:01:04+09:00",
+ "generated_at_epoch_ms": 1798804864000,
  "point": {
   "id": "nara",
   "name": "奈良",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 2.2,
-  "apparent_temp_c": -2.1,
+  "apparent_temp_c": -2.2,
   "weather_code": 1,
-  "wind_speed_kmh": 8.3,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 80,
-  "pressure_hpa": 1015.0,
-  "dew_point_c": -2.1,
-  "observed_at": "2027-01-01T20:40:00+09:00",
+  "wind_speed_kmh": 6.5,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 79,
+  "pressure_hpa": 1015.1,
+  "dew_point_c": -2.4,
+  "observed_at": "2027-01-01T20:50:00+09:00",
   "amedas_station_code": "64036",
   "field_sources": {
    "temp_c": "jma",
