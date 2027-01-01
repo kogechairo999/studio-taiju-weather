@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T06:10:35+09:00",
  "generated_at_epoch_ms": 1798837835000,
- "current_updated_at": "2027-01-02T08:07:34+09:00",
- "current_updated_at_epoch_ms": 1798844854000,
+ "current_updated_at": "2027-01-02T08:07:52+09:00",
+ "current_updated_at_epoch_ms": 1798844872000,
  "point": {
   "id": "nihonmatsu",
   "name": "二本松",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.2,
+  "temp_c": -2.3,
   "apparent_temp_c": -7.2,
   "weather_code": 1,
   "wind_speed_kmh": 15.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 92,
   "pressure_hpa": 1005.8,
   "dew_point_c": -6.3,
-  "observed_at": "2027-01-02T07:50:00+09:00",
+  "observed_at": "2027-01-02T08:00:00+09:00",
   "amedas_station_code": "36291",
   "field_sources": {
    "temp_c": "jma",
