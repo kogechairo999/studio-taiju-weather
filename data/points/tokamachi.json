@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T03:10:37+09:00",
  "generated_at_epoch_ms": 1798827037000,
- "current_updated_at": "2027-01-02T04:30:50+09:00",
- "current_updated_at_epoch_ms": 1798831850000,
+ "current_updated_at": "2027-01-02T04:40:38+09:00",
+ "current_updated_at_epoch_ms": 1798832438000,
  "point": {
   "id": "tokamachi",
   "name": "十日町",
@@ -23,7 +23,7 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -4.6,
+  "temp_c": -4.7,
   "apparent_temp_c": null,
   "weather_code": 3,
   "wind_speed_kmh": 4.3,
@@ -31,7 +31,7 @@
   "humidity_pct": 96,
   "pressure_hpa": 1008.6,
   "dew_point_c": null,
-  "observed_at": "2027-01-02T04:20:00+09:00",
+  "observed_at": "2027-01-02T04:30:00+09:00",
   "amedas_station_code": "54676",
   "field_sources": {
    "temp_c": "jma",
