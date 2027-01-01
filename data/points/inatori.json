@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T11:20:39+09:00",
- "current_updated_at_epoch_ms": 1798770039000,
+ "current_updated_at": "2027-01-01T11:30:51+09:00",
+ "current_updated_at_epoch_ms": 1798770651000,
  "point": {
   "id": "inatori",
   "name": "稲取",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 12.5,
+  "temp_c": 13.0,
   "apparent_temp_c": 5.2,
   "weather_code": 0,
   "wind_speed_kmh": 11.2,
@@ -29,7 +29,7 @@
   "humidity_pct": 57,
   "pressure_hpa": 994.2,
   "dew_point_c": 4.8,
-  "observed_at": "2027-01-01T11:10:00+09:00",
+  "observed_at": "2027-01-01T11:20:00+09:00",
   "amedas_station_code": "50506",
   "field_sources": {
    "temp_c": "jma",
