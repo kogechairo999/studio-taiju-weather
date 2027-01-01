@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T21:01:04+09:00",
- "generated_at_epoch_ms": 1798804864000,
- "current_updated_at": "2027-01-01T21:30:48+09:00",
- "current_updated_at_epoch_ms": 1798806648000,
+ "generated_at": "2027-01-01T21:32:27+09:00",
+ "generated_at_epoch_ms": 1798806747000,
  "point": {
   "id": "rumoi",
   "name": "留萌",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -5.1,
-  "apparent_temp_c": -14.0,
+  "apparent_temp_c": -14.2,
   "weather_code": 85,
   "wind_speed_kmh": 53.3,
   "wind_direction_deg": 270.0,
   "humidity_pct": 84,
-  "pressure_hpa": 984.4,
-  "dew_point_c": -7.2,
+  "pressure_hpa": 984.7,
+  "dew_point_c": -7.6,
   "observed_at": "2027-01-01T21:20:00+09:00",
   "amedas_station_code": "13277",
   "field_sources": {
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "012020",
   "area_name": "留萌地方",
-  "issued_at": "2027-01-01T16:57:00+09:00",
+  "issued_at": "2027-01-01T21:21:00+09:00",
   "office": "旭川地方気象台",
-  "headline": "留萌地方では、暴風雪に警戒してください。上川・留萌地方では、高波に警戒してください。",
+  "headline": "留萌地方では、暴風雪に警戒してください。上川地方では、大雪に警戒してください。上川・留萌地方では、高波に警戒してください。",
   "items": [
    {
     "name": "暴風雪警報",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T21:01:04+09:00",
- "generated_at_epoch_ms": 1798804864000,
- "current_updated_at": "2027-01-01T21:30:48+09:00",
- "current_updated_at_epoch_ms": 1798806648000,
+ "generated_at": "2027-01-01T21:32:27+09:00",
+ "generated_at_epoch_ms": 1798806747000,
  "point": {
   "id": "okinawashi",
   "name": "沖縄",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 13.6,
-  "apparent_temp_c": 8.7,
+  "apparent_temp_c": 9.0,
   "weather_code": 3,
   "wind_speed_kmh": 17.3,
   "wind_direction_deg": 0.0,
   "humidity_pct": 62,
-  "pressure_hpa": 1023.9,
-  "dew_point_c": 6.6,
+  "pressure_hpa": 1024.0,
+  "dew_point_c": 6.3,
   "observed_at": "2027-01-01T21:20:00+09:00",
   "amedas_station_code": "91166",
   "field_sources": {
