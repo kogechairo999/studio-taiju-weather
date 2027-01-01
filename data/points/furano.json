@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:07:55+09:00",
- "generated_at_epoch_ms": 1798772875000,
- "current_updated_at": "2027-01-01T12:40:39+09:00",
- "current_updated_at_epoch_ms": 1798774839000,
+ "generated_at": "2027-01-01T12:42:53+09:00",
+ "generated_at_epoch_ms": 1798774973000,
  "point": {
   "id": "furano",
   "name": "富良野",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -0.5,
-  "apparent_temp_c": -4.0,
-  "weather_code": 73,
+  "apparent_temp_c": -4.3,
+  "weather_code": 85,
   "wind_speed_kmh": 3.2,
   "wind_direction_deg": 0.0,
   "humidity_pct": 93,
   "pressure_hpa": 984.7,
-  "dew_point_c": -2.4,
+  "dew_point_c": -2.6,
   "observed_at": "2027-01-01T12:30:00+09:00",
   "amedas_station_code": "12626",
   "field_sources": {

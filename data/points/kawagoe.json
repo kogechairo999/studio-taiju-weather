@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-01T12:07:55+09:00",
- "generated_at_epoch_ms": 1798772875000,
- "current_updated_at": "2027-01-01T12:40:39+09:00",
- "current_updated_at_epoch_ms": 1798774839000,
+ "generated_at": "2027-01-01T12:42:53+09:00",
+ "generated_at_epoch_ms": 1798774973000,
  "point": {
   "id": "kawagoe",
   "name": "川越",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 13.9,
-  "apparent_temp_c": 11.6,
+  "apparent_temp_c": 10.4,
   "weather_code": 0,
   "wind_speed_kmh": 4.3,
   "wind_direction_deg": 315.0,
   "humidity_pct": 61,
-  "pressure_hpa": 989.5,
-  "dew_point_c": 4.0,
+  "pressure_hpa": 989.4,
+  "dew_point_c": 1.0,
   "observed_at": "2027-01-01T12:30:00+09:00",
   "amedas_station_code": "43241",
   "field_sources": {
@@ -45,9 +43,9 @@
  "warnings": {
   "area_code": "110010",
   "area_name": "南部",
-  "issued_at": "2027-01-01T10:58:00+09:00",
+  "issued_at": "2027-01-01T12:39:00+09:00",
   "office": "熊谷地方気象台",
-  "headline": "南部、北部では、強風に注意してください。埼玉県では、落雷に注意してください。",
+  "headline": "埼玉県では、強風や落雷に注意してください。",
   "items": [
    {
     "name": "雷注意報",
