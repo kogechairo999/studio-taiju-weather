@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T16:46:28+09:00",
  "generated_at_epoch_ms": 1798789588000,
+ "current_updated_at": "2027-01-01T17:05:50+09:00",
+ "current_updated_at_epoch_ms": 1798790750000,
  "point": {
   "id": "esashi",
   "name": "江差",
@@ -12,8 +14,8 @@
  },
  "sources_used": [
   "jma",
-  "met-norway",
-  "open-meteo"
+  "open-meteo",
+  "met-norway"
  ],
  "attributions": [
   "気象データ：気象庁（jma.go.jp）",
@@ -21,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -5.1,
+  "temp_c": -5.4,
   "apparent_temp_c": null,
   "weather_code": 86,
-  "wind_speed_kmh": 59.8,
+  "wind_speed_kmh": 55.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 72,
+  "humidity_pct": 82,
   "pressure_hpa": 993.5,
   "dew_point_c": null,
-  "observed_at": "2027-01-01T16:30:00+09:00",
+  "observed_at": "2027-01-01T16:50:00+09:00",
   "amedas_station_code": "24217",
   "field_sources": {
    "temp_c": "jma",

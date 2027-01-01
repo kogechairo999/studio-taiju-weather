@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T16:46:28+09:00",
  "generated_at_epoch_ms": 1798789588000,
+ "current_updated_at": "2027-01-01T17:05:50+09:00",
+ "current_updated_at_epoch_ms": 1798790750000,
  "point": {
   "id": "ajigasawa",
   "name": "鰺ケ沢",
@@ -19,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.3,
+  "temp_c": -4.2,
   "apparent_temp_c": -15.0,
   "weather_code": 73,
-  "wind_speed_kmh": 30.6,
+  "wind_speed_kmh": 32.8,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 75,
+  "humidity_pct": 56,
   "pressure_hpa": 998.0,
   "dew_point_c": -5.9,
-  "observed_at": "2027-01-01T16:30:00+09:00",
+  "observed_at": "2027-01-01T16:50:00+09:00",
   "amedas_station_code": "31366",
   "field_sources": {
    "temp_c": "jma",
