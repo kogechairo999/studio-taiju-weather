@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T08:53:06+09:00",
  "generated_at_epoch_ms": 1798761186000,
- "current_updated_at": "2027-01-01T16:10:55+09:00",
- "current_updated_at_epoch_ms": 1798787455000,
+ "current_updated_at": "2027-01-01T16:20:38+09:00",
+ "current_updated_at_epoch_ms": 1798788038000,
  "point": {
   "id": "wadayama",
   "name": "和田山",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 0.5,
+  "temp_c": 0.7,
   "apparent_temp_c": 0.2,
   "weather_code": 1,
-  "wind_speed_kmh": 6.8,
+  "wind_speed_kmh": 6.1,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 94,
+  "humidity_pct": 93,
   "pressure_hpa": 1004.8,
   "dew_point_c": -2.7,
-  "observed_at": "2027-01-01T16:00:00+09:00",
+  "observed_at": "2027-01-01T16:10:00+09:00",
   "amedas_station_code": "63121",
   "field_sources": {
    "temp_c": "jma",
