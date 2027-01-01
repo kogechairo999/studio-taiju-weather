@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T03:00:50+09:00",
  "generated_at_epoch_ms": 1798826450000,
- "current_updated_at": "2027-01-02T03:50:36+09:00",
- "current_updated_at_epoch_ms": 1798829436000,
+ "current_updated_at": "2027-01-02T03:58:39+09:00",
+ "current_updated_at_epoch_ms": 1798829919000,
  "point": {
   "id": "soja",
   "name": "総社",
@@ -29,7 +29,7 @@
   "humidity_pct": 76,
   "pressure_hpa": 1017.7,
   "dew_point_c": -5.0,
-  "observed_at": "2027-01-02T03:40:00+09:00",
+  "observed_at": "2027-01-02T03:50:00+09:00",
   "amedas_station_code": "66446",
   "field_sources": {
    "temp_c": "jma",
