@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:22:20+09:00",
- "generated_at_epoch_ms": 1798834940000,
- "current_updated_at": "2027-01-02T05:40:44+09:00",
- "current_updated_at_epoch_ms": 1798836044000,
+ "generated_at": "2027-01-02T05:47:00+09:00",
+ "generated_at_epoch_ms": 1798836420000,
  "point": {
   "id": "matsuyama",
   "name": "松山",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 3.2,
-  "apparent_temp_c": -2.6,
+  "apparent_temp_c": -2.5,
   "weather_code": 2,
-  "wind_speed_kmh": 12.6,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 57,
-  "pressure_hpa": 1020.3,
-  "dew_point_c": -3.6,
-  "observed_at": "2027-01-02T05:30:00+09:00",
+  "humidity_pct": 58,
+  "pressure_hpa": 1020.4,
+  "dew_point_c": -4.1,
+  "observed_at": "2027-01-02T05:40:00+09:00",
   "amedas_station_code": "73166",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "380010",
   "area_name": "中予",
-  "issued_at": "2027-01-02T04:59:00+09:00",
+  "issued_at": "2027-01-02T05:31:00+09:00",
   "office": "松山地方気象台",
   "headline": "愛媛県では、強風や高波に注意してください。",
   "items": [

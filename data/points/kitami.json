@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T05:22:20+09:00",
- "generated_at_epoch_ms": 1798834940000,
- "current_updated_at": "2027-01-02T05:40:44+09:00",
- "current_updated_at_epoch_ms": 1798836044000,
+ "generated_at": "2027-01-02T05:47:00+09:00",
+ "generated_at_epoch_ms": 1798836420000,
  "point": {
   "id": "kitami",
   "name": "北見",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -5.7,
-  "apparent_temp_c": -14.2,
+  "apparent_temp_c": -14.0,
   "weather_code": 3,
-  "wind_speed_kmh": 32.0,
+  "wind_speed_kmh": 33.1,
   "wind_direction_deg": 225.0,
-  "humidity_pct": 42,
-  "pressure_hpa": 977.6,
+  "humidity_pct": 41,
+  "pressure_hpa": 977.4,
   "dew_point_c": -13.6,
-  "observed_at": "2027-01-02T05:30:00+09:00",
+  "observed_at": "2027-01-02T05:40:00+09:00",
   "amedas_station_code": "17521",
   "field_sources": {
    "temp_c": "jma",
