@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-01T09:00:53+09:00",
  "generated_at_epoch_ms": 1798761653000,
- "current_updated_at": "2027-01-01T09:50:41+09:00",
- "current_updated_at_epoch_ms": 1798764641000,
+ "current_updated_at": "2027-01-01T10:00:58+09:00",
+ "current_updated_at_epoch_ms": 1798765258000,
  "point": {
   "id": "tanabe",
   "name": "田辺",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 10.9,
+  "temp_c": 10.3,
   "apparent_temp_c": 5.8,
   "weather_code": 2,
   "wind_speed_kmh": 39.6,
@@ -29,7 +29,7 @@
   "humidity_pct": 72,
   "pressure_hpa": 1003.4,
   "dew_point_c": 5.9,
-  "observed_at": "2027-01-01T09:40:00+09:00",
+  "observed_at": "2027-01-01T09:50:00+09:00",
   "amedas_station_code": "65288",
   "field_sources": {
    "temp_c": "jma",
