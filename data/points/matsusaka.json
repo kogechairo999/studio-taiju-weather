@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T03:00:50+09:00",
  "generated_at_epoch_ms": 1798826450000,
+ "current_updated_at": "2027-01-02T03:04:22+09:00",
+ "current_updated_at_epoch_ms": 1798826662000,
  "point": {
   "id": "matsusaka",
   "name": "松阪",
