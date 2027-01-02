@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T19:00:48+09:00",
- "generated_at_epoch_ms": 1798884048000,
- "current_updated_at": "2027-01-02T19:50:36+09:00",
- "current_updated_at_epoch_ms": 1798887036000,
+ "generated_at": "2027-01-02T20:00:49+09:00",
+ "generated_at_epoch_ms": 1798887649000,
  "point": {
   "id": "nobeoka",
   "name": "延岡",
@@ -24,12 +22,12 @@
   "temp_c": 6.2,
   "apparent_temp_c": 3.9,
   "weather_code": 1,
-  "wind_speed_kmh": 17.6,
+  "wind_speed_kmh": 12.2,
   "wind_direction_deg": 270.0,
   "humidity_pct": 61,
-  "pressure_hpa": 1021.8,
-  "dew_point_c": -0.3,
-  "observed_at": "2027-01-02T19:40:00+09:00",
+  "pressure_hpa": 1022.1,
+  "dew_point_c": -0.1,
+  "observed_at": "2027-01-02T19:50:00+09:00",
   "amedas_station_code": "87141",
   "field_sources": {
    "temp_c": "jma",
@@ -1243,7 +1241,7 @@
    "wind_direction_deg": 299,
    "dew_point_c": 4.2,
    "pressure_hpa": 1024.4,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1256,7 +1254,7 @@
    "wind_direction_deg": 290,
    "dew_point_c": 4.4,
    "pressure_hpa": 1024.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"
@@ -1269,7 +1267,7 @@
    "wind_direction_deg": 283,
    "dew_point_c": 4.7,
    "pressure_hpa": 1024.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1282,7 +1280,7 @@
    "wind_direction_deg": 288,
    "dew_point_c": 4.9,
    "pressure_hpa": 1024.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -1295,7 +1293,7 @@
    "wind_direction_deg": 293,
    "dew_point_c": 4.7,
    "pressure_hpa": 1024.5,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 1,
    "source": "open-meteo"

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T19:00:48+09:00",
- "generated_at_epoch_ms": 1798884048000,
- "current_updated_at": "2027-01-02T19:50:36+09:00",
- "current_updated_at_epoch_ms": 1798887036000,
+ "generated_at": "2027-01-02T20:00:49+09:00",
+ "generated_at_epoch_ms": 1798887649000,
  "point": {
   "id": "tsu",
   "name": "津",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.3,
-  "apparent_temp_c": -2.1,
+  "temp_c": 4.2,
+  "apparent_temp_c": -2.5,
   "weather_code": 0,
-  "wind_speed_kmh": 23.4,
+  "wind_speed_kmh": 25.6,
   "wind_direction_deg": 292.5,
   "humidity_pct": 41,
-  "pressure_hpa": 1016.3,
+  "pressure_hpa": 1016.5,
   "dew_point_c": -6.0,
-  "observed_at": "2027-01-02T19:40:00+09:00",
+  "observed_at": "2027-01-02T19:50:00+09:00",
   "amedas_station_code": "53133",
   "field_sources": {
    "temp_c": "jma",
