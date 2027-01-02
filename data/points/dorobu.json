@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T21:10:34+09:00",
  "generated_at_epoch_ms": 1798891834000,
+ "current_updated_at": "2027-01-02T21:30:53+09:00",
+ "current_updated_at_epoch_ms": 1798893053000,
  "point": {
   "id": "dorobu",
   "name": "土呂部",
@@ -19,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.8,
+  "temp_c": -4.7,
   "apparent_temp_c": -8.2,
   "weather_code": 73,
   "wind_speed_kmh": 0.7,
@@ -27,7 +29,7 @@
   "humidity_pct": 95,
   "pressure_hpa": 1009.7,
   "dew_point_c": -6.7,
-  "observed_at": "2027-01-02T21:00:00+09:00",
+  "observed_at": "2027-01-02T21:20:00+09:00",
   "amedas_station_code": "41116",
   "field_sources": {
    "temp_c": "jma",

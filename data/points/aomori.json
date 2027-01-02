@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T21:00:51+09:00",
  "generated_at_epoch_ms": 1798891251000,
- "current_updated_at": "2027-01-02T21:20:51+09:00",
- "current_updated_at_epoch_ms": 1798892451000,
+ "current_updated_at": "2027-01-02T21:30:53+09:00",
+ "current_updated_at_epoch_ms": 1798893053000,
  "point": {
   "id": "aomori",
   "name": "青森",
@@ -29,7 +29,7 @@
   "humidity_pct": 82,
   "pressure_hpa": 1004.2,
   "dew_point_c": -6.7,
-  "observed_at": "2027-01-02T21:10:00+09:00",
+  "observed_at": "2027-01-02T21:20:00+09:00",
   "amedas_station_code": "31312",
   "field_sources": {
    "temp_c": "jma",
