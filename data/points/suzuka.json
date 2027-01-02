@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T11:00:50+09:00",
- "generated_at_epoch_ms": 1798855250000,
- "current_updated_at": "2027-01-02T11:50:43+09:00",
- "current_updated_at_epoch_ms": 1798858243000,
+ "generated_at": "2027-01-02T12:00:51+09:00",
+ "generated_at_epoch_ms": 1798858851000,
  "point": {
   "id": "suzuka",
   "name": "鈴鹿",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.1,
-  "apparent_temp_c": -0.9,
+  "apparent_temp_c": -0.3,
   "weather_code": 0,
-  "wind_speed_kmh": 19.1,
+  "wind_speed_kmh": 21.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 48,
-  "pressure_hpa": 1014.5,
-  "dew_point_c": -4.4,
-  "observed_at": "2027-01-02T11:40:00+09:00",
+  "humidity_pct": 46,
+  "pressure_hpa": 1013.4,
+  "dew_point_c": -4.2,
+  "observed_at": "2027-01-02T11:50:00+09:00",
   "amedas_station_code": "53061",
   "field_sources": {
    "temp_c": "jma",
@@ -801,7 +799,7 @@
    "wind_direction_deg": 270,
    "dew_point_c": -4.6,
    "pressure_hpa": 1019.8,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -814,7 +812,7 @@
    "wind_direction_deg": 271,
    "dew_point_c": -3.9,
    "pressure_hpa": 1020.6,
-   "precip_prob_pct": 2,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -827,7 +825,7 @@
    "wind_direction_deg": 273,
    "dew_point_c": -3.4,
    "pressure_hpa": 1021.0,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -840,7 +838,7 @@
    "wind_direction_deg": 274,
    "dew_point_c": -3.1,
    "pressure_hpa": 1020.8,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -853,7 +851,7 @@
    "wind_direction_deg": 277,
    "dew_point_c": -2.9,
    "pressure_hpa": 1020.3,
-   "precip_prob_pct": 6,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -866,7 +864,7 @@
    "wind_direction_deg": 279,
    "dew_point_c": -3.1,
    "pressure_hpa": 1020.2,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -879,7 +877,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -3.2,
    "pressure_hpa": 1020.3,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -892,7 +890,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -3.4,
    "pressure_hpa": 1020.8,
-   "precip_prob_pct": 16,
+   "precip_prob_pct": 14,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -905,7 +903,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -3.6,
    "pressure_hpa": 1021.3,
-   "precip_prob_pct": 14,
+   "precip_prob_pct": 13,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -918,7 +916,7 @@
    "wind_direction_deg": 275,
    "dew_point_c": -3.5,
    "pressure_hpa": 1021.9,
-   "precip_prob_pct": 10,
+   "precip_prob_pct": 9,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -944,7 +942,7 @@
    "wind_direction_deg": 205,
    "dew_point_c": -4.0,
    "pressure_hpa": 1023.3,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -957,7 +955,7 @@
    "wind_direction_deg": 203,
    "dew_point_c": -4.6,
    "pressure_hpa": 1023.9,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 3,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -970,7 +968,7 @@
    "wind_direction_deg": 216,
    "dew_point_c": -5.2,
    "pressure_hpa": 1024.5,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 2,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
@@ -983,7 +981,7 @@
    "wind_direction_deg": 237,
    "dew_point_c": -5.2,
    "pressure_hpa": 1024.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 1,
    "precip_mm": 0.0,
    "weather_code": 0,
    "source": "open-meteo"
