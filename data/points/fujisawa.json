@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T22:00:47+09:00",
  "generated_at_epoch_ms": 1798894847000,
+ "current_updated_at": "2027-01-02T22:08:26+09:00",
+ "current_updated_at_epoch_ms": 1798895306000,
  "point": {
   "id": "fujisawa",
   "name": "藤沢",
@@ -19,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 4.4,
+  "temp_c": 4.3,
   "apparent_temp_c": -0.5,
   "weather_code": 0,
   "wind_speed_kmh": 9.7,
@@ -27,7 +29,7 @@
   "humidity_pct": 42,
   "pressure_hpa": 1011.1,
   "dew_point_c": -5.0,
-  "observed_at": "2027-01-02T21:50:00+09:00",
+  "observed_at": "2027-01-02T22:00:00+09:00",
   "amedas_station_code": "46141",
   "field_sources": {
    "temp_c": "jma",

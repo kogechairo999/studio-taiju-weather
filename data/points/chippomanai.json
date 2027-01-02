@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T21:10:34+09:00",
  "generated_at_epoch_ms": 1798891834000,
- "current_updated_at": "2027-01-02T21:50:38+09:00",
- "current_updated_at_epoch_ms": 1798894238000,
+ "current_updated_at": "2027-01-02T22:08:26+09:00",
+ "current_updated_at_epoch_ms": 1798895306000,
  "point": {
   "id": "chippomanai",
   "name": "知方学",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -4.4,
+  "temp_c": -4.3,
   "apparent_temp_c": -13.6,
   "weather_code": 1,
   "wind_speed_kmh": 19.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 65,
   "pressure_hpa": 990.3,
   "dew_point_c": -9.8,
-  "observed_at": "2027-01-02T21:40:00+09:00",
+  "observed_at": "2027-01-02T22:00:00+09:00",
   "amedas_station_code": "19451",
   "field_sources": {
    "temp_c": "jma",
