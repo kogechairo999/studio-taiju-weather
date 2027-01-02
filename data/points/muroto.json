@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T18:11:49+09:00",
- "generated_at_epoch_ms": 1798881109000,
- "current_updated_at": "2027-01-02T18:50:37+09:00",
- "current_updated_at_epoch_ms": 1798883437000,
+ "generated_at": "2027-01-02T19:00:48+09:00",
+ "generated_at_epoch_ms": 1798884048000,
  "point": {
   "id": "muroto",
   "name": "室戸",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 6.6,
-  "apparent_temp_c": -1.0,
+  "apparent_temp_c": -1.2,
   "weather_code": 1,
-  "wind_speed_kmh": 28.8,
+  "wind_speed_kmh": 27.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 62,
-  "pressure_hpa": 1019.0,
+  "humidity_pct": 60,
+  "pressure_hpa": 1019.5,
   "dew_point_c": -4.3,
-  "observed_at": "2027-01-02T18:40:00+09:00",
+  "observed_at": "2027-01-02T18:50:00+09:00",
   "amedas_station_code": "74372",
   "field_sources": {
    "temp_c": "jma",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T18:11:49+09:00",
- "generated_at_epoch_ms": 1798881109000,
- "current_updated_at": "2027-01-02T18:50:37+09:00",
- "current_updated_at_epoch_ms": 1798883437000,
+ "generated_at": "2027-01-02T19:00:48+09:00",
+ "generated_at_epoch_ms": 1798884048000,
  "point": {
   "id": "kitami",
   "name": "北見",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.4,
-  "apparent_temp_c": -10.5,
+  "temp_c": -2.5,
+  "apparent_temp_c": -10.3,
   "weather_code": 2,
-  "wind_speed_kmh": 30.6,
+  "wind_speed_kmh": 29.5,
   "wind_direction_deg": 292.5,
   "humidity_pct": 49,
-  "pressure_hpa": 988.0,
-  "dew_point_c": -10.2,
-  "observed_at": "2027-01-02T18:40:00+09:00",
+  "pressure_hpa": 988.4,
+  "dew_point_c": -9.7,
+  "observed_at": "2027-01-02T18:50:00+09:00",
   "amedas_station_code": "17521",
   "field_sources": {
    "temp_c": "jma",
@@ -44,18 +42,11 @@
  },
  "warnings": {
   "area_code": "013020",
-  "area_name": "北見地方",
-  "issued_at": "2027-01-02T16:57:00+09:00",
-  "office": "網走地方気象台",
-  "headline": "網走地方の海上では、暴風に警戒してください。網走、紋別地方では、高波に警戒してください。",
-  "items": [
-   {
-    "name": "強風注意報",
-    "code": "15",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"
