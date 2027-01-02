@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T15:10:49+09:00",
  "generated_at_epoch_ms": 1798870249000,
- "current_updated_at": "2027-01-02T15:30:59+09:00",
- "current_updated_at_epoch_ms": 1798871459000,
+ "current_updated_at": "2027-01-02T15:40:36+09:00",
+ "current_updated_at_epoch_ms": 1798872036000,
  "point": {
   "id": "sakaino",
   "name": "境野",
@@ -29,7 +29,7 @@
   "humidity_pct": 43,
   "pressure_hpa": 984.5,
   "dew_point_c": -10.9,
-  "observed_at": "2027-01-02T15:20:00+09:00",
+  "observed_at": "2027-01-02T15:30:00+09:00",
   "amedas_station_code": "17607",
   "field_sources": {
    "temp_c": "jma",
