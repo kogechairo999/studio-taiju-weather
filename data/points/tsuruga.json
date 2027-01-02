@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "tsuruga",
   "name": "敦賀",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.5,
-  "apparent_temp_c": -2.1,
+  "apparent_temp_c": -2.2,
   "weather_code": 53,
   "wind_speed_kmh": 14.0,
   "wind_direction_deg": 292.5,
   "humidity_pct": 93,
   "pressure_hpa": 1014.2,
-  "dew_point_c": 0.1,
+  "dew_point_c": 0.4,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "57248",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "180020",
   "area_name": "嶺南",
-  "issued_at": "2027-01-02T08:14:00+09:00",
+  "issued_at": "2027-01-02T10:11:00+09:00",
   "office": "福井地方気象台",
   "headline": "嶺北では、大雪に警戒してください。福井県では、高波に警戒してください。",
   "items": [

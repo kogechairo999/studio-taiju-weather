@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "setana",
   "name": "せたな",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.0,
-  "apparent_temp_c": -16.5,
+  "apparent_temp_c": -16.3,
   "weather_code": 71,
   "wind_speed_kmh": 39.6,
   "wind_direction_deg": 270.0,
   "humidity_pct": 64,
-  "pressure_hpa": 1000.0,
-  "dew_point_c": -10.4,
+  "pressure_hpa": 999.8,
+  "dew_point_c": -10.3,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "24041",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "017020",
   "area_name": "檜山地方",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T10:22:00+09:00",
   "office": "函館地方気象台",
   "headline": "渡島・檜山地方では、暴風雪や高波に警戒してください。",
   "items": [
@@ -60,14 +58,6 @@
     "code": "07",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
    }
   ],
   "source": "jma-warning",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "iwaki",
   "name": "いわき",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 6.7,
-  "apparent_temp_c": 0.9,
+  "apparent_temp_c": 0.7,
   "weather_code": 0,
   "wind_speed_kmh": 21.6,
   "wind_direction_deg": 202.5,
   "humidity_pct": 35,
-  "pressure_hpa": 1004.9,
-  "dew_point_c": -7.4,
+  "pressure_hpa": 1004.8,
+  "dew_point_c": -4.8,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "36846",
   "field_sources": {

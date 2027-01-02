@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "saku",
   "name": "佐久",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.3,
-  "apparent_temp_c": -5.8,
+  "apparent_temp_c": -5.3,
   "weather_code": 1,
   "wind_speed_kmh": 14.4,
   "wind_direction_deg": 270.0,
   "humidity_pct": 46,
-  "pressure_hpa": 1008.0,
-  "dew_point_c": -8.9,
+  "pressure_hpa": 1007.5,
+  "dew_point_c": -8.7,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "48386",
   "field_sources": {
@@ -44,11 +42,26 @@
  },
  "warnings": {
   "area_code": "200020",
-  "area_name": null,
-  "issued_at": null,
-  "office": null,
-  "headline": null,
-  "items": [],
+  "area_name": "中部",
+  "issued_at": "2027-01-02T10:21:00+09:00",
+  "office": "長野地方気象台",
+  "headline": "北部では、大雪に警戒してください。",
+  "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
+   {
+    "name": "なだれ注意報",
+    "code": "22",
+    "status": "発表",
+    "notes": []
+   }
+  ],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

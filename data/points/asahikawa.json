@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "asahikawa",
   "name": "旭川",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.7,
-  "apparent_temp_c": -12.0,
+  "apparent_temp_c": -11.6,
   "weather_code": 71,
   "wind_speed_kmh": 25.9,
   "wind_direction_deg": 202.5,
   "humidity_pct": 79,
-  "pressure_hpa": 990.0,
-  "dew_point_c": -10.5,
+  "pressure_hpa": 989.9,
+  "dew_point_c": -10.2,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "12442",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "012010",
   "area_name": "上川地方",
-  "issued_at": "2027-01-02T08:02:00+09:00",
+  "issued_at": "2027-01-02T10:21:00+09:00",
   "office": "旭川地方気象台",
   "headline": "留萌地方では、暴風雪に警戒してください。上川地方では、大雪に警戒してください。上川・留萌地方では、高波に警戒してください。",
   "items": [
@@ -62,14 +60,6 @@
     "code": "13",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
    },
    {
     "name": "なだれ注意報",

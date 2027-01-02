@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "muroran",
   "name": "室蘭",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -6.1,
-  "apparent_temp_c": -17.6,
+  "apparent_temp_c": -17.5,
   "weather_code": 71,
   "wind_speed_kmh": 51.8,
   "wind_direction_deg": 292.5,
   "humidity_pct": 66,
-  "pressure_hpa": 997.1,
-  "dew_point_c": -8.4,
+  "pressure_hpa": 997.0,
+  "dew_point_c": -8.3,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "21323",
   "field_sources": {
@@ -45,24 +43,10 @@
  "warnings": {
   "area_code": "015010",
   "area_name": "胆振地方",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T10:08:00+09:00",
   "office": "室蘭地方気象台",
-  "headline": "胆振・日高地方では、暴風雪に警戒してください。日高地方では、高波に警戒してください。",
+  "headline": "日高地方では、暴風雪や高波に警戒してください。",
   "items": [
-   {
-    "name": "暴風雪警報",
-    "code": "02",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "雷注意報",
-    "code": "14",
-    "status": "継続",
-    "notes": [
-     "突風"
-    ]
-   },
    {
     "name": "波浪注意報",
     "code": "16",

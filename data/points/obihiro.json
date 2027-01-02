@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": -5.2,
-  "apparent_temp_c": -16.0,
+  "apparent_temp_c": -15.8,
   "weather_code": 2,
   "wind_speed_kmh": 37.1,
   "wind_direction_deg": 292.5,
   "humidity_pct": 48,
-  "pressure_hpa": 985.9,
-  "dew_point_c": -13.9,
+  "pressure_hpa": 985.7,
+  "dew_point_c": -13.5,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "20432",
   "field_sources": {
@@ -44,24 +42,11 @@
  },
  "warnings": {
   "area_code": "014030",
-  "area_name": "十勝地方",
-  "issued_at": "2027-01-02T04:58:00+09:00",
-  "office": "帯広測候所",
-  "headline": "十勝地方の海上では、暴風に警戒してください。十勝地方では、高波に警戒してください。",
-  "items": [
-   {
-    "name": "暴風警報",
-    "code": "05",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "波浪警報",
-    "code": "07",
-    "status": "継続",
-    "notes": []
-   }
-  ],
+  "area_name": null,
+  "issued_at": null,
+  "office": null,
+  "headline": null,
+  "items": [],
   "source": "jma-warning",
   "carried_over": false,
   "note": "気象庁が発表した警報・注意報を、一次細分区域ごとに切り出して表示しています（編集：Studio Taiju）"

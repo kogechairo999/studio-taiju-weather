@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "ono-fukui",
   "name": "大野",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.5,
-  "apparent_temp_c": -1.8,
-  "weather_code": 51,
+  "apparent_temp_c": -1.9,
+  "weather_code": 55,
   "wind_speed_kmh": 11.9,
   "wind_direction_deg": 292.5,
   "humidity_pct": 82,
-  "pressure_hpa": 1013.0,
-  "dew_point_c": -1.0,
+  "pressure_hpa": 1012.9,
+  "dew_point_c": -0.3,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "57121",
   "field_sources": {
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "180010",
   "area_name": "嶺北",
-  "issued_at": "2027-01-02T08:14:00+09:00",
+  "issued_at": "2027-01-02T10:11:00+09:00",
   "office": "福井地方気象台",
   "headline": "嶺北では、大雪に警戒してください。福井県では、高波に警戒してください。",
   "items": [
@@ -77,6 +75,12 @@
      "竜巻",
      "ひょう"
     ]
+   },
+   {
+    "name": "なだれ注意報",
+    "code": "22",
+    "status": "発表",
+    "notes": []
    },
    {
     "name": "着雪注意報",

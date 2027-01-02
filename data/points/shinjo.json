@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": -2.2,
-  "apparent_temp_c": -7.0,
+  "apparent_temp_c": -6.9,
   "weather_code": 73,
   "wind_speed_kmh": 14.8,
   "wind_direction_deg": 315.0,
   "humidity_pct": 91,
-  "pressure_hpa": 1005.9,
+  "pressure_hpa": 1005.4,
   "dew_point_c": -4.2,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "35162",

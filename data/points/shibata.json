@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 0.6,
-  "apparent_temp_c": -3.9,
+  "apparent_temp_c": -4.1,
   "weather_code": 53,
   "wind_speed_kmh": 37.4,
   "wind_direction_deg": 315.0,
   "humidity_pct": 82,
-  "pressure_hpa": 1007.3,
-  "dew_point_c": -1.0,
+  "pressure_hpa": 1007.2,
+  "dew_point_c": -1.2,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
@@ -45,23 +43,23 @@
  "warnings": {
   "area_code": "150010",
   "area_name": "下越",
-  "issued_at": "2027-01-02T06:12:00+09:00",
+  "issued_at": "2027-01-02T10:14:00+09:00",
   "office": "新潟地方気象台",
-  "headline": "下越、佐渡では、高波に警戒してください。",
+  "headline": "下越、中越では、大雪に警戒してください。下越、佐渡では、高波に警戒してください。",
   "items": [
+   {
+    "name": "大雪警報",
+    "code": "06",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "波浪警報",
     "code": "07",
     "status": "継続",
     "notes": []
-   },
-   {
-    "name": "大雪注意報",
-    "code": "12",
-    "status": "継続",
-    "notes": [
-     "降雪による交通障害"
-    ]
    },
    {
     "name": "風雪注意報",

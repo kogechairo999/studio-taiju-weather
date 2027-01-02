@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:00:52+09:00",
- "generated_at_epoch_ms": 1798851652000,
- "current_updated_at": "2027-01-02T10:30:49+09:00",
- "current_updated_at_epoch_ms": 1798853449000,
+ "generated_at": "2027-01-02T10:31:27+09:00",
+ "generated_at_epoch_ms": 1798853487000,
  "point": {
   "id": "gobo",
   "name": "御坊",
@@ -22,12 +20,12 @@
  ],
  "current": {
   "temp_c": 5.4,
-  "apparent_temp_c": 0.1,
+  "apparent_temp_c": 0.4,
   "weather_code": 1,
   "wind_speed_kmh": 19.1,
   "wind_direction_deg": 292.5,
   "humidity_pct": 51,
-  "pressure_hpa": 1018.7,
+  "pressure_hpa": 1018.4,
   "dew_point_c": -1.6,
   "observed_at": "2027-01-02T10:20:00+09:00",
   "amedas_station_code": "65201",
