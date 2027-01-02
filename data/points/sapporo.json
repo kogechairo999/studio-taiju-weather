@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T13:05:25+09:00",
  "generated_at_epoch_ms": 1798862725000,
- "current_updated_at": "2027-01-02T13:40:37+09:00",
- "current_updated_at_epoch_ms": 1798864837000,
+ "current_updated_at": "2027-01-02T13:50:40+09:00",
+ "current_updated_at_epoch_ms": 1798865440000,
  "point": {
   "id": "sapporo",
   "name": "札幌",
@@ -23,15 +23,15 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": -4.1,
+  "temp_c": -4.0,
   "apparent_temp_c": null,
   "weather_code": 2,
-  "wind_speed_kmh": 15.8,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 43,
+  "wind_speed_kmh": 13.3,
+  "wind_direction_deg": 247.5,
+  "humidity_pct": 42,
   "pressure_hpa": 993.2,
   "dew_point_c": null,
-  "observed_at": "2027-01-02T13:30:00+09:00",
+  "observed_at": "2027-01-02T13:40:00+09:00",
   "amedas_station_code": "14163",
   "field_sources": {
    "temp_c": "jma",
