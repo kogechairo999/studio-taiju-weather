@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T18:10:54+09:00",
- "generated_at_epoch_ms": 1798881054000,
- "current_updated_at": "2027-01-02T21:20:51+09:00",
- "current_updated_at_epoch_ms": 1798892451000,
+ "generated_at": "2027-01-02T21:10:34+09:00",
+ "generated_at_epoch_ms": 1798891834000,
  "point": {
   "id": "shiranuka",
   "name": "白糠",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -4.2,
-  "apparent_temp_c": -13.5,
+  "apparent_temp_c": -13.3,
   "weather_code": 3,
-  "wind_speed_kmh": 9.4,
-  "wind_direction_deg": 292.5,
+  "wind_speed_kmh": 9.7,
+  "wind_direction_deg": 270.0,
   "humidity_pct": 54,
-  "pressure_hpa": 989.5,
-  "dew_point_c": -10.8,
-  "observed_at": "2027-01-02T21:10:00+09:00",
+  "pressure_hpa": 990.3,
+  "dew_point_c": -10.4,
+  "observed_at": "2027-01-02T21:00:00+09:00",
   "amedas_station_code": "19416",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "014020",
   "area_name": "釧路地方",
-  "issued_at": "2027-01-02T16:57:00+09:00",
+  "issued_at": "2027-01-02T18:32:00+09:00",
   "office": "釧路地方気象台",
   "headline": "根室地方では、暴風雪や高波に警戒してください。",
   "items": [
@@ -304,7 +302,7 @@
    "temp_min_c": -15.7,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 2.0,
+   "uv_index_max": 2.1,
    "wind_speed_max_kmh": 11.6,
    "humidity_avg_pct": 68,
    "jma_weather_code": null,
@@ -360,7 +358,7 @@
    "temp_min_c": -14.0,
    "precip_prob_max_pct": 30,
    "precip_sum_mm": 0.0,
-   "uv_index_max": 2.1,
+   "uv_index_max": 2.2,
    "wind_speed_max_kmh": 8.9,
    "humidity_avg_pct": 71,
    "jma_weather_code": null,
@@ -534,7 +532,7 @@
    "wind_direction_deg": 270,
    "dew_point_c": -12.0,
    "pressure_hpa": 983.2,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 0,
    "precip_mm": 0.0,
    "weather_code": 2,
    "source": "open-meteo"
@@ -560,7 +558,7 @@
    "wind_direction_deg": 280,
    "dew_point_c": -11.8,
    "pressure_hpa": 983.8,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 13,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -573,7 +571,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -11.2,
    "pressure_hpa": 984.8,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 28,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -586,7 +584,7 @@
    "wind_direction_deg": 281,
    "dew_point_c": -11.1,
    "pressure_hpa": 986.3,
-   "precip_prob_pct": 4,
+   "precip_prob_pct": 37,
    "precip_mm": 0.1,
    "weather_code": 71,
    "source": "open-meteo"
@@ -599,7 +597,7 @@
    "wind_direction_deg": 280,
    "dew_point_c": -11.0,
    "pressure_hpa": 987.6,
-   "precip_prob_pct": 3,
+   "precip_prob_pct": 34,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -612,7 +610,7 @@
    "wind_direction_deg": 278,
    "dew_point_c": -10.8,
    "pressure_hpa": 988.7,
-   "precip_prob_pct": 1,
+   "precip_prob_pct": 25,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -625,7 +623,7 @@
    "wind_direction_deg": 271,
    "dew_point_c": -10.8,
    "pressure_hpa": 989.5,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 16,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -638,7 +636,7 @@
    "wind_direction_deg": 271,
    "dew_point_c": -10.7,
    "pressure_hpa": 989.7,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 10,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
@@ -651,7 +649,7 @@
    "wind_direction_deg": 272,
    "dew_point_c": -10.6,
    "pressure_hpa": 989.8,
-   "precip_prob_pct": 0,
+   "precip_prob_pct": 4,
    "precip_mm": 0.0,
    "weather_code": 3,
    "source": "open-meteo"
