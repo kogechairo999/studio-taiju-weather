@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T14:00:49+09:00",
  "generated_at_epoch_ms": 1798866049000,
- "current_updated_at": "2027-01-02T14:40:37+09:00",
- "current_updated_at_epoch_ms": 1798868437000,
+ "current_updated_at": "2027-01-02T14:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798869037000,
  "point": {
   "id": "ise",
   "name": "伊勢",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.3,
+  "temp_c": 7.4,
   "apparent_temp_c": 0.1,
   "weather_code": 1,
-  "wind_speed_kmh": 29.9,
+  "wind_speed_kmh": 23.0,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 38,
+  "humidity_pct": 39,
   "pressure_hpa": 1013.5,
   "dew_point_c": -3.7,
-  "observed_at": "2027-01-02T14:30:00+09:00",
+  "observed_at": "2027-01-02T14:40:00+09:00",
   "amedas_station_code": "53196",
   "field_sources": {
    "temp_c": "jma",
