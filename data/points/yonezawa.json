@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T21:00:51+09:00",
- "generated_at_epoch_ms": 1798891251000,
- "current_updated_at": "2027-01-02T21:50:38+09:00",
- "current_updated_at_epoch_ms": 1798894238000,
+ "generated_at": "2027-01-02T22:00:47+09:00",
+ "generated_at_epoch_ms": 1798894847000,
  "point": {
   "id": "yonezawa",
   "name": "米沢",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.2,
-  "apparent_temp_c": -5.7,
+  "apparent_temp_c": -5.8,
   "weather_code": 73,
-  "wind_speed_kmh": 1.4,
-  "wind_direction_deg": 157.5,
+  "wind_speed_kmh": 1.8,
+  "wind_direction_deg": 112.5,
   "humidity_pct": 100,
-  "pressure_hpa": 1008.4,
+  "pressure_hpa": 1008.6,
   "dew_point_c": -3.2,
-  "observed_at": "2027-01-02T21:40:00+09:00",
+  "observed_at": "2027-01-02T21:50:00+09:00",
   "amedas_station_code": "35552",
   "field_sources": {
    "temp_c": "jma",
@@ -45,13 +43,13 @@
  "warnings": {
   "area_code": "060020",
   "area_name": "置賜",
-  "issued_at": "2027-01-02T16:57:00+09:00",
+  "issued_at": "2027-01-02T21:41:00+09:00",
   "office": "山形地方気象台",
-  "headline": "庄内では、暴風雪に警戒してください。山形県では、高波に警戒してください。",
+  "headline": "山形県の海上では、暴風雪に警戒してください。置賜では、大雪に警戒してください。山形県では、高波に警戒してください。",
   "items": [
    {
-    "name": "大雪注意報",
-    "code": "12",
+    "name": "大雪警報",
+    "code": "06",
     "status": "継続",
     "notes": [
      "降雪による交通障害"
@@ -246,13 +244,13 @@
   {
    "date": "2027-01-05",
    "weather_code": 73,
-   "temp_max_c": 0.4,
-   "temp_min_c": -6.7,
+   "temp_max_c": -0.0,
+   "temp_min_c": -7.7,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 5.2,
+   "precip_sum_mm": 4.7,
    "uv_index_max": 3.2,
-   "wind_speed_max_kmh": 10.4,
-   "humidity_avg_pct": 87,
+   "wind_speed_max_kmh": 9.7,
+   "humidity_avg_pct": 86,
    "jma_weather_code": null,
    "sunrise": "2027-01-05T06:55",
    "sunset": "2027-01-05T16:33",
@@ -268,19 +266,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -1.6,
-   "temp_min_prev_diff_c": -4.7
+   "temp_max_prev_diff_c": -2.0,
+   "temp_min_prev_diff_c": -5.7
   },
   {
    "date": "2027-01-06",
    "weather_code": 85,
-   "temp_max_c": 0.6,
-   "temp_min_c": -7.7,
+   "temp_max_c": 0.1,
+   "temp_min_c": -9.7,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 3.1,
+   "precip_sum_mm": 1.3,
    "uv_index_max": 3.2,
-   "wind_speed_max_kmh": 5.6,
-   "humidity_avg_pct": 77,
+   "wind_speed_max_kmh": 6.1,
+   "humidity_avg_pct": 78,
    "jma_weather_code": null,
    "sunrise": "2027-01-06T06:55",
    "sunset": "2027-01-06T16:34",
@@ -296,18 +294,18 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.2,
-   "temp_min_prev_diff_c": -1.0
+   "temp_max_prev_diff_c": 0.1,
+   "temp_min_prev_diff_c": -2.0
   },
   {
    "date": "2027-01-07",
    "weather_code": 85,
-   "temp_max_c": 1.0,
-   "temp_min_c": -6.6,
+   "temp_max_c": 1.1,
+   "temp_min_c": -7.3,
    "precip_prob_max_pct": 80,
-   "precip_sum_mm": 2.2,
+   "precip_sum_mm": 6.7,
    "uv_index_max": 3.1,
-   "wind_speed_max_kmh": 15.7,
+   "wind_speed_max_kmh": 16.6,
    "humidity_avg_pct": 76,
    "jma_weather_code": null,
    "sunrise": "2027-01-07T06:55",
@@ -324,19 +322,19 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 0.4,
-   "temp_min_prev_diff_c": 1.1
+   "temp_max_prev_diff_c": 1.0,
+   "temp_min_prev_diff_c": 2.4
   },
   {
    "date": "2027-01-08",
-   "weather_code": 86,
-   "temp_max_c": 0.8,
-   "temp_min_c": -6.8,
+   "weather_code": 85,
+   "temp_max_c": 0.7,
+   "temp_min_c": -4.1,
    "precip_prob_max_pct": 70,
-   "precip_sum_mm": 11.1,
+   "precip_sum_mm": 9.9,
    "uv_index_max": 2.5,
-   "wind_speed_max_kmh": 16.6,
-   "humidity_avg_pct": 77,
+   "wind_speed_max_kmh": 15.5,
+   "humidity_avg_pct": 76,
    "jma_weather_code": null,
    "sunrise": "2027-01-08T06:55",
    "sunset": "2027-01-08T16:36",
@@ -352,8 +350,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -0.2,
-   "temp_min_prev_diff_c": -0.2
+   "temp_max_prev_diff_c": -0.4,
+   "temp_min_prev_diff_c": 3.2
   },
   {
    "date": "2027-01-09",
@@ -380,8 +378,8 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 2.4,
-   "temp_min_prev_diff_c": 3.4
+   "temp_max_prev_diff_c": 2.5,
+   "temp_min_prev_diff_c": 0.7
   }
  ],
  "hourly": [
