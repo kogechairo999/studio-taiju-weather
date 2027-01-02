@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T09:15:07+09:00",
  "generated_at_epoch_ms": 1798848907000,
- "current_updated_at": "2027-01-02T10:35:25+09:00",
- "current_updated_at_epoch_ms": 1798853725000,
+ "current_updated_at": "2027-01-02T10:40:55+09:00",
+ "current_updated_at_epoch_ms": 1798854055000,
  "point": {
   "id": "mukaimachi",
   "name": "向町",
@@ -31,7 +31,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1004.1,
   "dew_point_c": null,
-  "observed_at": "2027-01-02T10:20:00+09:00",
+  "observed_at": "2027-01-02T10:30:00+09:00",
   "amedas_station_code": "35176",
   "field_sources": {
    "temp_c": "jma",
