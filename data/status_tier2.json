@@ -1,8 +1,8 @@
 {
  "format_version": 1,
  "tier": "2",
- "generated_at": "2027-01-02T15:10:49+09:00",
- "generated_at_epoch_ms": 1798870249000,
+ "generated_at": "2027-01-02T16:02:54+09:00",
+ "generated_at_epoch_ms": 1798873374000,
  "run_result": "ok",
  "points_total": 521,
  "points_ok": 521,
@@ -532,7 +532,7 @@
   "natori": "ok"
  },
  "warnings": {
-  "points_active": 483,
+  "points_active": 467,
   "points_carried_over": 0,
   "fetch_failed": false,
   "failed_offices": []
@@ -551,15 +551,15 @@
   },
   "open-meteo": {
    "attempted": 521,
-   "ok": 518
+   "ok": 512
   },
   "openweather": {
    "attempted": 0,
    "ok": 0
   },
   "met-norway": {
-   "attempted": 3,
-   "ok": 3
+   "attempted": 9,
+   "ok": 9
   },
   "7timer": {
    "attempted": 0,

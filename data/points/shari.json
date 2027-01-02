@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:10:49+09:00",
- "generated_at_epoch_ms": 1798870249000,
- "current_updated_at": "2027-01-02T16:07:20+09:00",
- "current_updated_at_epoch_ms": 1798873640000,
+ "generated_at": "2027-01-02T16:02:54+09:00",
+ "generated_at_epoch_ms": 1798873374000,
  "point": {
   "id": "shari",
   "name": "斜里",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -1.9,
-  "apparent_temp_c": -11.3,
-  "weather_code": 71,
-  "wind_speed_kmh": 40.0,
-  "wind_direction_deg": 270.0,
-  "humidity_pct": 55,
-  "pressure_hpa": 982.8,
-  "dew_point_c": -7.3,
-  "observed_at": "2027-01-02T16:00:00+09:00",
+  "apparent_temp_c": -10.6,
+  "weather_code": 73,
+  "wind_speed_kmh": 44.3,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 57,
+  "pressure_hpa": 984.9,
+  "dew_point_c": -6.5,
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "17561",
   "field_sources": {
    "temp_c": "jma",
@@ -45,25 +43,19 @@
  "warnings": {
   "area_code": "013010",
   "area_name": "網走地方",
-  "issued_at": "2027-01-02T10:57:00+09:00",
+  "issued_at": "2027-01-02T15:29:00+09:00",
   "office": "網走地方気象台",
-  "headline": "北見地方では、暴風に警戒してください。網走、紋別地方では、暴風雪や高波に警戒してください。",
+  "headline": "網走地方の海上では、暴風に警戒してください。網走、紋別地方では、高波に警戒してください。",
   "items": [
    {
-    "name": "暴風雪警報",
-    "code": "02",
-    "status": "継続",
+    "name": "暴風警報",
+    "code": "05",
+    "status": "発表",
     "notes": []
    },
    {
     "name": "波浪警報",
     "code": "07",
-    "status": "継続",
-    "notes": []
-   },
-   {
-    "name": "強風注意報",
-    "code": "15",
     "status": "継続",
     "notes": []
    }

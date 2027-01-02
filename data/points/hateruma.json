@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:10:49+09:00",
- "generated_at_epoch_ms": 1798870249000,
- "current_updated_at": "2027-01-02T16:07:20+09:00",
- "current_updated_at_epoch_ms": 1798873640000,
+ "generated_at": "2027-01-02T16:02:54+09:00",
+ "generated_at_epoch_ms": 1798873374000,
  "point": {
   "id": "hateruma",
   "name": "波照間",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 16.6,
-  "apparent_temp_c": 13.7,
+  "apparent_temp_c": 13.4,
   "weather_code": 51,
-  "wind_speed_kmh": 23.4,
+  "wind_speed_kmh": 24.5,
   "wind_direction_deg": 22.5,
-  "humidity_pct": 72,
-  "pressure_hpa": 1024.6,
-  "dew_point_c": 12.4,
-  "observed_at": "2027-01-02T16:00:00+09:00",
+  "humidity_pct": 73,
+  "pressure_hpa": 1024.8,
+  "dew_point_c": 12.2,
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "94116",
   "field_sources": {
    "temp_c": "jma",
