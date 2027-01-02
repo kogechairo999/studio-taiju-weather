@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T09:15:07+09:00",
  "generated_at_epoch_ms": 1798848907000,
- "current_updated_at": "2027-01-02T11:10:36+09:00",
- "current_updated_at_epoch_ms": 1798855836000,
+ "current_updated_at": "2027-01-02T11:20:39+09:00",
+ "current_updated_at_epoch_ms": 1798856439000,
  "point": {
   "id": "yamada-36836",
   "name": "山田",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.4,
+  "temp_c": 6.8,
   "apparent_temp_c": 0.1,
   "weather_code": 0,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 337.5,
-  "humidity_pct": 32,
+  "wind_speed_kmh": 14.0,
+  "wind_direction_deg": 315.0,
+  "humidity_pct": 35,
   "pressure_hpa": 1005.4,
   "dew_point_c": -9.0,
-  "observed_at": "2027-01-02T11:00:00+09:00",
+  "observed_at": "2027-01-02T11:10:00+09:00",
   "amedas_station_code": "36836",
   "field_sources": {
    "temp_c": "jma",
