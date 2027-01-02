@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T06:10:35+09:00",
  "generated_at_epoch_ms": 1798837835000,
- "current_updated_at": "2027-01-02T09:05:46+09:00",
- "current_updated_at_epoch_ms": 1798848346000,
+ "current_updated_at": "2027-01-02T09:10:38+09:00",
+ "current_updated_at_epoch_ms": 1798848638000,
  "point": {
   "id": "kasama",
   "name": "笠間",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 2.7,
+  "temp_c": 2.9,
   "apparent_temp_c": -5.3,
   "weather_code": 0,
   "wind_speed_kmh": 5.8,
@@ -29,7 +29,7 @@
   "humidity_pct": 38,
   "pressure_hpa": 1007.9,
   "dew_point_c": -11.1,
-  "observed_at": "2027-01-02T08:50:00+09:00",
+  "observed_at": "2027-01-02T09:00:00+09:00",
   "amedas_station_code": "40191",
   "field_sources": {
    "temp_c": "jma",
