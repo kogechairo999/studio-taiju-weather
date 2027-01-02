@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "miyakojima",
   "name": "宮古島",
@@ -24,12 +22,12 @@
   "temp_c": 15.7,
   "apparent_temp_c": 13.4,
   "weather_code": 2,
-  "wind_speed_kmh": 14.4,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 0.0,
   "humidity_pct": 65,
-  "pressure_hpa": 1026.8,
+  "pressure_hpa": 1026.7,
   "dew_point_c": 9.9,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "93042",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "473000",
   "area_name": "宮古島地方",
-  "issued_at": "2027-01-02T04:59:00+09:00",
+  "issued_at": "2027-01-02T10:58:00+09:00",
   "office": "宮古島地方気象台",
   "headline": "宮古島地方では、高波に注意してください。",
   "items": [

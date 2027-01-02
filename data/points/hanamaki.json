@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "hanamaki",
   "name": "花巻",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -3.6,
+  "temp_c": -3.4,
   "apparent_temp_c": -7.9,
   "weather_code": 71,
-  "wind_speed_kmh": 14.0,
+  "wind_speed_kmh": 16.9,
   "wind_direction_deg": 292.5,
   "humidity_pct": 76,
-  "pressure_hpa": 1003.4,
-  "dew_point_c": -6.2,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "pressure_hpa": 1003.2,
+  "dew_point_c": -6.1,
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "33576",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "030010",
   "area_name": "内陸",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T10:57:00+09:00",
   "office": "盛岡地方気象台",
   "headline": "岩手県の海上では、暴風雪に警戒してください。",
   "items": [

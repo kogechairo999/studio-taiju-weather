@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "okinawashi",
   "name": "沖縄",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 14.6,
-  "apparent_temp_c": 10.8,
+  "apparent_temp_c": 10.9,
   "weather_code": 3,
-  "wind_speed_kmh": 19.4,
+  "wind_speed_kmh": 19.1,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 58,
-  "pressure_hpa": 1026.1,
+  "humidity_pct": 61,
+  "pressure_hpa": 1026.0,
   "dew_point_c": 7.0,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "91166",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "471010",
   "area_name": "本島中南部",
-  "issued_at": "2027-01-02T04:59:00+09:00",
+  "issued_at": "2027-01-02T10:59:00+09:00",
   "office": "沖縄気象台",
   "headline": "沖縄本島地方では、高波に注意してください。",
   "items": [

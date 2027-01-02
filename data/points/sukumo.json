@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "sukumo",
   "name": "宿毛",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 6.1,
-  "apparent_temp_c": 2.4,
+  "temp_c": 6.3,
+  "apparent_temp_c": 2.5,
   "weather_code": 1,
-  "wind_speed_kmh": 23.0,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 315.0,
-  "humidity_pct": 70,
-  "pressure_hpa": 1020.6,
-  "dew_point_c": -0.9,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "humidity_pct": 69,
+  "pressure_hpa": 1020.4,
+  "dew_point_c": -1.0,
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "74447",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "390030",
   "area_name": "西部",
-  "issued_at": "2027-01-02T07:06:00+09:00",
+  "issued_at": "2027-01-02T10:58:00+09:00",
   "office": "高知地方気象台",
   "headline": "高知県では、強風に注意してください。",
   "items": [

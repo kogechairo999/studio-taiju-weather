@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "tomakomai",
   "name": "苫小牧",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -5.2,
-  "apparent_temp_c": -12.0,
+  "apparent_temp_c": -11.9,
   "weather_code": 1,
-  "wind_speed_kmh": 17.6,
+  "wind_speed_kmh": 16.6,
   "wind_direction_deg": 270.0,
-  "humidity_pct": 54,
-  "pressure_hpa": 995.7,
-  "dew_point_c": -13.8,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "humidity_pct": 53,
+  "pressure_hpa": 995.6,
+  "dew_point_c": -13.7,
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "21187",
   "field_sources": {
    "temp_c": "jma",
@@ -45,10 +43,16 @@
  "warnings": {
   "area_code": "015010",
   "area_name": "胆振地方",
-  "issued_at": "2027-01-02T10:08:00+09:00",
+  "issued_at": "2027-01-02T10:57:00+09:00",
   "office": "室蘭地方気象台",
   "headline": "日高地方では、暴風雪や高波に警戒してください。",
   "items": [
+   {
+    "name": "風雪注意報",
+    "code": "13",
+    "status": "継続",
+    "notes": []
+   },
    {
     "name": "波浪注意報",
     "code": "16",

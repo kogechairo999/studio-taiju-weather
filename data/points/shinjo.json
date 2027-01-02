@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:55:03+09:00",
- "generated_at_epoch_ms": 1798854903000,
- "current_updated_at": "2027-01-02T10:56:48+09:00",
- "current_updated_at_epoch_ms": 1798855008000,
+ "generated_at": "2027-01-02T11:00:50+09:00",
+ "generated_at_epoch_ms": 1798855250000,
  "point": {
   "id": "shinjo",
   "name": "新庄",
@@ -21,15 +19,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -2.1,
-  "apparent_temp_c": -6.8,
+  "temp_c": -1.9,
+  "apparent_temp_c": -6.7,
   "weather_code": 73,
-  "wind_speed_kmh": 13.3,
-  "wind_direction_deg": 315.0,
-  "humidity_pct": 91,
-  "pressure_hpa": 1005.1,
+  "wind_speed_kmh": 11.9,
+  "wind_direction_deg": 292.5,
+  "humidity_pct": 87,
+  "pressure_hpa": 1004.9,
   "dew_point_c": -4.2,
-  "observed_at": "2027-01-02T10:40:00+09:00",
+  "observed_at": "2027-01-02T10:50:00+09:00",
   "amedas_station_code": "35162",
   "field_sources": {
    "temp_c": "jma",
@@ -45,7 +43,7 @@
  "warnings": {
   "area_code": "060040",
   "area_name": "最上",
-  "issued_at": "2027-01-02T04:58:00+09:00",
+  "issued_at": "2027-01-02T10:57:00+09:00",
   "office": "山形地方気象台",
   "headline": "庄内では、暴風雪に警戒してください。山形県では、高波に警戒してください。",
   "items": [
