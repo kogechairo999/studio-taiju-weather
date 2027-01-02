@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T16:02:54+09:00",
  "generated_at_epoch_ms": 1798873374000,
- "current_updated_at": "2027-01-02T16:50:38+09:00",
- "current_updated_at_epoch_ms": 1798876238000,
+ "current_updated_at": "2027-01-02T17:21:19+09:00",
+ "current_updated_at_epoch_ms": 1798878079000,
  "point": {
   "id": "mt-okunaka",
   "name": "奥中山",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -7.5,
+  "temp_c": -7.4,
   "apparent_temp_c": -12.8,
   "weather_code": 71,
-  "wind_speed_kmh": 9.4,
+  "wind_speed_kmh": 10.8,
   "wind_direction_deg": 247.5,
-  "humidity_pct": 91,
+  "humidity_pct": 86,
   "pressure_hpa": 1003.2,
   "dew_point_c": -10.8,
-  "observed_at": "2027-01-02T16:40:00+09:00",
+  "observed_at": "2027-01-02T17:10:00+09:00",
   "amedas_station_code": "33176",
   "field_sources": {
    "temp_c": "jma",
