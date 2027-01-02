@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T10:31:27+09:00",
- "generated_at_epoch_ms": 1798853487000,
- "current_updated_at": "2027-01-02T10:50:37+09:00",
- "current_updated_at_epoch_ms": 1798854637000,
+ "generated_at": "2027-01-02T10:55:03+09:00",
+ "generated_at_epoch_ms": 1798854903000,
  "point": {
   "id": "shibata",
   "name": "新発田",
@@ -22,13 +20,13 @@
  ],
  "current": {
   "temp_c": 1.1,
-  "apparent_temp_c": -4.1,
+  "apparent_temp_c": -4.2,
   "weather_code": 53,
   "wind_speed_kmh": 39.2,
   "wind_direction_deg": 315.0,
   "humidity_pct": 73,
-  "pressure_hpa": 1007.2,
-  "dew_point_c": -1.2,
+  "pressure_hpa": 1007.1,
+  "dew_point_c": -1.3,
   "observed_at": "2027-01-02T10:40:00+09:00",
   "amedas_station_code": "54181",
   "field_sources": {
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "150010",
   "area_name": "下越",
-  "issued_at": "2027-01-02T10:14:00+09:00",
+  "issued_at": "2027-01-02T10:46:00+09:00",
   "office": "新潟地方気象台",
-  "headline": "下越、中越では、大雪に警戒してください。下越、佐渡では、高波に警戒してください。",
+  "headline": "下越、中越では、大雪に警戒してください。新潟県では、高波に警戒してください。",
   "items": [
    {
     "name": "大雪警報",
     "code": "06",
-    "status": "発表",
+    "status": "継続",
     "notes": [
      "降雪による交通障害"
     ]
@@ -98,7 +96,7 @@
  "today": {
   "date": "2027-01-02",
   "weather_code": 75,
-  "temp_max_c": 3.0,
+  "temp_max_c": 2.0,
   "temp_min_c": 0.3,
   "precip_prob_max_pct": 90,
   "precip_sum_mm": 11.8,
@@ -120,7 +118,7 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": -4.7,
+  "temp_max_prev_diff_c": -5.7,
   "temp_min_prev_diff_c": 0.3
  },
  "tomorrow": {
@@ -148,12 +146,12 @@
    "sunrise": "open-meteo",
    "sunset": "open-meteo"
   },
-  "temp_max_prev_diff_c": 1.0,
+  "temp_max_prev_diff_c": 2.0,
   "temp_min_prev_diff_c": -0.3
  },
  "day_after_tomorrow": {
   "date": "2027-01-04",
-  "weather_code": 63,
+  "weather_code": 3,
   "temp_max_c": 4.3,
   "temp_min_c": 1.1,
   "precip_prob_max_pct": 80,
@@ -161,11 +159,11 @@
   "uv_index_max": 2.0,
   "wind_speed_max_kmh": 23.0,
   "humidity_avg_pct": 81,
-  "jma_weather_code": null,
+  "jma_weather_code": "270",
   "sunrise": "2027-01-04T06:58",
   "sunset": "2027-01-04T16:35",
   "field_sources": {
-   "weather_code": "open-meteo",
+   "weather_code": "jma",
    "temp_max_c": "open-meteo",
    "temp_min_c": "open-meteo",
    "precip_prob_max_pct": "jma",
@@ -183,7 +181,7 @@
   {
    "date": "2027-01-02",
    "weather_code": 75,
-   "temp_max_c": 3.0,
+   "temp_max_c": 2.0,
    "temp_min_c": 0.3,
    "precip_prob_max_pct": 90,
    "precip_sum_mm": 11.8,
@@ -205,7 +203,7 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": -4.7,
+   "temp_max_prev_diff_c": -5.7,
    "temp_min_prev_diff_c": 0.3
   },
   {
@@ -233,12 +231,12 @@
     "sunrise": "open-meteo",
     "sunset": "open-meteo"
    },
-   "temp_max_prev_diff_c": 1.0,
+   "temp_max_prev_diff_c": 2.0,
    "temp_min_prev_diff_c": -0.3
   },
   {
    "date": "2027-01-04",
-   "weather_code": 63,
+   "weather_code": 3,
    "temp_max_c": 4.3,
    "temp_min_c": 1.1,
    "precip_prob_max_pct": 80,
@@ -246,11 +244,11 @@
    "uv_index_max": 2.0,
    "wind_speed_max_kmh": 23.0,
    "humidity_avg_pct": 81,
-   "jma_weather_code": null,
+   "jma_weather_code": "270",
    "sunrise": "2027-01-04T06:58",
    "sunset": "2027-01-04T16:35",
    "field_sources": {
-    "weather_code": "open-meteo",
+    "weather_code": "jma",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
     "precip_prob_max_pct": "jma",
@@ -325,7 +323,7 @@
    "weather_code": 85,
    "temp_max_c": 2.1,
    "temp_min_c": -3.0,
-   "precip_prob_max_pct": 70,
+   "precip_prob_max_pct": 80,
    "precip_sum_mm": 12.7,
    "uv_index_max": 2.8,
    "wind_speed_max_kmh": 23.2,
@@ -381,7 +379,7 @@
    "weather_code": 71,
    "temp_max_c": 2.6,
    "temp_min_c": -3.1,
-   "precip_prob_max_pct": 75,
+   "precip_prob_max_pct": 70,
    "precip_sum_mm": 4.8,
    "uv_index_max": 1.8,
    "wind_speed_max_kmh": 17.1,
@@ -393,7 +391,7 @@
     "weather_code": "open-meteo",
     "temp_max_c": "open-meteo",
     "temp_min_c": "open-meteo",
-    "precip_prob_max_pct": "open-meteo",
+    "precip_prob_max_pct": "jma",
     "precip_sum_mm": "open-meteo",
     "uv_index_max": "open-meteo",
     "wind_speed_max_kmh": "open-meteo",
