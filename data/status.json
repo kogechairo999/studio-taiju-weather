@@ -1,8 +1,8 @@
 {
  "format_version": 1,
  "tier": "1",
- "generated_at": "2027-01-02T13:05:25+09:00",
- "generated_at_epoch_ms": 1798862725000,
+ "generated_at": "2027-01-02T14:00:49+09:00",
+ "generated_at_epoch_ms": 1798866049000,
  "run_result": "ok",
  "points_total": 303,
  "points_ok": 303,
@@ -333,15 +333,15 @@
   },
   "open-meteo": {
    "attempted": 303,
-   "ok": 297
+   "ok": 293
   },
   "openweather": {
    "attempted": 0,
    "ok": 0
   },
   "met-norway": {
-   "attempted": 6,
-   "ok": 6
+   "attempted": 10,
+   "ok": 10
   },
   "7timer": {
    "attempted": 0,
