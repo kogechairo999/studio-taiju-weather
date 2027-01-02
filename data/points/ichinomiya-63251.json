@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T18:10:54+09:00",
  "generated_at_epoch_ms": 1798881054000,
- "current_updated_at": "2027-01-02T19:50:36+09:00",
- "current_updated_at_epoch_ms": 1798887036000,
+ "current_updated_at": "2027-01-02T20:05:23+09:00",
+ "current_updated_at_epoch_ms": 1798887923000,
  "point": {
   "id": "ichinomiya-63251",
   "name": "一宮",
@@ -26,10 +26,10 @@
   "weather_code": 71,
   "wind_speed_kmh": 7.2,
   "wind_direction_deg": 157.5,
-  "humidity_pct": 82,
+  "humidity_pct": 81,
   "pressure_hpa": 1018.5,
   "dew_point_c": -2.9,
-  "observed_at": "2027-01-02T19:40:00+09:00",
+  "observed_at": "2027-01-02T19:50:00+09:00",
   "amedas_station_code": "63251",
   "field_sources": {
    "temp_c": "jma",
