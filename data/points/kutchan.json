@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:00:47+09:00",
- "generated_at_epoch_ms": 1798869647000,
- "current_updated_at": "2027-01-02T15:50:39+09:00",
- "current_updated_at_epoch_ms": 1798872639000,
+ "generated_at": "2027-01-02T16:00:48+09:00",
+ "generated_at_epoch_ms": 1798873248000,
  "point": {
   "id": "kutchan",
   "name": "倶知安",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -7.7,
-  "apparent_temp_c": -12.0,
-  "weather_code": 73,
+  "apparent_temp_c": -11.9,
+  "weather_code": 85,
   "wind_speed_kmh": 16.9,
   "wind_direction_deg": 202.5,
   "humidity_pct": 87,
-  "pressure_hpa": 997.0,
-  "dew_point_c": -10.1,
-  "observed_at": "2027-01-02T15:40:00+09:00",
+  "pressure_hpa": 997.7,
+  "dew_point_c": -9.2,
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "16217",
   "field_sources": {
    "temp_c": "jma",

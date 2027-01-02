@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:00:47+09:00",
- "generated_at_epoch_ms": 1798869647000,
- "current_updated_at": "2027-01-02T15:50:39+09:00",
- "current_updated_at_epoch_ms": 1798872639000,
+ "generated_at": "2027-01-02T16:00:48+09:00",
+ "generated_at_epoch_ms": 1798873248000,
  "point": {
   "id": "kawaguchi",
   "name": "川口",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 8.0,
-  "apparent_temp_c": 5.5,
+  "apparent_temp_c": 4.9,
   "weather_code": 0,
-  "wind_speed_kmh": 9.7,
+  "wind_speed_kmh": 7.2,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 31,
-  "pressure_hpa": 1005.4,
+  "humidity_pct": 30,
+  "pressure_hpa": 1006.2,
   "dew_point_c": -6.1,
-  "observed_at": "2027-01-02T15:40:00+09:00",
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "43256",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,14 @@
  "warnings": {
   "area_code": "110010",
   "area_name": "南部",
-  "issued_at": "2027-01-02T04:09:00+09:00",
+  "issued_at": "2027-01-02T15:02:00+09:00",
   "office": "熊谷地方気象台",
-  "headline": "南部、北部では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。",
+  "headline": "南部、北部では、空気の乾燥した状態が続くため、火の取り扱いに注意してください。秩父地方では、低温に注意してください。",
   "items": [
    {
     "name": "乾燥注意報",
     "code": "21",
-    "status": "発表",
+    "status": "継続",
     "notes": []
    }
   ],

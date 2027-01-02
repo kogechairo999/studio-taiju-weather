@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:00:47+09:00",
- "generated_at_epoch_ms": 1798869647000,
- "current_updated_at": "2027-01-02T15:50:39+09:00",
- "current_updated_at_epoch_ms": 1798872639000,
+ "generated_at": "2027-01-02T16:00:48+09:00",
+ "generated_at_epoch_ms": 1798873248000,
  "point": {
   "id": "monbetsu",
   "name": "紋別",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": -2.5,
-  "apparent_temp_c": -10.4,
+  "apparent_temp_c": -8.9,
   "weather_code": 73,
-  "wind_speed_kmh": 23.4,
-  "wind_direction_deg": 247.5,
-  "humidity_pct": 67,
-  "pressure_hpa": 985.1,
-  "dew_point_c": -6.6,
-  "observed_at": "2027-01-02T15:40:00+09:00",
+  "wind_speed_kmh": 27.0,
+  "wind_direction_deg": 270.0,
+  "humidity_pct": 68,
+  "pressure_hpa": 986.6,
+  "dew_point_c": -5.2,
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "17112",
   "field_sources": {
    "temp_c": "jma",
@@ -45,16 +43,10 @@
  "warnings": {
   "area_code": "013030",
   "area_name": "紋別地方",
-  "issued_at": "2027-01-02T10:57:00+09:00",
+  "issued_at": "2027-01-02T15:29:00+09:00",
   "office": "網走地方気象台",
-  "headline": "北見地方では、暴風に警戒してください。網走、紋別地方では、暴風雪や高波に警戒してください。",
+  "headline": "網走地方の海上では、暴風に警戒してください。網走、紋別地方では、高波に警戒してください。",
   "items": [
-   {
-    "name": "暴風雪警報",
-    "code": "02",
-    "status": "継続",
-    "notes": []
-   },
    {
     "name": "波浪警報",
     "code": "07",

@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T15:00:47+09:00",
- "generated_at_epoch_ms": 1798869647000,
- "current_updated_at": "2027-01-02T15:50:39+09:00",
- "current_updated_at_epoch_ms": 1798872639000,
+ "generated_at": "2027-01-02T16:00:48+09:00",
+ "generated_at_epoch_ms": 1798873248000,
  "point": {
   "id": "kumamoto",
   "name": "熊本",
@@ -23,13 +21,13 @@
  "current": {
   "temp_c": 6.7,
   "apparent_temp_c": 3.8,
-  "weather_code": 2,
-  "wind_speed_kmh": 7.9,
+  "weather_code": 3,
+  "wind_speed_kmh": 10.4,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 56,
-  "pressure_hpa": 1022.2,
-  "dew_point_c": -0.3,
-  "observed_at": "2027-01-02T15:40:00+09:00",
+  "humidity_pct": 57,
+  "pressure_hpa": 1022.4,
+  "dew_point_c": 0.2,
+  "observed_at": "2027-01-02T15:50:00+09:00",
   "amedas_station_code": "86141",
   "field_sources": {
    "temp_c": "jma",
@@ -45,14 +43,28 @@
  "warnings": {
   "area_code": "430010",
   "area_name": "熊本地方",
-  "issued_at": "2027-01-02T10:58:00+09:00",
+  "issued_at": "2027-01-02T15:47:00+09:00",
   "office": "熊本地方気象台",
-  "headline": "熊本、天草・芦北地方では、強風に注意してください。天草・芦北地方では、高波に注意してください。",
+  "headline": "熊本、天草・芦北地方では、強風に注意してください。熊本地方では、大雪や電線等への着雪に注意してください。天草・芦北地方では、高波に注意してください。",
   "items": [
+   {
+    "name": "大雪注意報",
+    "code": "12",
+    "status": "発表",
+    "notes": [
+     "降雪による交通障害"
+    ]
+   },
    {
     "name": "強風注意報",
     "code": "15",
     "status": "継続",
+    "notes": []
+   },
+   {
+    "name": "着雪注意報",
+    "code": "26",
+    "status": "発表",
     "notes": []
    }
   ],
