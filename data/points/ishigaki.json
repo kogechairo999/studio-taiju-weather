@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T09:00:54+09:00",
  "generated_at_epoch_ms": 1798848054000,
- "current_updated_at": "2027-01-02T09:40:43+09:00",
- "current_updated_at_epoch_ms": 1798850443000,
+ "current_updated_at": "2027-01-02T09:50:37+09:00",
+ "current_updated_at_epoch_ms": 1798851037000,
  "point": {
   "id": "ishigaki",
   "name": "石垣",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 16.5,
+  "temp_c": 16.6,
   "apparent_temp_c": 13.0,
   "weather_code": 2,
-  "wind_speed_kmh": 13.7,
-  "wind_direction_deg": 22.5,
+  "wind_speed_kmh": 15.8,
+  "wind_direction_deg": 0.0,
   "humidity_pct": 71,
   "pressure_hpa": 1026.4,
   "dew_point_c": 10.6,
-  "observed_at": "2027-01-02T09:30:00+09:00",
+  "observed_at": "2027-01-02T09:40:00+09:00",
   "amedas_station_code": "94081",
   "field_sources": {
    "temp_c": "jma",
