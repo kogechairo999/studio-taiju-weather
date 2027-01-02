@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T20:00:49+09:00",
  "generated_at_epoch_ms": 1798887649000,
- "current_updated_at": "2027-01-02T20:05:40+09:00",
- "current_updated_at_epoch_ms": 1798887940000,
+ "current_updated_at": "2027-01-02T20:10:37+09:00",
+ "current_updated_at_epoch_ms": 1798888237000,
  "point": {
   "id": "obihiro",
   "name": "帯広",
@@ -29,7 +29,7 @@
   "humidity_pct": 52,
   "pressure_hpa": 990.9,
   "dew_point_c": -11.0,
-  "observed_at": "2027-01-02T19:50:00+09:00",
+  "observed_at": "2027-01-02T20:00:00+09:00",
   "amedas_station_code": "20432",
   "field_sources": {
    "temp_c": "jma",
