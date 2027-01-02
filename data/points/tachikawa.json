@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T20:00:49+09:00",
  "generated_at_epoch_ms": 1798887649000,
- "current_updated_at": "2027-01-02T20:20:37+09:00",
- "current_updated_at_epoch_ms": 1798888837000,
+ "current_updated_at": "2027-01-02T20:30:47+09:00",
+ "current_updated_at_epoch_ms": 1798889447000,
  "point": {
   "id": "tachikawa",
   "name": "立川",
@@ -29,7 +29,7 @@
   "humidity_pct": 48,
   "pressure_hpa": 1009.4,
   "dew_point_c": -5.8,
-  "observed_at": "2027-01-02T20:10:00+09:00",
+  "observed_at": "2027-01-02T20:20:00+09:00",
   "amedas_station_code": "44116",
   "field_sources": {
    "temp_c": "jma",
