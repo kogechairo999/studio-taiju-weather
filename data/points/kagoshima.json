@@ -1,7 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T17:59:03+09:00",
- "generated_at_epoch_ms": 1798880343000,
+ "generated_at": "2027-01-02T18:11:49+09:00",
+ "generated_at_epoch_ms": 1798881109000,
  "point": {
   "id": "kagoshima",
   "name": "鹿児島",
@@ -19,7 +19,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 7.1,
+  "temp_c": 7.0,
   "apparent_temp_c": 5.3,
   "weather_code": 2,
   "wind_speed_kmh": 7.9,
@@ -27,7 +27,7 @@
   "humidity_pct": 83,
   "pressure_hpa": 1022.6,
   "dew_point_c": 4.5,
-  "observed_at": "2027-01-02T17:50:00+09:00",
+  "observed_at": "2027-01-02T18:00:00+09:00",
   "amedas_station_code": "88317",
   "field_sources": {
    "temp_c": "jma",
