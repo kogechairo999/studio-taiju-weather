@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T12:00:51+09:00",
  "generated_at_epoch_ms": 1798858851000,
- "current_updated_at": "2027-01-02T12:20:42+09:00",
- "current_updated_at_epoch_ms": 1798860042000,
+ "current_updated_at": "2027-01-02T12:30:50+09:00",
+ "current_updated_at_epoch_ms": 1798860650000,
  "point": {
   "id": "hinokage",
   "name": "日之影",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": 3.4,
+  "temp_c": 3.5,
   "apparent_temp_c": -0.6,
   "weather_code": 1,
-  "wind_speed_kmh": 15.5,
+  "wind_speed_kmh": 13.7,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 65,
+  "humidity_pct": 64,
   "pressure_hpa": 1021.1,
   "dew_point_c": -2.7,
-  "observed_at": "2027-01-02T12:10:00+09:00",
+  "observed_at": "2027-01-02T12:20:00+09:00",
   "amedas_station_code": "87041",
   "field_sources": {
    "temp_c": "jma",
