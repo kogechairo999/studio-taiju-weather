@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T16:02:54+09:00",
  "generated_at_epoch_ms": 1798873374000,
- "current_updated_at": "2027-01-02T16:10:36+09:00",
- "current_updated_at_epoch_ms": 1798873836000,
+ "current_updated_at": "2027-01-02T16:20:38+09:00",
+ "current_updated_at_epoch_ms": 1798874438000,
  "point": {
   "id": "iiyama",
   "name": "飯山",
@@ -29,7 +29,7 @@
   "humidity_pct": 100,
   "pressure_hpa": 1009.1,
   "dew_point_c": -1.2,
-  "observed_at": "2027-01-02T16:00:00+09:00",
+  "observed_at": "2027-01-02T16:10:00+09:00",
   "amedas_station_code": "48066",
   "field_sources": {
    "temp_c": "jma",

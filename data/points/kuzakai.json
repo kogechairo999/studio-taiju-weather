@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T16:02:54+09:00",
  "generated_at_epoch_ms": 1798873374000,
- "current_updated_at": "2027-01-02T16:10:36+09:00",
- "current_updated_at_epoch_ms": 1798873836000,
+ "current_updated_at": "2027-01-02T16:20:38+09:00",
+ "current_updated_at_epoch_ms": 1798874438000,
  "point": {
   "id": "kuzakai",
   "name": "区界",
@@ -21,15 +21,15 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -8.6,
+  "temp_c": -8.7,
   "apparent_temp_c": -15.0,
   "weather_code": 71,
-  "wind_speed_kmh": 13.7,
+  "wind_speed_kmh": 15.5,
   "wind_direction_deg": 292.5,
-  "humidity_pct": 68,
+  "humidity_pct": 69,
   "pressure_hpa": 1004.4,
   "dew_point_c": -12.8,
-  "observed_at": "2027-01-02T16:00:00+09:00",
+  "observed_at": "2027-01-02T16:10:00+09:00",
   "amedas_station_code": "33441",
   "field_sources": {
    "temp_c": "jma",
