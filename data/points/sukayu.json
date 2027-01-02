@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T09:15:07+09:00",
  "generated_at_epoch_ms": 1798848907000,
- "current_updated_at": "2027-01-02T11:50:43+09:00",
- "current_updated_at_epoch_ms": 1798858243000,
+ "current_updated_at": "2027-01-02T12:04:51+09:00",
+ "current_updated_at_epoch_ms": 1798859091000,
  "point": {
   "id": "sukayu",
   "name": "酸ケ湯",
@@ -21,7 +21,7 @@
   "天気データ：Open-Meteo（open-meteo.com）"
  ],
  "current": {
-  "temp_c": -11.7,
+  "temp_c": -11.6,
   "apparent_temp_c": -18.5,
   "weather_code": 73,
   "wind_speed_kmh": 18.0,
@@ -29,7 +29,7 @@
   "humidity_pct": 91,
   "pressure_hpa": 1001.2,
   "dew_point_c": -14.2,
-  "observed_at": "2027-01-02T11:40:00+09:00",
+  "observed_at": "2027-01-02T11:50:00+09:00",
   "amedas_station_code": "31482",
   "field_sources": {
    "temp_c": "jma",

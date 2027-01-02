@@ -2,6 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T12:00:51+09:00",
  "generated_at_epoch_ms": 1798858851000,
+ "current_updated_at": "2027-01-02T12:04:51+09:00",
+ "current_updated_at_epoch_ms": 1798859091000,
  "point": {
   "id": "hakodate",
   "name": "函館",
