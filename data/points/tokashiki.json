@@ -1,9 +1,7 @@
 {
  "format_version": 1,
- "generated_at": "2027-01-02T09:05:30+09:00",
- "generated_at_epoch_ms": 1798848330000,
- "current_updated_at": "2027-01-02T09:34:45+09:00",
- "current_updated_at_epoch_ms": 1798850085000,
+ "generated_at": "2027-01-02T09:15:07+09:00",
+ "generated_at_epoch_ms": 1798848907000,
  "point": {
   "id": "tokashiki",
   "name": "渡嘉敷",
@@ -22,14 +20,14 @@
  ],
  "current": {
   "temp_c": 12.9,
-  "apparent_temp_c": 9.7,
+  "apparent_temp_c": 9.8,
   "weather_code": 3,
-  "wind_speed_kmh": 14.0,
+  "wind_speed_kmh": 16.2,
   "wind_direction_deg": 337.5,
-  "humidity_pct": 64,
-  "pressure_hpa": 1026.0,
+  "humidity_pct": 63,
+  "pressure_hpa": 1026.2,
   "dew_point_c": 7.6,
-  "observed_at": "2027-01-02T09:20:00+09:00",
+  "observed_at": "2027-01-02T09:00:00+09:00",
   "amedas_station_code": "91181",
   "field_sources": {
    "temp_c": "jma",
