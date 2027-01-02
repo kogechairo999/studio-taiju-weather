@@ -2,8 +2,8 @@
  "format_version": 1,
  "generated_at": "2027-01-02T09:15:07+09:00",
  "generated_at_epoch_ms": 1798848907000,
- "current_updated_at": "2027-01-02T11:40:36+09:00",
- "current_updated_at_epoch_ms": 1798857636000,
+ "current_updated_at": "2027-01-02T11:50:43+09:00",
+ "current_updated_at_epoch_ms": 1798858243000,
  "point": {
   "id": "tsuchiyama",
   "name": "土山",
@@ -23,7 +23,7 @@
   "気象データ：MET Norway（api.met.no、CC BY 4.0）"
  ],
  "current": {
-  "temp_c": 3.5,
+  "temp_c": 4.0,
   "apparent_temp_c": null,
   "weather_code": 0,
   "wind_speed_kmh": 22.0,
@@ -31,7 +31,7 @@
   "humidity_pct": 51,
   "pressure_hpa": 1014.2,
   "dew_point_c": null,
-  "observed_at": "2027-01-02T11:30:00+09:00",
+  "observed_at": "2027-01-02T11:40:00+09:00",
   "amedas_station_code": "60236",
   "field_sources": {
    "temp_c": "jma",
